@@ -11,6 +11,7 @@ mkdirSync(outDir, { recursive: true });
 const pages = [
   { name: "home", path: "/" },
   { name: "tt99-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/" },
+  { name: "phuluc2", path: "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" },
   { name: "tk111", path: "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/" },
   { name: "b01", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/" },
   { name: "vas01", path: "/ke-toan/chuan-muc-ke-toan/vas-01/" },

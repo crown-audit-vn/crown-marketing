@@ -19,6 +19,31 @@ import {
   getSupplementFaq,
   renderFaqSection,
 } from "./library/crown-original.mjs";
+import { breadcrumbsFor } from "./library/breadcrumbs.mjs";
+import {
+  buildAccountIndexes,
+  extractCounterpartAccounts,
+} from "./library/accounts-data.mjs";
+import { autoLinkContent, buildCrossLinkMaps } from "./library/cross-link.mjs";
+import { esc, escAttr } from "./library/escape.mjs";
+import {
+  buildAccountExplorerSidebar,
+  buildCategoryMegaMenu,
+  buildHubCardsHtml,
+  buildNavTreeHtml,
+  buildStandardListSidebar,
+  findTreeSubtree,
+  listStandardsUnder,
+  navContextFor,
+  sidebarToolbar,
+} from "./library/nav-build.mjs";
+import {
+  buildAccountQuickBar,
+  buildGlossaryAz,
+  buildRelatedRail,
+  enhanceBctcTable,
+  enhancePhuLuc2Page,
+} from "./library/content-enhance.mjs";
 import {
   breadcrumbJsonLd,
   canonicalUrl,
@@ -29,6 +54,8 @@ import {
   pageDescription,
   pageTitle,
 } from "./library/meta.mjs";
+
+const TT99_ROOT = "/ke-toan/che-do-ke-toan/tt99-2025/";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -89,27 +116,62 @@ function walkTree(node, crumbs = []) {
   }
 }
 
-function buildNavTreeHtml(node, currentPath, depth = 0) {
-  if (node.group && node.children) {
-    const inner = node.children.map((c) => buildNavTreeHtml(c, currentPath, depth)).join("");
-    return `<details open><summary>${esc(node.title)}</summary>${inner}</details>`;
+/** @type {ReturnType<typeof buildAccountIndexes> | null} */
+let accountIndexes = null;
+/** @type {ReturnType<typeof buildCrossLinkMaps> | null} */
+let crossLinkMaps = null;
+
+function buildSidebarNav(page) {
+  const ctx = navContextFor(page.path);
+  if (ctx === "accounts" && accountIndexes) {
+    return buildAccountExplorerSidebar(
+      accountIndexes.level1,
+      accountIndexes.loaiLabels,
+      page.path
+    );
   }
-  if (node.children?.length) {
-    const inner = node.children.map((c) => buildNavTreeHtml(c, currentPath, depth + 1)).join("");
-    const active = node.path === currentPath ? " active" : "";
-    if (pagesByPath.has(node.path)) {
-      return `<details open><summary><a href="${escAttr(node.path)}" class="${active.trim()}">${esc(node.title)}</a></summary>${inner}</details>`;
-    }
-    return `<details open><summary>${esc(node.title)}</summary>${inner}</details>`;
+  if (ctx === "tt99") {
+    const sub = findTreeSubtree(manifest.tree, TT99_ROOT) || manifest.tree;
+    return (
+      sidebarToolbar() +
+      `<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc TT99…" aria-label="Lọc mục lục"/>` +
+      `<nav class="nav-tree" id="navTree">${buildNavTreeHtml(sub, page.path, pagesByPath, 0, {
+        collapseInactive: true,
+        maxDepth: 5,
+      })}</nav>`
+    );
   }
-  if (node.path && pagesByPath.has(node.path)) {
-    const active = node.path === currentPath ? " active" : "";
-    return `<a href="${escAttr(node.path)}" class="${active.trim()}">${esc(node.title)}</a>`;
+  if (ctx === "vas") {
+    const items = listStandardsUnder(manifest.pages, "/ke-toan/chuan-muc-ke-toan/");
+    return `<div class="sidebar-head"><strong>VAS</strong></div>
+<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc chuẩn mực…" aria-label="Lọc chuẩn mực"/>
+<nav class="nav-tree" id="navTree">${buildStandardListSidebar(items, page.path)}</nav>`;
   }
-  if (node.path && node.group) {
-    return `<span class="muted">${esc(node.title)}</span>`;
+  if (ctx === "vsa") {
+    const items = [
+      ...listStandardsUnder(manifest.pages, "/kiem-toan/chuan-muc-kiem-toan/"),
+      ...listStandardsUnder(manifest.pages, "/kiem-toan/chuan-muc-khac/"),
+    ];
+    return `<div class="sidebar-head"><strong>VSA &amp; khác</strong></div>
+<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc chuẩn mực…" aria-label="Lọc chuẩn mực"/>
+<nav class="nav-tree" id="navTree">${buildStandardListSidebar(items, page.path)}</nav>`;
   }
-  return "";
+  if (ctx === "glossary") {
+    return `<div class="sidebar-head"><strong>Thuật ngữ</strong></div>
+<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc thuật ngữ…" aria-label="Lọc thuật ngữ"/>
+<nav class="nav-tree" id="navTree">
+<a href="/ke-toan/thuat-ngu/">Thuật ngữ kế toán</a>
+<a href="/kiem-toan/thuat-ngu/">Thuật ngữ kiểm toán</a>
+</nav>`;
+  }
+  return (
+    sidebarToolbar() +
+    `<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc mục lục…" aria-label="Lọc mục lục"/>` +
+    `<nav class="nav-tree" id="navTree">${buildNavTreeHtml(manifest.tree, page.path, pagesByPath, 0, {
+      collapseInactive: true,
+      maxDepth: 4,
+    })}</nav>`
+  );
 }
 
 function extractToc(contentHtml) {
@@ -149,28 +211,6 @@ function formatDate(iso) {
   return `${d}/${m}/${y}`;
 }
 
-function breadcrumbsFor(path) {
-  const titles = ["Thư viện"];
-  const paths = ["/"];
-  const segments = path.replace(/^\//, "").replace(/\/$/, "").split("/").filter(Boolean);
-  let acc = "";
-  for (const seg of segments) {
-    acc += "/" + seg + "/";
-    const p = pagesByPath.get(acc);
-    if (p) {
-      titles.push(p.title);
-      paths.push(acc);
-    } else {
-      const part = manifest.pages.find((x) => x.path === acc);
-      if (part) {
-        titles.push(part.title);
-        paths.push(acc);
-      }
-    }
-  }
-  return { titles, paths };
-}
-
 function advisoryCard(page) {
   const sec = page.section || "";
   let html = `<div class="advisory-card"><h3>Tư vấn Crown</h3>`;
@@ -201,8 +241,8 @@ function prevNext(path) {
   return html;
 }
 
-function buildLineItemsScript(page) {
-  if (!page.lineItems?.length) return "{}";
+function buildLineItemsMap(page) {
+  if (!page.lineItems?.length) return null;
   const map = {};
   for (const li of page.lineItems) {
     let accountsHtml = "";
@@ -224,7 +264,13 @@ function buildLineItemsScript(page) {
       accountsHtml,
     };
   }
-  return JSON.stringify(map);
+  return map;
+}
+
+function bctcLinesAssetPath(page) {
+  const slug = page.path.match(/\/bctc\/([^/]+)\//)?.[1];
+  if (!slug) return null;
+  return `/assets/bctc/${slug}.json`;
 }
 
 function renderPage(page) {
@@ -233,14 +279,45 @@ function renderPage(page) {
   const desc = pageDescription(page);
   let bodyContent = page.contentHtml || "";
   let faq = [];
+  let hubCards = "";
 
   if (page.docType === "crown_original") {
     const crown = getCrownOriginalContent(page.id, page);
     bodyContent = crown.bodyHtml;
     faq = crown.faq;
+    const hubNode =
+      manifest.tree.path === page.path
+        ? manifest.tree
+        : findTreeSubtree(manifest.tree, page.path) ||
+          manifest.tree.children?.find((c) => c.path === page.path);
+    if (hubNode) hubCards = buildHubCardsHtml(hubNode, pagesByPath);
   } else {
     faq = getSupplementFaq(page.id);
   }
+
+  if (crossLinkMaps && bodyContent) {
+    bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps);
+  }
+  if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/") {
+    bodyContent = enhancePhuLuc2Page(bodyContent);
+  }
+  if (page.docType === "bctc" && page.lineItems?.length) {
+    bodyContent = enhanceBctcTable(bodyContent, page.lineItems);
+  }
+
+  const accCode = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
+  let accountQuick = "";
+  let relatedRail = "";
+  if (accCode && accountIndexes) {
+    const coa = accountIndexes.byCode.get(accCode);
+    const bctcRefs = accountIndexes.bctcByAccount.get(accCode) || [];
+    accountQuick = buildAccountQuickBar(accCode, coa, bctcRefs, pagesByPath);
+    const counterparts = extractCounterpartAccounts(page.contentHtml || "", accCode);
+    relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath);
+  }
+
+  let glossaryAz = "";
+  if (page.docType === "glossary") glossaryAz = buildGlossaryAz(page);
 
   const faqHtml = renderFaqSection(faq);
   const toc = extractToc(bodyContent);
@@ -251,15 +328,11 @@ function renderPage(page) {
     )
     .join("");
 
-  const { titles: bcTitles, paths: bcPaths } = breadcrumbsFor(page.path);
-  const bcHtml = bcPaths
-    .map((p, i) =>
-      i < bcPaths.length - 1
-        ? `<a href="${escAttr(p)}">${esc(bcTitles[i])}</a> › `
-        : `<span aria-current="page">${esc(bcTitles[i])}</span>`
-    )
-    .join("");
-
+  const { titles: bcTitles, paths: bcPaths } = breadcrumbsFor(
+    page.path,
+    pagesByPath,
+    manifest.pages
+  );
   const jsonLd = [];
   if (page.path === "/") {
     jsonLd.push(...homeJsonLd());
@@ -273,16 +346,22 @@ function renderPage(page) {
   const termSet = definedTermSetJsonLd(page);
   if (termSet) jsonLd.push(termSet);
 
-  const lineScript = page.lineItems?.length
-    ? `window.CROWN_LIBRARY=window.CROWN_LIBRARY||{};window.CROWN_LIBRARY.bctcLines=${buildLineItemsScript(page)};`
-    : "";
+  const bctcLinesUrl = page.lineItems?.length ? bctcLinesAssetPath(page) : "";
 
   const h1 =
     page.docType === "crown_original" && bodyContent.includes("<h1")
       ? ""
       : `<h1>${esc(page.title)}</h1>`;
 
-  const navTree = buildNavTreeHtml(manifest.tree, page.path);
+  const navSidebar = buildSidebarNav(page);
+  const navCtx = navContextFor(page.path);
+  const breadcrumbNav = `<nav class="breadcrumb" aria-label="Breadcrumb">${bcPaths
+    .map((p, i) =>
+      i < bcPaths.length - 1
+        ? `<a href="${escAttr(p)}">${esc(bcTitles[i])}</a><span class="bc-sep" aria-hidden="true">›</span>`
+        : `<span aria-current="page">${esc(bcTitles[i])}</span>`
+    )
+    .join("")}</nav>`;
 
   return `<!DOCTYPE html>
 <html lang="vi">
@@ -316,9 +395,10 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap&amp;subset=vietnamese" rel="stylesheet"/>
+<link rel="preload" href="/assets/library.css" as="style"/>
 <link rel="stylesheet" href="/assets/library.css"/>
 </head>
-<body>
+<body class="nav-ctx-${navCtx}" data-nav-ctx="${escAttr(navCtx)}"${bctcLinesUrl ? ` data-bctc-lines="${escAttr(bctcLinesUrl)}"` : ""}>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/">
@@ -327,6 +407,7 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     </a>
     <button type="button" class="btn-icon nav-toggle" data-drawer="nav" aria-label="Mở menu">☰</button>
     <div class="header-actions">
+      ${buildCategoryMegaMenu()}
       <button type="button" class="btn-icon btn-search" id="searchOpenBtn"><span>Tìm kiếm</span><kbd>Ctrl+K</kbd></button>
       <div class="eco-wrap">
         <button type="button" class="btn-icon" id="ecoBtn" aria-expanded="false">Hệ sinh thái ▾</button>
@@ -345,11 +426,11 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 </header>
 <div class="layout">
   <aside class="sidebar" id="navSidebar" aria-label="Điều hướng thư viện">
-    <input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc mục lục…" aria-label="Lọc mục lục"/>
-    <nav class="nav-tree" id="navTree">${navTree}</nav>
+    ${navSidebar}
   </aside>
   <main class="main-col">
-    <nav aria-label="Breadcrumb" style="font-size:13px;margin-bottom:12px;color:var(--muted)">${bcHtml}</nav>
+    ${breadcrumbNav}
+    ${accountQuick}
     ${buildMetadataBox(page)}
     <div class="reading-bar" aria-label="Tùy chọn đọc">
       <span class="group"><label>Aa</label>
@@ -369,7 +450,9 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     </div>
     <article class="doc-body">
       ${h1}
+      ${glossaryAz}
       ${bodyContent}
+      ${hubCards}
       ${faqHtml}
     </article>
     ${prevNext(page.path)}
@@ -377,6 +460,7 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
   <aside class="toc-col" id="tocSidebar">
     <h2>Trên trang này</h2>
     <nav id="onPageToc">${tocHtml || "<p style=\"font-size:13px;color:var(--muted)\">—</p>"}</nav>
+    ${relatedRail}
     ${advisoryCard(page)}
   </aside>
 </div>
@@ -412,30 +496,10 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 <div class="bctc-backdrop" id="bctcBackdrop"></div>
 <aside class="bctc-drawer" id="bctcDrawer" role="dialog" aria-modal="true" aria-label="Hướng dẫn chỉ tiêu BCTC"></aside>
 <script>window.CROWN_LIBRARY=window.CROWN_LIBRARY||{};</script>
-<script src="/assets/glossary-boot.js"></script>
-${lineScript ? `<script>${lineScript}</script>` : ""}
-<script src="/assets/library.js"></script>
-<script>
-document.getElementById('navFilter')?.addEventListener('input',function(){
-  const q=this.value.normalize('NFD').replace(/\\p{M}/gu,'').toLowerCase();
-  document.querySelectorAll('#navTree a').forEach(a=>{
-    const t=a.textContent.normalize('NFD').replace(/\\p{M}/gu,'').toLowerCase();
-    a.style.display=!q||t.includes(q)?'':'none';
-  });
-});
-</script>
+<script defer src="/assets/glossary-boot.js"></script>
+<script defer src="/assets/library.js"></script>
 </body>
 </html>`;
-}
-
-function esc(s) {
-  return String(s ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
-}
-function escAttr(s) {
-  return esc(s).replace(/"/g, "&quot;");
 }
 
 function stripHtml(html) {
@@ -504,7 +568,7 @@ function buildSearchIndexes() {
   return { sections };
 }
 
-function writeGlossaryBoot() {
+function writeGlossaryBoot(searchManifest) {
   const glossary = JSON.parse(readFileSync(join(DATA, "glossary", "terms.json"), "utf8"));
   const slim = {};
   for (const [id, t] of Object.entries(glossary.terms)) {
@@ -514,9 +578,11 @@ function writeGlossaryBoot() {
       definitions: t.definitions,
     };
   }
+  mkdirSync(join(OUT, "assets", "glossary"), { recursive: true });
+  writeFileSync(join(OUT, "assets", "glossary", "terms.json"), JSON.stringify(slim));
   writeFileSync(
     join(OUT, "assets", "glossary-boot.js"),
-    `window.CROWN_LIBRARY=window.CROWN_LIBRARY||{};window.CROWN_LIBRARY.glossaryTerms=${JSON.stringify(slim)};window.CROWN_LIBRARY.searchManifest=${JSON.stringify(buildSearchIndexes())};`,
+    `window.CROWN_LIBRARY=window.CROWN_LIBRARY||{};window.CROWN_LIBRARY.searchManifest=${JSON.stringify(searchManifest)};`,
   );
 }
 
@@ -606,6 +672,13 @@ function main() {
   loadPages();
   walkTree(manifest.tree);
 
+  const phuLuc2 = pagesByPath.get("/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/");
+  accountIndexes = buildAccountIndexes(
+    pagesByPath,
+    phuLuc2?.contentHtml || ""
+  );
+  crossLinkMaps = buildCrossLinkMaps(pagesByPath);
+
   if (existsSync(OUT)) {
     for (const e of readdirSync(OUT)) {
       if (e === ".gitkeep") continue;
@@ -633,15 +706,24 @@ function main() {
     ],
   }, null, 2));
 
+  mkdirSync(join(OUT, "assets", "bctc"), { recursive: true });
   let count = 0;
   for (const page of pagesByPath.values()) {
     const out = pathToOutFile(page.path);
     mkdirSync(dirname(out), { recursive: true });
+    if (page.lineItems?.length) {
+      const slug = page.path.match(/\/bctc\/([^/]+)\//)?.[1];
+      const map = buildLineItemsMap(page);
+      if (slug && map) {
+        writeFileSync(join(OUT, "assets", "bctc", `${slug}.json`), JSON.stringify(map));
+      }
+    }
     writeFileSync(out, renderPage(page), "utf8");
     count++;
   }
 
-  writeGlossaryBoot();
+  const searchManifest = buildSearchIndexes();
+  writeGlossaryBoot(searchManifest);
   writeSitemap();
   writeRobots();
   writeLlms();

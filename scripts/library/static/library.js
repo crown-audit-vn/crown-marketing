@@ -25,7 +25,7 @@
 
   document.querySelectorAll("[data-reading]").forEach((btn) => {
     const k = btn.dataset.reading;
-  const val = btn.dataset.value;
+    const val = btn.dataset.value;
     if (k === "size" && prefs.size === val) btn.setAttribute("aria-pressed", "true");
     if (k === "font" && prefs.font === val) btn.setAttribute("aria-pressed", "true");
     if (k === "theme" && prefs.theme === val) btn.setAttribute("aria-pressed", "true");
@@ -62,14 +62,93 @@
     });
   });
 
-  /* Ecosystem menu */
-  const ecoBtn = document.getElementById("ecoBtn");
-  const ecoMenu = document.getElementById("ecoMenu");
-  ecoBtn?.addEventListener("click", (e) => {
-    e.stopPropagation();
-    ecoMenu?.classList.toggle("open");
+  function bindDropdown(btnId, menuId) {
+    const btn = document.getElementById(btnId);
+    const menu = document.getElementById(menuId);
+    btn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = menu?.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu?.addEventListener("click", (e) => e.stopPropagation());
+  }
+  bindDropdown("ecoBtn", "ecoMenu");
+  bindDropdown("catBtn", "catMenu");
+  document.addEventListener("click", () => {
+    document.getElementById("ecoMenu")?.classList.remove("open");
+    document.getElementById("catBtn")?.setAttribute("aria-expanded", "false");
+    document.getElementById("catMenu")?.classList.remove("open");
   });
-  document.addEventListener("click", () => ecoMenu?.classList.remove("open"));
+
+  /* Nav tree filter */
+  const navFilter = document.getElementById("navFilter");
+  const navTree = document.getElementById("navTree");
+  function applyNavFilter() {
+    const q = norm(navFilter?.value || "");
+  if (!navTree) return;
+    navTree.querySelectorAll("a").forEach((a) => {
+      const t = norm(a.textContent);
+      const show = !q || t.includes(q);
+      a.style.display = show ? "" : "none";
+      if (show && q) {
+        let el = a.parentElement;
+        while (el && el !== navTree) {
+          if (el.tagName === "DETAILS") el.open = true;
+          el = el.parentElement;
+        }
+      }
+    });
+    navTree.querySelectorAll("details").forEach((d) => {
+      const links = [...d.querySelectorAll("a")];
+      const anyVisible = links.some((a) => a.style.display !== "none");
+      d.style.display = !q || anyVisible ? "" : "none";
+    });
+  }
+  navFilter?.addEventListener("input", applyNavFilter);
+
+  document.getElementById("navExpandAll")?.addEventListener("click", () => {
+    navTree?.querySelectorAll("details").forEach((d) => {
+      d.open = true;
+    });
+  });
+  document.getElementById("navCollapseAll")?.addEventListener("click", () => {
+    navTree?.querySelectorAll("details").forEach((d) => {
+      d.open = false;
+    });
+  });
+
+  /* Account explorer filters */
+  const accountFilter = document.getElementById("accountFilter");
+  const accountLoai = document.getElementById("accountLoaiFilter");
+  const accountNav = document.getElementById("accountNav");
+  function applyAccountFilter() {
+    const q = norm(accountFilter?.value || "");
+    const loai = accountLoai?.value || "";
+    accountNav?.querySelectorAll(".account-nav-item").forEach((a) => {
+      const text = norm(a.textContent);
+      const matchLoai = !loai || a.dataset.loai === loai;
+      const matchQ = !q || text.includes(q) || norm(a.dataset.code).includes(q);
+      a.style.display = matchLoai && matchQ ? "" : "none";
+    });
+  }
+  accountFilter?.addEventListener("input", applyAccountFilter);
+  accountLoai?.addEventListener("change", applyAccountFilter);
+
+  /* Chart of accounts table (Phụ lục II) */
+  const coaSearch = document.getElementById("coaSearch");
+  const coaLoai = document.getElementById("coaLoai");
+  function applyCoaFilter() {
+    const q = norm(coaSearch?.value || "");
+    const loai = coaLoai?.value || "";
+    document.querySelectorAll(".coa-row").forEach((tr) => {
+      const text = norm(tr.textContent);
+      const matchLoai = !loai || tr.dataset.loai === loai;
+      const matchQ = !q || text.includes(q) || norm(tr.dataset.code).includes(q);
+      tr.style.display = matchLoai && matchQ ? "" : "none";
+    });
+  }
+  coaSearch?.addEventListener("input", applyCoaFilter);
+  coaLoai?.addEventListener("change", applyCoaFilter);
 
   /* Copy link to heading */
   document.querySelectorAll(".doc-body h2[id], .doc-body h3[id], .doc-body h4[id]").forEach((h) => {
@@ -102,7 +181,6 @@
     targets.forEach((t) => obs.observe(t));
   }
 
-  /* Anchor highlight on load */
   if (location.hash) {
     const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (el) {
@@ -111,15 +189,37 @@
     }
   }
 
-  /* Glossary */
-  const terms = SITE.glossaryTerms || {};
+  /* Glossary popover (terms lazy-loaded) */
+  /** @type {Record<string, object> | null} */
+  let terms = SITE.glossaryTerms || null;
+  let termsLoading = null;
+  async function ensureGlossaryTerms() {
+    if (terms) return terms;
+    if (!termsLoading) {
+      termsLoading = fetch("/assets/glossary/terms.json")
+        .then((r) => r.json())
+        .then((data) => {
+          terms = data;
+          SITE.glossaryTerms = data;
+          return data;
+        })
+        .catch(() => ({}));
+    }
+    return termsLoading;
+  }
   const pop = document.getElementById("termPopover");
+  let popHideTimer = null;
   function hidePop() {
     pop?.classList.remove("open");
   }
-  function showTerm(termId, anchor) {
-    const t = terms[termId];
+  async function showTerm(termId, anchor) {
+    await ensureGlossaryTerms();
+    const t = terms?.[termId];
     if (!t || !pop) return;
+    if (popHideTimer) {
+      clearTimeout(popHideTimer);
+      popHideTimer = null;
+    }
     pop.innerHTML =
       "<h4>" +
       escapeHtml(t.term) +
@@ -129,7 +229,7 @@
       escapeHtml(t.href || "#") +
       "\">Xem đầy đủ trong thuật ngữ →</a></p>";
     const r = anchor.getBoundingClientRect();
-    pop.style.left = Math.min(r.left, window.innerWidth - 380) + "px";
+    pop.style.left = Math.min(Math.max(8, r.left), window.innerWidth - 380) + "px";
     pop.style.top = r.bottom + 8 + "px";
     pop.classList.add("open");
   }
@@ -137,21 +237,41 @@
     const id = el.dataset.term;
     if (!id) return;
     el.style.cursor = "help";
-    el.addEventListener("mouseenter", () => showTerm(id, el));
-    el.addEventListener("mouseleave", () => setTimeout(hidePop, 200));
+    el.addEventListener("mouseenter", () => {
+      void showTerm(id, el);
+    });
+    el.addEventListener("mouseleave", () => {
+      popHideTimer = setTimeout(hidePop, 280);
+    });
     el.addEventListener("click", (e) => {
       e.preventDefault();
-      showTerm(id, el);
+      e.stopPropagation();
+      void showTerm(id, el);
     });
   });
+  pop?.addEventListener("mouseenter", () => {
+    if (popHideTimer) {
+      clearTimeout(popHideTimer);
+      popHideTimer = null;
+    }
+  });
+  pop?.addEventListener("mouseleave", () => {
+    popHideTimer = setTimeout(hidePop, 200);
+  });
   document.addEventListener("click", (e) => {
-    if (pop && !pop.contains(e.target)) hidePop();
+    if (pop?.classList.contains("open") && !pop.contains(e.target)) {
+      const onTerm = e.target.closest?.("[data-term],.term-ref");
+      if (!onTerm) hidePop();
+    }
   });
 
   /* BCTC line drawer */
-  const lineMap = SITE.bctcLines || {};
+  /** @type {Record<string, object>} */
+  let lineMap = SITE.bctcLines || {};
   const drawer = document.getElementById("bctcDrawer");
   const backdrop = document.getElementById("bctcBackdrop");
+  let bctcBound = false;
+
   function closeDrawer() {
     drawer?.classList.remove("open");
     backdrop?.classList.remove("open");
@@ -170,22 +290,60 @@
       (item.guidanceHtml || "") +
       (item.accountsHtml || "");
     drawer.querySelector(".bctc-drawer-close")?.addEventListener("click", closeDrawer);
+    drawer.querySelectorAll("a[href^='#ms-']").forEach((a) => {
+      a.addEventListener("click", (ev) => {
+        const codeInner = a.getAttribute("href")?.replace("#ms-", "");
+        if (codeInner && lineMap[codeInner]) {
+          ev.preventDefault();
+          openLine(codeInner);
+        }
+      });
+    });
     drawer.classList.add("open");
     backdrop?.classList.add("open");
   }
-  backdrop?.addEventListener("click", closeDrawer);
-  document.querySelectorAll(".bctc-line-link,[data-line].bctc-line-link").forEach((a) => {
-    a.addEventListener("click", (e) => {
-      const code = a.dataset.line;
-      if (lineMap[code]) {
-        e.preventDefault();
-        openLine(code);
-      }
+
+  function bindBctcUi() {
+    if (bctcBound) return;
+    bctcBound = true;
+    backdrop?.addEventListener("click", closeDrawer);
+    document.querySelectorAll(".bctc-line-link,[data-line].bctc-line-link").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        const code = a.dataset.line;
+        if (lineMap[code]) {
+          e.preventDefault();
+          openLine(code);
+        }
+      });
     });
-  });
-  if (location.hash.startsWith("#pp-ms-")) {
-    const code = location.hash.replace("#pp-ms-", "");
-    if (lineMap[code]) openLine(code);
+    document.querySelectorAll("tr[data-line]").forEach((row) => {
+      const code = row.getAttribute("data-line");
+      if (!lineMap[code]) return;
+      row.style.cursor = "pointer";
+      row.addEventListener("click", (e) => {
+        if (e.target.closest("a.tk-chip,.coa-account-link")) return;
+        if (e.target.closest("a.bctc-line-link")) return;
+        openLine(code);
+      });
+    });
+    if (location.hash.startsWith("#pp-ms-")) {
+      const code = location.hash.replace("#pp-ms-", "");
+      if (lineMap[code]) openLine(code);
+    }
+  }
+
+  const bctcLinesUrl = document.body.dataset.bctcLines;
+  if (bctcLinesUrl) {
+    fetch(bctcLinesUrl)
+      .then((r) => r.json())
+      .then((data) => {
+        lineMap = data;
+        SITE.bctcLines = data;
+        bindBctcUi();
+      })
+      .catch(() => bindBctcUi());
+  } else {
+    bindBctcUi();
   }
 
   /* Search */
@@ -229,13 +387,14 @@
       e.preventDefault();
       openSearch();
     }
-    if (e.key === "/" && !/input|textarea/i.test(document.activeElement?.tagName || "")) {
+    if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement?.tagName || "")) {
       e.preventDefault();
       openSearch();
     }
     if (e.key === "Escape") {
       closeSearch();
       closeDrawer();
+      hidePop();
     }
   });
 
