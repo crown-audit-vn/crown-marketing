@@ -177,6 +177,74 @@ export function buildCategoryMegaMenu() {
 </div>`;
 }
 
+/** @param {object} node @param {Map<string, object>} pagesByPath */
+function countTreePages(node, pagesByPath) {
+  let n = 0;
+  if (node.path && pagesByPath.has(node.path) && !node.group) n += 1;
+  for (const ch of node.children || []) n += countTreePages(ch, pagesByPath);
+  return n;
+}
+
+const CROWN_HUB_SUBTITLES = {
+  "/ke-toan/": "Chế độ TT99, tài khoản, BCTC, VAS và thuật ngữ",
+  "/kiem-toan/": "Chuẩn mực VSA, VSQC và thuật ngữ kiểm toán",
+  "/giao-dich-lien-ket/": "Tra cứu quy định giao dịch liên kết & giá chuyển nhượng",
+  "/dieu-khoan-su-dung/": "Điều khoản sử dụng Thư viện trực tuyến",
+  "/chinh-sach-quyen-rieng-tu/": "Quyền riêng tư và dữ liệu người dùng",
+  "/ke-toan/che-do-ke-toan/": "Thông tư 99/2025 — Chế độ kế toán doanh nghiệp",
+  "/ke-toan/che-do-ke-toan/tt99-2025/": "Chương, phụ lục, hệ thống TK và BCTC nguyên văn",
+  "/ke-toan/chuan-muc-ke-toan/": "Chuẩn mực kế toán Việt Nam (VAS) và TT 210",
+  "/kiem-toan/chuan-muc-kiem-toan/": "Hệ thống chuẩn mực kiểm toán VSA",
+  "/kiem-toan/chuan-muc-khac/": "VSRE, VSRS, VSAE, khung đảm bảo, đạo đức nghề",
+  "/ke-toan/che-do-ke-toan/tt99-2025/bctc/": "12 biểu mẫu B01–B09 · mã số & TK liên quan",
+  "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/": "So sánh TT99 với Thông tư 200/2014",
+  "/ke-toan/thuat-ngu/": "Định nghĩa thuật ngữ chuẩn mực kế toán",
+  "/kiem-toan/thuat-ngu/": "Định nghĩa thuật ngữ chuẩn mực kiểm toán",
+};
+
+/**
+ * User-facing hub card subtitle (never internal docType labels).
+ * @param {object} ch tree child
+ * @param {Map<string, object>} pagesByPath
+ */
+export function hubCardSubtitle(ch, pagesByPath) {
+  const path = ch.path;
+  const fixed = CROWN_HUB_SUBTITLES[path];
+  if (fixed) return fixed;
+
+  const meta = pagesByPath.get(path);
+  const childCount = countTreePages(ch, pagesByPath);
+  if (childCount > 1) return `${childCount} trang tra cứu`;
+
+  if (meta?.docType === "standard" && meta.standardCode) {
+    return `Chuẩn mực ${meta.standardCode}`;
+  }
+  if (meta?.docType === "legal_full") {
+    return meta.metadata?.documentNumber
+      ? `Nguyên văn · ${meta.metadata.documentNumber}`
+      : "Văn bản pháp luật nguyên văn";
+  }
+  if (meta?.docType === "bctc") {
+    const lines = meta.lineItems?.length;
+    return lines ? `Biểu mẫu BCTC · ${lines} mã số dòng` : "Biểu mẫu BCTC · mã số & hướng dẫn lập";
+  }
+  if (meta?.docType === "glossary") {
+    const terms = meta.terms?.length;
+    return terms ? `${terms} thuật ngữ` : "Định nghĩa thuật ngữ chuẩn mực";
+  }
+  if (meta?.docType === "account") {
+    return "Hướng dẫn tài khoản theo Phụ lục II TT99";
+  }
+  if (meta?.docType === "voucher" || meta?.docType === "book") {
+    return "Mẫu biểu theo Thông tư 99/2025";
+  }
+  if (meta?.docType === "crown_original") {
+    return "Tổng quan & điều hướng Crown";
+  }
+  if (childCount === 1) return "1 trang tra cứu";
+  return "Mở mục tra cứu";
+}
+
 /**
  * @param {object} node manifest tree node
  * @param {Map<string, object>} pagesByPath
@@ -187,8 +255,7 @@ export function buildHubCardsHtml(node, pagesByPath) {
   const cards = children
     .map((ch) => {
       const href = ch.path;
-      const meta = pagesByPath.get(href);
-      const sub = meta?.docType ? meta.docType.replace(/_/g, " ") : ch.docType?.replace(/_/g, " ") || "";
+      const sub = hubCardSubtitle(ch, pagesByPath);
       return `<a class="hub-card" href="${escAttr(href)}"><strong>${esc(ch.title)}</strong><span>${esc(sub)}</span></a>`;
     })
     .join("");

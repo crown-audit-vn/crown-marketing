@@ -47,23 +47,52 @@ export function enhancePhuLuc2Page(html) {
   return out;
 }
 
+function tkChipsHtml(accounts) {
+  return (accounts || [])
+    .map(
+      (a) =>
+        `<a class="tk-chip" href="${escAttr(a.href)}" title="${escAttr(a.title || "")}">TK ${esc(a.account)}</a>`
+    )
+    .join(" ");
+}
+
+/**
+ * @param {string} tableInner
+ * @param {Map<string, object>} byCode
+ */
+function alignBctcTableAccountColumn(tableInner, byCode) {
+  return tableInner.replace(/<tr([^>]*)>([\s\S]*?)<\/tr>/gi, (full, attrs, inner) => {
+    if (inner.includes("tk-chips-cell")) return full;
+    const tdCount = (inner.match(/<td/gi) || []).length;
+    if (tdCount !== 5) return full;
+
+    if (/<strong>Mã số<\/strong>/i.test(inner)) {
+      return `<tr${attrs}>${inner}<td><strong>Tài khoản</strong></td></tr>`;
+    }
+    if (/<em>1<\/em>/.test(inner) && /<em>5<\/em>/.test(inner)) {
+      return `<tr${attrs}>${inner}<td><em>6</em></td></tr>`;
+    }
+
+    const codeM = attrs.match(/data-line="([^"]+)"/);
+    if (codeM) {
+      const li = byCode.get(codeM[1]);
+      const chips = li?.accounts?.length ? tkChipsHtml(li.accounts) : "";
+      return `<tr${attrs}>${inner}<td class="tk-chips-cell">${chips}</td></tr>`;
+    }
+
+    return `<tr${attrs}>${inner}<td class="tk-chips-cell"></td></tr>`;
+  });
+}
+
 /**
  * @param {string} html
  * @param {object[]} lineItems
  */
 export function enhanceBctcTable(html, lineItems) {
   const byCode = new Map((lineItems || []).map((li) => [li.code, li]));
-  return html.replace(/<tr([^>]*data-line="([^"]+)"[^>]*)>([\s\S]*?)<\/tr>/gi, (full, attrs, lineCode, inner) => {
-    const li = byCode.get(lineCode);
-    if (!li?.accounts?.length) return full;
-    const chips = li.accounts
-      .map(
-        (a) =>
-          `<a class="tk-chip" href="${escAttr(a.href)}" title="${escAttr(a.title || "")}">TK ${esc(a.account)}</a>`
-      )
-      .join(" ");
-    if (inner.includes("tk-chips")) return full;
-    return `<tr${attrs}>${inner}<td class="tk-chips-cell">${chips}</td></tr>`;
+  return html.replace(/<table>([\s\S]*?)<\/table>/gi, (full, inner) => {
+    if (!/data-line=/.test(inner)) return full;
+    return `<table>${alignBctcTableAccountColumn(inner, byCode)}</table>`;
   });
 }
 
