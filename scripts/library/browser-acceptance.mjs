@@ -72,11 +72,17 @@ async function main() {
   await page.fill("#accountFilter", "112");
   await page.click(".breadcrumb a[href$='/tt99-2025/']");
 
-  // Phụ lục II links
+  // Phụ lục II tabs + catalog
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/", { waitUntil: "domcontentloaded" });
-  await page.fill("#coaSearch", "111");
-  await page.click('a.coa-account-link:has-text("111")');
+  await page.click('button[data-tab-target="nguyen-van"]');
+  await page.click('button[data-tab-target="danh-muc"]');
+  await page.fill("#coaCatSearch", "111");
+  await page.click('a.coa-card[data-code="111"]');
   await page.waitForURL("**/tai-khoan/111/**");
+
+  // Account tabs — Tra cứu nhanh
+  await page.click('button[data-tab-target="tra-cuu"]');
+  await page.waitForSelector('#tk-111-panel-tra-cuu:not([hidden])');
 
   // BCTC chips + drawer
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/", { waitUntil: "networkidle" });
@@ -126,6 +132,12 @@ async function main() {
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/", { waitUntil: "domcontentloaded" });
   await page.click('[data-reading="size"][data-value="19"]');
   await page.click('[data-reading="theme"][data-value="sepia"]');
+
+  // TT200 compare filters
+  await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", { waitUntil: "domcontentloaded" });
+  await page.locator(".compare-filter").first().fill("112");
+  await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/", { waitUntil: "domcontentloaded" });
+  await page.fill("#mapSearch", "215");
 
   // Search
   await page.keyboard.press("Control+k");

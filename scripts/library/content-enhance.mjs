@@ -100,22 +100,19 @@ export function enhanceBctcTable(html, lineItems) {
  * @param {string} code
  * @param {import('./accounts-data.mjs').buildAccountIndexes extends Function ? never : any} refs
  */
-export function buildAccountQuickBar(code, coaRow, bctcRefs, pagesByPath) {
+export function buildAccountQuickBar(code, coaRow, bctcRefs, pagesByPath, tt200BadgeHtml = "") {
   const chips =
     (bctcRefs || [])
-      .slice(0, 8)
+      .slice(0, 12)
       .map(
         (r) =>
           `<a class="bctc-chip" href="${escAttr(r.href)}">${esc(r.form)} · ${esc(r.line)}</a>`
       )
       .join("") || '<span class="muted">—</span>';
-  const tt200 = pagesByPath.has("/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/")
-    ? `<a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/">So sánh TT200</a>`
-    : "";
   return `<div class="account-quick" aria-label="Thông tin nhanh và lên BCTC">
-  <div><span class="label">Loại TK</span> ${esc(coaRow?.loaiLabel || "—")}</div>
+  <div><span class="label">Loại tài khoản</span> ${esc(coaRow?.loaiLabel || "—")}</div>
   <div class="bctc-chips-wrap"><span class="label">Lên BCTC</span> ${chips}</div>
-  <div class="account-quick-links">${tt200}</div>
+  <div class="account-quick-links"><span class="label">So với TT200</span> ${tt200BadgeHtml || "—"}</div>
 </div>`;
 }
 

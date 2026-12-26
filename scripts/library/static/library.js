@@ -435,4 +435,74 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
   }
+
+  /* Archetype tabs (TT99 TK, Phụ lục II, …) */
+  function activateTab(group, tabId, opts = {}) {
+    if (!group) return;
+    group.querySelectorAll('[role="tab"]').forEach((btn) => {
+      const on = btn.dataset.tabTarget === tabId;
+      btn.classList.toggle("is-active", on);
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    group.querySelectorAll('[role="tabpanel"]').forEach((panel) => {
+      const on = panel.id === `${group.dataset.tabGroup}-panel-${tabId}`;
+      panel.classList.toggle("is-active", on);
+      if (on) panel.removeAttribute("hidden");
+      else panel.setAttribute("hidden", "");
+    });
+    if (opts.pushHash) {
+      const url = new URL(location.href);
+      url.hash = "tab-" + tabId;
+      history.replaceState(null, "", url);
+    }
+  }
+
+  document.querySelectorAll(".lib-tabs").forEach((group) => {
+    const gid = group.dataset.tabGroup;
+    group.querySelectorAll('[role="tab"]').forEach((btn) => {
+      btn.addEventListener("click", () => activateTab(group, btn.dataset.tabTarget, { pushHash: true }));
+    });
+    const hash = location.hash.replace(/^#/, "");
+    if (hash === "tra-cuu" || hash === "tab-tra-cuu") activateTab(group, "tra-cuu");
+    else if (hash.startsWith("tab-")) activateTab(group, hash.slice(4));
+  });
+
+  /* Phụ lục II interactive catalog filter */
+  const coaCatSearch = document.getElementById("coaCatSearch");
+  const coaCatLoai = document.getElementById("coaCatLoai");
+  function applyCoaCatalogFilter() {
+    const q = norm(coaCatSearch?.value || "");
+    const loai = coaCatLoai?.value || "";
+    document.querySelectorAll(".coa-card").forEach((card) => {
+      const text = norm(card.textContent);
+      const matchLoai = !loai || card.dataset.loai === loai;
+      const matchQ = !q || text.includes(q) || norm(card.dataset.code).includes(q);
+      card.style.display = matchLoai && matchQ ? "" : "none";
+    });
+    document.querySelectorAll(".coa-class-block").forEach((sec) => {
+      const any = [...sec.querySelectorAll(".coa-card")].some((c) => c.style.display !== "none");
+      sec.style.display = !q && !loai ? "" : any ? "" : "none";
+    });
+  }
+  coaCatSearch?.addEventListener("input", applyCoaCatalogFilter);
+  coaCatLoai?.addEventListener("change", applyCoaCatalogFilter);
+
+  function bindCompareFilter(input) {
+    const sel = input.dataset.filterTarget;
+    const table = sel ? document.querySelector(sel) : document.getElementById("mapTable");
+    if (!table) return;
+    input.addEventListener("input", () => {
+      const q = norm(input.value || "");
+      table.querySelectorAll("tbody tr[data-row]").forEach((tr) => {
+        const codes = norm(tr.dataset.codes || tr.textContent);
+        tr.style.display = !q || codes.includes(q) || norm(tr.textContent).includes(q) ? "" : "none";
+      });
+    });
+  }
+  document.querySelectorAll(".compare-filter,#mapSearch").forEach(bindCompareFilter);
+
+  /* Wait for BCTC drawer transition before external tests measure bounds */
+  drawer?.addEventListener("transitionend", () => {
+    drawer.dataset.transitionState = drawer.classList.contains("open") ? "open" : "closed";
+  });
 })();
