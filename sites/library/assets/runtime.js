@@ -1,0 +1,1 @@
+(()=>{try{document.documentElement.classList.add("js");const p=JSON.parse(localStorage.getItem("crown-read")||"{}");const d=document.documentElement;if(p.fs)d.dataset.fs=p.fs;if(p.font)d.dataset.font=p.font;if(p.bg)d.dataset.bg=p.bg;}catch(e){document.documentElement.classList.add("js");}})();

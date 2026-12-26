@@ -17,7 +17,6 @@ import { fileURLToPath } from "node:url";
 import {
   getCrownOriginalContent,
   getSupplementFaq,
-  renderFaqSection,
 } from "./library/crown-original.mjs";
 import { breadcrumbsFor } from "./library/breadcrumbs.mjs";
 import {
@@ -26,17 +25,16 @@ import {
 } from "./library/accounts-data.mjs";
 import { autoLinkContent, buildCrossLinkMaps } from "./library/cross-link.mjs";
 import { esc, escAttr } from "./library/escape.mjs";
+import { buildHubCardsHtml, findTreeSubtree } from "./library/nav-build.mjs";
+import { buildKrestonSidebar, shellNoRail, treeKind } from "./library/kreston-nav.mjs";
 import {
-  buildAccountExplorerSidebar,
-  buildCategoryMegaMenu,
-  buildHubCardsHtml,
-  buildNavTreeHtml,
-  buildStandardListSidebar,
-  findTreeSubtree,
-  listStandardsUnder,
-  navContextFor,
-  sidebarToolbar,
-} from "./library/nav-build.mjs";
+  buildAaPopover,
+  buildFooter,
+  buildHeader,
+  buildLocbar,
+  buildRail,
+  buildSearchDialog,
+} from "./library/shell.mjs";
 import {
   buildAccountQuickBar,
   buildGlossaryAz,
@@ -130,58 +128,6 @@ let accountIndexes = null;
 /** @type {ReturnType<typeof buildCrossLinkMaps> | null} */
 let crossLinkMaps = null;
 
-function buildSidebarNav(page) {
-  const ctx = navContextFor(page.path);
-  if (ctx === "accounts" && accountIndexes) {
-    return buildAccountExplorerSidebar(
-      accountIndexes.level1,
-      accountIndexes.loaiLabels,
-      page.path
-    );
-  }
-  if (ctx === "tt99") {
-    const sub = findTreeSubtree(manifest.tree, TT99_ROOT) || manifest.tree;
-    return (
-      sidebarToolbar() +
-      `<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc TT99…" aria-label="Lọc mục lục"/>` +
-      `<nav class="nav-tree" id="navTree">${buildNavTreeHtml(sub, page.path, pagesByPath, 0, {
-        collapseInactive: true,
-        maxDepth: 5,
-      })}</nav>`
-    );
-  }
-  if (ctx === "vas") {
-    const items = listStandardsUnder(manifest.pages, "/ke-toan/chuan-muc-ke-toan/");
-    return `<div class="sidebar-head"><strong>VAS</strong></div>
-<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc chuẩn mực…" aria-label="Lọc chuẩn mực"/>
-<nav class="nav-tree" id="navTree">${buildStandardListSidebar(items, page.path)}</nav>`;
-  }
-  if (ctx === "vsa") {
-    const items = [
-      ...listStandardsUnder(manifest.pages, "/kiem-toan/chuan-muc-kiem-toan/"),
-      ...listStandardsUnder(manifest.pages, "/kiem-toan/chuan-muc-khac/"),
-    ];
-    return `<div class="sidebar-head"><strong>VSA &amp; khác</strong></div>
-<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc chuẩn mực…" aria-label="Lọc chuẩn mực"/>
-<nav class="nav-tree" id="navTree">${buildStandardListSidebar(items, page.path)}</nav>`;
-  }
-  if (ctx === "glossary") {
-    return `<div class="sidebar-head"><strong>Thuật ngữ</strong></div>
-<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc thuật ngữ…" aria-label="Lọc thuật ngữ"/>
-<nav class="nav-tree" id="navTree">
-<a href="/ke-toan/thuat-ngu/">Thuật ngữ kế toán</a>
-<a href="/kiem-toan/thuat-ngu/">Thuật ngữ kiểm toán</a>
-</nav>`;
-  }
-  return (
-    sidebarToolbar() +
-    `<input type="search" class="sidebar-filter" id="navFilter" placeholder="Lọc mục lục…" aria-label="Lọc mục lục"/>` +
-    `<nav class="nav-tree" id="navTree">${buildNavTreeHtml(manifest.tree, page.path, pagesByPath, 0, {
-      collapseInactive: true,
-      maxDepth: 4,
-    })}</nav>`
-  );
-}
 
 function extractToc(contentHtml) {
   const toc = [];
@@ -196,43 +142,16 @@ function extractToc(contentHtml) {
   return toc;
 }
 
-function buildMetadataBox(page) {
-  const md = page.metadata;
-  if (!md) return "";
-  const rows = [];
-  if (md.documentNumber) rows.push(["Số hiệu", md.documentNumber]);
-  if (md.documentTitle || md.issuingDocument)
-    rows.push(["Văn bản", md.documentTitle || md.issuingDocument]);
-  if (md.documentType) rows.push(["Loại", md.documentType]);
-  if (md.issuingAuthority) rows.push(["Cơ quan ban hành", md.issuingAuthority]);
-  if (md.issueDate) rows.push(["Ngày ban hành", formatDate(md.issueDate)]);
-  if (md.effectiveDate) rows.push(["Hiệu lực", formatDate(md.effectiveDate)]);
-  else if (md.effectiveDateNote) rows.push(["Hiệu lực", md.effectiveDateNote]);
-  if (md.status) rows.push(["Tình trạng", md.status]);
-  if (!rows.length) return "";
-  const dds = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
-  return `<aside class="doc-meta" aria-label="Thông tin văn bản"><dl>${dds}</dl></aside>`;
-}
-
 function formatDate(iso) {
   if (!iso) return "";
   const [y, m, d] = iso.split("-");
   return `${d}/${m}/${y}`;
 }
 
-function advisoryCard(page) {
-  const sec = page.section || "";
-  let html = `<div class="advisory-card"><h3>Tư vấn Crown</h3>`;
-  if (sec === "vsa" || page.path?.startsWith("/kiem-toan")) {
-    html += `<p>Kiểm toán BCTC, soát xét nội bộ và đảm bảo tuân thủ chuẩn mực VSA.</p>
-    <p><a href="https://audit.crown.com.vn/" rel="noopener noreferrer">audit.crown.com.vn →</a></p>`;
-  } else {
-    html += `<p>Thiết kế chế độ kế toán, báo cáo quản trị và chuyển đổi TT99.</p>
-    <p><a href="https://acc.crown.com.vn/" rel="noopener noreferrer">acc.crown.com.vn →</a> · 
-    <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">tax.crown.com.vn →</a></p>`;
-  }
-  html += `</div>`;
-  return html;
+function wrapReadingHtml(html, page) {
+  if (!html || page.path === "/" || page.docType === "crown_original") return html;
+  if (page.docType === "bctc") return `<article class="reading"><div class="nv" id="bctc">${html}</div></article>`;
+  return `<article class="reading"><div class="nv">${html}</div></article>`;
 }
 
 function prevNext(path) {
@@ -350,14 +269,8 @@ function renderPage(page) {
   let glossaryAz = "";
   if (page.docType === "glossary") glossaryAz = buildGlossaryAz(page);
 
-  const faqHtml = renderFaqSection(faq);
   const toc = extractToc(bodyContent);
-  const tocHtml = toc
-    .map(
-      (t) =>
-        `<a href="#${escAttr(t.id)}" class="depth-${t.depth}">${esc(t.text)}</a>`
-    )
-    .join("");
+  const tocHtml = toc.map((t) => `<a href="#${escAttr(t.id)}">${esc(t.text)}</a>`).join("");
 
   const { titles: bcTitles, paths: bcPaths } = breadcrumbsFor(
     page.path,
@@ -378,29 +291,27 @@ function renderPage(page) {
   if (termSet) jsonLd.push(termSet);
 
   const bctcLinesUrl = page.lineItems?.length ? bctcLinesAssetPath(page) : "";
-
-  const h1 =
-    page.docType === "crown_original" && bodyContent.includes("<h1")
-      ? ""
-      : `<h1>${esc(page.title)}</h1>`;
-
-  const navSidebar = buildSidebarNav(page);
-  const navCtx = navContextFor(page.path);
-  const breadcrumbNav = `<nav class="breadcrumb" aria-label="Breadcrumb">${bcPaths
-    .map((p, i) =>
-      i < bcPaths.length - 1
-        ? `<a href="${escAttr(p)}">${esc(bcTitles[i])}</a><span class="bc-sep" aria-hidden="true">›</span>`
-        : `<span aria-current="page">${esc(bcTitles[i])}</span>`
-    )
-    .join("")}</nav>`;
+  const noRail = shellNoRail(page.path);
+  const tree = treeKind(page.path);
+  const level1 = accountIndexes?.level1 || [];
+  const sidebar = buildKrestonSidebar(page.path, pagesByPath, level1);
+  const mainInner = wrapReadingHtml(
+    `${glossaryAz}${bodyContent}${hubCards}`,
+    page
+  );
+  const locbar =
+    page.path === "/" ? "" : buildLocbar({ titles: bcTitles, paths: bcPaths }, page);
+  const rail = noRail ? "" : buildRail(tocHtml, relatedRail);
+  const bpanel =
+    page.docType === "bctc"
+      ? `<aside class="bpanel" id="bpanel" aria-label="Chi tiết chỉ tiêu" aria-live="polite" data-ui></aside>`
+      : "";
 
   return `<!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<link href="/assets/crown-favicon.png" rel="icon" type="image/png"/>
-<link href="/assets/crown-favicon.png" rel="apple-touch-icon"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>${esc(title)}</title>
 <meta name="description" content="${escAttr(desc)}"/>
 <!-- crown-seo:start -->
@@ -408,7 +319,7 @@ function renderPage(page) {
 <link rel="alternate" hreflang="vi" href="${escAttr(canon)}"/>
 <link rel="alternate" hreflang="x-default" href="${escAttr(canon)}"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
-<meta property="og:type" content="article"/>
+<meta property="og:type" content="${page.path === "/" ? "website" : "article"}"/>
 <meta property="og:site_name" content="Thư viện Crown"/>
 <meta property="og:locale" content="vi_VN"/>
 <meta property="og:url" content="${escAttr(canon)}"/>
@@ -423,111 +334,32 @@ function renderPage(page) {
 <meta name="twitter:image" content="https://${DOMAIN}/assets/crown-og-share.jpg"/>
 ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 <!-- crown-seo:end -->
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap&amp;subset=vietnamese" rel="stylesheet"/>
-<link rel="preload" href="/assets/library.css" as="style"/>
+<link href="/assets/crown-favicon.png" rel="icon" type="image/png"/>
+<script src="/assets/runtime.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/library.css"/>
 </head>
-<body class="nav-ctx-${navCtx}" data-nav-ctx="${escAttr(navCtx)}"${bctcLinesUrl ? ` data-bctc-lines="${escAttr(bctcLinesUrl)}"` : ""}>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="/">
-      <img src="/assets/crown-logo-header.png" width="120" height="36" alt="Crown"/>
-      <div class="brand-text"><strong>Thư viện Crown</strong><span>Kế toán &amp; Kiểm toán</span></div>
-    </a>
-    <button type="button" class="btn-icon nav-toggle" data-drawer="nav" aria-label="Mở menu">☰</button>
-    <div class="header-actions">
-      ${buildCategoryMegaMenu()}
-      <button type="button" class="btn-icon btn-search" id="searchOpenBtn"><span>Tìm kiếm</span><kbd>Ctrl+K</kbd></button>
-      <div class="eco-wrap">
-        <button type="button" class="btn-icon" id="ecoBtn" aria-expanded="false">Hệ sinh thái ▾</button>
-        <nav class="eco-menu" id="ecoMenu" aria-label="Crown ecosystem">
-          <a href="https://crown.com.vn/" rel="noopener noreferrer">Crown Group</a>
-          <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a>
-          <a href="https://acc.crown.com.vn/" rel="noopener noreferrer">Crown Accounting</a>
-          <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a>
-          <a href="https://fas.crown.com.vn/" rel="noopener noreferrer">Crown FAS</a>
-          <a href="https://esg.crown.com.vn/" rel="noopener noreferrer">Crown ESG</a>
-        </nav>
-      </div>
-      <button type="button" class="btn-icon nav-toggle" data-drawer="toc" aria-label="Mục lục">¶</button>
-    </div>
-  </div>
-</header>
-<div class="layout">
-  <aside class="sidebar" id="navSidebar" aria-label="Điều hướng thư viện">
-    ${navSidebar}
-  </aside>
-  <main class="main-col">
-    ${breadcrumbNav}
-    ${accountQuick}
-    ${buildMetadataBox(page)}
-    <div class="reading-bar" aria-label="Tùy chọn đọc">
-      <span class="group"><label>Aa</label>
-        <button type="button" data-reading="size" data-value="15" aria-pressed="false">A−</button>
-        <button type="button" data-reading="size" data-value="17" aria-pressed="true">A</button>
-        <button type="button" data-reading="size" data-value="19" aria-pressed="false">A+</button>
-      </span>
-      <span class="group">
-        <button type="button" data-reading="font" data-value="sans" aria-pressed="true">Sans</button>
-        <button type="button" data-reading="font" data-value="serif" aria-pressed="false">Serif</button>
-      </span>
-      <span class="group">
-        <button type="button" data-reading="theme" data-value="light" aria-pressed="true">Sáng</button>
-        <button type="button" data-reading="theme" data-value="sepia" aria-pressed="false">Sepia</button>
-        <button type="button" data-reading="theme" data-value="dark" aria-pressed="false">Tối</button>
-      </span>
-    </div>
-    <article class="doc-body">
-      ${h1}
-      ${glossaryAz}
-      ${bodyContent}
-      ${hubCards}
-      ${faqHtml}
-    </article>
-    ${accountNavExtra || prevNext(page.path)}
-  </main>
-  <aside class="toc-col" id="tocSidebar">
-    <h2>Trên trang này</h2>
-    <nav id="onPageToc">${tocHtml || "<p style=\"font-size:13px;color:var(--muted)\">—</p>"}</nav>
-    ${relatedRail}
-    ${advisoryCard(page)}
-  </aside>
+<body data-tree="${escAttr(tree)}" data-page="${escAttr(page.path)}"${bctcLinesUrl ? ` data-bctc-lines="${escAttr(bctcLinesUrl)}"` : ""}${accCode ? ` data-tk="${escAttr(accCode)}"` : ""}>
+<a class="skip" href="#main">Bỏ qua tới nội dung</a>
+${buildHeader(page.path)}
+<div class="shell${noRail ? " no-rail" : ""}">
+${sidebar}
+<main class="main" id="main" tabindex="-1">
+${locbar}
+${accountQuick}
+${mainInner}
+${accountNavExtra || prevNext(page.path)}
+</main>
+${rail}
+${bpanel}
 </div>
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div>
-      <h3>Crown Audit &amp; Advisory</h3>
-      <p>Thư viện pháp luật kế toán &amp; kiểm toán — văn bản cơ quan ban hành được công bố nguyên văn (Bộ Tài chính và nguồn chính thức).</p>
-    </div>
-    <div>
-      <h3>Văn phòng</h3>
-      <p><strong>Trụ sở Hà Nội</strong><br/>Số 7, ngõ 699 Phố Trương Định, Phường Hoàng Mai<br/>☎ +84 904 501 512</p>
-      <p><strong>VP Hà Nội</strong><br/>Tầng 7, tòa VIC, 18 Nguyễn Hữu Cảnh (Như Kon Tum), Thanh Xuân<br/>☎ +84 559 468 888</p>
-      <p><strong>VP TP.HCM</strong><br/>13 đường N2, Jamona Golden Silk, 16/9 Bùi Văn Ba, Tân Thuận<br/>☎ +84 948 737 868</p>
-    </div>
-    <div>
-      <h3>Dịch vụ</h3>
-      <p><a href="https://audit.crown.com.vn/">Kiểm toán</a> · <a href="https://acc.crown.com.vn/">Kế toán</a> · <a href="https://tax.crown.com.vn/">Thuế</a></p>
-      <p><a href="/dieu-khoan-su-dung/">Điều khoản</a> · <a href="/chinh-sach-quyen-rieng-tu/">Quyền riêng tư</a></p>
-      <p><a href="mailto:info@crown.com.vn">info@crown.com.vn</a></p>
-    </div>
-  </div>
-  <p class="footer-legal">© ${new Date().getFullYear()} Crown Audit and Advisory Co., Ltd. Các văn bản pháp luật thuộc bản quyền cơ quan Nhà nước có thẩm quyền; Crown không chỉnh sửa nội dung quy phạm.</p>
-</footer>
-<div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Tìm kiếm">
-  <div class="search-panel">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="btn-icon" id="searchCloseBtn" style="margin:8px">Đóng (Esc)</button>
-  </div>
-</div>
+${buildAaPopover()}
+${buildFooter()}
+${buildSearchDialog()}
 <div class="term-popover" id="termPopover" role="tooltip"></div>
-<div class="bctc-backdrop" id="bctcBackdrop"></div>
-<aside class="bctc-drawer" id="bctcDrawer" role="dialog" aria-modal="true" aria-label="Hướng dẫn chỉ tiêu BCTC"></aside>
 <script>window.CROWN_LIBRARY=window.CROWN_LIBRARY||{};</script>
 <script defer src="/assets/glossary-boot.js"></script>
+<script defer src="/assets/library-bridge.js"></script>
 <script defer src="/assets/library.js"></script>
 </body>
 </html>`;
@@ -719,8 +551,23 @@ function main() {
   mkdirSync(OUT, { recursive: true });
 
   mkdirSync(join(OUT, "assets"), { recursive: true });
+  mkdirSync(join(OUT, "assets", "css"), { recursive: true });
+  mkdirSync(join(OUT, "assets", "fonts"), { recursive: true });
+  mkdirSync(join(OUT, "assets", "img"), { recursive: true });
   cpSync(join(__dirname, "library", "static", "library.css"), join(OUT, "assets", "library.css"));
   cpSync(join(__dirname, "library", "static", "library.js"), join(OUT, "assets", "library.js"));
+  cpSync(join(__dirname, "library", "static", "library-bridge.js"), join(OUT, "assets", "library-bridge.js"));
+  cpSync(join(__dirname, "library", "static", "img"), join(OUT, "assets", "img"), { recursive: true });
+  if (existsSync(join(__dirname, "library", "static", "fonts"))) {
+    cpSync(join(__dirname, "library", "static", "fonts"), join(OUT, "assets", "fonts"), { recursive: true });
+  }
+  if (existsSync(join(__dirname, "library", "static", "fonts.css"))) {
+    cpSync(join(__dirname, "library", "static", "fonts.css"), join(OUT, "assets", "css", "fonts.css"));
+  }
+  writeFileSync(
+    join(OUT, "assets", "runtime.js"),
+    `(()=>{try{document.documentElement.classList.add("js");const p=JSON.parse(localStorage.getItem("crown-read")||"{}");const d=document.documentElement;if(p.fs)d.dataset.fs=p.fs;if(p.font)d.dataset.font=p.font;if(p.bg)d.dataset.bg=p.bg;}catch(e){document.documentElement.classList.add("js");}})();`,
+  );
 
   mkdirSync(join(OUT, "images"), { recursive: true });
   cpSync(join(DATA, "images"), join(OUT, "images"), { recursive: true });

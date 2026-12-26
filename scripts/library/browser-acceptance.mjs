@@ -1,24 +1,22 @@
 #!/usr/bin/env node
 /**
- * Headless acceptance: console errors, network failures, interactive flows.
+ * Headless acceptance: console errors, network failures, interactive flows (Kreston IA shell).
  */
 import { chromium } from "playwright";
 
-const base = process.argv[2] || "http://127.0.0.1:5008";
+const base = (process.argv[2] || "http://127.0.0.1:5008").replace(/\/$/, "");
 
 const routes = [
   { name: "home", path: "/" },
+  { name: "ke-toan", path: "/ke-toan/" },
   { name: "tt99-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/" },
+  { name: "chuong-1", path: "/ke-toan/che-do-ke-toan/tt99-2025/chuong-1/" },
   { name: "phuluc2", path: "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" },
   { name: "tk111", path: "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/" },
   { name: "b01", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/" },
-  { name: "b09", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dn/" },
-  { name: "voucher", path: "/ke-toan/che-do-ke-toan/tt99-2025/chung-tu/01-tscd/" },
-  { name: "book", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-ke-toan/s01-dn/" },
   { name: "vas01", path: "/ke-toan/chuan-muc-ke-toan/vas-01/" },
   { name: "vsa200", path: "/kiem-toan/chuan-muc-kiem-toan/vsa-200/" },
-  { name: "gloss-ke", path: "/ke-toan/thuat-ngu/" },
-  { name: "gloss-kt", path: "/kiem-toan/thuat-ngu/" },
+  { name: "gdlk", path: "/giao-dich-lien-ket/" },
   { name: "tt99-tt200", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/" },
 ];
 
@@ -26,12 +24,50 @@ const routes = [
 const consoleErrors = [];
 /** @type {string[]} */
 const failedRequests = [];
+/** @type {string[]} */
+const assertions = [];
+
+async function noHorizontalOverflow(page, label) {
+  const bad = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+  if (bad) assertions.push(`horizontal overflow: ${label}`);
+}
 
 async function main() {
   const browser = await chromium.launch({ headless: true });
+
+  for (const vp of [
+    { w: 1440, h: 900, tag: "desktop" },
+    { w: 390, h: 844, tag: "mobile390" },
+    { w: 360, h: 800, tag: "mobile360" },
+  ]) {
+    const context = await browser.newContext({ viewport: { width: vp.w, height: vp.h } });
+    const page = await context.newPage();
+    let allow404Console = false;
+
+    page.on("console", (msg) => {
+      if (msg.type() !== "error") return;
+      if (allow404Console) return;
+      consoleErrors.push(`[${vp.tag}][${page.url()}] ${msg.text()}`);
+    });
+    page.on("pageerror", (err) => consoleErrors.push(`[pageerror] ${err.message}`));
+    page.on("requestfailed", (req) => {
+      const err = req.failure()?.errorText || "";
+      if (err.includes("ERR_ABORTED")) return;
+      failedRequests.push(`${req.url()} — ${err}`);
+    });
+
+    for (const r of routes) {
+      const url = base + r.path;
+      const res = await page.goto(url, { waitUntil: "networkidle" });
+      if (!res || res.status() >= 400) assertions.push(`HTTP ${res?.status()} for ${r.name} (${vp.tag})`);
+      await noHorizontalOverflow(page, `${r.name} (${vp.tag})`);
+    }
+
+    await context.close();
+  }
+
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   const page = await context.newPage();
-
   let allow404Console = false;
   page.on("console", (msg) => {
     if (msg.type() !== "error") return;
@@ -45,32 +81,24 @@ async function main() {
     failedRequests.push(`${req.url()} — ${err}`);
   });
 
-  for (const r of routes) {
-    const url = base.replace(/\/$/, "") + r.path;
-    const res = await page.goto(url, { waitUntil: "networkidle" });
-    if (!res || res.status() >= 400) {
-      consoleErrors.push(`HTTP ${res?.status()} for ${r.name}`);
-    }
-  }
-
-  // Category mega-menu
+  // Library mega-menu
   await page.goto(base + "/", { waitUntil: "domcontentloaded" });
-  await page.click("#catBtn");
-  await page.waitForSelector("#catMenu.open");
-  await page.click('#catMenu a[href*="tt99-2025"]');
+  await page.click(".libbtn");
+  await page.waitForSelector("#library-pop:not([hidden])");
+  await page.click('#library-pop a[href*="tt99-2025"]');
 
   // Home sidebar + filter
   await page.goto(base + "/", { waitUntil: "domcontentloaded" });
-  await page.fill("#navFilter", "BCTC");
-  await page.click("#navExpandAll");
+  await page.fill("#treeFilter", "BCTC");
+  await page.click('[data-a="open"]');
 
   // Account explorer on TK111
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/", { waitUntil: "domcontentloaded" });
-  const bc = await page.locator(".breadcrumb a").count();
-  if (bc < 4) consoleErrors.push(`TK111 breadcrumb too short: ${bc} links`);
-  await page.selectOption("#accountLoaiFilter", "1");
-  await page.fill("#accountFilter", "112");
-  await page.click(".breadcrumb a[href$='/tt99-2025/']");
+  const bc = await page.locator(".locbar .crumb a").count();
+  if (bc < 2) assertions.push(`TK111 locbar too short: ${bc} links`);
+  await page.selectOption("#loaiFlt", "1");
+  await page.fill("#treeFilter", "112");
+  await page.locator('.locbar a[href$="/tt99-2025/"]').first().click();
 
   // Phụ lục II tabs + catalog
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/", { waitUntil: "domcontentloaded" });
@@ -80,58 +108,35 @@ async function main() {
   await page.click('a.coa-card[data-code="111"]');
   await page.waitForURL("**/tai-khoan/111/**");
 
-  // Account tabs — Tra cứu nhanh
   await page.click('button[data-tab-target="tra-cuu"]');
   await page.waitForSelector('#tk-111-panel-tra-cuu:not([hidden])');
 
-  // BCTC chips + drawer
+  // BCTC drawer (bpanel)
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/", { waitUntil: "networkidle" });
+  const b01Height = await page.evaluate(() => document.documentElement.scrollHeight);
+  if (b01Height > 10000) assertions.push(`B01-DN page too tall: ${b01Height}px`);
   await page.waitForFunction(
     () => window.CROWN_LIBRARY?.bctcLines && Object.keys(window.CROWN_LIBRARY.bctcLines).length > 0,
     null,
     { timeout: 15000 }
   );
-  await page.click('a.tk-chip[href*="tai-khoan/111"]');
-  await page.waitForURL("**/tai-khoan/111/**");
-  await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/", { waitUntil: "networkidle" });
-  await page.waitForFunction(
-    () => window.CROWN_LIBRARY?.bctcLines && Object.keys(window.CROWN_LIBRARY.bctcLines).length > 0,
-    null,
-    { timeout: 15000 }
-  );
-  await page.setViewportSize({ width: 1280, height: 900 });
   await page.click('a.bctc-line-link[data-line="110"]');
-  await page.waitForSelector("#bctcDrawer.open", { timeout: 5000 });
-  await page.waitForFunction(() => {
-    const drawer = document.getElementById("bctcDrawer");
-    const close = drawer?.querySelector(".bctc-drawer-close");
-    if (!drawer || !close) return false;
-    const dr = drawer.getBoundingClientRect();
-    const cr = close.getBoundingClientRect();
-    const w = window.innerWidth;
-    return (
-      dr.right <= w &&
-      dr.left >= 0 &&
-      cr.right <= w &&
-      drawer.scrollWidth <= drawer.clientWidth
-    );
-  });
+  await page.waitForSelector("#bpanel.open", { timeout: 5000 });
 
-  // Glossary popover click + link
+  // Glossary popover
   await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });
   const term = page.locator(".term-ref").first();
   if (await term.count()) {
     await term.click();
     await page.waitForSelector("#termPopover.open", { timeout: 3000 });
-    await page.hover("#termPopover");
-    const popLink = page.locator("#termPopover a").first();
-    if (await popLink.count()) await popLink.click();
   }
 
-  // Reading prefs
+  // Reading prefs (Aa popover)
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/", { waitUntil: "domcontentloaded" });
-  await page.click('[data-reading="size"][data-value="19"]');
-  await page.click('[data-reading="theme"][data-value="sepia"]');
+  await page.click("#aa-btn", { force: true });
+  await page.waitForSelector("#aa-pop.open");
+  await page.click('#aa-pop button[data-fs="lg"]');
+  await page.click('#aa-pop button[data-bg="ivory"]');
 
   // TT200 compare filters
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", { waitUntil: "domcontentloaded" });
@@ -139,9 +144,9 @@ async function main() {
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/", { waitUntil: "domcontentloaded" });
   await page.fill("#mapSearch", "215");
 
-  // Search
+  // Search dialog
   await page.keyboard.press("Control+k");
-  await page.waitForSelector("#searchOverlay.open");
+  await page.waitForFunction(() => document.getElementById("kvn-search-dialog")?.open);
   await page.fill("#searchInput", "Thông tư");
   await page.waitForTimeout(800);
   await page.keyboard.press("Escape");
@@ -152,12 +157,17 @@ async function main() {
 
   await browser.close();
 
+  console.log(`Assertion failures: ${assertions.length}`);
   console.log(`Console errors: ${consoleErrors.length}`);
   console.log(`Failed network: ${failedRequests.length}`);
+  if (assertions.length) assertions.forEach((e) => console.error(" ", e));
   if (consoleErrors.length) consoleErrors.forEach((e) => console.error(" ", e));
   if (failedRequests.length) failedRequests.forEach((e) => console.error(" ", e));
 
-  const fail = consoleErrors.length > 0 || failedRequests.some((u) => !u.includes("404"));
+  const fail =
+    assertions.length > 0 ||
+    consoleErrors.length > 0 ||
+    failedRequests.some((u) => !u.includes("404"));
   process.exit(fail ? 1 : 0);
 }
 

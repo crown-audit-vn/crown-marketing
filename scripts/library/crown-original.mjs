@@ -13,47 +13,70 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
   switch (pageId) {
     case "home":
       bodyHtml = `
-<section class="crown-hero crown-block">
-  <p class="eyebrow">Crown Audit &amp; Advisory</p>
+<section class="hero">
   <h1>Thư viện Kế toán &amp; Kiểm toán Crown</h1>
-  <p>Tra cứu <strong>nguyên văn</strong> văn bản pháp luật kế toán và kiểm toán Việt Nam — tối ưu cho mục lục, liên kết chéo TK/BCTC/VAS và tìm kiếm toàn thư viện.</p>
-  <p class="hero-search-hint">Nhấn <kbd>Ctrl</kbd>+<kbd>K</kbd> hoặc nút <strong>Tìm kiếm</strong> để tra TT99, mã tài khoản, mã BCTC, chuẩn mực, thuật ngữ.</p>
+  <p>Toàn văn văn bản và chuẩn mực kế toán, kiểm toán, giao dịch liên kết. Đọc theo cây thư mục, tra nhanh từng Điều và mã tài khoản.</p>
+  <label class="big" data-ui><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Thử: 112, mã số 135, kỳ lập báo cáo…" aria-label="Tìm kiếm"></label>
 </section>
-<section class="crown-block featured-pack" aria-labelledby="featured-h">
-  <h2 id="featured-h">Bộ nổi bật</h2>
-  <div class="featured-card">
-    <h3><a href="/ke-toan/che-do-ke-toan/tt99-2025/">Thông tư 99/2025/TT-BTC</a></h3>
-    <p>Chế độ kế toán doanh nghiệp hiệu lực từ 01/01/2026.</p>
-    <ul class="quick-link-list">
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/#muc-luc-tt99">Toàn văn 6 Chương</a></li>
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/">Phụ lục II — Hệ thống TK</a></li>
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/">Biểu mẫu BCTC</a></li>
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/">So sánh TT 200</a></li>
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/">Chuyển đổi mã số TK/BCTC</a></li>
-    </ul>
+<div class="sec-h"><h2>Bộ nổi bật</h2><small>Văn bản được biên soạn kèm công cụ tra cứu</small></div>
+<div class="feat">
+  <div class="feat-main">
+    <div class="crumbs">Kế toán › Chế độ kế toán › Chế độ kế toán doanh nghiệp</div>
+    <h3>Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp</h3>
+    <div class="meta"><span class="tag ok">Còn hiệu lực</span> Hiệu lực 01/01/2026 · Thay thế TT 200/2014/TT-BTC, TT 75/2015/TT-BTC, TT 53/2016/TT-BTC, TT 195/2012/TT-BTC</div>
+    <div class="doors">
+      <a href="/ke-toan/che-do-ke-toan/tt99-2025/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-open"></use></svg> Đọc thông tư</b><small>6 chương, 31 điều, 4 phụ lục</small></a>
+      <a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-folder"></use></svg> Hệ thống tài khoản</b><small>71 TK nguyên văn; danh mục tương tác</small></a>
+      <a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-chart"></use></svg> BCTC tương tác</b><small>B01, B02, B03: mã số, công thức</small></a>
+      <a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-swap"></use></svg> Điểm mới so với TT200</b><small>TK mới, đổi tên, bỏ; mã số đổi</small></a>
+    </div>
   </div>
-</section>
-<section class="crown-block" aria-labelledby="linh-vuc-h">
-  <h2 id="linh-vuc-h">Lĩnh vực</h2>
-  <div class="domain-grid">
-    <article class="domain-card"><h3><a href="/ke-toan/">Kế toán</a></h3><ul>
-      <li><a href="/ke-toan/che-do-ke-toan/">Chế độ kế toán</a></li>
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/">Hệ thống tài khoản</a></li>
-      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/">BCTC</a></li>
-      <li><a href="/ke-toan/chuan-muc-ke-toan/">27 Chuẩn mực VAS</a></li>
+  <div class="side-list">
+    <div class="mini"><h4>Mới cập nhật</h4><ul>
+      <li><a href="/ke-toan/chuan-muc-ke-toan/">Chuẩn mực kế toán Việt Nam (27 chuẩn mực)</a></li>
+      <li><a href="/kiem-toan/chuan-muc-kiem-toan/">Chuẩn mực kiểm toán Việt Nam (47 chuẩn mực)</a></li>
+      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/">Toàn văn TT 99/2025/TT-BTC</a></li>
+      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/">Bảng chuyển đổi mã số TT200 → TT99</a></li>
+    </ul></div>
+    <div class="mini"><h4>Lối tắt</h4><ul>
+      <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/chuong-5/#dieu-15">Kỳ lập Báo cáo tài chính</a></li>
+    </ul></div>
+  </div>
+</div>
+<div class="sec-h"><h2>Lĩnh vực</h2><small>Bấm thẳng vào nhóm, hoặc dùng cây bên trái</small></div>
+<div class="fields">
+  <section class="field" id="ke-toan">
+    <div class="ic" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-book"></use></svg></div>
+    <h3><a href="/ke-toan/">Kế toán</a></h3>
+    <p>Luật, chế độ và chuẩn mực kế toán</p>
+    <ul>
       <li><a href="/ke-toan/thuat-ngu/">Thuật ngữ</a></li>
-    </ul></article>
-    <article class="domain-card"><h3><a href="/kiem-toan/">Kiểm toán</a></h3><ul>
-      <li><a href="/kiem-toan/chuan-muc-kiem-toan/">38 Chuẩn mực VSA</a></li>
-      <li><a href="/kiem-toan/chuan-muc-khac/">9 Chuẩn mực khác</a></li>
+      <li><span>Luật kế toán <em>sắp có</em></span></li>
+      <li><a href="/ke-toan/che-do-ke-toan/">Chế độ kế toán <em>1 văn bản</em></a></li>
+      <li><a href="/ke-toan/chuan-muc-ke-toan/">Chuẩn mực kế toán (VAS) <em>27 chuẩn mực</em></a></li>
+    </ul>
+  </section>
+  <section class="field" id="kiem-toan">
+    <div class="ic" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-audit"></use></svg></div>
+    <h3><a href="/kiem-toan/">Kiểm toán</a></h3>
+    <p>Luật kiểm toán độc lập, chuẩn mực kiểm toán</p>
+    <ul>
       <li><a href="/kiem-toan/thuat-ngu/">Thuật ngữ</a></li>
-    </ul></article>
-    <article class="domain-card"><h3><a href="/giao-dich-lien-ket/">Giao dịch liên kết</a></h3><ul>
-      <li><span class="badge-soon">Sắp có</span> Nghị định, thông tư hướng dẫn</li>
-      <li><span class="badge-soon">Sắp có</span> Hồ sơ xác định giá</li>
-    </ul></article>
-  </div>
-</section>`;
+      <li><span>Luật Kiểm toán độc lập <em>sắp có</em></span></li>
+      <li><a href="/kiem-toan/chuan-muc-kiem-toan/">Chuẩn mực kiểm toán (VSA) <em>47 chuẩn mực</em></a></li>
+      <li><a href="/kiem-toan/chuan-muc-khac/">Chuẩn mực khác <em>9 chuẩn mực</em></a></li>
+    </ul>
+  </section>
+  <section class="field" id="giao-dich-lien-ket">
+    <div class="ic" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-swap"></use></svg></div>
+    <h3><a href="/giao-dich-lien-ket/">Giao dịch liên kết</a></h3>
+    <p>Quy định về xác định giá giao dịch liên kết</p>
+    <ul>
+      <li><span>Nghị định, thông tư hướng dẫn <em>sắp có</em></span></li>
+      <li><span>Hồ sơ xác định giá <em>sắp có</em></span></li>
+    </ul>
+  </section>
+</div>`;
       faq.push(
         {
           q: "Thư viện Crown có thay thế văn bản gốc của Bộ Tài chính không?",
