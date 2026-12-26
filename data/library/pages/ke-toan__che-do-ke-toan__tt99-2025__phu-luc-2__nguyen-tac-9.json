@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__phu-luc-2__nguyen-tac-9",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/nguyen-tac-9/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Nguyên tắc kế toán các khoản chi phí",
+ "contentHtml": "<h1>Nguyên tắc kế toán các khoản chi phí</h1> \n<p><strong>NGUYÊN TẮC KẾ TOÁN CÁC KHOẢN CHI PHÍ</strong></p>\n<p>1. Chi phí là những khoản làm giảm lợi ích kinh tế, được ghi nhận tại thời điểm giao dịch phát sinh hoặc khi có khả năng tương đối chắc chắn sẽ phát sinh trong tương lai không phân biệt đã chi tiền hay chưa.</p>\n<p>2. Việc ghi nhận chi phí ngay cả khi chưa đến kỳ hạn thanh toán nhưng có khả năng chắc chắn sẽ phát sinh nhằm đảm bảo nguyên tắc thận trọng và bảo toàn vốn. Khi doanh nghiệp ghi nhận một khoản doanh thu thì phải ghi nhận một khoản chi phí tương ứng có liên quan đến việc tạo ra doanh thu đó. Chi phí tương ứng tạo ra doanh thu gồm chi phí của kỳ tạo ra doanh thu và chi phí của các kỳ trước hoặc chi phí phải trả nhưng liên quan đến doanh thu của kỳ đó. Tuy nhiên trong một số trường hợp, nguyên tắc phù hợp có thể xung đột với nguyên tắc thận trọng thì doanh nghiệp phải căn cứ vào bản chất của giao dịch và các Chuẩn mực kế toán Việt Nam để phản ánh giao dịch một cách trung thực, hợp lý.</p>\n<p>3. Doanh nghiệp căn cứ vào đặc điểm, tính chất, số lượng, chủng loại của từng mặt hàng tồn kho cũng như yêu cầu quản lý và điều kiện vật chất để xác định số lượng và giá trị hàng xuất kho theo từng lần phát sinh hoặc tính trên cơ sở số lượng và giá trị hàng tồn kho cuối kỳ cho phù hợp và phải được áp dụng nhất quán giữa các kỳ kế toán, trừ khi có sự thay đổi chính sách kế toán.</p>\n<p>4. Doanh nghiệp phải theo dõi chi tiết các khoản chi phí phát sinh theo yếu tố như chi phí về tiền lương, nguyên vật liệu, chi phí mua ngoài, khấu hao TSCĐ,...</p>\n<p>5. Các khoản chi phí không được coi là chi phí tính thuế TNDN theo quy định pháp luật về thuế nhưng có đầy đủ hóa đơn chứng từ và đã hạch toán đúng theo Chế độ kế toán thì không được ghi giảm chi phí kế toán mà chỉ điều chỉnh trong quyết toán thuế TNDN để làm tăng số thuế TNDN phải nộp.</p>\n<p>6. Các tài khoản phản ánh chi phí không có số dư nên tại thời điểm kết thúc kỳ kế toán, doanh nghiệp phải kết chuyển tất cả các khoản chi phí phát sinh trong kỳ sang <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> để xác định kết quả kinh doanh.</p>",
+ "wordCount": 446,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

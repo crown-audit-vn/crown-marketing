@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__414",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/414/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 414 - Quỹ đầu tư phát triển",
+ "contentHtml": "<p><strong>TÀI KHOẢN 414 - QUỸ ĐẦU TƯ PHÁT TRIỂN</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh số hiện có và tình hình tăng, giảm quỹ đầu tư phát triển của doanh nghiệp.</p>\n<p>b) Quỹ đầu tư phát triển được trích lập từ lợi nhuận sau thuế chưa phân phối và được sử dụng vào việc đầu tư mở rộng quy mô sản xuất, kinh doanh hoặc đầu tư chiều sâu của doanh nghiệp.</p>\n<p>c) Việc trích và sử dụng quỹ đầu tư phát triển phải theo cơ chế tài chính hiện hành đối với từng loại doanh nghiệp hoặc quyết định của chủ sở hữu.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 414 - Quỹ đầu tư phát triển</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Tình hình chi tiêu, sử dụng quỹ đầu tư phát triển của doanh nghiệp.</p>\n<p><strong>Bên Có:</strong></p>\n<p>Quỹ đầu tư phát triển tăng do được trích lập từ lợi nhuận sau thuế.</p>\n<p><strong>Số dư bên Có:</strong></p>\n<p>Số quỹ đầu tư phát triển hiện có tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Trong kỳ, khi tạm trích lập quỹ đầu tư phát triển từ lợi nhuận sau thuế chưa phân phối, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ TK 421 - Lợi nhuận sau thuế chưa phân phối</p><p>Có TK 414 - Quỹ đầu tư phát triển.</p></div>\n<p>b) Cuối năm, xác định số quỹ đầu tư phát triển được trích, doanh nghiệp tính số được trích thêm (nếu có), ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ TK 421 - Lợi nhuận sau thuế chưa phân phối</p><p>Có TK 414 - Quỹ đầu tư phát triển.</p></div>\n<p>c) Trường hợp công ty cổ phần phát hành thêm cổ phiếu từ nguồn Quỹ đầu tư phát triển, doanh nghiệp phải kết chuyển Quỹ đầu tư phát triển sang vốn đầu tư của chủ sở hữu, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c\"><p>Nợ TK 414 - Quỹ đầu tư phát triển</p><p>Có TK 4111 - Vốn góp của chủ sở hữu (theo mệnh giá).</p></div>\n<p>d) Khi doanh nghiệp không phải là công ty cổ phần bổ sung vốn điều lệ từ Quỹ đầu tư phát triển, doanh nghiệp phải kết chuyển Quỹ đầu tư phát triển sang Vốn đầu tư của chủ sở hữu, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-d\"><p>Nợ TK 414 - Quỹ đầu tư phát triển</p><p>Có TK 4111 - Vốn góp của chủ sở hữu.</p></div>",
+ "wordCount": 399,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

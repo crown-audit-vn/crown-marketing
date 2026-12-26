@@ -1,0 +1,494 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b01b-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01b-dn/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo tình hình tài chính giữa niên độ (dạng tóm lược) - B01b-DN",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "100",
+   "anchor": "ms-100",
+   "label": "A - TÀI SẢN NGẮN HẠN (100=110+120+130+140+150+ 160)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "110",
+    "120",
+    "130",
+    "140",
+    "150",
+    "160"
+   ],
+   "parent": "280",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-100",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"100\"><span class=\"bctc-formula-lhs\">100</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"110\" href=\"#ms-110\" title=\"I. Tiền và các khoản tương đương tiền\">110</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"120\" href=\"#ms-120\" title=\"II. Đầu tư tài chính ngắn hạn\">120</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"130\" href=\"#ms-130\" title=\"III. Các khoản phải thu ngắn hạn\">130</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"140\" href=\"#ms-140\" title=\"IV. Hàng tồn kho\">140</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"150\" href=\"#ms-150\" title=\"V. Tài sản sinh học ngắn hạn\">150</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"160\" href=\"#ms-160\" title=\"VI. Tài sản ngắn hạn khác\">160</a></p>",
+   "formula": "100 = 110 + 120 + 130 + 140 + 150 + 160",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-100",
+    "code": "100",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "110",
+   "anchor": "ms-110",
+   "label": "I. Tiền và các khoản tương đương tiền",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-110",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-110",
+    "code": "110",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "120",
+   "anchor": "ms-120",
+   "label": "II. Đầu tư tài chính ngắn hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-120",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-120",
+    "code": "120",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "130",
+   "anchor": "ms-130",
+   "label": "III. Các khoản phải thu ngắn hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-130",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-130",
+    "code": "130",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "140",
+   "anchor": "ms-140",
+   "label": "IV. Hàng tồn kho",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-140",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-140",
+    "code": "140",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "150",
+   "anchor": "ms-150",
+   "label": "V. Tài sản sinh học ngắn hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-150",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-150",
+    "code": "150",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "160",
+   "anchor": "ms-160",
+   "label": "VI. Tài sản ngắn hạn khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-160",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-160",
+    "code": "160",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "200",
+   "anchor": "ms-200",
+   "label": "B - TÀI SẢN DÀI HẠN (200 = 210 + 220 + 230 + 240 + 250 + 260 + 270)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "210",
+    "220",
+    "230",
+    "240",
+    "250",
+    "260",
+    "270"
+   ],
+   "parent": "280",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-200",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"200\"><span class=\"bctc-formula-lhs\">200</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"210\" href=\"#ms-210\" title=\"I. Các khoản phải thu dài hạn\">210</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"220\" href=\"#ms-220\" title=\"II. Tài sản cố định\">220</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"230\" href=\"#ms-230\" title=\"III. Tài sản sinh học dài hạn\">230</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"240\" href=\"#ms-240\" title=\"IV. Bất động sản đầu tư\">240</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"250\" href=\"#ms-250\" title=\"V. Tài sản dở dang dài hạn\">250</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"260\" href=\"#ms-260\" title=\"VI. Đầu tư tài chính dài hạn\">260</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"270\" href=\"#ms-270\" title=\"VII. Tài sản dài hạn khác\">270</a></p>",
+   "formula": "200 = 210 + 220 + 230 + 240 + 250 + 260 + 270",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-200",
+    "code": "200",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "210",
+   "anchor": "ms-210",
+   "label": "I. Các khoản phải thu dài hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-210",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-210",
+    "code": "210",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "220",
+   "anchor": "ms-220",
+   "label": "II. Tài sản cố định",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-220",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-220",
+    "code": "220",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "230",
+   "anchor": "ms-230",
+   "label": "III. Tài sản sinh học dài hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-230",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-230",
+    "code": "230",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "240",
+   "anchor": "ms-240",
+   "label": "IV. Bất động sản đầu tư",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-240",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-240",
+    "code": "240",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "250",
+   "anchor": "ms-250",
+   "label": "V. Tài sản dở dang dài hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-250",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-250",
+    "code": "250",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "260",
+   "anchor": "ms-260",
+   "label": "VI. Đầu tư tài chính dài hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-260",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-260",
+    "code": "260",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "270",
+   "anchor": "ms-270",
+   "label": "VII. Tài sản dài hạn khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "200",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-270",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-270",
+    "code": "270",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "280",
+   "anchor": "ms-280",
+   "label": "TỔNG CỘNG TÀI SẢN (280 = 100 + 200)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "100",
+    "200"
+   ],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-280",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"280\"><span class=\"bctc-formula-lhs\">280</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"100\" href=\"#ms-100\" title=\"A - TÀI SẢN NGẮN HẠN (100=110+120+130+140+150+ 160)\">100</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"200\" href=\"#ms-200\" title=\"B - TÀI SẢN DÀI HẠN (200 = 210 + 220 + 230 + 240 + 250 + 260 + 270)\">200</a></p>",
+   "formula": "280 = 100 + 200",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-280",
+    "code": "280",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "300",
+   "anchor": "ms-300",
+   "label": "A - NỢ PHẢI TRẢ (300 = 310+ 330)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "310",
+    "330"
+   ],
+   "parent": "440",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-300",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"300\"><span class=\"bctc-formula-lhs\">300</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"310\" href=\"#ms-310\" title=\"I. Nợ ngắn hạn\">310</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"330\" href=\"#ms-330\" title=\"II. Nợ dài hạn\">330</a></p>",
+   "formula": "300 = 310 + 330",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-300",
+    "code": "300",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "310",
+   "anchor": "ms-310",
+   "label": "I. Nợ ngắn hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "300",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-310",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-310",
+    "code": "310",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "330",
+   "anchor": "ms-330",
+   "label": "II. Nợ dài hạn",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "300",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-330",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-330",
+    "code": "330",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "400",
+   "anchor": "ms-400",
+   "label": "B - VỐN CHỦ SỞ HỮU",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "440",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-400",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-400",
+    "code": "400",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "440",
+   "anchor": "ms-440",
+   "label": "TỔNG CỘNG NGUỒN VỐN (440 = 300 + 400)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "300",
+    "400"
+   ],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-440",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"440\"><span class=\"bctc-formula-lhs\">440</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"300\" href=\"#ms-300\" title=\"A - NỢ PHẢI TRẢ (300 = 310+ 330)\">300</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"400\" href=\"#ms-400\" title=\"B - VỐN CHỦ SỞ HỮU\">400</a></p>",
+   "formula": "440 = 300 + 400",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-440",
+    "code": "440",
+    "form": "B01-DN"
+   },
+   "note": null
+  }
+ ],
+ "lineItemCount": 21,
+ "contentHtml": "<p><strong>11. Báo cáo tình hình tài chính giữa niên độ (dạng tóm lược)</strong></p><table id=\"mau-b01b-dn\">\n<tr><td><strong>Đơn vị báo cáo:………………</strong><br/><strong>Địa chỉ:…………………………</strong></td><td><strong>Mẫu số B 01b - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO TÌNH HÌNH TÀI CHÍNH GIỮA NIÊN ĐỘ</strong></p><p><strong>(Dạng tóm lược)</strong></p><p><em>Tại ngày.... tháng.... năm</em></p><p><em>Đơn vị tính:……….</em></p><table>\n<tr><td><strong>TÀI SẢN</strong></td><td><strong>Mã số</strong></td><td><strong>Thuyết minh</strong></td><td><strong>Số cuối quý</strong></td><td><strong>Số đầu năm</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td></tr>\n<tr data-line=\"100\" id=\"ms-100\"><td><strong>A - TÀI SẢN NGẮN HẠN</strong> <br/><strong>(100=110+120+130+140+150+ 160)</strong></td><td><a class=\"bctc-line-link\" data-line=\"100\" href=\"#pp-ms-100\"><strong>100</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"110\" id=\"ms-110\"><td>I. Tiền và các khoản tương đương tiền</td><td><a class=\"bctc-line-link\" data-line=\"110\" href=\"#pp-ms-110\">110</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"120\" id=\"ms-120\"><td>II. Đầu tư tài chính ngắn hạn</td><td><a class=\"bctc-line-link\" data-line=\"120\" href=\"#pp-ms-120\">120</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"130\" id=\"ms-130\"><td>III. Các khoản phải thu ngắn hạn</td><td><a class=\"bctc-line-link\" data-line=\"130\" href=\"#pp-ms-130\">130</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"140\" id=\"ms-140\"><td>IV. Hàng tồn kho</td><td><a class=\"bctc-line-link\" data-line=\"140\" href=\"#pp-ms-140\">140</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"150\" id=\"ms-150\"><td>V. Tài sản sinh học ngắn hạn</td><td><a class=\"bctc-line-link\" data-line=\"150\" href=\"#pp-ms-150\">150</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"160\" id=\"ms-160\"><td>VI. Tài sản ngắn hạn khác</td><td><a class=\"bctc-line-link\" data-line=\"160\" href=\"#pp-ms-160\">160</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"200\" id=\"ms-200\"><td><strong>B - TÀI SẢN DÀI HẠN</strong><br/><strong>(200 = 210 + 220 + 230 + 240 + 250 + 260 + 270)</strong></td><td><a class=\"bctc-line-link\" data-line=\"200\" href=\"#pp-ms-200\"><strong>200</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"210\" id=\"ms-210\"><td>I. Các khoản phải thu dài hạn</td><td><a class=\"bctc-line-link\" data-line=\"210\" href=\"#pp-ms-210\">210</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"220\" id=\"ms-220\"><td>II. Tài sản cố định</td><td><a class=\"bctc-line-link\" data-line=\"220\" href=\"#pp-ms-220\">220</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"230\" id=\"ms-230\"><td>III. Tài sản sinh học dài hạn</td><td><a class=\"bctc-line-link\" data-line=\"230\" href=\"#pp-ms-230\">230</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"240\" id=\"ms-240\"><td>IV. Bất động sản đầu tư</td><td><a class=\"bctc-line-link\" data-line=\"240\" href=\"#pp-ms-240\">240</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"250\" id=\"ms-250\"><td>V. Tài sản dở dang dài hạn</td><td><a class=\"bctc-line-link\" data-line=\"250\" href=\"#pp-ms-250\">250</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"260\" id=\"ms-260\"><td>VI. Đầu tư tài chính dài hạn</td><td><a class=\"bctc-line-link\" data-line=\"260\" href=\"#pp-ms-260\">260</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"270\" id=\"ms-270\"><td>VII. Tài sản dài hạn khác</td><td><a class=\"bctc-line-link\" data-line=\"270\" href=\"#pp-ms-270\">270</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"280\" id=\"ms-280\"><td><strong>TỔNG CỘNG TÀI SẢN (280 = 100 + 200)</strong></td><td><a class=\"bctc-line-link\" data-line=\"280\" href=\"#pp-ms-280\"><strong>280</strong></a></td><td></td><td></td><td></td></tr>\n<tr><td><strong>NGUỒN VỐN</strong></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"300\" id=\"ms-300\"><td><strong>A - NỢ PHẢI TRẢ (300 = 310+ 330)</strong></td><td><a class=\"bctc-line-link\" data-line=\"300\" href=\"#pp-ms-300\"><strong>300</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"310\" id=\"ms-310\"><td>I. Nợ ngắn hạn</td><td><a class=\"bctc-line-link\" data-line=\"310\" href=\"#pp-ms-310\">310</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"330\" id=\"ms-330\"><td>II. Nợ dài hạn</td><td><a class=\"bctc-line-link\" data-line=\"330\" href=\"#pp-ms-330\">330</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"400\" id=\"ms-400\"><td><strong>B - VỐN CHỦ SỞ HỮU</strong></td><td><a class=\"bctc-line-link\" data-line=\"400\" href=\"#pp-ms-400\"><strong>400</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"440\" id=\"ms-440\"><td><strong>TỔNG CỘNG NGUỒN VỐN (440 = 300 + 400)</strong></td><td><a class=\"bctc-line-link\" data-line=\"440\" href=\"#pp-ms-440\"><strong>440</strong></a></td><td></td><td></td><td></td></tr>\n</table><p><em>Phê duyệt, ngày... tháng... năm ...</em></p><table>\n<tr><td><strong>NGƯỜI LẬP</strong><br/><em>(Ký, họ tên)</em></td><td><strong>KẾ TOÁN TRƯỞNG</strong><br/><em>(Ký, họ tên)</em></td><td><strong>NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT</strong><br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-100\" data-line=\"100\">\n<h3><a href=\"#ms-100\">100</a> A - TÀI SẢN NGẮN HẠN (100=110+120+130+140+150+ 160)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"100\"><span class=\"bctc-formula-lhs\">100</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"110\" href=\"#ms-110\" title=\"I. Tiền và các khoản tương đương tiền\">110</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"120\" href=\"#ms-120\" title=\"II. Đầu tư tài chính ngắn hạn\">120</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"130\" href=\"#ms-130\" title=\"III. Các khoản phải thu ngắn hạn\">130</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"140\" href=\"#ms-140\" title=\"IV. Hàng tồn kho\">140</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"150\" href=\"#ms-150\" title=\"V. Tài sản sinh học ngắn hạn\">150</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"160\" href=\"#ms-160\" title=\"VI. Tài sản ngắn hạn khác\">160</a></p>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 100, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-100\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-110\" data-line=\"110\">\n<h3><a href=\"#ms-110\">110</a> I. Tiền và các khoản tương đương tiền</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 110, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-110\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-120\" data-line=\"120\">\n<h3><a href=\"#ms-120\">120</a> II. Đầu tư tài chính ngắn hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 120, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-120\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-130\" data-line=\"130\">\n<h3><a href=\"#ms-130\">130</a> III. Các khoản phải thu ngắn hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 130, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-130\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-140\" data-line=\"140\">\n<h3><a href=\"#ms-140\">140</a> IV. Hàng tồn kho</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 140, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-140\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-150\" data-line=\"150\">\n<h3><a href=\"#ms-150\">150</a> V. Tài sản sinh học ngắn hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 150, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-150\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-160\" data-line=\"160\">\n<h3><a href=\"#ms-160\">160</a> VI. Tài sản ngắn hạn khác</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 160, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-160\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-200\" data-line=\"200\">\n<h3><a href=\"#ms-200\">200</a> B - TÀI SẢN DÀI HẠN (200 = 210 + 220 + 230 + 240 + 250 + 260 + 270)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"200\"><span class=\"bctc-formula-lhs\">200</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"210\" href=\"#ms-210\" title=\"I. Các khoản phải thu dài hạn\">210</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"220\" href=\"#ms-220\" title=\"II. Tài sản cố định\">220</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"230\" href=\"#ms-230\" title=\"III. Tài sản sinh học dài hạn\">230</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"240\" href=\"#ms-240\" title=\"IV. Bất động sản đầu tư\">240</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"250\" href=\"#ms-250\" title=\"V. Tài sản dở dang dài hạn\">250</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"260\" href=\"#ms-260\" title=\"VI. Đầu tư tài chính dài hạn\">260</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"270\" href=\"#ms-270\" title=\"VII. Tài sản dài hạn khác\">270</a></p>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 200, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-200\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-210\" data-line=\"210\">\n<h3><a href=\"#ms-210\">210</a> I. Các khoản phải thu dài hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 210, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-210\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-220\" data-line=\"220\">\n<h3><a href=\"#ms-220\">220</a> II. Tài sản cố định</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 220, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-220\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-230\" data-line=\"230\">\n<h3><a href=\"#ms-230\">230</a> III. Tài sản sinh học dài hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 230, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-230\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-240\" data-line=\"240\">\n<h3><a href=\"#ms-240\">240</a> IV. Bất động sản đầu tư</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 240, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-240\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-250\" data-line=\"250\">\n<h3><a href=\"#ms-250\">250</a> V. Tài sản dở dang dài hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 250, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-250\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-260\" data-line=\"260\">\n<h3><a href=\"#ms-260\">260</a> VI. Đầu tư tài chính dài hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 260, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-260\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-270\" data-line=\"270\">\n<h3><a href=\"#ms-270\">270</a> VII. Tài sản dài hạn khác</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 270, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-270\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-280\" data-line=\"280\">\n<h3><a href=\"#ms-280\">280</a> TỔNG CỘNG TÀI SẢN (280 = 100 + 200)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"280\"><span class=\"bctc-formula-lhs\">280</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"100\" href=\"#ms-100\" title=\"A - TÀI SẢN NGẮN HẠN (100=110+120+130+140+150+ 160)\">100</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"200\" href=\"#ms-200\" title=\"B - TÀI SẢN DÀI HẠN (200 = 210 + 220 + 230 + 240 + 250 + 260 + 270)\">200</a></p>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 280, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-280\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-300\" data-line=\"300\">\n<h3><a href=\"#ms-300\">300</a> A - NỢ PHẢI TRẢ (300 = 310+ 330)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"300\"><span class=\"bctc-formula-lhs\">300</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"310\" href=\"#ms-310\" title=\"I. Nợ ngắn hạn\">310</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"330\" href=\"#ms-330\" title=\"II. Nợ dài hạn\">330</a></p>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 300, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-300\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-310\" data-line=\"310\">\n<h3><a href=\"#ms-310\">310</a> I. Nợ ngắn hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 310, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-310\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-330\" data-line=\"330\">\n<h3><a href=\"#ms-330\">330</a> II. Nợ dài hạn</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 330, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-330\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-400\" data-line=\"400\">\n<h3><a href=\"#ms-400\">400</a> B - VỐN CHỦ SỞ HỮU</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 400, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-400\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-440\" data-line=\"440\">\n<h3><a href=\"#ms-440\">440</a> TỔNG CỘNG NGUỒN VỐN (440 = 300 + 400)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"440\"><span class=\"bctc-formula-lhs\">440</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"300\" href=\"#ms-300\" title=\"A - NỢ PHẢI TRẢ (300 = 310+ 330)\">300</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"400\" href=\"#ms-400\" title=\"B - VỐN CHỦ SỞ HỮU\">400</a></p>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 440, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-440\">xem hướng dẫn ›</a></p>\n</section>\n</section>",
+ "wordCount": 836,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

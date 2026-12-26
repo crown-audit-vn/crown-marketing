@@ -1,0 +1,71 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b03a-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03a-dn/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo lưu chuyển tiền tệ giữa niên độ (dạng đầy đủ) - B03a-DN trực tiếp",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "01",
+   "anchor": "ms-01",
+   "label": "1. Tiền thu từ bán hàng, cung cấp dịch vụ và doanh thu khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-01",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-01",
+    "code": "01",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "02",
+   "anchor": "ms-02",
+   "label": "2. Tiền chi trả cho người cung cấp hàng hóa và dịch vụ",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-02",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-02",
+    "code": "02",
+    "form": "B03-DN"
+   },
+   "note": null
+  }
+ ],
+ "lineItemCount": 2,
+ "contentHtml": "<p><strong>9. Báo cáo lưu chuyển tiền tệ giữa niên độ (dạng đầy đủ)</strong></p><table id=\"mau-b03a-dn\">\n<tr><td><strong>Đơn vị báo cáo:………………</strong><br/><strong>Địa chỉ:…………………………</strong></td><td><strong>Mẫu số B 03a - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO LƯU CHUYỂN TIỀN TỆ GIỮA NIÊN ĐỘ</strong></p><p><strong>(Dạng đầy đủ)</strong></p><p><strong><em>(Theo phương pháp trực tiếp)</em></strong></p><p><em>Kỳ kế toán từ ngày.... đến ngày....</em></p><p><em>Đơn vị tính:………</em></p><table>\n<tr><td rowspan=\"2\"><strong>Chỉ tiêu</strong></td><td rowspan=\"2\"><strong>Mã số</strong></td><td rowspan=\"2\"><strong>Thuyết minh</strong></td><td colspan=\"2\"><strong>Lũy kế từ đầu năm đến cuối quí này</strong></td></tr>\n<tr><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td></tr>\n<tr><td><strong>I. Lưu chuyển tiền từ hoạt động kinh doanh</strong></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"01\" id=\"ms-01\"><td>1. Tiền thu từ bán hàng, cung cấp dịch vụ và doanh thu khác</td><td><a class=\"bctc-line-link\" data-line=\"01\" href=\"#pp-ms-01\">01</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"02\" id=\"ms-02\"><td>2. Tiền chi trả cho người cung cấp hàng hóa và dịch vụ</td><td><a class=\"bctc-line-link\" data-line=\"02\" href=\"#pp-ms-02\">02</a></td><td></td><td></td><td></td></tr>\n<tr><td>...(*)</td><td></td><td></td><td></td><td></td></tr>\n</table><p><em>Phê duyệt, ngày... tháng... năm ...</em></p><table>\n<tr><td><strong>NGƯỜI LẬP</strong><br/><em>(Ký, họ tên)</em></td><td><strong>KẾ TOÁN TRƯỞNG</strong><br/><em>(Ký, họ tên)</em></td><td><strong>NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT</strong><br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-01\" data-line=\"01\">\n<h3><a href=\"#ms-01\">01</a> 1. Tiền thu từ bán hàng, cung cấp dịch vụ và doanh thu khác</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 01, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-01\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-02\" data-line=\"02\">\n<h3><a href=\"#ms-02\">02</a> 2. Tiền chi trả cho người cung cấp hàng hóa và dịch vụ</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 02, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-02\">xem hướng dẫn ›</a></p>\n</section>\n</section>",
+ "wordCount": 229,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__141",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/141/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 141 - Tạm ứng",
+ "contentHtml": "<p><strong>TÀI KHOẢN 141 - TẠM ỨNG</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh các khoản tạm ứng của doanh nghiệp cho người lao động của doanh nghiệp và tình hình thanh toán các khoản tạm ứng đó.</p>\n<p>b) Doanh nghiệp có trách nhiệm xây dựng quy chế và tổ chức kiểm soát nội bộ liên quan đến các khoản tạm ứng phù hợp với pháp luật có liên quan và yêu cầu quản trị nội bộ, như: đối tượng được tạm ứng; giá trị, mục đích, hình thức, thời hạn tạm ứng; thẩm quyền phê duyệt tạm ứng,...</p>\n<p>c) Khi hoàn thành, kết thúc công việc được giao, người nhận tạm ứng căn cứ vào số tiền đã tạm ứng, số đã chi được người có thẩm quyền phê duyệt để lập bảng thanh toán tạm ứng (kèm chứng từ gốc). Trường hợp khoản tạm ứng sử dụng không hết so với số được duyệt thì người nhận tạm ứng phải có trách nhiệm và nghĩa vụ hoàn trả lại cho doanh nghiệp theo quy chế của doanh nghiệp. Trường hợp giá trị thanh toán tạm ứng được duyệt lớn hơn số tiền đã nhận tạm ứng thì doanh nghiệp có trách nhiệm chi bổ sung phần còn thiếu cho người tạm ứng.</p>\n<p>d) Doanh nghiệp phải mở sổ kế toán chi tiết theo dõi cho từng người nhận tạm ứng và ghi chép đầy đủ tình hình nhận, thanh toán tạm ứng theo từng lần tạm ứng.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 141 - Tạm ứng</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Các khoản tiền, vật tư đã tạm ứng cho người lao động của doanh nghiệp.</p>\n<p><strong>Bên Có:</strong></p>\n<p>- Các khoản tạm ứng đã được thanh toán;</p>\n<p>- Số tiền đã tạm ứng nhưng dùng không hết được nhập lại quỹ hoặc tính trừ vào lương;</p>\n<p>- Các khoản vật tư đã tạm ứng nhưng sử dụng không hết nhập lại kho.</p>\n<p><strong>Số dư bên Nợ:</strong></p>\n<p>Số tạm ứng hiện còn tại thời điểm kết thúc kỳ kế toán chưa thanh toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>3.1. Khi tạm ứng tiền hoặc vật tư cho người lao động trong doanh nghiệp, căn cứ vào các chứng từ liên quan, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-1\"><p>Nợ TK 141 - Tạm ứng</p><p>Có các TK 111, 112, 152,...</p></div>\n<p>3.2. Khi thực hiện xong công việc được giao, người nhận tạm ứng lập Bảng thanh toán tạm ứng kèm theo các chứng từ gốc đã được ký duyệt để quyết toán khoản tạm ứng, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-2\"><p>Nợ các TK 152, 153, 156, 241, 331, 621, 623, 627, 642,...</p><p>Có TK 141 - Tạm ứng.</p></div>\n<p>3.3. Căn cứ vào quyết định xử lý của doanh nghiệp đối với các khoản đã tạm ứng nhưng không sử dụng hết, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-3\"><p>Nợ các TK 111, 112, 152, 334,...</p><p>Có TK 141 - Tạm ứng.</p></div>\n<p>3.4. Trường hợp số thực chi đã được duyệt lớn hơn số đã nhận tạm ứng, doanh nghiệp thanh toán thêm cho người nhận tạm ứng, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-4\"><p>Nợ các TK 152, 153, 156, 241, 621, 622, 627,...</p><p>Có các TK 111, 112.</p></div>",
+ "wordCount": 534,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__so-ke-toan__s02a-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/so-ke-toan/s02a-dn/",
+ "section": "tt99-2025",
+ "docType": "book",
+ "title": "Chứng từ ghi sổ S02a-DN",
+ "contentHtml": "<h2>Mẫu sổ (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị:......................................</strong><br/><strong>Địa chỉ:.....................................</strong></td><td><strong>Mẫu số S02a-DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>CHỨNG TỪ GHI SỔ</strong></p>\n<p><strong><em>Số:.......</em></strong></p>\n<p><em>Ngày..... tháng.... năm....</em></p>\n<table>\n<thead><tr><td rowspan=\"2\">Trích yếu</td><td colspan=\"2\">Số hiệu tài khoản</td><td rowspan=\"2\">Số tiền</td><td rowspan=\"2\">Ghi chú</td></tr>\n<tr><td>Nợ</td><td>Có</td></tr>\n<tr><td>A</td><td>B</td><td>C</td><td>1</td><td>D</td></tr>\n</thead><tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td><strong>Cộng</strong></td><td><strong>x</strong></td><td><strong>x</strong></td><td></td><td><strong>x</strong></td></tr>\n</table>\n<p>Kèm theo..... chứng từ gốc</p>\n<table>\n<tr><td><br/><strong>Người ghi sổ</strong> <br/><em>(Ký, họ tên)</em></td><td><br/><strong>Kế toán trưởng</strong><br/><em>(Ký, họ tên)</em></td><td><em>Ngày..... tháng.... năm.....</em><br/><strong>Người đại diện theo pháp luật</strong> <br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>",
+ "wordCount": 89,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

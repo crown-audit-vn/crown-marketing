@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__chung-tu__02-ldtl",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/chung-tu/02-ldtl/",
+ "section": "tt99-2025",
+ "docType": "voucher",
+ "title": "Bảng thanh toán tiền thưởng 02-LĐTL",
+ "contentHtml": "<h2>Biểu mẫu (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị: ................</strong><br/><strong>Bộ phận:…………</strong></td><td><strong>Mẫu số: 02 - LĐTL</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC</em><br/><em>ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>BẢNG THANH TOÁN TIỀN THƯỞNG</strong></p>\n<p><em>Quý …. năm …..</em></p>\n<p>Số: ……………..</p>\n<table>\n<thead><tr><td rowspan=\"2\"><strong>STT</strong></td><td rowspan=\"2\"><strong>Họ và tên</strong></td><td rowspan=\"2\"><strong>Ngạch bậc lương hoặc cấp bậc chức vụ</strong></td><td colspan=\"3\"><strong>Mức thưởng</strong></td><td rowspan=\"2\"><strong>Ghi chú</strong></td></tr>\n<tr><td><strong>Xếp loại thưởng</strong></td><td><strong>Số tiền</strong></td><td><strong>Ký nhận</strong></td></tr>\n<tr><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-a\">A</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-b\">B</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-c\">C</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-1\">1</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-2\">2</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-d\">D</a></td><td>E</td></tr>\n</thead><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td colspan=\"2\"><strong>Cộng</strong></td><td>x</td><td></td><td></td><td>x</td><td>x</td></tr>\n</table>\n<p>Tổng số tiền (Viết bằng chữ):</p>\n<table>\n<tr><td><br/><strong>Người lập bảng</strong><br/><em>(Ký, họ tên)</em><br/></td><td><br/><strong>Kế toán trưởng</strong><br/><em>(Ký, họ tên)</em></td><td><em>Ngày....tháng....năm....</em><br/><strong>Giám đốc</strong><br/><em>(Ký, họ tên)</em></td></tr>\n</table>\n<p><strong>Ghi chú:</strong> <em>Tùy theo đặc điểm hoạt động sản xuất kinh doanh và yêu cầu quản lý của đơn vị mình, doanh nghiệp được xây dựng, thiết kế biểu mẫu chứng từ kế toán.</em></p>\n<p><strong>BẢNG THANH TOÁN TIỀN THƯỞNG</strong></p><p>(Mẫu số 02 - LĐTL)</p><h2><strong>1. Mục đích:</strong></h2><p> Là chứng từ xác nhận số tiền thưởng cho từng người lao động, làm cơ sở để tính thu nhập của mỗi người lao động và ghi sổ kế toán.</p><h2><strong>2. Phương pháp và trách nhiệm ghi</strong></h2><p>Góc trên bên trái của Bảng thanh toán tiền thưởng phải ghi rõ tên đơn vị, bộ phận được thưởng.</p><p><span id=\"cot-c\"></span><span id=\"cot-b\"></span><span id=\"cot-a\"></span>Cột A,B,C: Ghi số thứ tự, họ tên, ngạch bậc lương hoặc cấp bậc chức vụ của người được thưởng.</p><p><span id=\"cot-2\"></span><span id=\"cot-1\"></span>Cột 1,2: Ghi rõ loại thưởng được bình xét, số tiền được thưởng theo mỗi loại.</p><p><span id=\"cot-d\"></span>Cột D: Người được thưởng ký nhận tiền thưởng (nếu nhận bằng tiền mặt).</p><p>Bảng thanh toán tiền thưởng phải có chữ ký (họ tên) của người lập, kế toán trưởng và giám đốc.</p>",
+ "wordCount": 275,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__158",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/158/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 158 - Nguyên liệu, vật tư tại kho bảo thuế",
+ "contentHtml": "<p><strong>TÀI KHOẢN 158 - NGUYÊN LIỆU, VẬT TƯ TẠI KHO BẢO THUẾ</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh sự biến động tăng, giảm và số hiện có của nguyên liệu, vật tư tại kho bảo thuế. Kho bảo thuế chỉ áp dụng cho doanh nghiệp phục vụ cho sản xuất hàng xuất khẩu, được áp dụng chế độ quản lý hải quan đặc biệt. Việc chưa phải tính và nộp thuế nhập khẩu và các loại thuế liên quan khác đối với nguyên liệu, vật tư nhập khẩu để cho sản xuất hàng xuất khẩu của doanh nghiệp khi đưa vào lưu giữ tại kho bảo thuế được thực hiện theo quy định của pháp luật hải quan.</p>\n<p>b) Nguyên liệu, vật tư nhập khẩu lưu giữ tại kho bảo thuế chỉ bao gồm nguyên liệu, vật tư của doanh nghiệp để phục vụ sản xuất hàng xuất khẩu đã được thông quan nhưng chưa nộp thuế.</p>\n<p>c) Doanh nghiệp phải mở sổ chi tiết để phản ánh số lượng và giá trị của từng thứ nguyên liệu, vật tư theo từng lần nhập, xuất kho bảo thuế.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 158 - Nguyên liệu, vật tư tại kho bảo thuế</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Trị giá nguyên liệu, vật tư tại kho bảo thuế tăng trong kỳ.</p>\n<p><strong>Bên Có:</strong></p>\n<p>Trị giá nguyên liệu, vật tư tại kho bảo thuế giảm trong kỳ.</p>\n<p><strong>Số dư bên Nợ:</strong></p>\n<p>Trị giá nguyên liệu, vật tư tại kho bảo thuế còn lại tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>3.1. Khi nhập khẩu nguyên liệu, vật tư để sản xuất sản phẩm xuất khẩu, hoặc gia công hàng xuất khẩu được đưa vào Kho bảo thuế để doanh nghiệp chưa phải nộp thuế nhập khẩu và thuế GTGT hàng nhập khẩu theo quy định, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-1\"><p>Nợ TK 158 - Nguyên liệu, vật tư tại kho bảo thuế</p><p>Có TK 331 - Phải trả cho người bán.</p></div>\n<p>3.2. Khi xuất nguyên liệu, vật tư nhập khẩu ở Kho bảo thuế để đưa ra sản xuất sản phẩm hoặc gia công hàng xuất khẩu, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-2\"><p>Nợ TK 621 - Chi phí nguyên liệu, vật liệu trực tiếp</p><p>Có TK 158 - Nguyên liệu, vật tư tại kho bảo thuế.</p></div>\n<p>3.3. Trường hợp nguyên liệu, vật tư nhập khẩu ở Kho bảo thuế, nếu bị hư hỏng, giảm phẩm chất, không đáp ứng yêu cầu sản xuất hàng xuất khẩu thì được làm thủ tục hải quan để tái xuất hoặc tiêu hủy:</p>\n<p>- Trường hợp tái xuất khẩu (trả lại cho người bán), ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-3\"><p>Nợ TK 331 - Phải trả cho người bán</p><p>Có TK 158 - Nguyên liệu, vật tư tại kho bảo thuế.</p></div>\n<p>- Trường hợp doanh nghiệp bị tổn thất do phải tiêu hủy nguyên liệu, vật tư lưu giữ tại Kho bảo thuế, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-3-2\"><p>Nợ TK 632 - Giá vốn hàng bán</p><p>Có TK 158 - Nguyên liệu, vật tư tại kho bảo thuế.</p></div>\n<p>3.4. Trường hợp doanh nghiệp bán nguyên liệu, vật tư tại kho bảo thuế vào nội địa Việt Nam, doanh nghiệp phải thực hiện các thủ tục và nộp thuế theo quy định của pháp luật.</p>",
+ "wordCount": 556,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

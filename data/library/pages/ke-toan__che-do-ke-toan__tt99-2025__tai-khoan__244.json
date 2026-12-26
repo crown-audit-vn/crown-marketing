@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__244",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/244/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 244 - Ký quỹ, ký cược",
+ "contentHtml": "<p><strong>TÀI KHOẢN 244 - KÝ QUỸ, KÝ CƯỢC</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh số tiền mà doanh nghiệp đem đi ký quỹ, ký cược tại các doanh nghiệp, tổ chức khác trong các quan hệ kinh tế theo quy định của pháp luật. Doanh nghiệp không dùng tài khoản này để phản ánh các tài sản mà doanh nghiệp sử dụng để cầm cố, thế chấp.</p>\n<p>b) Các khoản tiền đem ký quỹ, ký cược phải được theo dõi chặt chẽ và kịp thời để thu hồi khi hết thời hạn ký quỹ, ký cược. Trường hợp các khoản ký quỹ, ký cược của doanh nghiệp đã quá hạn nhưng chưa thu hồi được hoặc khó có khả năng thu hồi thì doanh nghiệp được trích lập dự phòng tổn thất tài sản tương tự dự phòng các khoản nợ phải thu khó đòi.</p>\n<p>c) Doanh nghiệp phải theo dõi chi tiết các khoản ký quỹ, ký cược theo từng loại, từng đối tượng, kỳ hạn, nguyên tệ. Khi lập Báo cáo tài chính, những khoản ký quỹ, ký cược có kỳ hạn còn lại từ 12 tháng trở xuống được phân loại là tài sản ngắn hạn; Những khoản có kỳ hạn còn lại trên 12 tháng được phân loại là tài sản dài hạn.</p>\n<p>d) Trường hợp doanh nghiệp có các khoản ký quỹ, ký cược là khoản mục tiền tệ có gốc ngoại tệ thì khi lập Báo cáo tài chính phải đánh giá lại theo tỷ giá mua bán chuyển khoản trung bình của ngân hàng thương mại nơi doanh nghiệp thường xuyên giao dịch tại thời điểm kết thúc kỳ kế toán.</p>\n<p>đ) Khi doanh nghiệp cầm cố, thế chấp bằng giấy chứng nhận quyền sở hữu hoặc sử dụng tài sản (như giấy chứng nhận quyền sở hữu hoặc sử dụng bất động sản, sổ tiết kiệm,...) thì doanh nghiệp không ghi giảm tài sản mà phải mở sổ theo dõi chi tiết và trình bày trên thuyết minh trên Báo cáo tài chính về việc sử dụng giấy chứng nhận quyền sở hữu hoặc sử dụng tài sản đem cầm cố, thế chấp.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 244 - Ký quỹ, ký cược</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>- Số tiền đã ký quỹ, ký cược;</p>\n<p>- Chênh lệch tỷ giá hối đoái do đánh giá lại số dư các khoản ký quỹ, ký cược là khoản mục tiền tệ có gốc ngoại tệ tại thời điểm kết thúc kỳ kế toán (trường hợp tỷ giá ngoại tệ tăng so với đơn vị tiền tệ trong kế toán).</p>\n<p><strong>Bên Có:</strong></p>\n<p>- Số tiền ký quỹ, ký cược đã nhận lại hoặc đã thanh toán;</p>\n<p>- Khoản khấu trừ (ví dụ khoản bị phạt) vào tiền ký quỹ, ký cược (nếu có);</p>\n<p>- Chênh lệch tỷ giá hối đoái do đánh giá lại số dư các khoản ký quỹ, ký cược là khoản mục tiền tệ có gốc ngoại tệ tại thời điểm kết thúc kỳ kế toán (trường hợp tỷ giá ngoại tệ giảm so với đơn vị tiền tệ trong kế toán).</p>\n<p><strong>Số dư bên Nợ:</strong></p>\n<p>Số tiền còn đang ký quỹ, ký cược tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Dùng tiền mặt hoặc tiền gửi không kỳ hạn để ký quỹ, ký cược, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ TK 244 - Ký quỹ, ký cược</p><p>Có các TK 111, 112.</p></div>\n<p>b) Khi nhận lại tiền ký quỹ, ký cược, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ các TK 111, 112</p><p>Có TK 244 - Ký quỹ, ký cược.</p></div>\n<p>c) Trường hợp doanh nghiệp không thực hiện đúng những cam kết, bị phạt vi phạm hợp đồng trừ vào tiền ký quỹ, ký cược, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c\"><p>Nợ TK 811 - Chi phí khác (số tiền bị trừ)</p><p>Có TK 244 - Ký quỹ, ký cược.</p></div>\n<p>d) Trường hợp sử dụng khoản ký quỹ, ký cược thanh toán cho người bán, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-d\"><p>Nợ TK 331 - Phải trả cho người bán </p><p>Có TK 244 - Ký quỹ, ký cược.</p></div>",
+ "wordCount": 695,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

@@ -1,0 +1,1081 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b03-dn-gian-tiep",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn-gian-tiep/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo lưu chuyển tiền tệ - Mẫu số B 03 - DN",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "01",
+   "anchor": "ms-01",
+   "label": "1. Lợi nhuận trước thuế",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-01",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Lợi nhuận trước thuế (Mã số 01)</em></strong></p>\n<p>Chỉ tiêu này được lấy từ chỉ tiêu Tổng lợi nhuận kế toán trước thuế (<a class=\"xref\" data-form=\"B03-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a>) trên Báo cáo kết quả hoạt động kinh doanh của kỳ báo cáo. Nếu số liệu này là số âm (trường hợp lỗ) thì ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-01",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "02",
+   "anchor": "ms-02",
+   "label": "- Khấu hao TSCĐ và BĐSĐT",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-02",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Khấu hao TSCĐ và BĐSĐT (Mã số 02)</em></strong></p>\n<p>+ Trường hợp doanh nghiệp bóc tách riêng được số khấu hao còn nằm trong hàng tồn kho và số khấu hao đã được tính vào báo cáo kết quả hoạt động kinh doanh trong kỳ: Chỉ tiêu “Khấu hao TSCĐ và BĐSĐT” chỉ bao gồm số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ và khoản phân bổ chi phí chờ phân bổ về tiền thuê đất trả một lần không đủ điều kiện ghi nhận là TSCĐ vô hình; Chỉ tiêu “Tăng, giảm hàng tồn kho” không bao gồm số khấu hao nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ);</p>\n<p>+ Trường hợp doanh nghiệp không thể bóc tách riêng được số khấu hao còn nằm trong hàng tồn kho và số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ báo cáo thì thực hiện theo nguyên tắc: Chỉ tiêu “Khấu hao TSCĐ và BĐSĐT” bao gồm số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ cộng với số khấu hao liên quan đến hàng tồn kho chưa tiêu thụ; Chỉ tiêu “Tăng, giảm hàng tồn kho” bao gồm cả số khấu hao TSCĐ nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ).</p>\n<p>Trong mọi trường hợp, doanh nghiệp đều phải loại trừ khỏi Báo cáo lưu chuyển tiền tệ số khấu hao nằm trong giá trị xây dựng cơ bản dở dang, số hao mòn đã ghi giảm Quỹ phát triển khoa học và công nghệ đã hình thành TSCĐ, Quỹ khen thưởng phúc lợi đã hình thành TSCĐ phát sinh trong kỳ. Số liệu chỉ tiêu này được cộng (+) vào số liệu chỉ tiêu \"Lợi nhuận trước thuế\".”</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-02",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "03",
+   "anchor": "ms-03",
+   "label": "- Các khoản dự phòng",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-03",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Các khoản dự phòng (Mã số 03)</em></strong></p>\n<p>Chỉ tiêu này phản ánh ảnh hưởng của việc trích lập, hoàn nhập và sử dụng các khoản dự phòng đến các luồng tiền trong kỳ báo cáo. Chỉ tiêu này được lập căn cứ vào số chênh lệch giữa số dư đầu kỳ và số dư cuối kỳ của các khoản dự phòng tổn thất tài sản (dự phòng giảm giá chứng khoán kinh doanh, dự phòng tổn thất đầu tư vào đơn vị khác, dự phòng đầu tư nắm giữ đến ngày đáo hạn, dự phòng giảm giá hàng tồn kho, dự phòng nợ phải thu khó đòi, dự phòng tổn thất tài sản sinh học) và dự phòng phải trả trên Báo cáo tình hình tài chính.</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào số liệu chỉ tiêu “Lợi nhuận trước thuế” nếu tổng số dư cuối kỳ của các khoản dự phòng lớn hơn tổng số dư đầu kỳ hoặc được trừ vào số liệu chỉ tiêu “Lợi nhuận trước thuế” nếu tổng số dư cuối kỳ của các khoản dự phòng nhỏ hơn tổng số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-03",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "04",
+   "anchor": "ms-04",
+   "label": "- Lãi, lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    },
+    {
+     "account": "515",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/",
+     "title": "TK 515 - Doanh thu hoạt động tài chính"
+    },
+    {
+     "account": "635",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/",
+     "title": "TK 635 - Chi phí tài chính"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-04",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Lãi/lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ (Mã số 04)</em></strong></p>\n<p>Chỉ tiêu này phản ánh lãi (hoặc lỗ) chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ đã được phản ánh vào lợi nhuận trước thuế trong kỳ báo cáo. Chỉ tiêu này được lập căn cứ vào chênh lệch số phát sinh Có hoặc phát sinh Nợ <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh đối chiếu sổ kế toán <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính (nếu lãi do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ) hoặc <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính (nếu lỗ do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ).</p>\n<p>Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận trước thuế” (nếu có lãi chênh lệch tỷ giá hối đoái) hoặc được cộng (+) vào chỉ tiêu “Lợi nhuận trước thuế” (nếu có lỗ chênh lệch tỷ giá hối đoái).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-04",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "05",
+   "anchor": "ms-05",
+   "label": "- Lãi, lỗ từ hoạt động đầu tư, tài chính",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [
+    {
+     "account": "511",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/",
+     "title": "TK 511 - Doanh thu bán hàng và cung cấp dịch vụ"
+    },
+    {
+     "account": "515",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/",
+     "title": "TK 515 - Doanh thu hoạt động tài chính"
+    },
+    {
+     "account": "711",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/",
+     "title": "TK 711 - Thu nhập khác"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-05",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Lãi/lỗ từ hoạt động đầu tư, tài chính (Mã số 05)</em></strong></p>\n<p>Chỉ tiêu này cán cứ vào tổng số lãi, lỗ phát sinh trong kỳ đã được phản ánh vào lợi nhuận trước thuế nhưng được phân loại là luồng tiền từ hoạt động đầu tư, tài chính, bao gồm:</p>\n<p>+ Lãi, lỗ từ việc thanh lý, nhượng bán TSCĐ, BĐSĐT;</p>\n<p>+ Lãi, lỗ từ việc đánh giá lại tài sản phi tiền tệ mang đi góp vốn, đầu tư vào đơn vị khác;</p>\n<p>+ Lãi/lỗ chênh lệch tỷ giá phát sinh khi thanh toán của hoạt động đầu tư, tài chính;</p>\n<p>+ Lãi, lỗ từ việc bán, thu hồi các khoản đầu tư tài chính (không bao gồm lãi, lỗ mua bán chứng khoán kinh doanh), như: Các khoản đầu tư vào công ty con, liên doanh, liên kết, đầu tư khác; Các khoản đầu tư nắm giữ đến ngày đáo hạn;</p>\n<p>+ Lãi cho vay, lãi tiền gửi, cổ tức và lợi nhuận được chia.</p>\n<p>Chỉ tiêu này được lập căn cứ vào sổ kế toán chi tiết của các <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ, <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính, <a class=\"xref\" data-account=\"711\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">Tài khoản 711</a> - Thu nhập khác, <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán, <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính, <a class=\"xref\" data-account=\"811\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">Tài khoản 811</a> - Chi phí khác và các tài khoản khác có liên quan (chi tiết phần lãi, lỗ được xác định là luồng tiền từ hoạt động đầu tư) trong kỳ báo cáo.</p>\n<p>Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận trước thuế” (nếu hoạt động đầu tư có lãi thuần) và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...); hoặc được cộng (+) vào chỉ tiêu “Lợi nhuận trước thuế” (nếu hoạt động đầu tư có lỗ thuần).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-05",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "06",
+   "anchor": "ms-06",
+   "label": "- Chi phí đi vay",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [
+    {
+     "account": "635",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/",
+     "title": "TK 635 - Chi phí tài chính"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-06",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Chi phí đi vay (Mã số 06)</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí đi vay đã ghi nhận vào Báo cáo kết quả hoạt động kinh doanh trong kỳ báo cáo, kể cả chi phí phát hành trái phiếu của trái phiếu thường và trái phiếu chuyển đổi; số chi phí đi vay hàng kỳ tính theo lãi suất thực được ghi tăng cấu phần nợ của trái phiếu chuyển đổi. Chỉ tiêu này được lập căn cứ vào sổ kế toán <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính (chi tiết chi phí đi vay của kỳ báo cáo) sau khi đối chiếu với chỉ tiêu “Chi phí đi vay” trong Báo cáo kết quả hoạt động kinh doanh.</p>\n<p>Số liệu chỉ tiêu này được cộng vào số liệu chỉ tiêu “Lợi nhuận trước thuế”.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-06",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "07",
+   "anchor": "ms-07",
+   "label": "- Các khoản điều chỉnh khác",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "08",
+   "accounts": [
+    {
+     "account": "356",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/356/",
+     "title": "TK 356 - Quỹ phát triển khoa học và công nghệ"
+    },
+    {
+     "account": "357",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/357/",
+     "title": "TK 357 - Quỹ bình ổn giá"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-07",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Các khoản điều chỉnh khác (Mã số 07)</em></strong></p>\n<p>Chỉ tiêu này phản ánh số trích lập hoặc hoàn nhập Quỹ bình ổn giá hoặc Quỹ phát triển khoa học công nghệ trong kỳ. Chỉ tiêu này được lập căn cứ vào sổ kế toán <a class=\"xref\" data-account=\"356\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/356/\">Tài khoản 356</a> - Quỹ phát triển khoa học và công nghệ, <a class=\"xref\" data-account=\"357\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/357/\">Tài khoản 357</a> - Quỹ bình ổn giá.</p>\n<p>Số liệu chỉ tiêu này được cộng vào số liệu chỉ tiêu “Lợi nhuận trước thuế” nếu trong kỳ trích lập thêm các Quỹ hoặc được trừ khỏi chỉ tiêu “Lợi nhuận trước thuế” nếu trong kỳ hoàn nhập các quỹ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-07",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "08",
+   "anchor": "ms-08",
+   "label": "3. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động",
+   "level": 1,
+   "isTotal": true,
+   "children": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07"
+   ],
+   "parent": "20",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-08",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"08\"><span class=\"bctc-formula-lhs\">08</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"01\" href=\"#ms-01\" title=\"1. Lợi nhuận trước thuế\">01</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"02\" href=\"#ms-02\" title=\"- Khấu hao TSCĐ và BĐSĐT\">02</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"03\" href=\"#ms-03\" title=\"- Các khoản dự phòng\">03</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"04\" href=\"#ms-04\" title=\"- Lãi, lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ\">04</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"05\" href=\"#ms-05\" title=\"- Lãi, lỗ từ hoạt động đầu tư, tài chính\">05</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"06\" href=\"#ms-06\" title=\"- Chi phí đi vay\">06</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"07\" href=\"#ms-07\" title=\"- Các khoản điều chỉnh khác\">07</a></p>",
+   "formula": "08 = 01 + 02 + 03 + 04 + 05 + 06 + 07",
+   "guidanceHtml": "<p><strong><em>- Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động (Mã số 08)</em></strong></p>\n<p>Chỉ tiêu này phản ánh luồng tiền được tạo ra từ hoạt động kinh doanh trong kỳ báo cáo sau khi đã loại trừ ảnh hưởng của các khoản mục thu nhập và chi phí không phải bằng tiền. Chỉ tiêu này được lập căn cứ vào lợi nhuận trước thuế TNDN cộng (+) các khoản điều chỉnh.</p>\n<p>Mã số 08 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"01\" data-ref=\"line\" href=\"#ms-01\">Mã số 01</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"03\" data-ref=\"line\" href=\"#ms-03\">Mã số 03</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"04\" data-ref=\"line\" href=\"#ms-04\">Mã số 04</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"05\" data-ref=\"line\" href=\"#ms-05\">Mã số 05</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"06\" data-ref=\"line\" href=\"#ms-06\">Mã số 06</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"07\" data-ref=\"line\" href=\"#ms-07\">Mã số 07</a>.</p>\n<p>Nếu số liệu chỉ tiêu này là số âm thì ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-08",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "09",
+   "anchor": "ms-09",
+   "label": "- Tăng, giảm các khoản phải thu",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "131",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/",
+     "title": "TK 131 - Phải thu của khách hàng"
+    },
+    {
+     "account": "136",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/136/",
+     "title": "TK 136 - Phải thu nội bộ"
+    },
+    {
+     "account": "138",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/138/",
+     "title": "TK 138 - Phải thu khác"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-09",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tăng, giảm các khoản phải thu (Mã số 09)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng các chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của các tài khoản phải thu (chi tiết phần liên quan đến hoạt động sản xuất, kinh doanh), như: <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng, <a class=\"xref\" data-account=\"136\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/136/\">Tài khoản 136</a> - Phải thu nội bộ, <a class=\"xref\" data-account=\"138\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/138/\">Tài khoản 138</a> - Phải thu khác, <a class=\"xref\" data-account=\"133\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/133/\">Tài khoản 133</a> - Thuế GTGT được khấu trừ, <a class=\"xref\" data-account=\"141\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/141/\">Tài khoản 141</a> - Tạm ứng, <a class=\"xref\" data-account=\"244\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/244/\">Tài khoản 244</a> - Ký quỹ, ký cược, <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a> - Phải trả cho người bán (bao gồm cả phần thuế GTGT đầu vào của hoạt động đầu tư và số đã trả trước cho người bán) trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm các khoản phải thu liên quan đến hoạt động đầu tư, như: Số tiền ứng trước cho nhà thầu XDCB; Phải thu về cho vay (cả gốc và lãi); Phải thu về lãi tiền gửi, cổ tức và lợi nhuận được chia; Phải thu về thanh lý, nhượng bán TSCĐ, BĐSĐT, các khoản đầu tư vào đơn vị khác (trừ chứng khoán kinh doanh); Giá trị TSCĐ mang đi cầm cố, thế chấp,...</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ nhỏ hơn tổng các số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ lớn hơn tổng các số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-09",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "10",
+   "anchor": "ms-10",
+   "label": "- Tăng, giảm hàng tồn kho",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-10",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tăng, giảm hàng tồn kho (Mã số 10)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng các chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của các tài khoản hàng tồn kho (không bao gồm số dư của tài khoản “Dự phòng giảm giá hàng tồn kho” trên cơ sở đã loại trừ: Giá trị hàng tồn kho dùng cho hoạt động đầu tư XDCB hoặc hàng tồn kho dùng để trao đổi lấy TSCĐ, BĐSĐT; Chi phí sản xuất thử được tính vào nguyên giá TSCĐ hình thành từ XDCB). Trường hợp trong kỳ mua hàng tồn kho nhưng chưa xác định được mục đích sử dụng (cho hoạt động kinh doanh hay đầu tư XDCB) thì giá trị hàng tồn kho được tính trong chỉ tiêu này.</p>\n<p>Trường hợp doanh nghiệp bóc tách riêng được số khấu hao TSCĐ còn nằm trong hàng tồn kho và số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ (chỉ tiêu “Khấu hao TSCĐ” - <a class=\"xref\" data-form=\"B03-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a> chỉ bao gồm số khấu hao TSCĐ đã được tính vào báo cáo kết quả hoạt động kinh doanh trong kỳ) thì chỉ tiêu này không bao gồm số khấu hao TSCĐ nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ);</p>\n<p>Trường hợp doanh nghiệp không thể bóc tách riêng được số khấu hao TSCĐ còn nằm trong hàng tồn kho và số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ (chỉ tiêu “Khấu hao TSCĐ và BĐSĐT” - <a class=\"xref\" data-form=\"B03-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a> bao gồm cả số khấu hao TSCĐ liên quan đến hàng tồn kho chưa tiêu thụ) thì chỉ tiêu này bao gồm cả số khấu hao TSCĐ nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ).</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ nhỏ hơn tổng các số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ lớn hơn tổng các số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-10",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "11",
+   "anchor": "ms-11",
+   "label": "- Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp)",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "331",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/",
+     "title": "TK 331 - Phải trả cho người bán"
+    },
+    {
+     "account": "333",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/",
+     "title": "TK 333 - Thuế và các khoản phải nộp Nhà nước"
+    },
+    {
+     "account": "334",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/334/",
+     "title": "TK 334 - Phải trả người lao động"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-11",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp) (Mã số 11)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng các chênh lệch giữa số dư cuối kỳ với số dư đầu kỳ của các tài khoản nợ phải trả (chi tiết phần liên quan đến hoạt động sản xuất, kinh doanh), như <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a>- Phải trả cho người bán, <a class=\"xref\" data-account=\"333\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/\">Tài khoản 333</a> - Thuế và các khoản phải nộp Nhà nước, <a class=\"xref\" data-account=\"334\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/334/\">Tài khoản 334</a> - Phải trả người lao động, <a class=\"xref\" data-account=\"335\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/\">Tài khoản 335</a> - Chi phí phải trả, <a class=\"xref\" data-account=\"336\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/336/\">Tài khoản 336</a> - Phải trả nội bộ, <a class=\"xref\" data-account=\"337\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/337/\">Tài khoản 337</a>- Thanh toán theo tiến độ hợp đồng xây dựng, <a class=\"xref\" data-account=\"338\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/338/\">Tài khoản 338</a> - Phải trả, phải nộp khác, <a class=\"xref\" data-account=\"344\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/344/\">Tài khoản 344</a> - Nhận ký quỹ, ký cược, <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng (chi tiết người mua trả tiền trước).</p>\n<p>Chỉ tiêu này không bao gồm số thuế TNDN phải nộp (phát sinh Có <a class=\"xref\" data-account=\"3334\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/#tk-3334\">Tài khoản 3334</a> - Thuế thu nhập doanh nghiệp), chi phí đi vay phải trả (phát sinh Có <a class=\"xref\" data-account=\"335\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/\">Tài khoản 335</a> - Chi phí phải trả, chi tiết lãi vay phải trả).</p>\n<p>Chỉ tiêu này không bao gồm các khoản phải trả liên quan đến hoạt động đầu tư, như: Số tiền người mua trả trước liên quan đến việc thanh lý, nhượng bán TSCĐ, BĐSĐT; Các khoản phải trả liên quan đến hoạt động mua sắm, xây dựng TSCĐ, BĐSĐT; Các khoản phải trả mua các công cụ vốn và công cụ nợ,...; và các khoản phải trả liên quan đến hoạt động tài chính, như: Phải trả gốc vay, gốc trái phiếu, nợ thuê tài chính; cổ tức, lợi nhuận phải trả.</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ lớn hơn tổng số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ nhỏ hơn tổng các số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-11",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "12",
+   "anchor": "ms-12",
+   "label": "- Tăng, giảm chi phí chờ phân bổ",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "242",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/",
+     "title": "TK 242 - Chi phí chờ phân bổ"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-12",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tăng, giảm chi phí chờ phân bổ (Mã số 12)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của <a class=\"xref\" data-account=\"242\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/\">Tài khoản 242</a> - Chi phí chờ phân bổ trong kỳ báo cáo trên cơ sở đã loại trừ khoản chi phí chờ phân bổ liên quan đến luồng tiền từ hoạt động đầu tư, như: Tiền thuê đất trả 1 lần không đủ tiêu chuẩn ghi nhận là TSCĐ vô hình,...</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ nhỏ hơn số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ lớn hơn số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-12",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "13",
+   "anchor": "ms-13",
+   "label": "- Tăng, giảm chứng khoán kinh doanh",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "121",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/121/",
+     "title": "TK 121 - Chứng khoán kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-13",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tăng y giảm chứng khoán kinh doanh (Mã số 13)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của <a class=\"xref\" data-account=\"121\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/121/\">Tài khoản 121</a> - Chứng khoán kinh doanh trong kỳ báo cáo.</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ nhỏ hơn số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ lớn hơn số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-13",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "14",
+   "anchor": "ms-14",
+   "label": "- Chi phí đi vay đã trả",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-14",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Chi phí đi vay đã trả (Mã số 14)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền chi phí đi vay đã trả trong kỳ báo cáo, bao gồm tiền chi phí đi vay phát sinh trong kỳ và trả ngay kỳ này, tiền chi phí đi vay phải trả của các kỳ trước đã trả trong kỳ này, chi phí đi vay trả trước trong kỳ này.</p>\n<p>Chỉ tiêu này không bao gồm số tiền chi phí đi vay đã trả trong kỳ được vốn hóa vào giá trị các tài sản dở dang được phân loại là luồng tiền từ hoạt động đầu tư. Trường hợp số chi phí đi vay đã trả trong kỳ vừa được vốn hóa, vừa được tính vào chi phí tài chính thì doanh nghiệp căn cứ tỷ lệ vốn hóa lãi vay áp dụng cho kỳ báo cáo theo quy định của Chuẩn mực kế toán Việt Nam số 16 - Chi phí đi vay để xác định số chi phí đi vay đã trả của luồng tiền từ hoạt động kinh doanh và luồng tiền hoạt động đầu tư.</p>\n<p>Số liệu để ghi vào chỉ tiêu này được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển (chi tiết tiền chi trả chi phí đi vay); sổ kế toán các tài khoản phải thu (chi tiết tiền chi phí đi vay từ tiền thu các khoản phải thu) trong kỳ báo cáo, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"335\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/\">Tài khoản 335</a> - Chi phí phải trả, <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính, <a class=\"xref\" data-account=\"341\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/\">Tài khoản 341</a> - Vay và nợ thuê tài chính và các Tài khoản liên quan khác.</p>\n<p>Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-14",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "15",
+   "anchor": "ms-15",
+   "label": "- Thuế thu nhập doanh nghiệp đã nộp",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-15",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Thuế TNDN đã nộp (Mã số 15)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã nộp thuế TNDN cho Nhà nước trong kỳ báo cáo, bao gồm số tiền thuế TNDN đã nộp của kỳ này, số thuế TNDN còn nợ từ các kỳ trước đã nộp trong kỳ này và số thuế TNDN nộp trước (nếu có).</p>\n<p>Số liệu để ghi vào chỉ tiêu này được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển (chi tiết tiền nộp thuế TNDN), sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"3334\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/#tk-3334\">Tài khoản 3334</a> - Thuế thu nhập doanh nghiệp, số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-15",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "16",
+   "anchor": "ms-16",
+   "label": "- Tiền thu khác từ hoạt động kinh doanh",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-16",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu khác từ hoạt động kinh doanh (Mã số 16)</em></strong></p>\n<p>Chỉ tiêu này phản ánh các khoản tiền thu khác phát sinh từ hoạt động kinh doanh ngoài các khoản đã nêu ở các Mã số từ 01 đến 14, như: Tiền được các tổ chức, cá nhân bên ngoài thường, hỗ trợ ghi tăng các quỹ của doanh nghiệp; Tiền nhận được ghi tăng các quỹ do cấp trên cấp hoặc cấp dưới nộp; Lãi tiền gửi của Quỹ bình ổn giá được ghi tăng Quỹ;... trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này được lập căn cứ vào sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển sau khi đối chiếu với sổ kế toán các tài khoản có liên quan trong kỳ báo cáo. Số liệu chỉ tiêu này được cộng (+) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động”.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-16",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "17",
+   "anchor": "ms-17",
+   "label": "- Tiền chi khác cho hoạt động kinh doanh",
+   "level": 2,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-17",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền chi khác cho hoạt động kinh doanh (Mã số 17)</em></strong></p>\n<p>Chỉ tiêu này phản ánh các khoản tiền chi khác phát sinh từ hoạt động kinh doanh ngoài các khoản đã nêu ở các Mã số từ 01 đến 14, như: Tiền chi từ Quỹ khen thưởng, phúc lợi, Quỹ phát triển khoa học và công nghệ,...</p>\n<p>Chỉ tiêu này được lập căn cứ vào sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a> - Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển sau khi đối chiếu với sổ kế toán các tài khoản có liên quan trong kỳ báo cáo. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động”.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-17",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "20",
+   "anchor": "ms-20",
+   "label": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-20",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"20\"><span class=\"bctc-formula-lhs\">20</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"08\" href=\"#ms-08\" title=\"3. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động\">08</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"09\" href=\"#ms-09\" title=\"- Tăng, giảm các khoản phải thu\">09</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"10\" href=\"#ms-10\" title=\"- Tăng, giảm hàng tồn kho\">10</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"11\" href=\"#ms-11\" title=\"- Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp)\">11</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"12\" href=\"#ms-12\" title=\"- Tăng, giảm chi phí chờ phân bổ\">12</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"13\" href=\"#ms-13\" title=\"- Tăng, giảm chứng khoán kinh doanh\">13</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"14\" href=\"#ms-14\" title=\"- Chi phí đi vay đã trả\">14</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"15\" href=\"#ms-15\" title=\"- Thuế thu nhập doanh nghiệp đã nộp\">15</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"16\" href=\"#ms-16\" title=\"- Tiền thu khác từ hoạt động kinh doanh\">16</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"17\" href=\"#ms-17\" title=\"- Tiền chi khác cho hoạt động kinh doanh\">17</a></p>",
+   "formula": "20 = 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16 + 17",
+   "guidanceHtml": "<p><strong><em>- Lưu chuyển tiền thuần từ hoạt động kinh doanh (Mã số 20)</em></strong></p>\n<p>Chỉ tiêu “Lưu chuyển tiền thuần từ hoạt động kinh doanh” phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ hoạt động kinh doanh trong kỳ báo cáo. Số liệu chỉ tiêu này được tính bằng tổng cộng số liệu các chỉ tiêu có mã số từ <a class=\"xref\" data-form=\"B03-DN\" data-line=\"08\" data-ref=\"line\" href=\"#ms-08\">Mã số 08</a> đến <a class=\"xref\" data-form=\"B03-DN\" data-line=\"17\" data-ref=\"line\" href=\"#ms-17\">Mã số 17</a>. Nếu số liệu chỉ tiêu này là số âm thì sẽ được ghi dưới hình thức trong ngoặc đơn (...).</p>\n<p>Mã số 20 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"08\" data-ref=\"line\" href=\"#ms-08\">Mã số 08</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"09\" data-ref=\"line\" href=\"#ms-09\">Mã số 09</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"10\" data-ref=\"line\" href=\"#ms-10\">Mã số 10</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"11\" data-ref=\"line\" href=\"#ms-11\">Mã số 11</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"12\" data-ref=\"line\" href=\"#ms-12\">Mã số 12</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"13\" data-ref=\"line\" href=\"#ms-13\">Mã số 13</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"14\" data-ref=\"line\" href=\"#ms-14\">Mã số 14</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"15\" data-ref=\"line\" href=\"#ms-15\">Mã số 15</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"16\" data-ref=\"line\" href=\"#ms-16\">Mã số 16</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"17\" data-ref=\"line\" href=\"#ms-17\">Mã số 17</a></p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-20",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "21",
+   "anchor": "ms-21",
+   "label": "1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-21",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác (Mã số 21)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thực chi để mua sắm, xây dựng TSCĐ hữu hình, TSCĐ vô hình, BĐSĐT, tiền thuê đất trả tiền một làn không đủ tiêu chuẩn ghi nhận là TSCĐ vô hình, tiền chi cho giai đoạn triển khai đã được vốn hóa thành TSCĐ vô hình, tiền chi cho hoạt động đầu tư xây dựng dở dang TSCĐ, BĐSĐT trong kỳ báo cáo. Chi phí sản xuất thử sau khi bù trừ với số tiền thu từ bán sản phẩm sản xuất thử của TSCĐ hình thành từ hoạt động XDCB được cộng vào chỉ tiêu này (nếu chi lớn hơn thu) hoặc trừ vào chỉ tiêu này (nếu chi nhỏ hơn thu).</p>\n<p>Chỉ tiêu này phản ánh cả số tiền đã thực trả để mua nguyên vật liệu, tài sản, sử dụng cho XDCB nhưng đến cuối kỳ chưa xuất dùng cho hoạt động đầu tư XDCB; Số tiền đã ứng trước cho nhà thầu XDCB nhưng chưa nghiệm thu khối lượng; số tiền đã trả để trả nợ người bán trong kỳ liên quan trực tiếp tới việc mua sắm, đầu tư XDCB.</p>\n<p>Trường hợp mua nguyên vật liệu, tài sản sử dụng chung cho cả mục đích sản xuất, kinh doanh và đầu tư XDCB nhưng cuối kỳ chưa xác định được giá trị nguyên vật liệu, tài sản sẽ sử dụng cho hoạt động đầu tư XDCB hay hoạt động sản xuất, kinh doanh thì số tiền đã trả không phản ánh vào chỉ tiêu này mà phản ánh ở luồng tiền từ hoạt động kinh doanh.</p>\n<p>Chỉ tiêu này không bao gồm số nhận nợ thuê tài chính, giá trị tài sản phi tiền tệ khác dùng để thanh toán khi mua sắm TSCĐ, BĐSĐT, XDCB hoặc giá trị TSCĐ, BĐSĐT, XDCB tăng trong kỳ nhưng chưa được trả bằng tiền.</p>\n<p>Số liệu để ghi vào chỉ tiêu này căn cứ vào sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển (chi tiết số tiền chi mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác, kể cả chi phí đi vay đã trả được vốn hóa), sổ kế toán các tài khoản phải thu (chi tiết tiền thu nợ chuyển trả ngay cho hoạt động mua sắm, XDCB), sổ kế toán <a class=\"xref\" data-account=\"3411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3411\">Tài khoản 3411</a> - Các khoản đi vay (chi tiết số tiền vay nhận được chuyển trả ngay cho người bán), sổ kế toán <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a> - Phải trả cho người bán (chi tiết khoản ứng trước hoặc trả nợ cho nhà thầu XDCB, trả nợ cho người bán TSCĐ, BĐSĐT), sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"211\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/211/\">Tài khoản 211</a> - Tài sản cố định hữu hình, <a class=\"xref\" data-account=\"213\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/213/\">Tài khoản 213</a> - Tài sản cố định vô hình, <a class=\"xref\" data-account=\"217\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/217/\">Tài khoản 217</a> - Bất động sản đầu tư, <a class=\"xref\" data-account=\"241\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/241/\">Tài khoản 241</a> - Xây dựng cơ bản dở dang, <a class=\"xref\" data-account=\"242\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/\">Tài khoản 242</a> - Chi phí chờ phân bổ trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-21",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "22",
+   "anchor": "ms-22",
+   "label": "2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-22",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác (Mã số 22)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số tiền thuần đã thu từ việc thanh lý, nhượng bán TSCĐ hữu hình, TSCĐ vô hình, BĐSĐT (bao gồm BĐSĐT nắm giữ để cho thuê hoặc chờ tăng giá) trong kỳ báo cáo, kể cả số tiền thu hồi các khoản nợ phải thu liên quan trực tiếp tới việc thanh lý, nhượng bán TSCĐ và tài sản dài hạn khác.</p>\n<p>Chỉ tiêu này không bao gồm số thu bằng tài sản phi tiền tệ hoặc số tiền phải thu nhưng chưa thu được trong kỳ báo cáo từ việc thanh lý nhượng bán TSCĐ, BĐSĐT và tài sản dài hạn khác; Không bao gồm các khoản chi phí phi tiền tệ liên quan đến hoạt động thanh lý nhượng bán TSCĐ, BĐSĐT và giá trị còn lại của TSCĐ, BĐSĐT do đem đi góp vốn liên doanh, liên kết hoặc các khoản tổn thất.</p>\n<p>Số liệu để ghi vào chỉ tiêu này là chênh lệch giữa số tiền thu và số tiền chi cho việc thanh lý, nhượng bán TSCĐ, BĐSĐT và các tài sản dài hạn khác, số tiền thu được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a>- Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ, <a class=\"xref\" data-account=\"711\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">Tài khoản 711</a> - Thu nhập khác, <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng (chi tiết tiền thu thanh lý, nhượng bán TSCĐ, BĐSĐT và các tài sản dài hạn khác) trong kỳ báo cáo. Số tiền chi được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"811\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">Tài khoản 811</a> - Chi phí khác, <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán (Chi tiết chi về thanh lý, nhượng bán TSCĐ, BĐSĐT) trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...) nếu số tiền thực thu nhỏ hơn số tiền thực chi.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-22",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "23",
+   "anchor": "ms-23",
+   "label": "3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-23",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền chi cho vay, mua các công cụ nợ của đơn vị khác (Mã số 23)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã gửi vào ngân hàng có kỳ hạn trên 3 tháng, tiền đã chi cho bên khác vay, tiền chi của bên mua trong giao dịch mua bán lại trái phiếu Chính phủ và REPO chứng khoán, chi mua các công cụ nợ của đơn vị khác (trái phiếu, thương phiếu, cổ phiếu ưu đãi phân loại là nợ phải trả,...) vì mục đích đầu tư nắm giữ đến ngày đáo hạn trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm tiền chi mua các công cụ nợ được coi là các khoản tương đương tiền và mua các công cụ nợ nắm giữ vì mục đích kinh doanh (kiếm lời từ chênh lệch giá mua, bán); Các khoản cho vay, mua các công cụ nợ đã trả bằng tài sản phi tiền tệ hoặc đảo nợ.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"128\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/\">Tài khoản 128</a> - Đầu tư nắm giữ đến ngày đáo hạn, <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-23",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "24",
+   "anchor": "ms-24",
+   "label": "4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-24",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu hồi cho vay, bán lại công cụ nợ của đơn vị khác (Mã số 24)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thu từ việc rút tiền gửi ngân hàng có kỳ hạn trên 3 tháng; Tiền thu của bên mua trong giao dịch mua bán lại trái phiếu Chính phủ và REPO chứng khoán; Tiền thu hồi lại gốc đã cho vay, gốc trái phiếu, cổ phiếu ưu đãi được phân loại là nợ phải trả và các công cụ nợ của đơn vị khác trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm tiền thu từ bán các công cụ nợ được coi là các khoản tương đương tiền và bán các công cụ nợ được phân loại là chứng khoán kinh doanh; Không bao gồm các khoản thu hồi bằng tài sản phi tiền tệ hoặc chuyển công cụ nợ thành công cụ vốn của đơn vị khác.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a> - Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"128\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/\">Tài khoản 128</a> - Đầu tư nắm giữ đến ngày đáo hạn, <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-24",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "25",
+   "anchor": "ms-25",
+   "label": "5. Tiền chi đầu tư góp vốn vào đơn vị khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-25",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền chi đầu tư góp vốn vào đơn vị khác (Mã số 25)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã chi để đầu tư vào công cụ vốn của đơn vị khác trong kỳ báo cáo (kể cả tiền chi trả nợ để mua công cụ vốn từ kỳ trước), bao gồm tiền chi đầu tư vốn dưới hình thức mua cổ phiếu phổ thông có quyền biểu quyết, mua cổ phiếu ưu đãi được phân loại là vốn chủ sở hữu, góp vốn vào công ty con, công ty liên doanh, liên kết, đầu tư khác,...</p>\n<p>Chỉ tiêu này không bao gồm tiền chi mua cổ phiếu nắm giữ vì mục đích kinh doanh; Chi mua cổ phiếu ưu đãi được phân loại là nợ phải trả; Đầu tư vào đơn vị khác bằng tài sản phi tiền tệ; đầu tư dưới hình thức phát hành cổ phiếu hoặc trái phiếu; Chuyển công cụ nợ thành vốn góp hoặc còn nợ chưa thanh toán.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"221\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/221/\">Tài khoản 221</a> - Đầu tư vào công ty con, <a class=\"xref\" data-account=\"222\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/222/\">Tài khoản 222</a> - Đầu tư vào công ty liên doanh, liên kết, <a class=\"xref\" data-account=\"228\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/228/\">Tài khoản 228</a> - Đầu tư khác, <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a> - Phải trả cho người bán Trong kỳ báo cáo và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-25",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "26",
+   "anchor": "ms-26",
+   "label": "6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-26",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu hồi đầu tư vốn vào đơn vị khác (Mã số 26)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thu hồi do bán lại hoặc thanh lý các khoản đầu tư vào đơn vị khác trong kỳ báo cáo (kể cả tiền thu nợ phải thu bán công cụ vốn từ kỳ trước, bán tranh ảnh, vật phẩm nắm giữ chờ tăng giá).</p>\n<p>Chỉ tiêu này không bao gồm tiền thu do bán cổ phiếu nắm giữ vì mục đích kinh doanh; Giá trị khoản đầu tư được thu hồi bằng tài sản phi tiền tệ, bằng công cụ nợ hoặc công cụ vốn của đơn vị khác hoặc chưa được thanh toán bằng tiền.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"221\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/221/\">Tài khoản 221</a> - Đầu tư vào công ty con, <a class=\"xref\" data-account=\"222\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/222/\">Tài khoản 222</a> - Đầu tư vào công ty liên doanh, liên kết, <a class=\"xref\" data-account=\"228\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/228/\">Tài khoản 228</a> - Đầu tư khác, <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-26",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "27",
+   "anchor": "ms-27",
+   "label": "7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "515",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/",
+     "title": "TK 515 - Doanh thu hoạt động tài chính"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-27",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia (Mã số 27)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số tiền thu về các khoản tiền lãi cho vay, lãi tiền gửi có kỳ hạn, lãi trái phiếu, cổ tức và lợi nhuận nhận được từ đầu tư vốn vào các đơn vị khác trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm các khoản lãi, cổ tức nhận được bằng cổ phiếu hoặc bằng tài sản phi tiền tệ, các khoản lãi từ tiền gửi không kỳ hạn của doanh nghiệp tại các ngân hàng.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-27",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "30",
+   "anchor": "ms-30",
+   "label": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-30",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"30\"><span class=\"bctc-formula-lhs\">30</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"21\" href=\"#ms-21\" title=\"1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác\">21</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"22\" href=\"#ms-22\" title=\"2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác\">22</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"23\" href=\"#ms-23\" title=\"3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác\">23</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"24\" href=\"#ms-24\" title=\"4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác\">24</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"25\" href=\"#ms-25\" title=\"5. Tiền chi đầu tư góp vốn vào đơn vị khác\">25</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"26\" href=\"#ms-26\" title=\"6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác\">26</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"27\" href=\"#ms-27\" title=\"7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia\">27</a></p>",
+   "formula": "30 = 21 + 22 + 23 + 24 + 25 + 26 + 27",
+   "guidanceHtml": "<p><strong><em>- Lưu chuyển tiền thuần từ hoạt động đầu tư (Mã số 30)</em></strong></p>\n<p>Chỉ tiêu “Lưu chuyển tiền thuần từ hoạt động đầu tư” phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ hoạt động đầu tư trong kỳ báo cáo. Chỉ tiêu này được tính bằng tổng cộng số liệu các chỉ tiêu có mã số từ <a class=\"xref\" data-form=\"B03-DN\" data-line=\"21\" data-ref=\"line\" href=\"#ms-21\">Mã số 21</a> đến <a class=\"xref\" data-form=\"B03-DN\" data-line=\"27\" data-ref=\"line\" href=\"#ms-27\">Mã số 27</a>. Nếu số liệu chỉ tiêu này là số âm thì được ghi dưới hình thức ghi trong ngoặc đơn (...).</p>\n<p>Mã số 30 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"21\" data-ref=\"line\" href=\"#ms-21\">Mã số 21</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"22\" data-ref=\"line\" href=\"#ms-22\">Mã số 22</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"23\" data-ref=\"line\" href=\"#ms-23\">Mã số 23</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"24\" data-ref=\"line\" href=\"#ms-24\">Mã số 24</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"25\" data-ref=\"line\" href=\"#ms-25\">Mã số 25</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"26\" data-ref=\"line\" href=\"#ms-26\">Mã số 26</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"27\" data-ref=\"line\" href=\"#ms-27\">Mã số 27</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-30",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "31",
+   "anchor": "ms-31",
+   "label": "1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-31",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu (Mã số 31)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thu do các chủ sở hữu của doanh nghiệp góp vốn trong kỳ báo cáo. Chỉ tiêu này không bao gồm các khoản vay và nợ thuê tài chính được chuyển thành vốn, khoản lợi nhuận sau thuế chưa phân phối chuyển thành vốn góp (kể cả trả cổ tức bằng cổ phiếu) hoặc nhận vốn góp của chủ sở hữu bằng tài sản phi tiền tệ.</p>\n<p>Đối với công ty cổ phần, chỉ tiêu này phản ánh số tiền đã thu do phát hành cổ phiếu phổ thông theo giá thực tế phát hành, kể cả tiền thu từ phát hành cổ phiếu ưu đãi được phân loại là vốn chủ sở hữu và phần quyền chọn của trái phiếu chuyển đổi nhưng không bao gồm số tiền đã thu do phát hành cổ phiếu ưu đãi được phân loại là nợ phải trả.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/\">Tài khoản 411</a> - Vốn đầu tư của chủ sở hữu trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-31",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "32",
+   "anchor": "ms-32",
+   "label": "2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-32",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành (Mã số 32)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã trả do hoàn lại vốn góp cho các chủ sở hữu của doanh nghiệp dưới các hình thức hoàn trả bằng tiền hoặc mua lại cổ phiếu của chính mình bằng tiền để hủy bỏ hoặc sử dụng cổ phiếu quỹ làm cổ phiếu thưởng trong kỳ báo cáo theo quy định của pháp luật.</p>\n<p>Chỉ tiêu này không bao gồm các khoản trả lại cổ phiếu ưu đãi được phân loại là nợ phải trả, vốn góp của chủ sở hữu bằng tài sản phi tiền tệ.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/\">Tài khoản 411</a> - Vốn đầu tư của chủ sở hữu, <a class=\"xref\" data-account=\"419\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/419/\">Tài khoản 419</a> - Cổ phiếu mua lại của chính mình trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-32",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "33",
+   "anchor": "ms-33",
+   "label": "3. Tiền thu từ đi vay",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-33",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền thu từ đi vay (Mã số 33)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã nhận được trong kỳ do doanh nghiệp đi vay các tổ chức tài chính, tín dụng và các đối tượng khác trong kỳ báo cáo, kể cả vay dưới hình thức phát hành trái phiếu thông thường hoặc trái phiếu chuyển đổi hoặc phát hành cổ phiếu ưu đãi được phân loại là nợ phải trả. Chỉ tiêu này cũng bao gồm số tiền bên bán nhận được trong giao dịch mua bán lại trái phiếu Chính phủ và các giao dịch Repo chứng khoán khác. Chỉ tiêu này không bao gồm các khoản đi vay bằng tài sản phi tiền tệ hoặc nợ thuê tài chính.</p>\n<p>Trường hợp vay dưới hình thức phát hành trái phiếu thường, chỉ tiêu này phản ánh tổng số tiền đã nhận được Trong kỳ (bằng mệnh giá trái phiếu điều chỉnh với các khoản chi phí phát hành trái phiếu, chiết khấu, phụ trội trái phiếu hoặc lãi trái phiếu trả trước - nếu có).</p>\n<p>Trường hợp vay dưới hình thức phát hành trái phiếu chuyển đổi, chỉ tiêu này phản ánh số tiền tương ứng với phần nợ gốc của trái phiếu chuyển đổi.</p>\n<p>Trường hợp vay dưới hình thức phát hành cổ phiếu ưu đãi, chỉ tiêu này phản ánh tổng số tiền đã nhận được trong kỳ do doanh nghiệp phát hành cổ phiếu ưu đãi được phân loại là nợ phải trả trong đó có kèm theo điều kiện người phát hành phải mua lại cổ phiếu tại một thời điểm nhất định trong tương lai. Trường hợp điều khoản quy định người phát hành chỉ có nghĩa vụ mua lại cổ phiếu từ người nắm giữ theo mệnh giá, chỉ tiêu này chỉ phản ánh số tiền thu được theo mệnh giá cổ phiếu ưu đãi (số tiền thu được cao hơn mệnh giá đã được hạch toán là thặng dư vốn được trình bày ở chỉ tiêu “Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu” (<a class=\"xref\" data-form=\"B03-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a>)).</p>\n<p>Trường hợp vay dưới trong giao dịch mua bán lại trái phiếu Chính phủ, chỉ tiêu này phản ánh tổng số tiền đã nhận được trong kỳ tại bên bán trong giao dịch mua, bán lại trái phiếu Chính phủ và REPO chứng khoán.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, các tài khoản phải trả (chi tiết tiền vay nhận được chuyển trả ngay các khoản nợ phải trả) sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ, <a class=\"xref\" data-account=\"3411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3411\">Tài khoản 3411</a> - Các khoản đi vay, <a class=\"xref\" data-account=\"343\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/343/\">Tài khoản 343</a> - Trái phiếu phát hành, <a class=\"xref\" data-account=\"41112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/#tk-41112\">Tài khoản 41112</a> - Cổ phiếu ưu đãi và các tài khoản khác có liên quan trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-33",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "34",
+   "anchor": "ms-34",
+   "label": "4. Tiền trả nợ gốc vay",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "171",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/",
+     "title": "TK 171 - Giao dịch mua, bán lại trái phiếu chính phủ"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-34",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền trả nợ gốc vay (Mã số 34)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã trả về khoản nợ gốc vay, kể cả tiền trả nợ gốc trái phiếu thông thường, trái phiếu chuyển đổi hoặc cổ phiếu ưu đãi được phân loại là nợ phải trả trong kỳ báo cáo. Chỉ tiêu này cũng bao gồm số tiền bên bán đã trả lại cho bên mua trong giao dịch mua bán lại trái phiếu Chính phủ và các giao dịch Repo chứng khoán khác.</p>\n<p>Chỉ tiêu này không bao gồm các khoản trả gốc vay bằng tài sản phi tiền tệ hoặc chuyển nợ vay thành vốn góp.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, sổ kế toán các tài khoản phải thu (phần tiền trả nợ vay từ tiền thu các khoản phải thu), sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ, <a class=\"xref\" data-account=\"3411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3411\">Tài khoản 3411</a> - Các khoản đi vay, <a class=\"xref\" data-account=\"343\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/343/\">Tài khoản 343</a> - Trái phiếu phát hành, <a class=\"xref\" data-account=\"41112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/#tk-41112\">Tài khoản 41112</a> - Cổ phiếu ưu đãi trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-34",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "35",
+   "anchor": "ms-35",
+   "label": "5. Tiền trả nợ gốc thuê tài chính",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-35",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền trả nợ gốc thuê tài chính (Mã số 35)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã trả về khoản nợ thuê tài chính trong kỳ báo cáo. Chỉ tiêu không bao gồm khoản trả nợ thuê tài chính bằng tài sản phi tiền tệ hoặc chuyển nợ thuê tài chính thành vốn góp.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sổ kế toán các tài khoản phải thu (chi tiết tiền trả nợ thuê tài chính từ tiền thu các khoản phải thu), sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"3412\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3412\">Tài khoản 3412</a> - Nợ thuê tài chính trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-35",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "36",
+   "anchor": "ms-36",
+   "label": "6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-36",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Cổ tức, lợi nhuận đã trả cho chủ sở hữu (Mã số 36)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền cổ tức và lợi nhuận đã trả cho các chủ sở hữu của doanh nghiệp (kể cả số thuế thu nhập cá nhân đã nộp thay cho chủ sở hữu) trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm khoản lợi nhuận được chuyển thành vốn góp của chủ sở hữu, trả cổ tức bằng cổ phiếu hoặc trả bằng tài sản phi tiền tệ và các khoản lợi nhuận đã dùng để trích lập các quỹ.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"421\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/421/\">Tài khoản 421</a> - Lợi nhuận sau thuế chưa phân phối, <a class=\"xref\" data-account=\"332\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/332/\">Tài khoản 332</a> - Phải trả cổ tức, lợi nhuận (chi tiết số tiền đã trả về cổ tức và lợi nhuận) trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-36",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "40",
+   "anchor": "ms-40",
+   "label": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36"
+   ],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-40",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"40\"><span class=\"bctc-formula-lhs\">40</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"31\" href=\"#ms-31\" title=\"1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu\">31</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"32\" href=\"#ms-32\" title=\"2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành\">32</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"33\" href=\"#ms-33\" title=\"3. Tiền thu từ đi vay\">33</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"34\" href=\"#ms-34\" title=\"4. Tiền trả nợ gốc vay\">34</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"35\" href=\"#ms-35\" title=\"5. Tiền trả nợ gốc thuê tài chính\">35</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"36\" href=\"#ms-36\" title=\"6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu\">36</a></p>",
+   "formula": "40 = 31 + 32 + 33 + 34 + 35 + 36",
+   "guidanceHtml": "<p><strong><em>- Lưu chuyển tiền thuần từ hoạt động tài chính (Mã số 40)</em></strong></p>\n<p>Chỉ tiêu lưu chuyển tiền thuần từ hoạt động tài chính phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ hoạt động tài chính trong kỳ báo cáo. Chỉ tiêu này được tính bằng tổng cộng số liệu các chỉ tiêu có mã số từ <a class=\"xref\" data-form=\"B03-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a> đến <a class=\"xref\" data-form=\"B03-DN\" data-line=\"36\" data-ref=\"line\" href=\"#ms-36\">Mã số 36</a>. Nếu số liệu chỉ tiêu này là số âm thì ghi trong ngoặc đơn (...).</p>\n<p>Mã số 40 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"32\" data-ref=\"line\" href=\"#ms-32\">Mã số 32</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"33\" data-ref=\"line\" href=\"#ms-33\">Mã số 33</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"34\" data-ref=\"line\" href=\"#ms-34\">Mã số 34</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"35\" data-ref=\"line\" href=\"#ms-35\">Mã số 35</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"36\" data-ref=\"line\" href=\"#ms-36\">Mã số 36</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-40",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "50",
+   "anchor": "ms-50",
+   "label": "Lưu chuyển tiền thuần trong kỳ (50 = 20+30+40)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "20",
+    "30",
+    "40"
+   ],
+   "parent": "70",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-50",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"50\"><span class=\"bctc-formula-lhs\">50</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"20\" href=\"#ms-20\" title=\"Lưu chuyển tiền thuần từ hoạt động kinh doanh\">20</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"30\" href=\"#ms-30\" title=\"Lưu chuyển tiền thuần từ hoạt động đầu tư\">30</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"40\" href=\"#ms-40\" title=\"Lưu chuyển tiền thuần từ hoạt động tài chính\">40</a></p>",
+   "formula": "50 = 20 + 30 + 40",
+   "guidanceHtml": "<p><strong><em>- Lưu chuyển tiền thuần trong kỳ (Mã số 50)</em></strong></p>\n<p>Chỉ tiêu “Lưu chuyển tiền thuần trong kỳ” phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ ba loại hoạt động: Hoạt động kinh doanh, hoạt động đầu tư và hoạt động tài chính của doanh nghiệp trong kỳ báo cáo. Nếu số liệu chỉ tiêu này là số âm thì ghi trong ngoặc đơn (...).</p>\n<p>Mã số 50 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"20\" data-ref=\"line\" href=\"#ms-20\">Mã số 20</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"30\" data-ref=\"line\" href=\"#ms-30\">Mã số 30</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"40\" data-ref=\"line\" href=\"#ms-40\">Mã số 40</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-50",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "60",
+   "anchor": "ms-60",
+   "label": "Tiền và tương đương tiền đầu kỳ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "70",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-60",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Tiền và tương đương tiền đầu kỳ (Mã số 60)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số liệu chỉ tiêu “Tiền và tương đương tiền” đầu kỳ báo cáo (Mã số 110, cột “Số đầu kỳ” trên Báo cáo tình hình tài chính).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-60",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "61",
+   "anchor": "ms-61",
+   "label": "Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "70",
+   "accounts": [
+    {
+     "account": "111",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/",
+     "title": "TK 111 - Tiền mặt"
+    },
+    {
+     "account": "112",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/",
+     "title": "TK 112 - Tiền gửi không kỳ hạn"
+    },
+    {
+     "account": "113",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+     "title": "TK 113 - Tiền đang chuyển"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-61",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>- Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ (Mã số 61)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số chênh lệch tỷ giá hối đoái do đánh giá lại số dư cuối kỳ của tiền và các khoản tương đương tiền bằng ngoại tệ, vàng tiền tệ (Mã số 110 của Báo cáo tình hình tài chính) tại thời điểm kết thúc kỳ kế toán.</p>\n<p>Số liệu để ghi vào chỉ tiêu này được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, <a class=\"xref\" data-account=\"128\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/\">Tài khoản 128</a> - Đầu tư nắm giữ đến ngày đáo hạn và các tài khoản liên quan (chi tiết các khoản thỏa mãn định nghĩa là tương đương tiền), sau khi đối chiếu với sổ kế toán chi tiết <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính hoặc <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số dương nếu có lãi tỷ giá và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...) nếu phát sinh lỗ tỷ giá.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-61",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "70",
+   "anchor": "ms-70",
+   "label": "Tiền và tương đương tiền cuối kỳ (70 = 50+60+61)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "50",
+    "60",
+    "61"
+   ],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-70",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"70\"><span class=\"bctc-formula-lhs\">70</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"50\" href=\"#ms-50\" title=\"Lưu chuyển tiền thuần trong kỳ (50 = 20+30+40)\">50</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"60\" href=\"#ms-60\" title=\"Tiền và tương đương tiền đầu kỳ\">60</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"61\" href=\"#ms-61\" title=\"Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ\">61</a></p>",
+   "formula": "70 = 50 + 60 + 61",
+   "guidanceHtml": "<p><strong><em>- Tiền và tương đương tiền cuối kỳ (Mã số 70)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số liệu chỉ tiêu “Tiền và tương đương tiền” cuối kỳ báo cáo (Mã số 110, cột “Số cuối kỳ” trên Báo cáo tình hình tài chính).</p>\n<p>Chỉ tiêu này bằng số “Tổng cộng” của các chỉ tiêu <a class=\"xref\" data-form=\"B03-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a>, 60 và 61 và bằng chỉ tiêu Mã số 110 trên Báo cáo tình hình tài chính kỳ đó.</p>\n<p>Mã số 70 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"60\" data-ref=\"line\" href=\"#ms-60\">Mã số 60</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"61\" data-ref=\"line\" href=\"#ms-61\">Mã số 61</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-70",
+   "seeAlso": null,
+   "note": null
+  }
+ ],
+ "lineItemCount": 37,
+ "contentHtml": "<table>\n<tr><td><strong>Đơn vị báo cáo:……………………….</strong><br/><strong>Địa chỉ:…………………………………</strong></td><td><strong>Mẫu số B 03 - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO LƯU CHUYỂN TIỀN TỆ</strong></p><p><strong><em>(Theo phương pháp gián tiếp) (*)</em></strong></p><p>Kỳ kế toán từ ngày... đến ngày....</p><p><em>Đơn vị tính:…….</em></p><table>\n<tr><td><strong>Chỉ tiêu</strong></td><td><strong>Mã số</strong></td><td><strong>Thuyết minh</strong></td><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td><strong>I. Lưu chuyển tiền từ hoạt động kinh doanh</strong></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"01\" id=\"ms-01\"><td><strong><em>1. Lợi nhuận trước thuế</em></strong></td><td><a class=\"bctc-line-link\" data-line=\"01\" href=\"#pp-ms-01\">01</a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td><strong><em>2. Điều chỉnh cho các khoản</em></strong></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"02\" id=\"ms-02\"><td>- Khấu hao TSCĐ và BĐSĐT</td><td><a class=\"bctc-line-link\" data-line=\"02\" href=\"#pp-ms-02\">02</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"03\" id=\"ms-03\"><td>- Các khoản dự phòng</td><td><a class=\"bctc-line-link\" data-line=\"03\" href=\"#pp-ms-03\">03</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"04\" id=\"ms-04\"><td>- Lãi, lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ</td><td><a class=\"bctc-line-link\" data-line=\"04\" href=\"#pp-ms-04\">04</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"05\" id=\"ms-05\"><td>- Lãi, lỗ từ hoạt động đầu tư, tài chính</td><td><a class=\"bctc-line-link\" data-line=\"05\" href=\"#pp-ms-05\">05</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"06\" id=\"ms-06\"><td>- Chi phí đi vay</td><td><a class=\"bctc-line-link\" data-line=\"06\" href=\"#pp-ms-06\">06</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"07\" id=\"ms-07\"><td>- Các khoản điều chỉnh khác</td><td><a class=\"bctc-line-link\" data-line=\"07\" href=\"#pp-ms-07\">07</a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"08\" id=\"ms-08\"><td><strong><em>3. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động</em></strong></td><td><a class=\"bctc-line-link\" data-line=\"08\" href=\"#pp-ms-08\"><strong><em>08</em></strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"09\" id=\"ms-09\"><td>- Tăng, giảm các khoản phải thu</td><td><a class=\"bctc-line-link\" data-line=\"09\" href=\"#pp-ms-09\">09</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"10\" id=\"ms-10\"><td>- Tăng, giảm hàng tồn kho</td><td><a class=\"bctc-line-link\" data-line=\"10\" href=\"#pp-ms-10\">10</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"11\" id=\"ms-11\"><td>- Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp)</td><td><a class=\"bctc-line-link\" data-line=\"11\" href=\"#pp-ms-11\">11</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"12\" id=\"ms-12\"><td>- Tăng, giảm chi phí chờ phân bổ</td><td><a class=\"bctc-line-link\" data-line=\"12\" href=\"#pp-ms-12\">12</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"13\" id=\"ms-13\"><td>- Tăng, giảm chứng khoán kinh doanh</td><td><a class=\"bctc-line-link\" data-line=\"13\" href=\"#pp-ms-13\">13</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"14\" id=\"ms-14\"><td>- Chi phí đi vay đã trả</td><td><a class=\"bctc-line-link\" data-line=\"14\" href=\"#pp-ms-14\">14</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"15\" id=\"ms-15\"><td>- Thuế thu nhập doanh nghiệp đã nộp</td><td><a class=\"bctc-line-link\" data-line=\"15\" href=\"#pp-ms-15\">15</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"16\" id=\"ms-16\"><td>- Tiền thu khác từ hoạt động kinh doanh</td><td><a class=\"bctc-line-link\" data-line=\"16\" href=\"#pp-ms-16\">16</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"17\" id=\"ms-17\"><td>- Tiền chi khác cho hoạt động kinh doanh</td><td><a class=\"bctc-line-link\" data-line=\"17\" href=\"#pp-ms-17\">17</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"20\" id=\"ms-20\"><td><strong><em>Lưu chuyển tiền thuần từ hoạt động kinh doanh</em></strong></td><td><a class=\"bctc-line-link\" data-line=\"20\" href=\"#pp-ms-20\"><strong><em>20</em></strong></a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td><strong>II. Lưu chuyển tiền từ hoạt động đầu tư</strong></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"21\" id=\"ms-21\"><td>1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác</td><td><a class=\"bctc-line-link\" data-line=\"21\" href=\"#pp-ms-21\">21</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"22\" id=\"ms-22\"><td>2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác</td><td><a class=\"bctc-line-link\" data-line=\"22\" href=\"#pp-ms-22\">22</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"23\" id=\"ms-23\"><td>3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác</td><td><a class=\"bctc-line-link\" data-line=\"23\" href=\"#pp-ms-23\">23</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"24\" id=\"ms-24\"><td>4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác</td><td><a class=\"bctc-line-link\" data-line=\"24\" href=\"#pp-ms-24\">24</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"25\" id=\"ms-25\"><td>5. Tiền chi đầu tư góp vốn vào đơn vị khác</td><td><a class=\"bctc-line-link\" data-line=\"25\" href=\"#pp-ms-25\">25</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"26\" id=\"ms-26\"><td>6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác</td><td><a class=\"bctc-line-link\" data-line=\"26\" href=\"#pp-ms-26\">26</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"27\" id=\"ms-27\"><td>7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia</td><td><a class=\"bctc-line-link\" data-line=\"27\" href=\"#pp-ms-27\">27</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"30\" id=\"ms-30\"><td><strong><em>Lưu chuyển tiền thuần từ hoạt động đầu tư</em></strong></td><td><a class=\"bctc-line-link\" data-line=\"30\" href=\"#pp-ms-30\"><strong><em>30</em></strong></a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td><strong>III. Lưu chuyển tiền từ hoạt động tài chính</strong></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"31\" id=\"ms-31\"><td>1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu</td><td><a class=\"bctc-line-link\" data-line=\"31\" href=\"#pp-ms-31\">31</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"32\" id=\"ms-32\"><td>2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành</td><td><a class=\"bctc-line-link\" data-line=\"32\" href=\"#pp-ms-32\">32</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"33\" id=\"ms-33\"><td>3. Tiền thu từ đi vay</td><td><a class=\"bctc-line-link\" data-line=\"33\" href=\"#pp-ms-33\">33</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"34\" id=\"ms-34\"><td>4. Tiền trả nợ gốc vay</td><td><a class=\"bctc-line-link\" data-line=\"34\" href=\"#pp-ms-34\">34</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"35\" id=\"ms-35\"><td>5. Tiền trả nợ gốc thuê tài chính</td><td><a class=\"bctc-line-link\" data-line=\"35\" href=\"#pp-ms-35\">35</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"36\" id=\"ms-36\"><td>6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu</td><td><a class=\"bctc-line-link\" data-line=\"36\" href=\"#pp-ms-36\">36</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"40\" id=\"ms-40\"><td><strong><em>Lưu chuyển tiền thuần từ hoạt động tài chính</em></strong></td><td><a class=\"bctc-line-link\" data-line=\"40\" href=\"#pp-ms-40\"><strong><em>40</em></strong></a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"50\" id=\"ms-50\"><td><strong>Lưu chuyển tiền thuần trong kỳ (50 = 20+30+40)</strong></td><td><a class=\"bctc-line-link\" data-line=\"50\" href=\"#pp-ms-50\"><strong>50</strong></a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"60\" id=\"ms-60\"><td><strong>Tiền và tương đương tiền đầu kỳ</strong></td><td><a class=\"bctc-line-link\" data-line=\"60\" href=\"#pp-ms-60\"><strong>60</strong></a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"61\" id=\"ms-61\"><td>Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ</td><td><a class=\"bctc-line-link\" data-line=\"61\" href=\"#pp-ms-61\">61</a></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"70\" id=\"ms-70\"><td><strong>Tiền và tương đương tiền cuối kỳ (70 = 50+60+61)</strong></td><td><a class=\"bctc-line-link\" data-line=\"70\" href=\"#pp-ms-70\"><strong>70</strong></a></td><td></td><td></td><td></td></tr>\n</table><p>Ghi chú: Các chỉ tiêu không có số liệu thì doanh nghiệp không phải trình bày nhưng không được đánh lại “Mã số” chỉ tiêu.</p><table>\n<tr><td></td><td></td><td><em>Phê duyệt, ngày... tháng... năm...</em></td></tr>\n<tr><td><strong>NGƯỜI LẬP</strong></td><td><strong>KẾ TOÁN TRƯỞNG</strong></td><td><strong>NGƯỜI ĐẠI DIỆN THEO</strong> <br/><strong>PHÁP LUẬT</strong></td></tr>\n<tr><td><em>(Ký, họ tên)</em></td><td><em>(Ký, họ tên)</em></td><td><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-01\" data-line=\"01\">\n<h3><a href=\"#ms-01\">01</a> 1. Lợi nhuận trước thuế</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lợi nhuận trước thuế (Mã số 01)</em></strong></p>\n<p>Chỉ tiêu này được lấy từ chỉ tiêu Tổng lợi nhuận kế toán trước thuế (<a class=\"xref\" data-form=\"B03-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a>) trên Báo cáo kết quả hoạt động kinh doanh của kỳ báo cáo. Nếu số liệu này là số âm (trường hợp lỗ) thì ghi trong ngoặc đơn (...).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-01\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-02\" data-line=\"02\">\n<h3><a href=\"#ms-02\">02</a> - Khấu hao TSCĐ và BĐSĐT</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Khấu hao TSCĐ và BĐSĐT (Mã số 02)</em></strong></p>\n<p>+ Trường hợp doanh nghiệp bóc tách riêng được số khấu hao còn nằm trong hàng tồn kho và số khấu hao đã được tính vào báo cáo kết quả hoạt động kinh doanh trong kỳ: Chỉ tiêu “Khấu hao TSCĐ và BĐSĐT” chỉ bao gồm số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ và khoản phân bổ chi phí chờ phân bổ về tiền thuê đất trả một lần không đủ điều kiện ghi nhận là TSCĐ vô hình; Chỉ tiêu “Tăng, giảm hàng tồn kho” không bao gồm số khấu hao nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ);</p>\n<p>+ Trường hợp doanh nghiệp không thể bóc tách riêng được số khấu hao còn nằm trong hàng tồn kho và số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ báo cáo thì thực hiện theo nguyên tắc: Chỉ tiêu “Khấu hao TSCĐ và BĐSĐT” bao gồm số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ cộng với số khấu hao liên quan đến hàng tồn kho chưa tiêu thụ; Chỉ tiêu “Tăng, giảm hàng tồn kho” bao gồm cả số khấu hao TSCĐ nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ).</p>\n<p>Trong mọi trường hợp, doanh nghiệp đều phải loại trừ khỏi Báo cáo lưu chuyển tiền tệ số khấu hao nằm trong giá trị xây dựng cơ bản dở dang, số hao mòn đã ghi giảm Quỹ phát triển khoa học và công nghệ đã hình thành TSCĐ, Quỹ khen thưởng phúc lợi đã hình thành TSCĐ phát sinh trong kỳ. Số liệu chỉ tiêu này được cộng (+) vào số liệu chỉ tiêu \"Lợi nhuận trước thuế\".”</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-02\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-03\" data-line=\"03\">\n<h3><a href=\"#ms-03\">03</a> - Các khoản dự phòng</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Các khoản dự phòng (Mã số 03)</em></strong></p>\n<p>Chỉ tiêu này phản ánh ảnh hưởng của việc trích lập, hoàn nhập và sử dụng các khoản dự phòng đến các luồng tiền trong kỳ báo cáo. Chỉ tiêu này được lập căn cứ vào số chênh lệch giữa số dư đầu kỳ và số dư cuối kỳ của các khoản dự phòng tổn thất tài sản (dự phòng giảm giá chứng khoán kinh doanh, dự phòng tổn thất đầu tư vào đơn vị khác, dự phòng đầu tư nắm giữ đến ngày đáo hạn, dự phòng giảm giá hàng tồn kho, dự phòng nợ phải thu khó đòi, dự phòng tổn thất tài sản sinh học) và dự phòng phải trả trên Báo cáo tình hình tài chính.</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào số liệu chỉ tiêu “Lợi nhuận trước thuế” nếu tổng số dư cuối kỳ của các khoản dự phòng lớn hơn tổng số dư đầu kỳ hoặc được trừ vào số liệu chỉ tiêu “Lợi nhuận trước thuế” nếu tổng số dư cuối kỳ của các khoản dự phòng nhỏ hơn tổng số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-03\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-04\" data-line=\"04\">\n<h3><a href=\"#ms-04\">04</a> - Lãi, lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lãi/lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ (Mã số 04)</em></strong></p>\n<p>Chỉ tiêu này phản ánh lãi (hoặc lỗ) chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ đã được phản ánh vào lợi nhuận trước thuế trong kỳ báo cáo. Chỉ tiêu này được lập căn cứ vào chênh lệch số phát sinh Có hoặc phát sinh Nợ <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh đối chiếu sổ kế toán <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính (nếu lãi do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ) hoặc <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính (nếu lỗ do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ).</p>\n<p>Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận trước thuế” (nếu có lãi chênh lệch tỷ giá hối đoái) hoặc được cộng (+) vào chỉ tiêu “Lợi nhuận trước thuế” (nếu có lỗ chênh lệch tỷ giá hối đoái).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">515</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">635</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-04\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-05\" data-line=\"05\">\n<h3><a href=\"#ms-05\">05</a> - Lãi, lỗ từ hoạt động đầu tư, tài chính</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lãi/lỗ từ hoạt động đầu tư, tài chính (Mã số 05)</em></strong></p>\n<p>Chỉ tiêu này cán cứ vào tổng số lãi, lỗ phát sinh trong kỳ đã được phản ánh vào lợi nhuận trước thuế nhưng được phân loại là luồng tiền từ hoạt động đầu tư, tài chính, bao gồm:</p>\n<p>+ Lãi, lỗ từ việc thanh lý, nhượng bán TSCĐ, BĐSĐT;</p>\n<p>+ Lãi, lỗ từ việc đánh giá lại tài sản phi tiền tệ mang đi góp vốn, đầu tư vào đơn vị khác;</p>\n<p>+ Lãi/lỗ chênh lệch tỷ giá phát sinh khi thanh toán của hoạt động đầu tư, tài chính;</p>\n<p>+ Lãi, lỗ từ việc bán, thu hồi các khoản đầu tư tài chính (không bao gồm lãi, lỗ mua bán chứng khoán kinh doanh), như: Các khoản đầu tư vào công ty con, liên doanh, liên kết, đầu tư khác; Các khoản đầu tư nắm giữ đến ngày đáo hạn;</p>\n<p>+ Lãi cho vay, lãi tiền gửi, cổ tức và lợi nhuận được chia.</p>\n<p>Chỉ tiêu này được lập căn cứ vào sổ kế toán chi tiết của các <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ, <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính, <a class=\"xref\" data-account=\"711\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">Tài khoản 711</a> - Thu nhập khác, <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán, <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính, <a class=\"xref\" data-account=\"811\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">Tài khoản 811</a> - Chi phí khác và các tài khoản khác có liên quan (chi tiết phần lãi, lỗ được xác định là luồng tiền từ hoạt động đầu tư) trong kỳ báo cáo.</p>\n<p>Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận trước thuế” (nếu hoạt động đầu tư có lãi thuần) và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...); hoặc được cộng (+) vào chỉ tiêu “Lợi nhuận trước thuế” (nếu hoạt động đầu tư có lỗ thuần).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">511</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">515</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">711</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-05\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-06\" data-line=\"06\">\n<h3><a href=\"#ms-06\">06</a> - Chi phí đi vay</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Chi phí đi vay (Mã số 06)</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí đi vay đã ghi nhận vào Báo cáo kết quả hoạt động kinh doanh trong kỳ báo cáo, kể cả chi phí phát hành trái phiếu của trái phiếu thường và trái phiếu chuyển đổi; số chi phí đi vay hàng kỳ tính theo lãi suất thực được ghi tăng cấu phần nợ của trái phiếu chuyển đổi. Chỉ tiêu này được lập căn cứ vào sổ kế toán <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính (chi tiết chi phí đi vay của kỳ báo cáo) sau khi đối chiếu với chỉ tiêu “Chi phí đi vay” trong Báo cáo kết quả hoạt động kinh doanh.</p>\n<p>Số liệu chỉ tiêu này được cộng vào số liệu chỉ tiêu “Lợi nhuận trước thuế”.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">635</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-06\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-07\" data-line=\"07\">\n<h3><a href=\"#ms-07\">07</a> - Các khoản điều chỉnh khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Các khoản điều chỉnh khác (Mã số 07)</em></strong></p>\n<p>Chỉ tiêu này phản ánh số trích lập hoặc hoàn nhập Quỹ bình ổn giá hoặc Quỹ phát triển khoa học công nghệ trong kỳ. Chỉ tiêu này được lập căn cứ vào sổ kế toán <a class=\"xref\" data-account=\"356\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/356/\">Tài khoản 356</a> - Quỹ phát triển khoa học và công nghệ, <a class=\"xref\" data-account=\"357\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/357/\">Tài khoản 357</a> - Quỹ bình ổn giá.</p>\n<p>Số liệu chỉ tiêu này được cộng vào số liệu chỉ tiêu “Lợi nhuận trước thuế” nếu trong kỳ trích lập thêm các Quỹ hoặc được trừ khỏi chỉ tiêu “Lợi nhuận trước thuế” nếu trong kỳ hoàn nhập các quỹ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/356/\">356</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/357/\">357</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-07\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-08\" data-line=\"08\">\n<h3><a href=\"#ms-08\">08</a> 3. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"08\"><span class=\"bctc-formula-lhs\">08</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"01\" href=\"#ms-01\" title=\"1. Lợi nhuận trước thuế\">01</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"02\" href=\"#ms-02\" title=\"- Khấu hao TSCĐ và BĐSĐT\">02</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"03\" href=\"#ms-03\" title=\"- Các khoản dự phòng\">03</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"04\" href=\"#ms-04\" title=\"- Lãi, lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ\">04</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"05\" href=\"#ms-05\" title=\"- Lãi, lỗ từ hoạt động đầu tư, tài chính\">05</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"06\" href=\"#ms-06\" title=\"- Chi phí đi vay\">06</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"07\" href=\"#ms-07\" title=\"- Các khoản điều chỉnh khác\">07</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động (Mã số 08)</em></strong></p>\n<p>Chỉ tiêu này phản ánh luồng tiền được tạo ra từ hoạt động kinh doanh trong kỳ báo cáo sau khi đã loại trừ ảnh hưởng của các khoản mục thu nhập và chi phí không phải bằng tiền. Chỉ tiêu này được lập căn cứ vào lợi nhuận trước thuế TNDN cộng (+) các khoản điều chỉnh.</p>\n<p>Mã số 08 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"01\" data-ref=\"line\" href=\"#ms-01\">Mã số 01</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"03\" data-ref=\"line\" href=\"#ms-03\">Mã số 03</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"04\" data-ref=\"line\" href=\"#ms-04\">Mã số 04</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"05\" data-ref=\"line\" href=\"#ms-05\">Mã số 05</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"06\" data-ref=\"line\" href=\"#ms-06\">Mã số 06</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"07\" data-ref=\"line\" href=\"#ms-07\">Mã số 07</a>.</p>\n<p>Nếu số liệu chỉ tiêu này là số âm thì ghi trong ngoặc đơn (...).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-08\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-09\" data-line=\"09\">\n<h3><a href=\"#ms-09\">09</a> - Tăng, giảm các khoản phải thu</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tăng, giảm các khoản phải thu (Mã số 09)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng các chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của các tài khoản phải thu (chi tiết phần liên quan đến hoạt động sản xuất, kinh doanh), như: <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng, <a class=\"xref\" data-account=\"136\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/136/\">Tài khoản 136</a> - Phải thu nội bộ, <a class=\"xref\" data-account=\"138\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/138/\">Tài khoản 138</a> - Phải thu khác, <a class=\"xref\" data-account=\"133\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/133/\">Tài khoản 133</a> - Thuế GTGT được khấu trừ, <a class=\"xref\" data-account=\"141\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/141/\">Tài khoản 141</a> - Tạm ứng, <a class=\"xref\" data-account=\"244\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/244/\">Tài khoản 244</a> - Ký quỹ, ký cược, <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a> - Phải trả cho người bán (bao gồm cả phần thuế GTGT đầu vào của hoạt động đầu tư và số đã trả trước cho người bán) trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm các khoản phải thu liên quan đến hoạt động đầu tư, như: Số tiền ứng trước cho nhà thầu XDCB; Phải thu về cho vay (cả gốc và lãi); Phải thu về lãi tiền gửi, cổ tức và lợi nhuận được chia; Phải thu về thanh lý, nhượng bán TSCĐ, BĐSĐT, các khoản đầu tư vào đơn vị khác (trừ chứng khoán kinh doanh); Giá trị TSCĐ mang đi cầm cố, thế chấp,...</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ nhỏ hơn tổng các số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ lớn hơn tổng các số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">131</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/136/\">136</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/138/\">138</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-09\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-10\" data-line=\"10\">\n<h3><a href=\"#ms-10\">10</a> - Tăng, giảm hàng tồn kho</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tăng, giảm hàng tồn kho (Mã số 10)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng các chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của các tài khoản hàng tồn kho (không bao gồm số dư của tài khoản “Dự phòng giảm giá hàng tồn kho” trên cơ sở đã loại trừ: Giá trị hàng tồn kho dùng cho hoạt động đầu tư XDCB hoặc hàng tồn kho dùng để trao đổi lấy TSCĐ, BĐSĐT; Chi phí sản xuất thử được tính vào nguyên giá TSCĐ hình thành từ XDCB). Trường hợp trong kỳ mua hàng tồn kho nhưng chưa xác định được mục đích sử dụng (cho hoạt động kinh doanh hay đầu tư XDCB) thì giá trị hàng tồn kho được tính trong chỉ tiêu này.</p>\n<p>Trường hợp doanh nghiệp bóc tách riêng được số khấu hao TSCĐ còn nằm trong hàng tồn kho và số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ (chỉ tiêu “Khấu hao TSCĐ” - <a class=\"xref\" data-form=\"B03-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a> chỉ bao gồm số khấu hao TSCĐ đã được tính vào báo cáo kết quả hoạt động kinh doanh trong kỳ) thì chỉ tiêu này không bao gồm số khấu hao TSCĐ nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ);</p>\n<p>Trường hợp doanh nghiệp không thể bóc tách riêng được số khấu hao TSCĐ còn nằm trong hàng tồn kho và số khấu hao đã được tính vào Báo cáo kết quả hoạt động kinh doanh trong kỳ (chỉ tiêu “Khấu hao TSCĐ và BĐSĐT” - <a class=\"xref\" data-form=\"B03-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a> bao gồm cả số khấu hao TSCĐ liên quan đến hàng tồn kho chưa tiêu thụ) thì chỉ tiêu này bao gồm cả số khấu hao TSCĐ nằm trong giá trị hàng tồn kho cuối kỳ (chưa được xác định là tiêu thụ trong kỳ).</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ nhỏ hơn tổng các số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ lớn hơn tổng các số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-10\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-11\" data-line=\"11\">\n<h3><a href=\"#ms-11\">11</a> - Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp)</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp) (Mã số 11)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng các chênh lệch giữa số dư cuối kỳ với số dư đầu kỳ của các tài khoản nợ phải trả (chi tiết phần liên quan đến hoạt động sản xuất, kinh doanh), như <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a>- Phải trả cho người bán, <a class=\"xref\" data-account=\"333\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/\">Tài khoản 333</a> - Thuế và các khoản phải nộp Nhà nước, <a class=\"xref\" data-account=\"334\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/334/\">Tài khoản 334</a> - Phải trả người lao động, <a class=\"xref\" data-account=\"335\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/\">Tài khoản 335</a> - Chi phí phải trả, <a class=\"xref\" data-account=\"336\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/336/\">Tài khoản 336</a> - Phải trả nội bộ, <a class=\"xref\" data-account=\"337\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/337/\">Tài khoản 337</a>- Thanh toán theo tiến độ hợp đồng xây dựng, <a class=\"xref\" data-account=\"338\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/338/\">Tài khoản 338</a> - Phải trả, phải nộp khác, <a class=\"xref\" data-account=\"344\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/344/\">Tài khoản 344</a> - Nhận ký quỹ, ký cược, <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng (chi tiết người mua trả tiền trước).</p>\n<p>Chỉ tiêu này không bao gồm số thuế TNDN phải nộp (phát sinh Có <a class=\"xref\" data-account=\"3334\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/#tk-3334\">Tài khoản 3334</a> - Thuế thu nhập doanh nghiệp), chi phí đi vay phải trả (phát sinh Có <a class=\"xref\" data-account=\"335\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/\">Tài khoản 335</a> - Chi phí phải trả, chi tiết lãi vay phải trả).</p>\n<p>Chỉ tiêu này không bao gồm các khoản phải trả liên quan đến hoạt động đầu tư, như: Số tiền người mua trả trước liên quan đến việc thanh lý, nhượng bán TSCĐ, BĐSĐT; Các khoản phải trả liên quan đến hoạt động mua sắm, xây dựng TSCĐ, BĐSĐT; Các khoản phải trả mua các công cụ vốn và công cụ nợ,...; và các khoản phải trả liên quan đến hoạt động tài chính, như: Phải trả gốc vay, gốc trái phiếu, nợ thuê tài chính; cổ tức, lợi nhuận phải trả.</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ lớn hơn tổng số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu tổng các số dư cuối kỳ nhỏ hơn tổng các số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">331</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/\">333</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/334/\">334</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-11\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-12\" data-line=\"12\">\n<h3><a href=\"#ms-12\">12</a> - Tăng, giảm chi phí chờ phân bổ</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tăng, giảm chi phí chờ phân bổ (Mã số 12)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của <a class=\"xref\" data-account=\"242\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/\">Tài khoản 242</a> - Chi phí chờ phân bổ trong kỳ báo cáo trên cơ sở đã loại trừ khoản chi phí chờ phân bổ liên quan đến luồng tiền từ hoạt động đầu tư, như: Tiền thuê đất trả 1 lần không đủ tiêu chuẩn ghi nhận là TSCĐ vô hình,...</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ nhỏ hơn số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ lớn hơn số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/\">242</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-12\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-13\" data-line=\"13\">\n<h3><a href=\"#ms-13\">13</a> - Tăng, giảm chứng khoán kinh doanh</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tăng y giảm chứng khoán kinh doanh (Mã số 13)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng chênh lệch giữa số dư cuối kỳ và số dư đầu kỳ của <a class=\"xref\" data-account=\"121\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/121/\">Tài khoản 121</a> - Chứng khoán kinh doanh trong kỳ báo cáo.</p>\n<p>Số liệu chỉ tiêu này được cộng (+) vào chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ nhỏ hơn số dư đầu kỳ. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” nếu số dư cuối kỳ lớn hơn số dư đầu kỳ và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/121/\">121</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-13\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-14\" data-line=\"14\">\n<h3><a href=\"#ms-14\">14</a> - Chi phí đi vay đã trả</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Chi phí đi vay đã trả (Mã số 14)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền chi phí đi vay đã trả trong kỳ báo cáo, bao gồm tiền chi phí đi vay phát sinh trong kỳ và trả ngay kỳ này, tiền chi phí đi vay phải trả của các kỳ trước đã trả trong kỳ này, chi phí đi vay trả trước trong kỳ này.</p>\n<p>Chỉ tiêu này không bao gồm số tiền chi phí đi vay đã trả trong kỳ được vốn hóa vào giá trị các tài sản dở dang được phân loại là luồng tiền từ hoạt động đầu tư. Trường hợp số chi phí đi vay đã trả trong kỳ vừa được vốn hóa, vừa được tính vào chi phí tài chính thì doanh nghiệp căn cứ tỷ lệ vốn hóa lãi vay áp dụng cho kỳ báo cáo theo quy định của Chuẩn mực kế toán Việt Nam số 16 - Chi phí đi vay để xác định số chi phí đi vay đã trả của luồng tiền từ hoạt động kinh doanh và luồng tiền hoạt động đầu tư.</p>\n<p>Số liệu để ghi vào chỉ tiêu này được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển (chi tiết tiền chi trả chi phí đi vay); sổ kế toán các tài khoản phải thu (chi tiết tiền chi phí đi vay từ tiền thu các khoản phải thu) trong kỳ báo cáo, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"335\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/\">Tài khoản 335</a> - Chi phí phải trả, <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính, <a class=\"xref\" data-account=\"341\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/\">Tài khoản 341</a> - Vay và nợ thuê tài chính và các Tài khoản liên quan khác.</p>\n<p>Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-14\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-15\" data-line=\"15\">\n<h3><a href=\"#ms-15\">15</a> - Thuế thu nhập doanh nghiệp đã nộp</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Thuế TNDN đã nộp (Mã số 15)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã nộp thuế TNDN cho Nhà nước trong kỳ báo cáo, bao gồm số tiền thuế TNDN đã nộp của kỳ này, số thuế TNDN còn nợ từ các kỳ trước đã nộp trong kỳ này và số thuế TNDN nộp trước (nếu có).</p>\n<p>Số liệu để ghi vào chỉ tiêu này được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển (chi tiết tiền nộp thuế TNDN), sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"3334\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/#tk-3334\">Tài khoản 3334</a> - Thuế thu nhập doanh nghiệp, số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động” và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-15\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-16\" data-line=\"16\">\n<h3><a href=\"#ms-16\">16</a> - Tiền thu khác từ hoạt động kinh doanh</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu khác từ hoạt động kinh doanh (Mã số 16)</em></strong></p>\n<p>Chỉ tiêu này phản ánh các khoản tiền thu khác phát sinh từ hoạt động kinh doanh ngoài các khoản đã nêu ở các Mã số từ 01 đến 14, như: Tiền được các tổ chức, cá nhân bên ngoài thường, hỗ trợ ghi tăng các quỹ của doanh nghiệp; Tiền nhận được ghi tăng các quỹ do cấp trên cấp hoặc cấp dưới nộp; Lãi tiền gửi của Quỹ bình ổn giá được ghi tăng Quỹ;... trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này được lập căn cứ vào sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển sau khi đối chiếu với sổ kế toán các tài khoản có liên quan trong kỳ báo cáo. Số liệu chỉ tiêu này được cộng (+) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động”.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-16\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-17\" data-line=\"17\">\n<h3><a href=\"#ms-17\">17</a> - Tiền chi khác cho hoạt động kinh doanh</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền chi khác cho hoạt động kinh doanh (Mã số 17)</em></strong></p>\n<p>Chỉ tiêu này phản ánh các khoản tiền chi khác phát sinh từ hoạt động kinh doanh ngoài các khoản đã nêu ở các Mã số từ 01 đến 14, như: Tiền chi từ Quỹ khen thưởng, phúc lợi, Quỹ phát triển khoa học và công nghệ,...</p>\n<p>Chỉ tiêu này được lập căn cứ vào sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a> - Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển sau khi đối chiếu với sổ kế toán các tài khoản có liên quan trong kỳ báo cáo. Số liệu chỉ tiêu này được trừ (-) vào số liệu chỉ tiêu “Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động”.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-17\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-20\" data-line=\"20\">\n<h3><a href=\"#ms-20\">20</a> Lưu chuyển tiền thuần từ hoạt động kinh doanh</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"20\"><span class=\"bctc-formula-lhs\">20</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"08\" href=\"#ms-08\" title=\"3. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động\">08</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"09\" href=\"#ms-09\" title=\"- Tăng, giảm các khoản phải thu\">09</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"10\" href=\"#ms-10\" title=\"- Tăng, giảm hàng tồn kho\">10</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"11\" href=\"#ms-11\" title=\"- Tăng, giảm các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp)\">11</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"12\" href=\"#ms-12\" title=\"- Tăng, giảm chi phí chờ phân bổ\">12</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"13\" href=\"#ms-13\" title=\"- Tăng, giảm chứng khoán kinh doanh\">13</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"14\" href=\"#ms-14\" title=\"- Chi phí đi vay đã trả\">14</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"15\" href=\"#ms-15\" title=\"- Thuế thu nhập doanh nghiệp đã nộp\">15</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"16\" href=\"#ms-16\" title=\"- Tiền thu khác từ hoạt động kinh doanh\">16</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"17\" href=\"#ms-17\" title=\"- Tiền chi khác cho hoạt động kinh doanh\">17</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lưu chuyển tiền thuần từ hoạt động kinh doanh (Mã số 20)</em></strong></p>\n<p>Chỉ tiêu “Lưu chuyển tiền thuần từ hoạt động kinh doanh” phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ hoạt động kinh doanh trong kỳ báo cáo. Số liệu chỉ tiêu này được tính bằng tổng cộng số liệu các chỉ tiêu có mã số từ <a class=\"xref\" data-form=\"B03-DN\" data-line=\"08\" data-ref=\"line\" href=\"#ms-08\">Mã số 08</a> đến <a class=\"xref\" data-form=\"B03-DN\" data-line=\"17\" data-ref=\"line\" href=\"#ms-17\">Mã số 17</a>. Nếu số liệu chỉ tiêu này là số âm thì sẽ được ghi dưới hình thức trong ngoặc đơn (...).</p>\n<p>Mã số 20 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"08\" data-ref=\"line\" href=\"#ms-08\">Mã số 08</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"09\" data-ref=\"line\" href=\"#ms-09\">Mã số 09</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"10\" data-ref=\"line\" href=\"#ms-10\">Mã số 10</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"11\" data-ref=\"line\" href=\"#ms-11\">Mã số 11</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"12\" data-ref=\"line\" href=\"#ms-12\">Mã số 12</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"13\" data-ref=\"line\" href=\"#ms-13\">Mã số 13</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"14\" data-ref=\"line\" href=\"#ms-14\">Mã số 14</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"15\" data-ref=\"line\" href=\"#ms-15\">Mã số 15</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"16\" data-ref=\"line\" href=\"#ms-16\">Mã số 16</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"17\" data-ref=\"line\" href=\"#ms-17\">Mã số 17</a></p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-gian-tiep-20\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-21\" data-line=\"21\">\n<h3><a href=\"#ms-21\">21</a> 1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác (Mã số 21)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thực chi để mua sắm, xây dựng TSCĐ hữu hình, TSCĐ vô hình, BĐSĐT, tiền thuê đất trả tiền một làn không đủ tiêu chuẩn ghi nhận là TSCĐ vô hình, tiền chi cho giai đoạn triển khai đã được vốn hóa thành TSCĐ vô hình, tiền chi cho hoạt động đầu tư xây dựng dở dang TSCĐ, BĐSĐT trong kỳ báo cáo. Chi phí sản xuất thử sau khi bù trừ với số tiền thu từ bán sản phẩm sản xuất thử của TSCĐ hình thành từ hoạt động XDCB được cộng vào chỉ tiêu này (nếu chi lớn hơn thu) hoặc trừ vào chỉ tiêu này (nếu chi nhỏ hơn thu).</p>\n<p>Chỉ tiêu này phản ánh cả số tiền đã thực trả để mua nguyên vật liệu, tài sản, sử dụng cho XDCB nhưng đến cuối kỳ chưa xuất dùng cho hoạt động đầu tư XDCB; Số tiền đã ứng trước cho nhà thầu XDCB nhưng chưa nghiệm thu khối lượng; số tiền đã trả để trả nợ người bán trong kỳ liên quan trực tiếp tới việc mua sắm, đầu tư XDCB.</p>\n<p>Trường hợp mua nguyên vật liệu, tài sản sử dụng chung cho cả mục đích sản xuất, kinh doanh và đầu tư XDCB nhưng cuối kỳ chưa xác định được giá trị nguyên vật liệu, tài sản sẽ sử dụng cho hoạt động đầu tư XDCB hay hoạt động sản xuất, kinh doanh thì số tiền đã trả không phản ánh vào chỉ tiêu này mà phản ánh ở luồng tiền từ hoạt động kinh doanh.</p>\n<p>Chỉ tiêu này không bao gồm số nhận nợ thuê tài chính, giá trị tài sản phi tiền tệ khác dùng để thanh toán khi mua sắm TSCĐ, BĐSĐT, XDCB hoặc giá trị TSCĐ, BĐSĐT, XDCB tăng trong kỳ nhưng chưa được trả bằng tiền.</p>\n<p>Số liệu để ghi vào chỉ tiêu này căn cứ vào sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển (chi tiết số tiền chi mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác, kể cả chi phí đi vay đã trả được vốn hóa), sổ kế toán các tài khoản phải thu (chi tiết tiền thu nợ chuyển trả ngay cho hoạt động mua sắm, XDCB), sổ kế toán <a class=\"xref\" data-account=\"3411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3411\">Tài khoản 3411</a> - Các khoản đi vay (chi tiết số tiền vay nhận được chuyển trả ngay cho người bán), sổ kế toán <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a> - Phải trả cho người bán (chi tiết khoản ứng trước hoặc trả nợ cho nhà thầu XDCB, trả nợ cho người bán TSCĐ, BĐSĐT), sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"211\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/211/\">Tài khoản 211</a> - Tài sản cố định hữu hình, <a class=\"xref\" data-account=\"213\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/213/\">Tài khoản 213</a> - Tài sản cố định vô hình, <a class=\"xref\" data-account=\"217\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/217/\">Tài khoản 217</a> - Bất động sản đầu tư, <a class=\"xref\" data-account=\"241\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/241/\">Tài khoản 241</a> - Xây dựng cơ bản dở dang, <a class=\"xref\" data-account=\"242\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/\">Tài khoản 242</a> - Chi phí chờ phân bổ trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-21\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-22\" data-line=\"22\">\n<h3><a href=\"#ms-22\">22</a> 2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác (Mã số 22)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số tiền thuần đã thu từ việc thanh lý, nhượng bán TSCĐ hữu hình, TSCĐ vô hình, BĐSĐT (bao gồm BĐSĐT nắm giữ để cho thuê hoặc chờ tăng giá) trong kỳ báo cáo, kể cả số tiền thu hồi các khoản nợ phải thu liên quan trực tiếp tới việc thanh lý, nhượng bán TSCĐ và tài sản dài hạn khác.</p>\n<p>Chỉ tiêu này không bao gồm số thu bằng tài sản phi tiền tệ hoặc số tiền phải thu nhưng chưa thu được trong kỳ báo cáo từ việc thanh lý nhượng bán TSCĐ, BĐSĐT và tài sản dài hạn khác; Không bao gồm các khoản chi phí phi tiền tệ liên quan đến hoạt động thanh lý nhượng bán TSCĐ, BĐSĐT và giá trị còn lại của TSCĐ, BĐSĐT do đem đi góp vốn liên doanh, liên kết hoặc các khoản tổn thất.</p>\n<p>Số liệu để ghi vào chỉ tiêu này là chênh lệch giữa số tiền thu và số tiền chi cho việc thanh lý, nhượng bán TSCĐ, BĐSĐT và các tài sản dài hạn khác, số tiền thu được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a>- Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ, <a class=\"xref\" data-account=\"711\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">Tài khoản 711</a> - Thu nhập khác, <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng (chi tiết tiền thu thanh lý, nhượng bán TSCĐ, BĐSĐT và các tài sản dài hạn khác) trong kỳ báo cáo. Số tiền chi được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"811\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">Tài khoản 811</a> - Chi phí khác, <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán (Chi tiết chi về thanh lý, nhượng bán TSCĐ, BĐSĐT) trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...) nếu số tiền thực thu nhỏ hơn số tiền thực chi.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-22\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-23\" data-line=\"23\">\n<h3><a href=\"#ms-23\">23</a> 3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền chi cho vay, mua các công cụ nợ của đơn vị khác (Mã số 23)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã gửi vào ngân hàng có kỳ hạn trên 3 tháng, tiền đã chi cho bên khác vay, tiền chi của bên mua trong giao dịch mua bán lại trái phiếu Chính phủ và REPO chứng khoán, chi mua các công cụ nợ của đơn vị khác (trái phiếu, thương phiếu, cổ phiếu ưu đãi phân loại là nợ phải trả,...) vì mục đích đầu tư nắm giữ đến ngày đáo hạn trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm tiền chi mua các công cụ nợ được coi là các khoản tương đương tiền và mua các công cụ nợ nắm giữ vì mục đích kinh doanh (kiếm lời từ chênh lệch giá mua, bán); Các khoản cho vay, mua các công cụ nợ đã trả bằng tài sản phi tiền tệ hoặc đảo nợ.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"128\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/\">Tài khoản 128</a> - Đầu tư nắm giữ đến ngày đáo hạn, <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-23\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-24\" data-line=\"24\">\n<h3><a href=\"#ms-24\">24</a> 4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu hồi cho vay, bán lại công cụ nợ của đơn vị khác (Mã số 24)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thu từ việc rút tiền gửi ngân hàng có kỳ hạn trên 3 tháng; Tiền thu của bên mua trong giao dịch mua bán lại trái phiếu Chính phủ và REPO chứng khoán; Tiền thu hồi lại gốc đã cho vay, gốc trái phiếu, cổ phiếu ưu đãi được phân loại là nợ phải trả và các công cụ nợ của đơn vị khác trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm tiền thu từ bán các công cụ nợ được coi là các khoản tương đương tiền và bán các công cụ nợ được phân loại là chứng khoán kinh doanh; Không bao gồm các khoản thu hồi bằng tài sản phi tiền tệ hoặc chuyển công cụ nợ thành công cụ vốn của đơn vị khác.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a> - Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"128\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/\">Tài khoản 128</a> - Đầu tư nắm giữ đến ngày đáo hạn, <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-24\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-25\" data-line=\"25\">\n<h3><a href=\"#ms-25\">25</a> 5. Tiền chi đầu tư góp vốn vào đơn vị khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền chi đầu tư góp vốn vào đơn vị khác (Mã số 25)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã chi để đầu tư vào công cụ vốn của đơn vị khác trong kỳ báo cáo (kể cả tiền chi trả nợ để mua công cụ vốn từ kỳ trước), bao gồm tiền chi đầu tư vốn dưới hình thức mua cổ phiếu phổ thông có quyền biểu quyết, mua cổ phiếu ưu đãi được phân loại là vốn chủ sở hữu, góp vốn vào công ty con, công ty liên doanh, liên kết, đầu tư khác,...</p>\n<p>Chỉ tiêu này không bao gồm tiền chi mua cổ phiếu nắm giữ vì mục đích kinh doanh; Chi mua cổ phiếu ưu đãi được phân loại là nợ phải trả; Đầu tư vào đơn vị khác bằng tài sản phi tiền tệ; đầu tư dưới hình thức phát hành cổ phiếu hoặc trái phiếu; Chuyển công cụ nợ thành vốn góp hoặc còn nợ chưa thanh toán.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"221\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/221/\">Tài khoản 221</a> - Đầu tư vào công ty con, <a class=\"xref\" data-account=\"222\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/222/\">Tài khoản 222</a> - Đầu tư vào công ty liên doanh, liên kết, <a class=\"xref\" data-account=\"228\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/228/\">Tài khoản 228</a> - Đầu tư khác, <a class=\"xref\" data-account=\"331\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/\">Tài khoản 331</a> - Phải trả cho người bán Trong kỳ báo cáo và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-25\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-26\" data-line=\"26\">\n<h3><a href=\"#ms-26\">26</a> 6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu hồi đầu tư vốn vào đơn vị khác (Mã số 26)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thu hồi do bán lại hoặc thanh lý các khoản đầu tư vào đơn vị khác trong kỳ báo cáo (kể cả tiền thu nợ phải thu bán công cụ vốn từ kỳ trước, bán tranh ảnh, vật phẩm nắm giữ chờ tăng giá).</p>\n<p>Chỉ tiêu này không bao gồm tiền thu do bán cổ phiếu nắm giữ vì mục đích kinh doanh; Giá trị khoản đầu tư được thu hồi bằng tài sản phi tiền tệ, bằng công cụ nợ hoặc công cụ vốn của đơn vị khác hoặc chưa được thanh toán bằng tiền.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"221\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/221/\">Tài khoản 221</a> - Đầu tư vào công ty con, <a class=\"xref\" data-account=\"222\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/222/\">Tài khoản 222</a> - Đầu tư vào công ty liên doanh, liên kết, <a class=\"xref\" data-account=\"228\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/228/\">Tài khoản 228</a> - Đầu tư khác, <a class=\"xref\" data-account=\"131\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/\">Tài khoản 131</a> - Phải thu của khách hàng trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-26\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-27\" data-line=\"27\">\n<h3><a href=\"#ms-27\">27</a> 7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia (Mã số 27)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số tiền thu về các khoản tiền lãi cho vay, lãi tiền gửi có kỳ hạn, lãi trái phiếu, cổ tức và lợi nhuận nhận được từ đầu tư vốn vào các đơn vị khác trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm các khoản lãi, cổ tức nhận được bằng cổ phiếu hoặc bằng tài sản phi tiền tệ, các khoản lãi từ tiền gửi không kỳ hạn của doanh nghiệp tại các ngân hàng.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">515</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-27\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-30\" data-line=\"30\">\n<h3><a href=\"#ms-30\">30</a> Lưu chuyển tiền thuần từ hoạt động đầu tư</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"30\"><span class=\"bctc-formula-lhs\">30</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"21\" href=\"#ms-21\" title=\"1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác\">21</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"22\" href=\"#ms-22\" title=\"2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác\">22</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"23\" href=\"#ms-23\" title=\"3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác\">23</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"24\" href=\"#ms-24\" title=\"4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác\">24</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"25\" href=\"#ms-25\" title=\"5. Tiền chi đầu tư góp vốn vào đơn vị khác\">25</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"26\" href=\"#ms-26\" title=\"6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác\">26</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"27\" href=\"#ms-27\" title=\"7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia\">27</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lưu chuyển tiền thuần từ hoạt động đầu tư (Mã số 30)</em></strong></p>\n<p>Chỉ tiêu “Lưu chuyển tiền thuần từ hoạt động đầu tư” phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ hoạt động đầu tư trong kỳ báo cáo. Chỉ tiêu này được tính bằng tổng cộng số liệu các chỉ tiêu có mã số từ <a class=\"xref\" data-form=\"B03-DN\" data-line=\"21\" data-ref=\"line\" href=\"#ms-21\">Mã số 21</a> đến <a class=\"xref\" data-form=\"B03-DN\" data-line=\"27\" data-ref=\"line\" href=\"#ms-27\">Mã số 27</a>. Nếu số liệu chỉ tiêu này là số âm thì được ghi dưới hình thức ghi trong ngoặc đơn (...).</p>\n<p>Mã số 30 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"21\" data-ref=\"line\" href=\"#ms-21\">Mã số 21</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"22\" data-ref=\"line\" href=\"#ms-22\">Mã số 22</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"23\" data-ref=\"line\" href=\"#ms-23\">Mã số 23</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"24\" data-ref=\"line\" href=\"#ms-24\">Mã số 24</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"25\" data-ref=\"line\" href=\"#ms-25\">Mã số 25</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"26\" data-ref=\"line\" href=\"#ms-26\">Mã số 26</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"27\" data-ref=\"line\" href=\"#ms-27\">Mã số 27</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-30\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-31\" data-line=\"31\">\n<h3><a href=\"#ms-31\">31</a> 1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu (Mã số 31)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã thu do các chủ sở hữu của doanh nghiệp góp vốn trong kỳ báo cáo. Chỉ tiêu này không bao gồm các khoản vay và nợ thuê tài chính được chuyển thành vốn, khoản lợi nhuận sau thuế chưa phân phối chuyển thành vốn góp (kể cả trả cổ tức bằng cổ phiếu) hoặc nhận vốn góp của chủ sở hữu bằng tài sản phi tiền tệ.</p>\n<p>Đối với công ty cổ phần, chỉ tiêu này phản ánh số tiền đã thu do phát hành cổ phiếu phổ thông theo giá thực tế phát hành, kể cả tiền thu từ phát hành cổ phiếu ưu đãi được phân loại là vốn chủ sở hữu và phần quyền chọn của trái phiếu chuyển đổi nhưng không bao gồm số tiền đã thu do phát hành cổ phiếu ưu đãi được phân loại là nợ phải trả.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/\">Tài khoản 411</a> - Vốn đầu tư của chủ sở hữu trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-31\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-32\" data-line=\"32\">\n<h3><a href=\"#ms-32\">32</a> 2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành (Mã số 32)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã trả do hoàn lại vốn góp cho các chủ sở hữu của doanh nghiệp dưới các hình thức hoàn trả bằng tiền hoặc mua lại cổ phiếu của chính mình bằng tiền để hủy bỏ hoặc sử dụng cổ phiếu quỹ làm cổ phiếu thưởng trong kỳ báo cáo theo quy định của pháp luật.</p>\n<p>Chỉ tiêu này không bao gồm các khoản trả lại cổ phiếu ưu đãi được phân loại là nợ phải trả, vốn góp của chủ sở hữu bằng tài sản phi tiền tệ.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/\">Tài khoản 411</a> - Vốn đầu tư của chủ sở hữu, <a class=\"xref\" data-account=\"419\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/419/\">Tài khoản 419</a> - Cổ phiếu mua lại của chính mình trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-32\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-33\" data-line=\"33\">\n<h3><a href=\"#ms-33\">33</a> 3. Tiền thu từ đi vay</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền thu từ đi vay (Mã số 33)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã nhận được trong kỳ do doanh nghiệp đi vay các tổ chức tài chính, tín dụng và các đối tượng khác trong kỳ báo cáo, kể cả vay dưới hình thức phát hành trái phiếu thông thường hoặc trái phiếu chuyển đổi hoặc phát hành cổ phiếu ưu đãi được phân loại là nợ phải trả. Chỉ tiêu này cũng bao gồm số tiền bên bán nhận được trong giao dịch mua bán lại trái phiếu Chính phủ và các giao dịch Repo chứng khoán khác. Chỉ tiêu này không bao gồm các khoản đi vay bằng tài sản phi tiền tệ hoặc nợ thuê tài chính.</p>\n<p>Trường hợp vay dưới hình thức phát hành trái phiếu thường, chỉ tiêu này phản ánh tổng số tiền đã nhận được Trong kỳ (bằng mệnh giá trái phiếu điều chỉnh với các khoản chi phí phát hành trái phiếu, chiết khấu, phụ trội trái phiếu hoặc lãi trái phiếu trả trước - nếu có).</p>\n<p>Trường hợp vay dưới hình thức phát hành trái phiếu chuyển đổi, chỉ tiêu này phản ánh số tiền tương ứng với phần nợ gốc của trái phiếu chuyển đổi.</p>\n<p>Trường hợp vay dưới hình thức phát hành cổ phiếu ưu đãi, chỉ tiêu này phản ánh tổng số tiền đã nhận được trong kỳ do doanh nghiệp phát hành cổ phiếu ưu đãi được phân loại là nợ phải trả trong đó có kèm theo điều kiện người phát hành phải mua lại cổ phiếu tại một thời điểm nhất định trong tương lai. Trường hợp điều khoản quy định người phát hành chỉ có nghĩa vụ mua lại cổ phiếu từ người nắm giữ theo mệnh giá, chỉ tiêu này chỉ phản ánh số tiền thu được theo mệnh giá cổ phiếu ưu đãi (số tiền thu được cao hơn mệnh giá đã được hạch toán là thặng dư vốn được trình bày ở chỉ tiêu “Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu” (<a class=\"xref\" data-form=\"B03-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a>)).</p>\n<p>Trường hợp vay dưới trong giao dịch mua bán lại trái phiếu Chính phủ, chỉ tiêu này phản ánh tổng số tiền đã nhận được trong kỳ tại bên bán trong giao dịch mua, bán lại trái phiếu Chính phủ và REPO chứng khoán.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, các tài khoản phải trả (chi tiết tiền vay nhận được chuyển trả ngay các khoản nợ phải trả) sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ, <a class=\"xref\" data-account=\"3411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3411\">Tài khoản 3411</a> - Các khoản đi vay, <a class=\"xref\" data-account=\"343\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/343/\">Tài khoản 343</a> - Trái phiếu phát hành, <a class=\"xref\" data-account=\"41112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/#tk-41112\">Tài khoản 41112</a> - Cổ phiếu ưu đãi và các tài khoản khác có liên quan trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-33\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-34\" data-line=\"34\">\n<h3><a href=\"#ms-34\">34</a> 4. Tiền trả nợ gốc vay</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền trả nợ gốc vay (Mã số 34)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã trả về khoản nợ gốc vay, kể cả tiền trả nợ gốc trái phiếu thông thường, trái phiếu chuyển đổi hoặc cổ phiếu ưu đãi được phân loại là nợ phải trả trong kỳ báo cáo. Chỉ tiêu này cũng bao gồm số tiền bên bán đã trả lại cho bên mua trong giao dịch mua bán lại trái phiếu Chính phủ và các giao dịch Repo chứng khoán khác.</p>\n<p>Chỉ tiêu này không bao gồm các khoản trả gốc vay bằng tài sản phi tiền tệ hoặc chuyển nợ vay thành vốn góp.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, sổ kế toán các tài khoản phải thu (phần tiền trả nợ vay từ tiền thu các khoản phải thu), sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"171\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">Tài khoản 171</a> - Giao dịch mua bán lại trái phiếu chính phủ, <a class=\"xref\" data-account=\"3411\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3411\">Tài khoản 3411</a> - Các khoản đi vay, <a class=\"xref\" data-account=\"343\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/343/\">Tài khoản 343</a> - Trái phiếu phát hành, <a class=\"xref\" data-account=\"41112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/#tk-41112\">Tài khoản 41112</a> - Cổ phiếu ưu đãi trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/\">171</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-34\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-35\" data-line=\"35\">\n<h3><a href=\"#ms-35\">35</a> 5. Tiền trả nợ gốc thuê tài chính</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền trả nợ gốc thuê tài chính (Mã số 35)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền đã trả về khoản nợ thuê tài chính trong kỳ báo cáo. Chỉ tiêu không bao gồm khoản trả nợ thuê tài chính bằng tài sản phi tiền tệ hoặc chuyển nợ thuê tài chính thành vốn góp.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sổ kế toán các tài khoản phải thu (chi tiết tiền trả nợ thuê tài chính từ tiền thu các khoản phải thu), sau khi đối chiếu với sổ kế toán <a class=\"xref\" data-account=\"3412\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/#tk-3412\">Tài khoản 3412</a> - Nợ thuê tài chính trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-35\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-36\" data-line=\"36\">\n<h3><a href=\"#ms-36\">36</a> 6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Cổ tức, lợi nhuận đã trả cho chủ sở hữu (Mã số 36)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số tiền cổ tức và lợi nhuận đã trả cho các chủ sở hữu của doanh nghiệp (kể cả số thuế thu nhập cá nhân đã nộp thay cho chủ sở hữu) trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm khoản lợi nhuận được chuyển thành vốn góp của chủ sở hữu, trả cổ tức bằng cổ phiếu hoặc trả bằng tài sản phi tiền tệ và các khoản lợi nhuận đã dùng để trích lập các quỹ.</p>\n<p>Số liệu để ghi vào chỉ tiêu này lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, sau khi đối chiếu với sổ kế toán các <a class=\"xref\" data-account=\"421\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/421/\">Tài khoản 421</a> - Lợi nhuận sau thuế chưa phân phối, <a class=\"xref\" data-account=\"332\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/332/\">Tài khoản 332</a> - Phải trả cổ tức, lợi nhuận (chi tiết số tiền đã trả về cổ tức và lợi nhuận) trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-36\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-40\" data-line=\"40\">\n<h3><a href=\"#ms-40\">40</a> Lưu chuyển tiền thuần từ hoạt động tài chính</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"40\"><span class=\"bctc-formula-lhs\">40</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"31\" href=\"#ms-31\" title=\"1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu\">31</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"32\" href=\"#ms-32\" title=\"2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu đã phát hành\">32</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"33\" href=\"#ms-33\" title=\"3. Tiền thu từ đi vay\">33</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"34\" href=\"#ms-34\" title=\"4. Tiền trả nợ gốc vay\">34</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"35\" href=\"#ms-35\" title=\"5. Tiền trả nợ gốc thuê tài chính\">35</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"36\" href=\"#ms-36\" title=\"6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu\">36</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lưu chuyển tiền thuần từ hoạt động tài chính (Mã số 40)</em></strong></p>\n<p>Chỉ tiêu lưu chuyển tiền thuần từ hoạt động tài chính phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ hoạt động tài chính trong kỳ báo cáo. Chỉ tiêu này được tính bằng tổng cộng số liệu các chỉ tiêu có mã số từ <a class=\"xref\" data-form=\"B03-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a> đến <a class=\"xref\" data-form=\"B03-DN\" data-line=\"36\" data-ref=\"line\" href=\"#ms-36\">Mã số 36</a>. Nếu số liệu chỉ tiêu này là số âm thì ghi trong ngoặc đơn (...).</p>\n<p>Mã số 40 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"32\" data-ref=\"line\" href=\"#ms-32\">Mã số 32</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"33\" data-ref=\"line\" href=\"#ms-33\">Mã số 33</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"34\" data-ref=\"line\" href=\"#ms-34\">Mã số 34</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"35\" data-ref=\"line\" href=\"#ms-35\">Mã số 35</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"36\" data-ref=\"line\" href=\"#ms-36\">Mã số 36</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-40\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-50\" data-line=\"50\">\n<h3><a href=\"#ms-50\">50</a> Lưu chuyển tiền thuần trong kỳ (50 = 20+30+40)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"50\"><span class=\"bctc-formula-lhs\">50</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"20\" href=\"#ms-20\" title=\"Lưu chuyển tiền thuần từ hoạt động kinh doanh\">20</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"30\" href=\"#ms-30\" title=\"Lưu chuyển tiền thuần từ hoạt động đầu tư\">30</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"40\" href=\"#ms-40\" title=\"Lưu chuyển tiền thuần từ hoạt động tài chính\">40</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Lưu chuyển tiền thuần trong kỳ (Mã số 50)</em></strong></p>\n<p>Chỉ tiêu “Lưu chuyển tiền thuần trong kỳ” phản ánh chênh lệch giữa tổng số tiền thu vào với tổng số tiền chi ra từ ba loại hoạt động: Hoạt động kinh doanh, hoạt động đầu tư và hoạt động tài chính của doanh nghiệp trong kỳ báo cáo. Nếu số liệu chỉ tiêu này là số âm thì ghi trong ngoặc đơn (...).</p>\n<p>Mã số 50 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"20\" data-ref=\"line\" href=\"#ms-20\">Mã số 20</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"30\" data-ref=\"line\" href=\"#ms-30\">Mã số 30</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"40\" data-ref=\"line\" href=\"#ms-40\">Mã số 40</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-50\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-60\" data-line=\"60\">\n<h3><a href=\"#ms-60\">60</a> Tiền và tương đương tiền đầu kỳ</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền và tương đương tiền đầu kỳ (Mã số 60)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số liệu chỉ tiêu “Tiền và tương đương tiền” đầu kỳ báo cáo (Mã số 110, cột “Số đầu kỳ” trên Báo cáo tình hình tài chính).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-60\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-61\" data-line=\"61\">\n<h3><a href=\"#ms-61\">61</a> Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ (Mã số 61)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào tổng số chênh lệch tỷ giá hối đoái do đánh giá lại số dư cuối kỳ của tiền và các khoản tương đương tiền bằng ngoại tệ, vàng tiền tệ (Mã số 110 của Báo cáo tình hình tài chính) tại thời điểm kết thúc kỳ kế toán.</p>\n<p>Số liệu để ghi vào chỉ tiêu này được lấy từ sổ kế toán các <a class=\"xref\" data-account=\"111\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">Tài khoản 111</a>- Tiền mặt, <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn, <a class=\"xref\" data-account=\"113\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">Tài khoản 113</a> - Tiền đang chuyển, <a class=\"xref\" data-account=\"128\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/\">Tài khoản 128</a> - Đầu tư nắm giữ đến ngày đáo hạn và các tài khoản liên quan (chi tiết các khoản thỏa mãn định nghĩa là tương đương tiền), sau khi đối chiếu với sổ kế toán chi tiết <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính hoặc <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính trong kỳ báo cáo. Chỉ tiêu này được ghi bằng số dương nếu có lãi tỷ giá và được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...) nếu phát sinh lỗ tỷ giá.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/\">111</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">112</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/\">113</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-61\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-70\" data-line=\"70\">\n<h3><a href=\"#ms-70\">70</a> Tiền và tương đương tiền cuối kỳ (70 = 50+60+61)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"70\"><span class=\"bctc-formula-lhs\">70</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"50\" href=\"#ms-50\" title=\"Lưu chuyển tiền thuần trong kỳ (50 = 20+30+40)\">50</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"60\" href=\"#ms-60\" title=\"Tiền và tương đương tiền đầu kỳ\">60</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"61\" href=\"#ms-61\" title=\"Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ\">61</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>- Tiền và tương đương tiền cuối kỳ (Mã số 70)</em></strong></p>\n<p>Chỉ tiêu này được lập căn cứ vào số liệu chỉ tiêu “Tiền và tương đương tiền” cuối kỳ báo cáo (Mã số 110, cột “Số cuối kỳ” trên Báo cáo tình hình tài chính).</p>\n<p>Chỉ tiêu này bằng số “Tổng cộng” của các chỉ tiêu <a class=\"xref\" data-form=\"B03-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a>, 60 và 61 và bằng chỉ tiêu Mã số 110 trên Báo cáo tình hình tài chính kỳ đó.</p>\n<p>Mã số 70 = <a class=\"xref\" data-form=\"B03-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"60\" data-ref=\"line\" href=\"#ms-60\">Mã số 60</a> + <a class=\"xref\" data-form=\"B03-DN\" data-line=\"61\" data-ref=\"line\" href=\"#ms-61\">Mã số 61</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b03-dn-70\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n</section>",
+ "wordCount": 9951,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

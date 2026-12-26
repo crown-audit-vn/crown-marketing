@@ -10,6 +10,7 @@ export const sites = [
   { folder: "fas", port: 5005, domain: "fas.crown.com.vn" },
   { folder: "esg", port: 5006, domain: "esg.crown.com.vn" },
   { folder: "up", port: 5007, domain: "up.crown.com.vn" },
+  { folder: "library", port: 5008, domain: "library.crown.com.vn" },
 ];
 
 export const siteByFolder = new Map(sites.map((s) => [s.folder, s]));

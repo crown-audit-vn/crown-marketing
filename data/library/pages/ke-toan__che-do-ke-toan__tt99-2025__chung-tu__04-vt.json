@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__chung-tu__04-vt",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/chung-tu/04-vt/",
+ "section": "tt99-2025",
+ "docType": "voucher",
+ "title": "Bảng kê chi tiết vật tư còn lại cuối kỳ 04-VT",
+ "contentHtml": "<h2>Biểu mẫu (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị: ................</strong><br/><strong>Bộ phận:…………</strong></td><td><strong>Mẫu số: 04 - VT</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC</em><br/><em>ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>BẢNG KÊ CHI TIẾT VẬT TƯ CÒN LẠI CUỐI KỲ</strong></p>\n<p><em>Ngày... tháng... năm...</em></p>\n<p>Số: ……………….</p>\n<p>Bộ phận sử dụng:</p>\n<table>\n<thead><tr><td rowspan=\"2\"><strong>Số TT</strong></td><td rowspan=\"2\"><strong>Tên, nhãn hiệu, quy cách, phẩm chất vật tư</strong></td><td rowspan=\"2\"><strong>Mã số</strong></td><td rowspan=\"2\"><strong>Đơn vị tính</strong></td><td colspan=\"3\"><strong>Số lượng</strong></td></tr>\n<tr><td><strong>Tổng</strong></td><td><strong>Để lại sử dụng</strong></td><td><strong>Nhập lại kho</strong></td></tr>\n<tr><td>A</td><td>B</td><td>C</td><td>D</td><td>1</td><td>2</td><td>3</td></tr>\n</thead><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n</table>\n<table>\n<tr><td></td><td><strong>Phụ trách bộ phận sử dụng</strong><br/><em>(Ký, họ tên)</em></td></tr>\n</table>\n<p><strong>Ghi chú:</strong> <em>Tùy theo đặc điểm hoạt động sản xuất kinh doanh và yêu cầu quản lý của đơn vị mình, doanh nghiệp được xây dựng, thiết kế biểu mẫu chứng từ kế toán</em></p>\n<p><strong>BẢNG KÊ CHI TIẾT VẬT TƯ CÒN LẠI CUỐI KỲ</strong></p><p><em>(Mẫu số 04- VT)</em></p><h2><strong>1. Mục đích:</strong></h2><p> Theo dõi số lượng vật tư còn lại cuối kỳ hạch toán ở đơn vị sử dụng, làm căn cứ tính giá thành sản phẩm và kiểm tra tình hình thực hiện định mức sử dụng vật tư.</p><h2><strong>2. Phương pháp và trách nhiệm ghi</strong></h2><p>Góc bên trái của Phiếu báo vật tư còn lại cuối kỳ ghi rõ tên đơn vị (hoặc đóng dấu đơn vị), bộ phận sử dụng.</p><p>Số lượng vật tư còn lại cuối kỳ ở đơn vị sử dụng được phân thành hai loại:</p><p>- Nếu vật tư không cần sử dụng nữa thì lập Phiếu nhập kho (Mẫu số 02 - VT) và nộp lại kho.</p><p>- Nếu vật tư còn sử dụng tiếp thì bộ phận sử dụng lập Bảng kê chi tiết vật tư còn lại cuối kỳ thành 2 bản.</p><p>Phụ trách bộ phận sử dụng ký tên:</p><p>- 1 bản giao cho phòng vật tư (nếu có);</p><p>- 1 bản giao cho phòng kế toán.</p>",
+ "wordCount": 309,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

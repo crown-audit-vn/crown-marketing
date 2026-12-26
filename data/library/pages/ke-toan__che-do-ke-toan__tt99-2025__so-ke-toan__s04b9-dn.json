@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__so-ke-toan__s04b9-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/so-ke-toan/s04b9-dn/",
+ "section": "tt99-2025",
+ "docType": "book",
+ "title": "BẢNG KÊ SỐ 8 S04b9-DN",
+ "contentHtml": "<h2>Mẫu sổ (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị:......................................</strong><br/><strong>Địa chỉ:.....................................</strong></td><td><strong>Mẫu số S04b9-DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>BẢNG KÊ SỐ 8</strong></p>\n<p>Tính giá thực tế sản phẩm, hàng hóa, nguyên liệu, vật tư tại kho bảo thuế</p>\n<p>Tháng.....năm.........</p>\n<table>\n<thead><tr><td rowspan=\"2\">Số TT</td><td rowspan=\"2\">Chỉ tiêu</td><td colspan=\"2\">TK 155 - Thành phẩm</td><td colspan=\"2\">TK 156 - Hàng hóa</td><td colspan=\"2\">TK 158- Nguyên liệu, vật tư tại kho bảo thuế</td></tr>\n<tr><td>Giá hạch toán</td><td>Giá thực tế</td><td>Giá hạch toán</td><td>Giá thực tế</td><td>Giá hạch toán</td><td>Giá thực tế</td></tr>\n<tr><td>A</td><td>B</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>\n</thead><tr><td>1</td><td><strong>I. Số dư đầu tháng</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>2</td><td><strong>II. Số phát sinh trong tháng</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>3</td><td>Từ NKCT số 5</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>4</td><td>Từ NKCT số 6</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>5</td><td>Từ NKCT số 7</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>6</td><td>Từ NKCT số 1</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>7</td><td>Từ NKCT số 2</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td>.........</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>8</td><td><strong>III. Cộng số dư đầu tháng và phát sinh trong tháng (I+II)</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>9</td><td><strong>IV. Hệ số chênh lệch</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>10</td><td><strong>V. Xuất trong tháng</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>11</td><td><strong>VI. Tồn kho cuối tháng (III - V)</strong></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n</table>\n<table>\n<tr><td><br/><strong>Người ghi sổ</strong> <br/><em>(Ký, họ tên)</em></td><td><br/><strong>Kế toán trưởng</strong><br/><em>(Ký, họ tên)</em></td><td><em>Ngày..... tháng.... năm.....</em><br/><strong>Người đại diện theo pháp luật</strong> <br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table><h2>Nội dung, kết cấu và phương pháp ghi sổ</h2>\n<p>(2.8) Bảng kê số 9 (Mẫu số S04b9-DN): Dùng để tính giá thực tế sản phẩm, hàng hóa, hàng hóa kho bảo thuế.</p><p>Phương pháp lập Bảng kê số 9 tương tự như phương pháp lập và tính giá thành thực tế của vật liệu quy định ở Bảng kê số 3.</p><table>\n<tr><td>Giá thực tế của hàng hóa, sản phẩm xuất trong tháng</td><td>=</td><td>Giá hạch toán của hàng hóa, sản phẩm xuất trong tháng</td><td>x</td><td>Hệ số chênh lệch giá (trên Bảng kê số 9)</td></tr>\n</table><p>Số liệu tổng cộng cuối tháng hoặc cuối quý của Bảng kê số 8 và số 9 dùng để ghi vào NKCT số 8.</p>",
+ "wordCount": 317,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

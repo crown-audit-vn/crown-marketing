@@ -1,0 +1,198 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b03b-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03b-dn/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo lưu chuyển tiền tệ giữa niên độ (dạng tóm lược) - B03b-DN",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "20",
+   "anchor": "ms-20",
+   "label": "1. Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-20",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-20",
+    "code": "20",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "30",
+   "anchor": "ms-30",
+   "label": "2. Lưu chuyển tiền thuần từ hoạt động đầu tư",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-30",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-30",
+    "code": "30",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "40",
+   "anchor": "ms-40",
+   "label": "3. Lưu chuyển tiền thuần từ hoạt động tài chính",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-40",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-40",
+    "code": "40",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "50",
+   "anchor": "ms-50",
+   "label": "4. Lưu chuyển tiền thuần trong kỳ (50= 20+30+40)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "20",
+    "30",
+    "40"
+   ],
+   "parent": "70",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-50",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"50\"><span class=\"bctc-formula-lhs\">50</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"20\" href=\"#ms-20\" title=\"1. Lưu chuyển tiền thuần từ hoạt động kinh doanh\">20</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"30\" href=\"#ms-30\" title=\"2. Lưu chuyển tiền thuần từ hoạt động đầu tư\">30</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"40\" href=\"#ms-40\" title=\"3. Lưu chuyển tiền thuần từ hoạt động tài chính\">40</a></p>",
+   "formula": "50 = 20 + 30 + 40",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-50",
+    "code": "50",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "60",
+   "anchor": "ms-60",
+   "label": "5. Tiền và tương đương tiền đầu kỳ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "70",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-60",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-60",
+    "code": "60",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "61",
+   "anchor": "ms-61",
+   "label": "6. Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "70",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-61",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-61",
+    "code": "61",
+    "form": "B03-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "62",
+   "anchor": "ms-62",
+   "label": "7. Ảnh hưởng của việc tái phân loại các khoản tương đương tiền cuối kỳ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "70",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-62",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "70",
+   "anchor": "ms-70",
+   "label": "8. Tiền và tương đương tiền cuối kỳ (70 = 50+60+61+62)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "50",
+    "60",
+    "61",
+    "62"
+   ],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-70",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"70\"><span class=\"bctc-formula-lhs\">70</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"50\" href=\"#ms-50\" title=\"4. Lưu chuyển tiền thuần trong kỳ (50= 20+30+40)\">50</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"60\" href=\"#ms-60\" title=\"5. Tiền và tương đương tiền đầu kỳ\">60</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"61\" href=\"#ms-61\" title=\"6. Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ\">61</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"62\" href=\"#ms-62\" title=\"7. Ảnh hưởng của việc tái phân loại các khoản tương đương tiền cuối kỳ\">62</a></p>",
+   "formula": "70 = 50 + 60 + 61 + 62",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": null,
+   "note": null
+  }
+ ],
+ "lineItemCount": 8,
+ "contentHtml": "<p><strong>13. Báo cáo lưu chuyển tiền tệ giữa niên độ (dạng tóm lược)</strong></p><table id=\"mau-b03b-dn\">\n<tr><td><strong>Đơn vị báo cáo:………………</strong><br/><strong>Địa chỉ:…………………………</strong></td><td><strong>Mẫu số B 03b - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO LƯU CHUYỂN TIỀN TỆ</strong></p><p><strong>(Dạng tóm lược)</strong></p><p><em>Kỳ kế toán từ ngày.... đến ngày....</em></p><p><strong>Đơn vị tính: ………..</strong></p><table>\n<tr><td rowspan=\"2\"><strong>CHỈ TIÊU</strong></td><td rowspan=\"2\"><strong>Mã số</strong></td><td rowspan=\"2\"><strong>Thuyết minh</strong></td><td colspan=\"2\"><strong>Quý…..</strong></td><td colspan=\"2\"><strong>Lũy kế từ đầu năm đến cuối quý này</strong></td></tr>\n<tr><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td><td><em>6</em></td><td><em>7</em></td></tr>\n<tr data-line=\"20\" id=\"ms-20\"><td>1. Lưu chuyển tiền thuần từ hoạt động kinh doanh</td><td><a class=\"bctc-line-link\" data-line=\"20\" href=\"#pp-ms-20\">20</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"30\" id=\"ms-30\"><td>2. Lưu chuyển tiền thuần từ hoạt động đầu tư</td><td><a class=\"bctc-line-link\" data-line=\"30\" href=\"#pp-ms-30\">30</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"40\" id=\"ms-40\"><td>3. Lưu chuyển tiền thuần từ hoạt động tài chính</td><td><a class=\"bctc-line-link\" data-line=\"40\" href=\"#pp-ms-40\">40</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"50\" id=\"ms-50\"><td>4. Lưu chuyển tiền thuần trong kỳ (50= 20+30+40)</td><td><a class=\"bctc-line-link\" data-line=\"50\" href=\"#pp-ms-50\">50</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"60\" id=\"ms-60\"><td>5. Tiền và tương đương tiền đầu kỳ</td><td><a class=\"bctc-line-link\" data-line=\"60\" href=\"#pp-ms-60\">60</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"61\" id=\"ms-61\"><td>6. Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ</td><td><a class=\"bctc-line-link\" data-line=\"61\" href=\"#pp-ms-61\">61</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"62\" id=\"ms-62\"><td>7. Ảnh hưởng của việc tái phân loại các khoản tương đương tiền cuối kỳ</td><td><a class=\"bctc-line-link\" data-line=\"62\" href=\"#pp-ms-62\">62</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"70\" id=\"ms-70\"><td>8. Tiền và tương đương tiền cuối kỳ (70 = 50+60+61+62)</td><td><a class=\"bctc-line-link\" data-line=\"70\" href=\"#pp-ms-70\">70</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n</table><p><em>Phê duyệt, ngày... tháng... năm ...</em></p><table>\n<tr><td><strong>NGƯỜI LẬP</strong><br/><em>(Ký, họ tên)</em></td><td><strong>KẾ TOÁN TRƯỞNG</strong><br/><em>(Ký, họ tên)</em></td><td><strong>NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT</strong><br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table><p><strong>14. Bản thuyết minh Báo cáo tài chính chọn lọc (Thực hiện theo Mẫu số B09a-DN)</strong></p>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-20\" data-line=\"20\">\n<h3><a href=\"#ms-20\">20</a> 1. Lưu chuyển tiền thuần từ hoạt động kinh doanh</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 20, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-20\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-30\" data-line=\"30\">\n<h3><a href=\"#ms-30\">30</a> 2. Lưu chuyển tiền thuần từ hoạt động đầu tư</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 30, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-30\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-40\" data-line=\"40\">\n<h3><a href=\"#ms-40\">40</a> 3. Lưu chuyển tiền thuần từ hoạt động tài chính</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 40, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-40\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-50\" data-line=\"50\">\n<h3><a href=\"#ms-50\">50</a> 4. Lưu chuyển tiền thuần trong kỳ (50= 20+30+40)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"50\"><span class=\"bctc-formula-lhs\">50</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"20\" href=\"#ms-20\" title=\"1. Lưu chuyển tiền thuần từ hoạt động kinh doanh\">20</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"30\" href=\"#ms-30\" title=\"2. Lưu chuyển tiền thuần từ hoạt động đầu tư\">30</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"40\" href=\"#ms-40\" title=\"3. Lưu chuyển tiền thuần từ hoạt động tài chính\">40</a></p>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 50, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-50\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-60\" data-line=\"60\">\n<h3><a href=\"#ms-60\">60</a> 5. Tiền và tương đương tiền đầu kỳ</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 60, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-60\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-61\" data-line=\"61\">\n<h3><a href=\"#ms-61\">61</a> 6. Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 61, Mẫu B03-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/#ms-61\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-62\" data-line=\"62\">\n<h3><a href=\"#ms-62\">62</a> 7. Ảnh hưởng của việc tái phân loại các khoản tương đương tiền cuối kỳ</h3>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-70\" data-line=\"70\">\n<h3><a href=\"#ms-70\">70</a> 8. Tiền và tương đương tiền cuối kỳ (70 = 50+60+61+62)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"70\"><span class=\"bctc-formula-lhs\">70</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"50\" href=\"#ms-50\" title=\"4. Lưu chuyển tiền thuần trong kỳ (50= 20+30+40)\">50</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"60\" href=\"#ms-60\" title=\"5. Tiền và tương đương tiền đầu kỳ\">60</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"61\" href=\"#ms-61\" title=\"6. Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ\">61</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"62\" href=\"#ms-62\" title=\"7. Ảnh hưởng của việc tái phân loại các khoản tương đương tiền cuối kỳ\">62</a></p>\n</section>\n</section>",
+ "wordCount": 447,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__113",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 113 - Tiền đang chuyển",
+ "contentHtml": "<p><strong>TÀI KHOẢN 113 - TIỀN ĐANG CHUYỂN</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>Tài khoản này dùng để phản ánh các khoản tiền của doanh nghiệp đã nộp vào ngân hàng, đã gửi bưu điện,... để chuyển cho ngân hàng,... nhưng chưa nhận được giấy báo Có hoặc đã chuyển trả cho doanh nghiệp khác nhưng doanh nghiệp đó chưa nhận được khoản thanh toán.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 113 - Tiền đang chuyển</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>- Các khoản tiền đã nộp vào ngân hàng hoặc đã gửi bưu điện,... để chuyển vào ngân hàng,...nhưng chưa nhận được giấy báo Có hoặc đã chuyển trả cho doanh nghiệp khác nhưng doanh nghiệp đó chưa nhận được khoản thanh toán;</p>\n<p>- Chênh lệch tỷ giá hối đoái do đánh giá lại số dư tiền đang chuyển bằng ngoại tệ tại thời điểm báo cáo.</p>\n<p><strong>Bên Có:</strong></p>\n<p>- Số tiền kết chuyển vào <a class=\"xref\" data-account=\"112\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/\">Tài khoản 112</a> - Tiền gửi không kỳ hạn hoặc tài khoản có liên quan;</p>\n<p>- Chênh lệch tỷ giá hối đoái do đánh giá lại số dư tiền đang chuyển bằng ngoại tệ tại thời điểm kết thúc kỳ kế toán.</p>\n<p><strong>Số dư bên Nợ:</strong></p>\n<p>Các khoản tiền còn đang chuyển tại thời điểm kết thúc kỳ kế toán.</p>\n<p>Doanh nghiệp có thể mở thêm các tài khoản chi tiết của Tài khoản 113 - Tiền đang chuyển để theo dõi các loại tiền đang chuyển (ví dụ như tiền Việt Nam, ngoại tệ,...) cho phù hợp với đặc điểm hoạt động sản xuất, kinh doanh và yêu cầu quản lý của đơn vị mình.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>3.1. Thu tiền bán hàng, tiền nợ của khách hàng hoặc các khoản thu nhập khác bằng tiền mặt hoặc séc nộp thẳng vào ngân hàng,... (không qua quỹ) nhưng chưa nhận được giấy báo Có, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-1\"><p>Nợ TK 113 - Tiền đang chuyển</p><p>Có các TK 131, 511, 515, 711,...</p><p>Có TK 3331 - Thuế GTGT phải nộp (33311) (nếu có).</p></div>\n<p>3.2. Xuất quỹ tiền mặt gửi vào ngân hàng,... nhưng chưa nhận được giấy báo Có, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-2\"><p>Nợ TK 113 - Tiền đang chuyển</p><p>Có TK 111 - Tiền mặt.</p></div>\n<p>3.3. Làm thủ tục chuyển tiền từ tài khoản ở ngân hàng,... để trả cho chủ nợ nhưng chủ nợ chưa nhận được khoản thanh toán, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-3\"><p>Nợ TK 113 - Tiền đang chuyển</p><p>Có TK 112 - Tiền gửi không kỳ hạn.</p></div>\n<p>3.4. Khách hàng trả trước tiền mua hàng bằng séc, doanh nghiệp đã nộp séc vào ngân hàng,... nhưng chưa nhận được giấy báo Có, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-4\"><p>Nợ TK 113 - Tiền đang chuyển</p><p>Có TK 131 - Phải thu của khách hàng.</p></div>\n<p>3.5. Ngân hàng báo Có các khoản tiền đang chuyển đã vào tài khoản tiền gửi của doanh nghiệp, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-5\"><p>Nợ TK 112 - Tiền gửi không kỳ hạn</p><p>Có TK 113 - Tiền đang chuyển.</p></div>\n<p>3.6. Khi người bán, người cung cấp dịch vụ,... nhận được tiền đang chuyển, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-6\"><p>Nợ các TK 331, 341,...</p><p>Có TK 113 - Tiền đang chuyển.</p></div>",
+ "wordCount": 526,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}
