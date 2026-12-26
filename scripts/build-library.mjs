@@ -42,8 +42,17 @@ import {
   buildGlossaryAz,
   buildRelatedRail,
   enhanceBctcTable,
-  enhancePhuLuc2Page,
 } from "./library/content-enhance.mjs";
+import {
+  accountPrevNext,
+  accountTt200Badge,
+  buildChapterArticleIndex,
+  buildTt99MucLuc,
+  renderChuyenDoiMaSoBody,
+  renderTt200CompareBody,
+  wrapAccountPageTabs,
+  wrapPhuLuc2Tabs,
+} from "./library/archetype-render.mjs";
 import {
   breadcrumbJsonLd,
   canonicalUrl,
@@ -290,30 +299,52 @@ function renderPage(page) {
         ? manifest.tree
         : findTreeSubtree(manifest.tree, page.path) ||
           manifest.tree.children?.find((c) => c.path === page.path);
-    if (hubNode) hubCards = buildHubCardsHtml(hubNode, pagesByPath);
-  } else {
+    if (hubNode && page.path !== "/") hubCards = buildHubCardsHtml(hubNode, pagesByPath);
+  } else if (page.docType !== "account") {
     faq = getSupplementFaq(page.id);
   }
 
   if (crossLinkMaps && bodyContent) {
     bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps);
   }
-  if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/") {
-    bodyContent = enhancePhuLuc2Page(bodyContent);
+
+  const accCode = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
+  const rawAccountHtml = accCode ? bodyContent : "";
+
+  if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/") {
+    bodyContent += buildTt99MucLuc(pagesByPath);
+  }
+  if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" && accountIndexes) {
+    bodyContent = wrapPhuLuc2Tabs(bodyContent, accountIndexes.level1);
+  }
+  if (page.id === "ke-toan__che-do-ke-toan__tt99-2025__so-sanh-tt200" && accountIndexes) {
+    bodyContent = bodyContent.replace(
+      "</section>",
+      renderTt200CompareBody(accountIndexes.level1) + "</section>"
+    );
+  }
+  if (page.id === "ke-toan__che-do-ke-toan__tt99-2025__so-sanh-tt200__chuyen-doi-ma-so" && accountIndexes) {
+    bodyContent = renderChuyenDoiMaSoBody(accountIndexes.level1);
+  }
+  if (/^\/ke-toan\/che-do-ke-toan\/tt99-2025\/chuong-[1-6]\/$/.test(page.path)) {
+    bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
   }
   if (page.docType === "bctc" && page.lineItems?.length) {
     bodyContent = enhanceBctcTable(bodyContent, page.lineItems);
   }
 
-  const accCode = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
   let accountQuick = "";
   let relatedRail = "";
+  let accountNavExtra = "";
   if (accCode && accountIndexes) {
     const coa = accountIndexes.byCode.get(accCode);
     const bctcRefs = accountIndexes.bctcByAccount.get(accCode) || [];
-    accountQuick = buildAccountQuickBar(accCode, coa, bctcRefs, pagesByPath);
+    const badge = coa ? accountTt200Badge(accCode, coa.name) : "";
+    accountQuick = buildAccountQuickBar(accCode, coa, bctcRefs, pagesByPath, badge);
+    bodyContent = wrapAccountPageTabs(rawAccountHtml, accCode, bctcRefs);
     const counterparts = extractCounterpartAccounts(page.contentHtml || "", accCode);
     relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath);
+    accountNavExtra = accountPrevNext(accCode, accountIndexes.level1);
   }
 
   let glossaryAz = "";
@@ -455,7 +486,7 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
       ${hubCards}
       ${faqHtml}
     </article>
-    ${prevNext(page.path)}
+    ${accountNavExtra || prevNext(page.path)}
   </main>
   <aside class="toc-col" id="tocSidebar">
     <h2>Trên trang này</h2>

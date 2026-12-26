@@ -1,0 +1,385 @@
+{
+  "source": "Thông tư 200/2014/TT-BTC Phụ lục 1",
+  "accounts": [
+    {
+      "stt": "01",
+      "code": "111",
+      "name": "Tiền mặt"
+    },
+    {
+      "stt": "02",
+      "code": "112",
+      "name": "Tiền gửi Ngân hàng"
+    },
+    {
+      "stt": "03",
+      "code": "113",
+      "name": "Tiền đang chuyển"
+    },
+    {
+      "stt": "04",
+      "code": "121",
+      "name": "Chứng khoán kinh doanh"
+    },
+    {
+      "stt": "05",
+      "code": "128",
+      "name": "Đầu tư nắm giữ đến ngày đáo hạn"
+    },
+    {
+      "stt": "06",
+      "code": "131",
+      "name": "Phải thu của khách hàng"
+    },
+    {
+      "stt": "07",
+      "code": "133",
+      "name": "Thuế GTGT được khấu trừ"
+    },
+    {
+      "stt": "08",
+      "code": "136",
+      "name": "Phải thu nội bộ"
+    },
+    {
+      "stt": "09",
+      "code": "138",
+      "name": "Phải thu khác"
+    },
+    {
+      "stt": "10",
+      "code": "141",
+      "name": "Tạm ứng"
+    },
+    {
+      "stt": "11",
+      "code": "151",
+      "name": "Hàng mua đang đi đường"
+    },
+    {
+      "stt": "12",
+      "code": "152",
+      "name": "Nguyên liệu, vật liệu"
+    },
+    {
+      "stt": "13",
+      "code": "153",
+      "name": "Công cụ, dụng cụ Công cụ, dụng cụ Bao bì luân chuyển Đồ dùng cho thuê Thiết bị, phụ tùng thay thế"
+    },
+    {
+      "stt": "14",
+      "code": "154",
+      "name": "Chi phí sản xuất, kinh doanh dở dang"
+    },
+    {
+      "stt": "15",
+      "code": "155",
+      "name": "Thành phẩm Thành phẩm nhập kho Thành phẩm bất động sản"
+    },
+    {
+      "stt": "16",
+      "code": "156",
+      "name": "Hàng hóa"
+    },
+    {
+      "stt": "17",
+      "code": "157",
+      "name": "Hàng gửi đi bán"
+    },
+    {
+      "stt": "18",
+      "code": "158",
+      "name": "Hàng hoá kho bảo thuế"
+    },
+    {
+      "stt": "19",
+      "code": "161",
+      "name": "Chi sự nghiệp"
+    },
+    {
+      "stt": "20",
+      "code": "171",
+      "name": "Giao dịch mua bán lại trái phiếu chính phủ"
+    },
+    {
+      "stt": "21",
+      "code": "211",
+      "name": "Tài sản cố định hữu hình"
+    },
+    {
+      "stt": "22",
+      "code": "212",
+      "name": "Tài sản cố định thuê tài chính TSCĐ hữu hình thuê tài chính. TSCĐ vô hình thuê tài chính."
+    },
+    {
+      "stt": "23",
+      "code": "213",
+      "name": "Tài sản cố định vô hình"
+    },
+    {
+      "stt": "24",
+      "code": "214",
+      "name": "Hao mòn tài sản cố định"
+    },
+    {
+      "stt": "25",
+      "code": "217",
+      "name": "Bất động sản đầu tư"
+    },
+    {
+      "stt": "26",
+      "code": "221",
+      "name": "Đầu tư vào công ty con"
+    },
+    {
+      "stt": "27",
+      "code": "222",
+      "name": "Đầu tư vào công ty liên doanh, liên kết"
+    },
+    {
+      "stt": "28",
+      "code": "228",
+      "name": "Đầu tư khác Đầu tư góp vốn vào đơn vị khác Đầu tư khác"
+    },
+    {
+      "stt": "29",
+      "code": "229",
+      "name": "Dự phòng tổn thất tài sản Dự phòng giảm giá chứng khoán kinh doanh Dự phòng tổn thất đầu tư vào đơn vị khác Dự phòng phải thu khó đòi Dự phòng giảm giá hàng tồn kho"
+    },
+    {
+      "stt": "30",
+      "code": "241",
+      "name": "Xây dựng cơ bản dở dang"
+    },
+    {
+      "stt": "31",
+      "code": "242",
+      "name": "Chi phí trả trước"
+    },
+    {
+      "stt": "32",
+      "code": "243",
+      "name": "Tài sản thuế thu nhập hoãn lại"
+    },
+    {
+      "stt": "33",
+      "code": "244",
+      "name": "Cầm cố, thế chấp, ký quỹ, ký cược"
+    },
+    {
+      "stt": "34",
+      "code": "331",
+      "name": "Phải trả cho người bán"
+    },
+    {
+      "stt": "35",
+      "code": "333",
+      "name": "Thuế và các khoản phải nộp Nhà nước"
+    },
+    {
+      "stt": "36",
+      "code": "334",
+      "name": "Phải trả người lao động"
+    },
+    {
+      "stt": "37",
+      "code": "335",
+      "name": "Chi phí phải trả"
+    },
+    {
+      "stt": "38",
+      "code": "336",
+      "name": "Phải trả nội bộ"
+    },
+    {
+      "stt": "39",
+      "code": "337",
+      "name": "Thanh toán theo tiến độ kế hoạch hợp đồng xây dựng"
+    },
+    {
+      "stt": "40",
+      "code": "338",
+      "name": "Phải trả, phải nộp khác"
+    },
+    {
+      "stt": "41",
+      "code": "341",
+      "name": "Vay và nợ thuê tài chính Các khoản đi vay Nợ thuê tài chính"
+    },
+    {
+      "stt": "42",
+      "code": "343",
+      "name": "Trái phiếu phát hành Trái phiếu thường Mệnh giá trái phiếu Chiết khấu trái phiếu Phụ trội trái phiếu Trái phiếu chuyển đổi"
+    },
+    {
+      "stt": "43",
+      "code": "344",
+      "name": "Nhận ký quỹ, ký cược"
+    },
+    {
+      "stt": "44",
+      "code": "347",
+      "name": "Thuế thu nhập hoãn lại phải trả"
+    },
+    {
+      "stt": "45",
+      "code": "352",
+      "name": "Dự phòng phải trả Dự phòng bảo hành sản phẩm hàng hóa Dự phòng bảo hành công trình xây dựng Dự phòng tái cơ cấu doanh nghiệp Dự phòng phải trả khác"
+    },
+    {
+      "stt": "46",
+      "code": "353",
+      "name": "Quỹ khen thưởng phúc lợi"
+    },
+    {
+      "stt": "47",
+      "code": "356",
+      "name": "Quỹ phát triển khoa học và công nghệ"
+    },
+    {
+      "stt": "48",
+      "code": "357",
+      "name": "Quỹ bình ổn giá"
+    },
+    {
+      "stt": "49",
+      "code": "411",
+      "name": "Vốn đầu tư của chủ sở hữu"
+    },
+    {
+      "stt": "50",
+      "code": "412",
+      "name": "Chênh lệch đánh giá lại tài sản"
+    },
+    {
+      "stt": "51",
+      "code": "413",
+      "name": "Chênh lệch tỷ giá hối đoái"
+    },
+    {
+      "stt": "52",
+      "code": "414",
+      "name": "Quỹ đầu tư phát triển"
+    },
+    {
+      "stt": "53",
+      "code": "417",
+      "name": "Quỹ hỗ trợ sắp xếp doanh nghiệp"
+    },
+    {
+      "stt": "54",
+      "code": "418",
+      "name": "Các quỹ khác thuộc vốn chủ sở hữu"
+    },
+    {
+      "stt": "55",
+      "code": "419",
+      "name": "Cổ phiếu quỹ"
+    },
+    {
+      "stt": "56",
+      "code": "421",
+      "name": "Lợi nhuận sau thuế chưa phân phối"
+    },
+    {
+      "stt": "57",
+      "code": "441",
+      "name": "Nguồn vốn đầu tư xây dựng cơ bản"
+    },
+    {
+      "stt": "58",
+      "code": "461",
+      "name": "Nguồn kinh phí sự nghiệp"
+    },
+    {
+      "stt": "59",
+      "code": "466",
+      "name": "Nguồn kinh phí đã hình thành TSCĐ"
+    },
+    {
+      "stt": "60",
+      "code": "511",
+      "name": "Doanh thu bán hàng và cung cấp dịch vụ"
+    },
+    {
+      "stt": "61",
+      "code": "515",
+      "name": "Doanh thu hoạt động tài chính"
+    },
+    {
+      "stt": "62",
+      "code": "521",
+      "name": "Các khoản giảm trừ doanh thu"
+    },
+    {
+      "stt": "63",
+      "code": "611",
+      "name": "Mua hàng"
+    },
+    {
+      "stt": "64",
+      "code": "621",
+      "name": "Chi phí nguyên liệu, vật liệu trực tiếp"
+    },
+    {
+      "stt": "65",
+      "code": "622",
+      "name": "Chi phí nhân công trực tiếp"
+    },
+    {
+      "stt": "66",
+      "code": "623",
+      "name": "Chi phí sử dụng máy thi công"
+    },
+    {
+      "stt": "67",
+      "code": "627",
+      "name": "Chi phí sản xuất chung"
+    },
+    {
+      "stt": "68",
+      "code": "631",
+      "name": "Giá thành sản xuất"
+    },
+    {
+      "stt": "69",
+      "code": "632",
+      "name": "Giá vốn hàng bán"
+    },
+    {
+      "stt": "70",
+      "code": "635",
+      "name": "Chi phí tài chính"
+    },
+    {
+      "stt": "71",
+      "code": "641",
+      "name": "Chi phí bán hàng"
+    },
+    {
+      "stt": "72",
+      "code": "642",
+      "name": "Chi phí quản lý doanh nghiệp"
+    },
+    {
+      "stt": "73",
+      "code": "711",
+      "name": "Thu nhập khác"
+    },
+    {
+      "stt": "74",
+      "code": "811",
+      "name": "Chi phí khác"
+    },
+    {
+      "stt": "75",
+      "code": "821",
+      "name": "Chi phí thuế thu nhập doanh nghiệp"
+    },
+    {
+      "stt": "76",
+      "code": "911",
+      "name": "Xác định kết quả kinh doanh"
+    }
+  ]
+}

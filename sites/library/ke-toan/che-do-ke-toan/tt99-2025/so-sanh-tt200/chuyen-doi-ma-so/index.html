@@ -114,10 +114,294 @@
     <article class="doc-body">
       
       
-      <section class="crown-block"><h1>Tham chiếu chuyển đổi mã số (TT200 → TT99)</h1>
-<p>Trang tham chiếu do Crown xây dựng để đối chiếu nhanh <strong>các nhóm tài khoản và chỉ tiêu BCTC</strong> khi chuyển từ Chế độ theo Thông tư 200 sang Thông tư 99. Mỗi mã số cần đối chiếu với nguyên văn tại trang tài khoản/BCTC tương ứng trong thư viện.</p>
-<p>Ví dụ liên kết: <a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/">TK 111</a>, <a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/">B01-DN</a>, <a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/">Phụ lục IV Mục 2</a>.</p>
-<p><em>Lưu ý: Crown không thay thế việc đọc toàn văn Phụ lục và biểu mẫu khi thực hiện chuyển đổi hệ thống kế toán.</em></p></section>
+      <section class="crown-block"><h1>Chuyển đổi mã số tài khoản (TT200 → TT99)</h1>
+<p>Tra cứu nhanh đối chiếu <strong>mã tài khoản cấp 1</strong> giữa Phụ lục I Thông tư 200/2014 và Phụ lục II Thông tư 99/2025. Mỗi mã TT99 liên kết tới trang nguyên văn.</p>
+<input type="search" id="mapSearch" class="compare-filter" placeholder="Tìm theo mã TT200, TT99 hoặc tên…" aria-label="Lọc bảng chuyển đổi"/>
+<table class="compare-table" id="mapTable"><thead><tr><th>TT99</th><th>Tên TT99</th><th>TT200 tương ứng</th><th>Trạng thái</th></tr></thead><tbody><tr data-row data-codes="111 111">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/"><strong>111</strong></a></td>
+<td>Tiền mặt</td>
+<td><code>111</code> — Tiền mặt</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="112 112">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/112/"><strong>112</strong></a></td>
+<td>Tiền gửi không kỳ hạn</td>
+<td><code>112</code> — Tiền gửi Ngân hàng</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="113 113">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/113/"><strong>113</strong></a></td>
+<td>Tiền đang chuyển</td>
+<td><code>113</code> — Tiền đang chuyển</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="121 121">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/121/"><strong>121</strong></a></td>
+<td>Chứng khoán kinh doanh</td>
+<td><code>121</code> — Chứng khoán kinh doanh</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="128 128">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/128/"><strong>128</strong></a></td>
+<td>Đầu tư nắm giữ đến ngày đáo hạn</td>
+<td><code>128</code> — Đầu tư nắm giữ đến ngày đáo hạn</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="131 131">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/131/"><strong>131</strong></a></td>
+<td>Phải thu của khách hàng</td>
+<td><code>131</code> — Phải thu của khách hàng</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="133 133">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/133/"><strong>133</strong></a></td>
+<td>Thuế GTGT được khấu trừ</td>
+<td><code>133</code> — Thuế GTGT được khấu trừ</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="136 136">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/136/"><strong>136</strong></a></td>
+<td>Phải thu nội bộ</td>
+<td><code>136</code> — Phải thu nội bộ</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="138 138">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/138/"><strong>138</strong></a></td>
+<td>Phải thu khác</td>
+<td><code>138</code> — Phải thu khác</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="141 141">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/141/"><strong>141</strong></a></td>
+<td>Tạm ứng</td>
+<td><code>141</code> — Tạm ứng</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="151 151">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/151/"><strong>151</strong></a></td>
+<td>Hàng mua đang đi đường</td>
+<td><code>151</code> — Hàng mua đang đi đường</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="152 152">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/152/"><strong>152</strong></a></td>
+<td>Nguyên liệu, vật liệu</td>
+<td><code>152</code> — Nguyên liệu, vật liệu</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="153 153">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/153/"><strong>153</strong></a></td>
+<td>Công cụ, dụng cụ</td>
+<td><code>153</code> — Công cụ, dụng cụ Công cụ, dụng cụ Bao bì luân chuyển Đồ dùng cho thuê Thiết bị, phụ tùng thay thế</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="154 154">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/154/"><strong>154</strong></a></td>
+<td>Chi phí sản xuất, kinh doanh dở dang</td>
+<td><code>154</code> — Chi phí sản xuất, kinh doanh dở dang</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="155 155">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/155/"><strong>155</strong></a></td>
+<td>Sản phẩm</td>
+<td><code>155</code> — Thành phẩm Thành phẩm nhập kho Thành phẩm bất động sản</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="156 156">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/156/"><strong>156</strong></a></td>
+<td>Hàng hóa</td>
+<td><code>156</code> — Hàng hóa</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="157 157">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/157/"><strong>157</strong></a></td>
+<td>Hàng gửi đi bán</td>
+<td><code>157</code> — Hàng gửi đi bán</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="158 158">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/158/"><strong>158</strong></a></td>
+<td>Nguyên liệu, vật tư tại kho bảo thuế</td>
+<td><code>158</code> — Hàng hoá kho bảo thuế</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="171 171">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/171/"><strong>171</strong></a></td>
+<td>Giao dịch mua, bán lại trái phiếu chính phủ</td>
+<td><code>171</code> — Giao dịch mua bán lại trái phiếu chính phủ</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="211 211">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/211/"><strong>211</strong></a></td>
+<td>Tài sản cố định hữu hình</td>
+<td><code>211</code> — Tài sản cố định hữu hình</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="212 212">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/212/"><strong>212</strong></a></td>
+<td>Tài sản cố định thuê tài chính</td>
+<td><code>212</code> — Tài sản cố định thuê tài chính TSCĐ hữu hình thuê tài chính. TSCĐ vô hình thuê tài chính.</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="213 213">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/213/"><strong>213</strong></a></td>
+<td>Tài sản cố định vô hình</td>
+<td><code>213</code> — Tài sản cố định vô hình</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="214 214">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/214/"><strong>214</strong></a></td>
+<td>Hao mòn tài sản cố định</td>
+<td><code>214</code> — Hao mòn tài sản cố định</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="215 ">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/215/"><strong>215</strong></a></td>
+<td>Tài sản sinh học</td>
+<td><span class="muted">—</span></td>
+<td><span class="badge-new">Mới (TT99)</span></td></tr><tr data-row data-codes="217 217">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/217/"><strong>217</strong></a></td>
+<td>Bất động sản đầu tư</td>
+<td><code>217</code> — Bất động sản đầu tư</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="221 221">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/221/"><strong>221</strong></a></td>
+<td>Đầu tư vào công ty con</td>
+<td><code>221</code> — Đầu tư vào công ty con</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="222 222">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/222/"><strong>222</strong></a></td>
+<td>Đầu tư vào công ty liên doanh, liên kết</td>
+<td><code>222</code> — Đầu tư vào công ty liên doanh, liên kết</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="228 228">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/228/"><strong>228</strong></a></td>
+<td>Đầu tư khác</td>
+<td><code>228</code> — Đầu tư khác Đầu tư góp vốn vào đơn vị khác Đầu tư khác</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="229 229">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/229/"><strong>229</strong></a></td>
+<td>Dự phòng tổn thất tài sản</td>
+<td><code>229</code> — Dự phòng tổn thất tài sản Dự phòng giảm giá chứng khoán kinh doanh Dự phòng tổn thất đầu tư vào đơn vị khác Dự phòng phải thu khó đòi Dự phòng giảm giá hàng tồn kho</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="241 241">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/241/"><strong>241</strong></a></td>
+<td>Xây dựng cơ bản dở dang</td>
+<td><code>241</code> — Xây dựng cơ bản dở dang</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="242 242">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/242/"><strong>242</strong></a></td>
+<td>Chi phí chờ phân bổ</td>
+<td><code>242</code> — Chi phí trả trước</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="243 243">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/243/"><strong>243</strong></a></td>
+<td>Tài sản thuế thu nhập hoãn lại</td>
+<td><code>243</code> — Tài sản thuế thu nhập hoãn lại</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="244 244">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/244/"><strong>244</strong></a></td>
+<td>Ký quỹ, ký cược</td>
+<td><code>244</code> — Cầm cố, thế chấp, ký quỹ, ký cược</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="331 331">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/331/"><strong>331</strong></a></td>
+<td>Phải trả cho người bán</td>
+<td><code>331</code> — Phải trả cho người bán</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="332 ">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/332/"><strong>332</strong></a></td>
+<td>Phải trả cổ tức, lợi nhuận</td>
+<td><span class="muted">—</span></td>
+<td><span class="badge-new">Mới (TT99)</span></td></tr><tr data-row data-codes="333 333">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/333/"><strong>333</strong></a></td>
+<td>Thuế và các khoản phải nộp Nhà nước</td>
+<td><code>333</code> — Thuế và các khoản phải nộp Nhà nước</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="334 334">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/334/"><strong>334</strong></a></td>
+<td>Phải trả người lao động</td>
+<td><code>334</code> — Phải trả người lao động</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="335 335">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/335/"><strong>335</strong></a></td>
+<td>Chi phí phải trả</td>
+<td><code>335</code> — Chi phí phải trả</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="336 336">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/336/"><strong>336</strong></a></td>
+<td>Phải trả nội bộ</td>
+<td><code>336</code> — Phải trả nội bộ</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="337 337">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/337/"><strong>337</strong></a></td>
+<td>Thanh toán theo tiến độ hợp đồng xây dựng</td>
+<td><code>337</code> — Thanh toán theo tiến độ kế hoạch hợp đồng xây dựng</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="338 338">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/338/"><strong>338</strong></a></td>
+<td>Phải trả, phải nộp khác</td>
+<td><code>338</code> — Phải trả, phải nộp khác</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="341 341">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/341/"><strong>341</strong></a></td>
+<td>Vay và nợ thuê tài chính</td>
+<td><code>341</code> — Vay và nợ thuê tài chính Các khoản đi vay Nợ thuê tài chính</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="343 343">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/343/"><strong>343</strong></a></td>
+<td>Trái phiếu phát hành</td>
+<td><code>343</code> — Trái phiếu phát hành Trái phiếu thường Mệnh giá trái phiếu Chiết khấu trái phiếu Phụ trội trái phiếu Trái phiếu chuyển đổi</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="344 344">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/344/"><strong>344</strong></a></td>
+<td>Nhận ký quỹ, ký cược</td>
+<td><code>344</code> — Nhận ký quỹ, ký cược</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="347 347">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/347/"><strong>347</strong></a></td>
+<td>Thuế thu nhập hoãn lại phải trả</td>
+<td><code>347</code> — Thuế thu nhập hoãn lại phải trả</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="352 352">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/352/"><strong>352</strong></a></td>
+<td>Dự phòng phải trả</td>
+<td><code>352</code> — Dự phòng phải trả Dự phòng bảo hành sản phẩm hàng hóa Dự phòng bảo hành công trình xây dựng Dự phòng tái cơ cấu doanh nghiệp Dự phòng phải trả khác</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="353 353">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/353/"><strong>353</strong></a></td>
+<td>Quỹ khen thưởng, phúc lợi</td>
+<td><code>353</code> — Quỹ khen thưởng phúc lợi</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="356 356">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/356/"><strong>356</strong></a></td>
+<td>Quỹ phát triển khoa học và công nghệ</td>
+<td><code>356</code> — Quỹ phát triển khoa học và công nghệ</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="357 357">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/357/"><strong>357</strong></a></td>
+<td>Quỹ bình ổn giá</td>
+<td><code>357</code> — Quỹ bình ổn giá</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="411 411">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/411/"><strong>411</strong></a></td>
+<td>Vốn đầu tư của chủ sở hữu</td>
+<td><code>411</code> — Vốn đầu tư của chủ sở hữu</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="412 412">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/412/"><strong>412</strong></a></td>
+<td>Chênh lệch đánh giá lại tài sản</td>
+<td><code>412</code> — Chênh lệch đánh giá lại tài sản</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="413 413">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/413/"><strong>413</strong></a></td>
+<td>Chênh lệch tỷ giá hối đoái</td>
+<td><code>413</code> — Chênh lệch tỷ giá hối đoái</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="414 414">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/414/"><strong>414</strong></a></td>
+<td>Quỹ đầu tư phát triển</td>
+<td><code>414</code> — Quỹ đầu tư phát triển</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="418 418">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/418/"><strong>418</strong></a></td>
+<td>Các quỹ khác thuộc vốn chủ sở hữu</td>
+<td><code>418</code> — Các quỹ khác thuộc vốn chủ sở hữu</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="419 419">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/419/"><strong>419</strong></a></td>
+<td>Cổ phiếu mua lại của chính mình</td>
+<td><code>419</code> — Cổ phiếu quỹ</td>
+<td><span class="badge-renamed">Đổi tên</span></td></tr><tr data-row data-codes="421 421">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/421/"><strong>421</strong></a></td>
+<td>Lợi nhuận sau thuế chưa phân phối</td>
+<td><code>421</code> — Lợi nhuận sau thuế chưa phân phối</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="511 511">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/"><strong>511</strong></a></td>
+<td>Doanh thu bán hàng và cung cấp dịch vụ</td>
+<td><code>511</code> — Doanh thu bán hàng và cung cấp dịch vụ</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="515 515">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/"><strong>515</strong></a></td>
+<td>Doanh thu hoạt động tài chính</td>
+<td><code>515</code> — Doanh thu hoạt động tài chính</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="521 521">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/521/"><strong>521</strong></a></td>
+<td>Các khoản giảm trừ doanh thu</td>
+<td><code>521</code> — Các khoản giảm trừ doanh thu</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="621 621">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/621/"><strong>621</strong></a></td>
+<td>Chi phí nguyên liệu, vật liệu trực tiếp</td>
+<td><code>621</code> — Chi phí nguyên liệu, vật liệu trực tiếp</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="622 622">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/622/"><strong>622</strong></a></td>
+<td>Chi phí nhân công trực tiếp</td>
+<td><code>622</code> — Chi phí nhân công trực tiếp</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="623 623">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/623/"><strong>623</strong></a></td>
+<td>Chi phí sử dụng máy thi công</td>
+<td><code>623</code> — Chi phí sử dụng máy thi công</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="627 627">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/627/"><strong>627</strong></a></td>
+<td>Chi phí sản xuất chung</td>
+<td><code>627</code> — Chi phí sản xuất chung</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="632 632">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/"><strong>632</strong></a></td>
+<td>Giá vốn hàng bán</td>
+<td><code>632</code> — Giá vốn hàng bán</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="635 635">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/"><strong>635</strong></a></td>
+<td>Chi phí tài chính</td>
+<td><code>635</code> — Chi phí tài chính</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="641 641">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/641/"><strong>641</strong></a></td>
+<td>Chi phí bán hàng</td>
+<td><code>641</code> — Chi phí bán hàng</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="642 642">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/642/"><strong>642</strong></a></td>
+<td>Chi phí quản lý doanh nghiệp</td>
+<td><code>642</code> — Chi phí quản lý doanh nghiệp</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="711 711">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/"><strong>711</strong></a></td>
+<td>Thu nhập khác</td>
+<td><code>711</code> — Thu nhập khác</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="811 811">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/"><strong>811</strong></a></td>
+<td>Chi phí khác</td>
+<td><code>811</code> — Chi phí khác</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="821 821">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/"><strong>821</strong></a></td>
+<td>Chi phí thuế thu nhập doanh nghiệp</td>
+<td><code>821</code> — Chi phí thuế thu nhập doanh nghiệp</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="911 911">
+<td><a href="/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/"><strong>911</strong></a></td>
+<td>Xác định kết quả kinh doanh</td>
+<td><code>911</code> — Xác định kết quả kinh doanh</td>
+<td><span class="badge-same">Giữ nguyên</span></td></tr><tr data-row data-codes="161"><td class="muted">—</td><td class="muted">—</td><td><code>161</code> — Chi sự nghiệp</td><td><span class="badge-removed">Bỏ</span></td></tr><tr data-row data-codes="417"><td class="muted">—</td><td class="muted">—</td><td><code>417</code> — Quỹ hỗ trợ sắp xếp doanh nghiệp</td><td><span class="badge-removed">Bỏ</span></td></tr><tr data-row data-codes="441"><td class="muted">—</td><td class="muted">—</td><td><code>441</code> — Nguồn vốn đầu tư xây dựng cơ bản</td><td><span class="badge-removed">Bỏ</span></td></tr><tr data-row data-codes="461"><td class="muted">—</td><td class="muted">—</td><td><code>461</code> — Nguồn kinh phí sự nghiệp</td><td><span class="badge-removed">Bỏ</span></td></tr><tr data-row data-codes="466"><td class="muted">—</td><td class="muted">—</td><td><code>466</code> — Nguồn kinh phí đã hình thành TSCĐ</td><td><span class="badge-removed">Bỏ</span></td></tr><tr data-row data-codes="611"><td class="muted">—</td><td class="muted">—</td><td><code>611</code> — Mua hàng</td><td><span class="badge-removed">Bỏ</span></td></tr><tr data-row data-codes="631"><td class="muted">—</td><td class="muted">—</td><td><code>631</code> — Giá thành sản xuất</td><td><span class="badge-removed">Bỏ</span></td></tr></tbody></table></section>
       
       
     </article>
