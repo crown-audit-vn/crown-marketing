@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__151",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/151/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 151 - Hàng mua đang đi đường",
+ "contentHtml": "<p><strong>TÀI KHOẢN 151 - HÀNG MUA ĐANG ĐI ĐƯỜNG</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh giá trị hiện có và tình hình biến động các loại hàng hóa, vật tư (nguyên liệu, vật liệu; công cụ, dụng cụ) mua ngoài đã thuộc quyền sở hữu của doanh nghiệp nhưng còn đang đi đường.</p>\n<p>b) Hàng hóa, vật tư được coi là đang đi trên đường, bao gồm:</p>\n<p>- Hàng hóa, vật tư mua ngoài đã thanh toán tiền hoặc đã chấp nhận thanh toán nhưng còn để ở kho người bán, ở bến cảng, bến bãi, kho ngoại quan hoặc đang trên đường vận chuyển;</p>\n<p>- Hàng hóa, vật tư mua ngoài đã về đến doanh nghiệp nhưng đang chờ kiểm nghiệm, kiểm nhận nhập kho.</p>\n<p>c) Kế toán hàng mua đang đi đường được ghi nhận trên Tài khoản 151 theo nguyên tắc giá gốc quy định trong Chuẩn mực kế toán Việt Nam số 02 - Hàng tồn kho.</p>\n<p>d) Hàng ngày, khi nhận được hóa đơn mua hàng, nhưng hàng chưa về nhập kho, doanh nghiệp chưa ghi sổ mà tiến hành đối chiếu với hợp đồng kinh tế và lưu hóa đơn vào tập hồ sơ riêng là “Hàng mua đang đi đường”.</p>\n<p>Trong kỳ, nếu hàng về nhập kho, kế toán căn cứ vào phiếu nhập kho và hóa đơn mua hàng ghi sổ trực tiếp vào các <a class=\"xref\" data-account=\"152\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/152/\">Tài khoản 152</a>, <a class=\"xref\" data-account=\"153\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/153/\">Tài khoản 153</a>,...</p>\n<p>đ) Nếu đến thời điểm kết thúc kỳ kế toán mà hàng vẫn chưa về thì doanh nghiệp căn cứ hóa đơn mua hàng để ghi nhận vào Tài khoản 151 - Hàng mua đang đi đường. Tùy theo yêu cầu quản lý, doanh nghiệp có thể theo dõi chi tiết hàng mua đang đi đường theo từng mặt hàng, vật tư, từng lô hàng, từng hợp đồng kinh tế,...</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 151 - Hàng mua đang đi đường</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>- Trị giá hàng hóa, vật tư đã mua đang đi đường;</p>\n<p><strong>Bên Có:</strong></p>\n<p>- Trị giá hàng hóa, vật tư đang đi đường đã về nhập kho hoặc đã chuyển giao thẳng cho khách hàng;</p>\n<p><strong>Số dư bên Nợ:</strong></p>\n<p>Trị giá hàng hóa, vật tư đã mua nhưng còn đang đi đường (chưa về nhập kho doanh nghiệp) tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Tại thời điểm kết thúc kỳ kế toán, căn cứ vào hóa đơn mua hàng của các loại hàng mua chưa về nhập kho, nếu thuế GTGT đầu vào được khấu trừ, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ TK 151 - Hàng mua đang đi đường</p><p>Nợ TK 133 - Thuế GTGT được khấu trừ</p><p>Có các TK 111, 112, 141, 331,...</p></div>\n<p>Trường hợp thuế GTGT đầu vào không được khấu trừ thì giá trị hàng mua bao gồm cả thuế GTGT.</p>\n<p>b) Sang kỳ kế toán sau, khi hàng về nhập kho hoặc về đúng ngay cho sản xuất kinh doanh, căn cứ hóa đơn và các chứng từ liên quan, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ các TK 152, 153, 156, 621,...</p><p>Có TK 151 - Hàng mua đang đi đường.</p></div>\n<p>c) Trường hợp sang kỳ kế toán sau, hàng hóa, vật tư đã mua đang đi đường không nhập kho mà giao thẳng cho khách hàng theo hợp đồng kinh tế từ kho người bán, bến cảng, bến bãi, hoặc gửi thẳng cho đại lý, ký gửi, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c\"><p>Nợ các TK 157, 632</p><p>Có TK 151 - Hàng mua đang đi đường.</p></div>\n<p>d) Trường hợp hàng mua đang đi đường bị hao hụt, mất mát phát hiện ngay khi hàng về nhập kho hoặc xuất chuyển thẳng để bán hoặc gửi bán, căn cứ vào chứng từ liên quan, doanh nghiệp phản ánh giá trị hàng tồn kho bị mất mát, hao hụt, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-d\"><p>Nợ TK 138 - Phải thu khác (1381, 1388)</p><p>Có TK 151 - Hàng mua đang đi đường.</p></div>",
+ "wordCount": 676,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

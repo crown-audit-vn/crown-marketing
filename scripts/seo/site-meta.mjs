@@ -76,6 +76,15 @@ export const siteSeoByFolder = {
     hreflang: ["vi", "en"],
     alternateOgLocales: ["vi_VN"],
   },
+  library: {
+    lang: "vi",
+    ogLocale: "vi_VN",
+    siteName: "Thư viện Crown",
+    includeOrgSchema: true,
+    hreflang: ["vi"],
+    alternateOgLocales: [],
+    canonicalTrailingSlash: true,
+  },
 };
 
 /** NAP taken only from existing site footers. */

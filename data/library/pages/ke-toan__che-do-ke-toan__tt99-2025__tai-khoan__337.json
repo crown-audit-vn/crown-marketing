@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__337",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/337/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 337 - Thanh toán theo tiến độ hợp đồng xây dựng",
+ "contentHtml": "<p><strong>TÀI KHOẢN 337 - THANH TOÁN THEO TIẾN ĐỘ HỢP ĐỒNG XÂY DỰNG</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh số tiền khách hàng phải trả theo tiến độ kế hoạch và số tiền phải thu theo doanh thu tương ứng với phần công việc đã hoàn thành do nhà thầu tự xác định của hợp đồng xây dựng dở dang.</p>\n<p>b) Tài khoản này chỉ áp dụng đối với trường hợp hợp đồng xây dựng quy định nhà thầu được thanh toán theo tiến độ kế hoạch, không áp dụng đối với trường hợp hợp đồng xây dựng quy định nhà thầu được thanh toán theo giá trị khối lượng thực hiện được khách hàng xác nhận.</p>\n<p>c) Căn cứ để ghi vào bên Nợ Tài khoản 337 là chứng từ xác định doanh thu tương ứng với phần công việc đã hoàn thành trong kỳ (không phải hóa đơn) do nhà thầu tự lập, không phải chờ khách hàng xác nhận. Nhà thầu phải lựa chọn phương pháp xác định phần công việc đã hoàn thành và giao trách nhiệm cho các bộ phận liên quan xác định giá trị phần công việc đã hoàn thành và lập chứng từ phản ánh doanh thu hợp đồng xây dựng trong kỳ.</p>\n<p>Căn cứ để ghi vào bên Có Tài khoản 337 là hóa đơn được lập trên cơ sở tiến độ thanh toán theo kế hoạch đã được quy định trong hợp đồng. Số tiền ghi trên hóa đơn là căn cứ để ghi nhận số tiền nhà thầu phải thu của khách hàng, không là căn cứ để ghi nhận doanh thu trong kỳ kế toán.</p>\n<p>d) Tài khoản 337 phải được theo dõi chi tiết theo từng hợp đồng xây dựng.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 337 - Thanh toán theo tiến độ hợp đồng xây dựng</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Phản ánh số tiền phải thu theo doanh thu đã ghi nhận tương ứng với phần công việc đã hoàn thành của hợp đồng xây dựng dở dang.</p>\n<p><strong>Bên Có:</strong></p>\n<p>Phản ánh số tiền khách hàng phải trả theo tiến độ kế hoạch của hợp đồng xây dựng dở dang.</p>\n<p><strong>Số dư bên Nợ:</strong></p>\n<p>Phản ánh số tiền chênh lệch giữa doanh thu đã ghi nhận của hợp đồng lớn hơn số tiền khách hàng phải trả theo tiến độ kế hoạch của hợp đồng xây dựng dở dang.</p>\n<p><strong>Số dư bên Có:</strong></p>\n<p>Phản ánh số tiền chênh lệch giữa doanh thu đã ghi nhận của hợp đồng nhỏ hơn số tiền khách hàng phải trả theo tiến độ kế hoạch của hợp đồng xây dựng dở dang.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Trường hợp hợp đồng xây dựng quy định nhà thầu được thanh toán theo tiến độ, khi kết quả thực hiện hợp đồng xây dựng được ước tính một cách đáng tin cậy, thì kế toán căn cứ vào chứng từ phản ánh doanh thu tương ứng với phần công việc đã hoàn thành (không phải hóa đơn) do nhà thầu tự xác định, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ TK 337 - Thanh toán theo tiến độ hợp đồng xây dựng</p><p>Có TK 511 - Doanh thu bán hàng và cung cấp dịch vụ.</p></div>\n<p>b) Căn cứ vào hóa đơn được lập theo tiến độ để phản ánh số tiền phải thu theo tiến độ đã ghi trong hợp đồng, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ TK 131 - Phải thu của khách hàng</p><p>Có TK 337 - Thanh toán theo tiến độ hợp đồng xây dựng </p><p>Có TK 3331 - Thuế GTGT phải nộp.</p></div>\n<p>c) Khi nhà thầu nhận được tiền của khách hàng thanh toán, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c\"><p>Nợ các TK 111, 112</p><p>Có TK 131 - Phải thu của khách hàng.</p></div>",
+ "wordCount": 641,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

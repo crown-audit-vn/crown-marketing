@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__357",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/357/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 357 - Quỹ bình ổn giá",
+ "contentHtml": "<p><strong>TÀI KHOẢN 357 - QUỸ BÌNH ỔN GIÁ</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh số hiện có và tình hình biến động Quỹ bình ổn giá của doanh nghiệp. Việc trích lập, quản lý, sử dụng Quỹ bình ổn giá được thực hiện theo quy định của pháp luật. Tùy theo từng ngành nghề, lĩnh vực kinh doanh, doanh nghiệp được chủ động bổ sung thêm vào tên của Quỹ này cho phù hợp với ngành nghề, lĩnh vực kinh doanh của mình.</p>\n<p>b) Doanh nghiệp phải trích lập, quản lý, sử dụng và quyết toán Quỹ bình ổn giá theo đúng quy định của pháp luật.</p>\n<p>c) Quỹ bình ổn giá khi trích lập được tính vào giá vốn hàng bán, khi sử dụng Quỹ cho mục đích bình ổn giá, doanh nghiệp được ghi giảm giá vốn hàng bán.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 357 - Quỹ Bình ổn giá</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Số quỹ bình ổn giá đã sử dụng.</p>\n<p><strong>Bên Có:</strong></p>\n<p>Số trích lập quỹ bình ổn giá phát sinh trong kỳ.</p>\n<p><strong>Số dư bên Có:</strong></p>\n<p>Số quỹ bình ổn giá hiện còn của doanh nghiệp tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán Quỹ bình ổn giá</strong></h2>\n<p>- Khi trích lập Quỹ bình ổn giá theo quy định của pháp luật, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3\"><p>Nợ TK 632 - Giá vốn hàng bán</p><p>Có TK 357 - Quỹ bình ổn giá.</p></div>\n<p>- Khi sử dụng Quỹ bình ổn giá theo quy định của pháp luật, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-2\"><p>Nợ TK 357 - Quỹ bình ổn giá</p><p>Có TK 632 - Giá vốn hàng bán.</p></div>",
+ "wordCount": 281,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

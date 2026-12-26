@@ -1,0 +1,109 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b02b-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02b-dn/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo kết quả hoạt động kinh doanh giữa niên độ (dạng tóm lược) - B02b-DN",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "01",
+   "anchor": "ms-01",
+   "label": "1. Doanh thu bán hàng và cung cấp dịch vụ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-01",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/#ms-01",
+    "code": "01",
+    "form": "B02-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "31",
+   "anchor": "ms-31",
+   "label": "2. Doanh thu hoạt động tài chính và thu nhập khác",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-31",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "50",
+   "anchor": "ms-50",
+   "label": "3. Tổng lợi nhuận kế toán trước thuế",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-50",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/#ms-50",
+    "code": "50",
+    "form": "B02-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "60",
+   "anchor": "ms-60",
+   "label": "4. Lợi nhuận sau thuế thu nhập doanh nghiệp",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-60",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/#ms-60",
+    "code": "60",
+    "form": "B02-DN"
+   },
+   "note": null
+  }
+ ],
+ "lineItemCount": 4,
+ "contentHtml": "<p><strong>12. Báo cáo kết quả hoạt động kinh doanh giữa niên độ (dạng tóm lược)</strong></p><table id=\"mau-b02b-dn\">\n<tr><td><strong>Đơn vị báo cáo:………………</strong><br/><strong>Địa chỉ:…………………………</strong></td><td><strong>Mẫu số B 02b - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH GIỮA NIÊN ĐỘ</strong></p><p><strong>(Dạng tóm lược)</strong></p><p><em>Kỳ kế toán từ ngày.... đến ngày....</em></p><p><em>Đơn vị tính:……....</em></p><table>\n<tr><td rowspan=\"2\"><strong>CHỈ TIÊU</strong></td><td rowspan=\"2\"><strong>Mã số</strong></td><td rowspan=\"2\"><strong>Thuyết minh</strong></td><td colspan=\"2\"><strong>Quý…..</strong></td><td colspan=\"2\"><strong>Lũy kế từ đầu năm đến cuối quý này</strong></td></tr>\n<tr><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td><td><em>6</em></td><td><em>7</em></td></tr>\n<tr data-line=\"01\" id=\"ms-01\"><td>1. Doanh thu bán hàng và cung cấp dịch vụ</td><td><a class=\"bctc-line-link\" data-line=\"01\" href=\"#pp-ms-01\">01</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"31\" id=\"ms-31\"><td>2. Doanh thu hoạt động tài chính và thu nhập khác</td><td><a class=\"bctc-line-link\" data-line=\"31\" href=\"#pp-ms-31\">31</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"50\" id=\"ms-50\"><td>3. Tổng lợi nhuận kế toán trước thuế</td><td><a class=\"bctc-line-link\" data-line=\"50\" href=\"#pp-ms-50\">50</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr data-line=\"60\" id=\"ms-60\"><td>4. Lợi nhuận sau thuế thu nhập doanh nghiệp</td><td><a class=\"bctc-line-link\" data-line=\"60\" href=\"#pp-ms-60\">60</a></td><td></td><td></td><td></td><td></td><td></td></tr>\n</table><p><em>Phê duyệt, ngày... tháng... năm ...</em></p><table>\n<tr><td><strong>NGƯỜI LẬP</strong><br/><em>(Ký, họ tên)</em></td><td><strong>KẾ TOÁN TRƯỞNG</strong><br/><em>(Ký, họ tên)</em></td><td><strong>NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT</strong><br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-01\" data-line=\"01\">\n<h3><a href=\"#ms-01\">01</a> 1. Doanh thu bán hàng và cung cấp dịch vụ</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 01, Mẫu B02-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/#ms-01\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-31\" data-line=\"31\">\n<h3><a href=\"#ms-31\">31</a> 2. Doanh thu hoạt động tài chính và thu nhập khác</h3>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-50\" data-line=\"50\">\n<h3><a href=\"#ms-50\">50</a> 3. Tổng lợi nhuận kế toán trước thuế</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 50, Mẫu B02-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/#ms-50\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-60\" data-line=\"60\">\n<h3><a href=\"#ms-60\">60</a> 4. Lợi nhuận sau thuế thu nhập doanh nghiệp</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 60, Mẫu B02-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/#ms-60\">xem hướng dẫn ›</a></p>\n</section>\n</section>",
+ "wordCount": 266,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

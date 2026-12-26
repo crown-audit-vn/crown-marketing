@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__chung-tu__07-tt",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/chung-tu/07-tt/",
+ "section": "tt99-2025",
+ "docType": "voucher",
+ "title": "Bảng kê vàng tiền tệ 07-TT",
+ "contentHtml": "<h2>Biểu mẫu (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị: ................</strong><br/><strong>Bộ phận:…….……</strong></td><td><strong>Mẫu số 07 - TT</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC</em><br/><em>ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>BẢNG KÊ VÀNG TIỀN TỆ</strong></p>\n<table>\n<tr><td>(Đính kèm phiếu ………<br/>Ngày …. tháng …. năm …..)</td><td>Quyển số: ………………..<br/>Số: ………………….</td></tr>\n</table>\n<table>\n<thead><tr><td><strong>STT</strong></td><td><strong>Tên, loại, quy cách phẩm chất</strong></td><td><strong>Đơn vị tính</strong></td><td><strong>Số lượng</strong></td><td><strong>Đơn giá</strong></td><td><strong>Thành tiền</strong></td><td><strong>Ghi chú</strong></td></tr>\n<tr><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-a\">A</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-b\">B</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-c\">C</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-1\">1</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-2\">2</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-3\">3</a></td><td>D</td></tr>\n</thead><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td><strong>Cộng</strong></td><td><strong>x</strong></td><td><strong>x</strong></td><td><strong>x</strong></td><td></td><td><strong>x</strong></td></tr>\n</table>\n<table>\n<tr><td colspan=\"4\"><em>Ngày … tháng …. năm ....</em></td></tr>\n<tr><td><strong>Kế toán trưởng</strong><br/><em>(Ký, họ tên)</em></td><td><strong>Người nộp</strong><br/><strong>(nhận)</strong><br/><em>(Ký, họ tên)</em><br/></td><td><strong>Thủ quỹ</strong> <br/><em>(Ký, họ tên)</em></td><td><strong>Người kiểm nghiệm</strong> <br/><em>(Ký, họ tên)</em></td></tr>\n</table>\n<p><strong>Ghi chú:</strong> <em>Tùy theo đặc điểm hoạt động sản xuất kinh doanh và yêu cầu quản lý của đơn vị mình, doanh nghiệp được xây dựng, thiết kế biểu mẫu chứng từ kế toán.</em></p>\n<p><strong>BẢNG KÊ VÀNG TIỀN TỆ</strong></p><p>(Mẫu số 07-TT)</p><h2><strong>1. Mục đích:</strong></h2><p> Bảng kê vàng tiền tệ dùng để liệt kê số vàng tiền tệ của đơn vị, nhằm quản lý chặt chẽ, chính xác các loại vàng tiền tệ có tại đơn vị và làm căn cứ cùng với chứng từ gốc để lập phiếu thu, chi quỹ.</p><h2><strong>2. Phương pháp và trách nhiệm ghi</strong></h2><p><span id=\"cot-b\"></span><span id=\"cot-a\"></span>Cột A, B: Ghi số thứ tự và tên, loại, qui cách, phẩm chất của vàng tiền tệ...</p><p><span id=\"cot-c\"></span>Cột C: Ghi đơn vị tính: gam, chỉ, Kg.</p><p><span id=\"cot-1\"></span>Cột 1: Ghi số lượng của từng loại.</p><p><span id=\"cot-2\"></span>Cột 2: Ghi đơn giá của từng loại.</p><p><span id=\"cot-3\"></span>Cột 3: Bằng cột 1 nhân (x) cột 2.</p><p><strong><em>Ghi chú:</em></strong> Khi cần thiết, tại cột B có thể ghi rõ ký hiệu của loại vàng tiền tệ...</p><p>Bảng kê do người đứng ra kiểm nghiệm lập thành 2 liên, 1 liên đính kèm với phiếu thu (chi) chuyển cho thủ quỹ để làm thủ tục nhập hoặc xuất quỹ và 1 liên giao cho người nộp (hoặc nhận).</p><p>Bảng kê phải có đầy đủ chữ ký và ghi rõ họ tên như quy định.</p>",
+ "wordCount": 338,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

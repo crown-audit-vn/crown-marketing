@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__332",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/332/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 332 - Phải trả cổ tức, lợi nhuận",
+ "contentHtml": "<p><strong>TÀI KHOẢN 332 - PHẢI TRẢ CỔ TỨC, LỢI NHUẬN</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh số cổ tức, lợi nhuận phải trả (bằng tiền, các tài sản phi tiền tệ) và tình hình thanh toán khoản cổ tức, lợi nhuận phải trả bằng tiền cho các cổ đông, thành viên góp vốn của công ty.</p>\n<p>b) Thời điểm doanh nghiệp ghi nhận khoản phải trả về cổ tức, lợi nhuận là thời điểm doanh nghiệp không có quyền từ chối nghĩa vụ chi trả cổ tức, lợi nhuận cho các cổ đông, thành viên góp vốn của công ty theo quy định của pháp luật liên quan. Tùy theo từng loại hình doanh nghiệp, việc xác định thời điểm và việc chi trả cổ tức, lợi nhuận thực hiện như sau:</p>\n<p>- Đối với doanh nghiệp thuộc đối tượng điều chỉnh của pháp luật về chứng khoán thì thời điểm bên nhận đầu tư không có quyền từ chối chi trả cổ tức được căn cứ theo quy định của pháp luật về chứng khoán.</p>\n<p>- Đối với các doanh nghiệp còn lại thì thời điểm bên nhận đầu tư không có quyền từ chối chi trả cổ tức được căn cứ theo quy định của Luật doanh nghiệp, Điều lệ của doanh nghiệp.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 332 - Phải trả cổ tức, lợi nhuận</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Khoản cổ tức, lợi nhuận đã trả bằng tiền hoặc các tài sản phi tiền tệ cho các cổ đông, thành viên góp vốn của công ty.</p>\n<p><strong>Bên Có:</strong></p>\n<p>Khoản cổ tức, lợi nhuận phải trả bằng tiền hoặc tài sản phi tiền tệ cho các cổ đông, thành viên góp vốn của công ty.</p>\n<p><strong>Số dư bên Có:</strong></p>\n<p>Số cổ tức, lợi nhuận được chia còn phải trả cho các cổ đông, thành viên góp vốn của công ty tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Tại ngày doanh nghiệp không có quyền từ chối nghĩa vụ chi trả cổ tức, lợi nhuận cho các cổ đông, thành viên góp vốn của công ty, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ TK 421 - Lợi nhuận sau thuế chưa phân phối</p><p>Có TK 332 - Phải trả cổ tức, lợi nhuận.</p></div>\n<p>b) Trường hợp doanh nghiệp chi trả cổ tức, lợi nhuận bằng tiền hoặc tài sản phi tiền tệ, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ TK 332 - Phải trả cổ tức, lợi nhuận</p><p>Có các TK 111, 112,...</p></div>",
+ "wordCount": 430,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

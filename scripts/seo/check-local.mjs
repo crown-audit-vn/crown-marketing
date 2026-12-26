@@ -6,6 +6,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { siteByFolder, sites } from "../sites.mjs";
+import { siteSeoByFolder } from "./site-meta.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "../..");
@@ -115,8 +116,14 @@ export function checkLocalSeo(target = "all") {
           const after = parts.slice(2, -1);
           const htmlDir = after.filter((s) => s !== "");
           const urlPath = htmlDir.length === 0 ? "/" : `/${htmlDir.join("/")}`;
+          const seoMeta = siteSeoByFolder[folderName] || {};
+          const trail = seoMeta.canonicalTrailingSlash;
           const expected =
-            urlPath === "/" ? `https://${site.domain}/` : `https://${site.domain}${urlPath}`;
+            urlPath === "/"
+              ? `https://${site.domain}/`
+              : trail
+                ? `https://${site.domain}${urlPath}/`
+                : `https://${site.domain}${urlPath}`;
           if (m[1] !== expected) {
             issues.push({
               file: rel,
@@ -132,7 +139,7 @@ export function checkLocalSeo(target = "all") {
             : urlPath === "/vi" || urlPath.startsWith("/vi/") ? "vi"
             : null;
           const htmlLang = text.match(/<html\b[^>]*\slang="([^"]+)"/);
-          const expectLang = altPrefix ?? "en";
+          const expectLang = altPrefix ?? seoMeta.lang ?? "en";
           if (htmlLang && htmlLang[1] !== expectLang) {
             issues.push({
               file: rel,

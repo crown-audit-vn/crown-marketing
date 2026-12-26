@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__344",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/344/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 344 - Nhận ký quỹ, ký cược",
+ "contentHtml": "<p><strong>TÀI KHOẢN 344 - NHẬN KÝ QUỸ, KÝ CƯỢC</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>a) Tài khoản này dùng để phản ánh các khoản tiền mà doanh nghiệp nhận ký quỹ, ký cược của các đơn vị, cá nhân bên ngoài để đảm bảo cho các dịch vụ liên quan đến sản xuất, kinh doanh được thực hiện đúng hợp đồng kinh tế đã ký kết, như nhận tiền ký quỹ, ký cược để đảm bảo việc thực hiện hợp đồng kinh tế, hợp đồng đại lý,...</p>\n<p>b) Kế toán nhận ký quỹ, ký cược phải theo dõi chi tiết từng khoản tiền nhận ký quỹ, ký cược của từng đối tượng theo kỳ hạn và theo từng loại nguyên tệ. Các khoản nhận ký quỹ, ký cược phải trả có kỳ hạn còn lại từ 12 tháng trở xuống hoặc không có quyền từ chối nghĩa vụ chi trả tại bất kỳ thời điểm nào trong thời hạn 12 tháng kể từ thời điểm kết thúc kỳ kết toán phải được trình bày là nợ ngắn hạn, các khoản nhận ký quỹ, ký cược còn lại được trình bày là nợ dài hạn.</p>\n<p>c) Trường hợp nhận cầm cố, thế chấp bằng giấy chứng nhận quyền sở hữu hoặc quyền sử dụng tài sản (như giấy chứng nhận quyền sở hữu hoặc sử dụng bất động sản, sổ tiết kiệm,...) thì không phản ánh ở tài khoản này mà được trình bày trên Thuyết minh Báo cáo tài chính.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 344 - Nhận ký quỹ, ký cược</strong></h2>\n<p><strong>Bên Nợ:</strong> Hoàn trả tiền nhận ký quỹ, ký cược.</p>\n<p><strong>Bên Có:</strong> Nhận ký quỹ, ký cược bằng tiền.</p>\n<p><strong>Số dư bên Có:</strong> số tiền nhận ký quỹ, ký cược chưa trả tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Khi nhận tiền ký quỹ, ký cược của đơn vị, cá nhân bên ngoài, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ các TK 111, 112,...</p><p>Có TK 344 - Nhận ký quỹ, ký cược (chi tiết cho từng đối tượng).</p></div>\n<p>b) Khi hoàn trả tiền ký quỹ, ký cược cho đối tác, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ TK 344 - Nhận ký quỹ, ký cược</p><p>Có các TK 111, 112,...</p></div>\n<p>c) Trường hợp đơn vị ký quỹ, ký cược vi phạm hợp đồng kinh tế đã ký kết với doanh nghiệp, bị phạt theo thỏa thuận trong hợp đồng kinh tế:</p>\n<p>- Khi nhận được khoản tiền phạt do vi phạm hợp đồng kinh tế đã ký kết: Nếu khấu trừ vào tiền nhận ký quỹ, ký cược, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c\"><p>Nợ TK 344 - Nhận ký quỹ, ký cược</p><p>Có TK 711 - Thu nhập khác.</p></div>\n<p>- Khi thực trả khoản ký quỹ, ký cược còn lại, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c-2\"><p>Nợ TK 344 - Nhận ký quỹ, ký cược (đã khấu trừ tiền phạt)</p><p>Có các TK 111, 112.</p></div>",
+ "wordCount": 490,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

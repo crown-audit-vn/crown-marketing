@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__tai-khoan__418",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/418/",
+ "section": "tt99-2025",
+ "docType": "account",
+ "title": "Tài khoản 418 - Các quỹ khác thuộc vốn chủ sở hữu",
+ "contentHtml": "<p><strong>TÀI KHOẢN 418 - CÁC QUỸ KHÁC THUỘC VỐN CHỦ SỞ HỮU</strong></p>\n<h2 id=\"nguyen-tac\"><strong>1. Nguyên tắc kế toán</strong></h2>\n<p>Tài khoản này dùng để phản ánh số hiện có và tình hình tăng, giảm các quỹ khác thuộc nguồn vốn chủ sở hữu. Các quỹ khác thuộc nguồn vốn chủ sở hữu được hình thành từ lợi nhuận sau thuế chưa phân phối. Việc trích và sử dụng quỹ khác thuộc nguồn vốn chủ sở hữu phải theo cơ chế tài chính hiện hành đối với từng loại doanh nghiệp hoặc theo quyết định của chủ sở hữu.</p>\n<h2 id=\"ket-cau\"><strong>2. Kết cấu và nội dung phản ánh của Tài khoản 418 - Các quỹ khác thuộc vốn chủ sở hữu</strong></h2>\n<p><strong>Bên Nợ:</strong></p>\n<p>Tình hình chi tiêu, sử dụng các quỹ khác thuộc vốn chủ sở hữu của doanh nghiệp.</p>\n<p><strong>Bên Có:</strong></p>\n<p>Các quỹ khác thuộc vốn chủ sở hữu tăng do được trích lập từ lợi nhuận sau thuế chưa phân phối.</p>\n<p><strong>Số dư bên Có:</strong></p>\n<p>Số quỹ khác thuộc vốn chủ sở hữu hiện có tại thời điểm kết thúc kỳ kế toán.</p>\n<h2 id=\"phuong-phap\"><strong>3. Phương pháp kế toán một số giao dịch kinh tế chủ yếu</strong></h2>\n<p>a) Trích lập quỹ khác thuộc vốn chủ sở hữu từ lợi nhuận sau thuế chưa phân phối, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-a\"><p>Nợ TK 421 - Lợi nhuận sau thuế chưa phân phối</p><p>Có TK 418 - Các quỹ khác thuộc vốn chủ sở hữu.</p></div>\n<p>b) Khi sử dụng các quỹ khác thuộc vốn chủ sở hữu, ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-b\"><p>Nợ TK 418 - Các quỹ khác thuộc vốn chủ sở hữu</p><p>Có các TK 111, 112, 331,...</p></div>\n<p>c) Trường hợp bổ sung vốn góp của chủ sở hữu từ các quỹ khác thuộc vốn chủ sở hữu ghi:</p>\n<div class=\"journal-entry\" id=\"bt-3-c\"><p>Nợ TK 418 - Các quỹ khác thuộc vốn chủ sở hữu</p><p>Có TK 4111 - Vốn góp của chủ sở hữu.</p></div>",
+ "wordCount": 310,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

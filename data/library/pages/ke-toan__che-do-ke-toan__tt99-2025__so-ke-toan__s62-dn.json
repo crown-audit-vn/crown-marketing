@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__so-ke-toan__s62-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/so-ke-toan/s62-dn/",
+ "section": "tt99-2025",
+ "docType": "book",
+ "title": "Sổ chi tiết thuế GTGT được hoàn lại S62-DN",
+ "contentHtml": "<h2>Mẫu sổ (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị: ………………</strong><br/><strong>Địa chỉ: ………..……..</strong></td><td><strong>Mẫu số S62-DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC</em><br/><em>ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>SỔ CHI TIẾT THUẾ GIÁ TRỊ GIA TĂNG ĐƯỢC HOÀN LẠI</strong></p>\n<p><strong>Năm: ………………</strong></p>\n<table>\n<thead><tr><td colspan=\"2\">Chứng từ</td><td rowspan=\"2\">Diễn giải</td><td rowspan=\"2\">Số thuế GTGT được hoàn lại</td><td rowspan=\"2\">Số thuế GTGT đã hoàn lại</td></tr>\n<tr><td>Số hiệu</td><td>Ngày, tháng</td></tr>\n<tr><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-a\">A</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-b\">B</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-c\">C</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-1\">1</a></td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-2\">2</a></td></tr>\n</thead><tr><td rowspan=\"2\"></td><td rowspan=\"2\"></td><td>Số dư đầu kỳ<br/>Số phát sinh trong kỳ</td><td></td><td></td></tr>\n<tr><td>Cộng số phát sinh<br/>Số dư cuối kỳ</td><td></td><td></td></tr>\n</table>\n<p>- Sổ này có... trang, đánh số từ trang 01 đến trang...</p>\n<p>- Ngày mở sổ:...</p>\n<table>\n<tr><td><br/><strong>Người ghi sổ</strong><br/><em>(Ký, họ tên)</em></td><td><br/><strong>Kế toán trưởng</strong><br/><em>(Ký, họ tên)</em></td><td><em>Ngày..... tháng.... năm ….</em><br/><strong>Người đại diện theo pháp luật</strong><br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<p><strong>SỔ CHI TIẾT THUẾ GTGT ĐƯỢC HOÀN LẠI</strong></p><p><strong>(Mẫu số S62 - DN)</strong></p><h2><strong>1. Mục đích:</strong></h2><p> Sổ này áp dụng cho các cơ sở sản xuất, kinh doanh thuộc đối tượng tính thuế theo phương pháp khấu trừ thuế. Sổ này dùng để ghi chép phản ánh số thuế GTGT được hoàn lại, đã hoàn lại và còn được hoàn lại cuối kỳ báo cáo.</p><h2><strong>2. Căn cứ và phương pháp ghi sổ</strong></h2><p>Sổ này được mở hàng tháng, được ghi chép theo từng chứng từ về thuế GTGT được hoàn lại, đã hoàn lại trong kỳ báo cáo.</p><p><span id=\"cot-b\"></span><span id=\"cot-a\"></span>- Cột A, B: Ghi số hiệu ngày, tháng của chứng từ.</p><p><span id=\"cot-c\"></span>- Cột C: Ghi diễn giải nội dung nghiệp vụ kinh tế phát sinh theo từng chứng từ.</p><p><span id=\"cot-1\"></span>- Cột 1: Ghi số tiền thuế GTGT còn được hoàn lại đầu kỳ, số thuế GTGT được hoàn lại trong kỳ và số thuế GTGT còn được hoàn lại cuối kỳ báo cáo.</p><p><span id=\"cot-2\"></span>- Cột 2: Ghi số tiền thuế GTGT đã hoàn lại trong kỳ báo cáo.</p><p>Cuối kỳ, kế toán tiến hành khóa sổ, cộng số phát sinh thuế GTGT được hoàn lại, đã hoàn lại và tính ra số thuế GTGT còn được hoàn lại cuối kỳ báo cáo. Sau khi khoá sổ kế toán, người ghi sổ và kế toán trưởng phải ký và ghi rõ họ tên.</p>",
+ "wordCount": 361,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

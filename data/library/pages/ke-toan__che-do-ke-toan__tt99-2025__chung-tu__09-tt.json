@@ -1,0 +1,24 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__chung-tu__09-tt",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/chung-tu/09-tt/",
+ "section": "tt99-2025",
+ "docType": "voucher",
+ "title": "Bảng kê chi tiền 09-TT",
+ "contentHtml": "<h2>Biểu mẫu (nguyên văn)</h2><table>\n<tr><td><strong>Đơn vị: ................</strong><br/><strong>Bộ phận:…….……</strong></td><td><strong>Mẫu số 09 - TT</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC</em><br/><em>ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table>\n<p><strong>BẢNG KÊ CHI TIỀN</strong></p>\n<p><em>Ngày..... tháng..... năm....</em></p>\n<p>Họ và tên người chi:</p>\n<p>Bộ phận (hoặc địa chỉ):</p>\n<p>Chi cho công việc:</p>\n<table>\n<thead><tr><td rowspan=\"2\"><strong>STT</strong></td><td colspan=\"2\"><strong>Chứng từ</strong></td><td rowspan=\"2\"><strong>Nội dung chi</strong></td><td rowspan=\"2\"><strong>Số tiền</strong></td></tr>\n<tr><td><strong>Số hiệu</strong></td><td><strong>Ngày, tháng</strong></td></tr>\n<tr><td>A</td><td>B</td><td>C</td><td>D</td><td><a class=\"xref\" data-ref=\"column\" href=\"#cot-1\">1</a></td></tr>\n</thead><tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td><strong>Cộng</strong></td><td></td></tr>\n</table>\n<p>Số tiền bằng chữ:</p>\n<p>(Kèm theo.... chứng từ gốc).</p>\n<table>\n<tr><td><strong>Người lập bảng kê</strong><br/><em>(Ký, họ tên)</em><br/></td><td><strong>Kế toán trưởng</strong><br/><em>(Ký, họ tên)</em></td><td><strong>Người duyệt</strong><br/><em>(Ký, họ tên)</em></td></tr>\n</table>\n<p><strong>Ghi chú:</strong> <em>Tùy theo đặc điểm hoạt động sản xuất kinh doanh và yêu cầu quản lý của đơn vị mình, doanh nghiệp được xây dựng, thiết kế biểu mẫu chứng từ kế toán.</em></p>\n<p><strong>BẢNG KÊ CHI TIỀN</strong></p><p>(Mẫu số 09 - TT)</p><h2><strong>1. Mục đích:</strong></h2><p> Bảng kê chi tiền là bảng liệt kê các khoản tiền đã chi, làm căn cứ quyết toán các khoản tiền đã chi và ghi sổ kế toán.</p><h2><strong>2. Phương pháp và trách nhiệm ghi</strong></h2><p>Góc trên bên trái ghi rõ tên đơn vị. Phần đầu ghi rõ họ tên, bộ phận, địa chỉ của người chi tiền và ghi rõ nội dung chi cho công việc gì.</p><p>- Cột A,B,C,D ghi rõ số thứ tự, số hiệu, ngày, tháng chứng từ và diễn giải nội dung chi của từng chứng từ.</p><p><span id=\"cot-1\"></span>- Cột 1: Ghi số tiền.</p><p>Bảng kê chi tiền phải ghi rõ tổng số tiền bằng chữ và số chứng từ gốc đính kèm.</p><p>Bảng kê chi tiền được lập thành 2 bản:</p><p>- 1 bản lưu ở thủ quỹ.</p><p>- 1 bản lưu ở kế toán quỹ.</p>",
+ "wordCount": 285,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

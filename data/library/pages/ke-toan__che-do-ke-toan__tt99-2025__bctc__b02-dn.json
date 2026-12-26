@@ -1,0 +1,547 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b02-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo kết quả hoạt động kinh doanh - Mẫu số B 02 - DN",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "01",
+   "anchor": "ms-01",
+   "label": "1. Doanh thu bán hàng và cung cấp dịch vụ",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "10",
+   "accounts": [
+    {
+     "account": "511",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/",
+     "title": "TK 511 - Doanh thu bán hàng và cung cấp dịch vụ"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-01",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.1. Doanh thu bán hàng và cung cấp dịch vụ (Mã số 01):</em></strong></p>\n<p>- Chỉ tiêu này phản ánh tổng doanh thu bán hàng hóa, sản phẩm (bao gồm cả bán thành phẩm bất động sản và hàng hóa bất động sản); doanh thu bán tài sản sinh học (trừ tài sản sinh học là cây lâu năm cho sản phẩm định kỳ, súc vật làm việc); doanh thu cung cấp dịch vụ (bao gồm cả dịch vụ cho thuê BĐSĐT và TSCĐ) và doanh thu khác trong kỳ báo cáo của doanh nghiệp, số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh chi tiết bên Có của <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ trong kỳ báo cáo.</p>\n<p>Doanh thu bán hàng và cung cấp dịch vụ ghi vào chỉ tiêu này không bao gồm doanh thu thanh lý, nhượng bán BĐSĐT (kể cả BĐSĐT nắm giữ để cho thuê và BĐSĐT nắm giữ chờ tăng giá để bán).</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản doanh thu bán hàng và cung cấp dịch vụ phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<p>- Chỉ tiêu này không bao gồm các loại thuế gián thu, như thuế GTGT (kể cả thuế GTGT nộp theo phương pháp trực tiếp), thuế tiêu thụ đặc biệt, thuế xuất khẩu, thuế bảo vệ môi trường và các loại thuế, phí gián thu khác phát sinh khi bán hàng hóa, cung cấp dịch vụ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-01",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "02",
+   "anchor": "ms-02",
+   "label": "2. Các khoản giảm trừ doanh thu",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "10",
+   "accounts": [
+    {
+     "account": "511",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/",
+     "title": "TK 511 - Doanh thu bán hàng và cung cấp dịch vụ"
+    },
+    {
+     "account": "521",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/521/",
+     "title": "TK 521 - Các khoản giảm trừ doanh thu"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-02",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.2. Các khoản giảm trừ doanh thu (Mã số 02):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng hợp các khoản giảm trừ doanh thu trong kỳ kế toán, bao gồm: Các khoản chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh bên Nợ của <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ đối ứng với số phát sinh bên Có của <a class=\"xref\" data-account=\"521\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/521/\">Tài khoản 521</a> - Các khoản giảm trừ doanh thu, chi tiết các khoản chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm khoản giảm trừ của doanh thu bán BĐSĐT (nếu có); các khoản thuế gián thu, phí mà doanh nghiệp không được hưởng phải nộp NSNN (được ghi giảm doanh thu trên sổ kế toán <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ) do các khoản này về bản chất là các khoản thu hộ Nhà nước, không nằm trong cơ cấu doanh thu và không được coi là khoản giảm trừ doanh thu.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-02",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "10",
+   "anchor": "ms-10",
+   "label": "3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "01",
+    "02"
+   ],
+   "parent": "20",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-10",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"10\"><span class=\"bctc-formula-lhs\">10</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"01\" href=\"#ms-01\" title=\"1. Doanh thu bán hàng và cung cấp dịch vụ\">01</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"02\" href=\"#ms-02\" title=\"2. Các khoản giảm trừ doanh thu\">02</a></p>",
+   "formula": "10 = 01 − 02",
+   "guidanceHtml": "<p><strong><em>3.3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (Mã số 10):</em></strong></p>\n<p>Chỉ tiêu này phản ánh số doanh thu bán sản phẩm, hàng hóa (bao gồm cả bán thành phẩm bất động sản và hàng hóa bất động sản), doanh thu cung cấp dịch vụ (bao gồm cả dịch vụ cho thuê BĐSĐT và TSCĐ) và doanh thu khác sau khi đã trừ các khoản ước tính giảm trừ doanh thu (chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại) trong kỳ báo cáo, làm căn cứ tính kết quả hoạt động kinh doanh của doanh nghiệp.</p>\n<p>Mã số 10 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"01\" data-ref=\"line\" href=\"#ms-01\">Mã số 01</a> - <a class=\"xref\" data-form=\"B02-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-10",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "11",
+   "anchor": "ms-11",
+   "label": "4. Giá vốn hàng bán",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "20",
+   "accounts": [
+    {
+     "account": "632",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/",
+     "title": "TK 632 - Giá vốn hàng bán"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-11",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.4. Giá vốn hàng bán (Mã số 11):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng giá vốn của sản phẩm, hàng hóa (bao gồm cả giá vốn của thành phẩm bất động sản và hàng hóa bất động sản); giá vốn tài sản sinh học (trừ tài sản sinh học là cây lâu năm cho sản phẩm định kỳ); chi phí trực tiếp của khối lượng dịch vụ hoàn thành đã cung cấp (bao gồm cả dịch vụ cho thuê BĐSĐT và TSCĐ), chi phí khác được tính vào giá vốn hoặc ghi giảm giá vốn hàng bán trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh chi tiết bên Có của <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán trong kỳ báo cáo đối ứng bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh.</p>\n<p>Giá vốn hàng bán ghi vào chỉ tiêu này không bao gồm giá trị còn lại và chi phí liên quan trực tiếp đến BĐSĐT thanh lý, nhượng bán (kể cả BĐSĐT nắm giữ để cho thuê và BĐSĐT nắm giữ chờ tăng giá để bán).</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản giá vốn hàng bán phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-11",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "20",
+   "anchor": "ms-20",
+   "label": "5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10-11)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "10",
+    "11"
+   ],
+   "parent": "30",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-20",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"20\"><span class=\"bctc-formula-lhs\">20</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"10\" href=\"#ms-10\" title=\"3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)\">10</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"11\" href=\"#ms-11\" title=\"4. Giá vốn hàng bán\">11</a></p>",
+   "formula": "20 = 10 − 11",
+   "guidanceHtml": "<p><strong><em>3.5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (Mã số 20):</em></strong></p>\n<p>Chỉ tiêu này phản ánh số chênh lệch giữa doanh thu thuần về bán sản phẩm, hàng hóa, tài sản sinh học, cung cấp dịch vụ cho thuê BĐSĐT và TSCĐ với giá vốn hàng bán phát sinh trong kỳ báo cáo.</p>\n<p>Mã số 20 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"10\" data-ref=\"line\" href=\"#ms-10\">Mã số 10</a> - <a class=\"xref\" data-form=\"B02-DN\" data-line=\"11\" data-ref=\"line\" href=\"#ms-11\">Mã số 11</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-20",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "21",
+   "anchor": "ms-21",
+   "label": "6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "511",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/",
+     "title": "TK 511 - Doanh thu bán hàng và cung cấp dịch vụ"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    },
+    {
+     "account": "632",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/",
+     "title": "TK 632 - Giá vốn hàng bán"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-21",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư (Mã số 21):</em></strong></p>\n<p>Chỉ tiêu này phản ánh khoản chênh lệch giữa doanh thu bán, thanh lý BĐSĐT (bao gồm BĐSĐT nắm giữ để cho thuê và BĐSĐT nắm giữ chờ tăng giá để bán) với giá trị còn lại và chi phí bán, thanh lý BĐSĐT trong kỳ. Trường hợp doanh thu bán, thanh lý BĐSĐT cao hơn chi phí bán và giá trị còn lại của BĐSĐT thì chỉ tiêu này trình bày là số dương (+). Trường hợp doanh thu bán, thanh lý BĐSĐT thấp hơn chi phí bán và giá trị còn lại của BĐSĐT thì chỉ tiêu này trình bày là số âm (-). Chi phí bán, thanh lý BĐSĐT là các chi phí liên quan trực tiếp đến bán, thanh lý BĐSĐT trong kỳ của doanh nghiệp.</p>\n<p>Số liệu để ghi vào chỉ tiêu này được căn cứ vào chi tiết số phát sinh bên Nợ của <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh (nếu lãi) hoặc căn cứ vào chi tiết số phát sinh bên Có của <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh (nếu lỗ) trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-21",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "22",
+   "anchor": "ms-22",
+   "label": "7. Doanh thu hoạt động tài chính",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "515",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/",
+     "title": "TK 515 - Doanh thu hoạt động tài chính"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-22",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.7. Doanh thu hoạt động tài chính (Mã số 22):</em></strong></p>\n<p>Chỉ tiêu này phản ánh doanh thu hoạt động tài chính phát sinh trong kỳ báo cáo của doanh nghiệp, số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh bên Nợ của <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng trường hợp trong kỳ báo cáo, doanh nghiệp có tổng số lãi lớn hơn tổng số lỗ chênh lệch tỷ giá hối đoái do đánh giá lại khoản mục tiền tệ có gốc ngoại tệ cuối kỳ thì doanh nghiệp phải trình bày vào chỉ tiêu này số lãi thuần về chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ cuối kỳ.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản doanh thu hoạt động tài chính phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-22",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "23",
+   "anchor": "ms-23",
+   "label": "8. Chi phí tài chính",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "635",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/",
+     "title": "TK 635 - Chi phí tài chính"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-23",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.8. Chi phí tài chính (Mã số 23):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng chi phí tài chính phát sinh trong kỳ báo cáo của doanh nghiệp, số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh bên Có của <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a>- Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng trường hợp trong kỳ báo cáo, doanh nghiệp có tổng số lỗ lớn hơn tổng số lãi chênh lệch tỷ giá hối đoái do đánh giá lại khoản mục tiền tệ có gốc ngoại tệ cuối kỳ thì doanh nghiệp phải trình bày vào chỉ tiêu này số lỗ thuần về chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ cuối kỳ.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản chi phí tài chính phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-23",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "24",
+   "anchor": "ms-24",
+   "label": "- Trong đó: Chi phí đi vay",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [
+    {
+     "account": "635",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/",
+     "title": "TK 635 - Chi phí tài chính"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-24",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.9. Chi phí đi vay (Mã số 24):</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí đi vay phải trả được tính vào chi phí tài chính trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào Sổ kế toán chi tiết <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-24",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "25",
+   "anchor": "ms-25",
+   "label": "9. Chi phí bán hàng",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "641",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/641/",
+     "title": "TK 641 - Chi phí bán hàng"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-25",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.10. Chi phí bán hàng (Mã số 25):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng chi phí bán hàng hóa, sản phẩm, dịch vụ đã cung cấp phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là tổng cộng số phát sinh bên Có của <a class=\"xref\" data-account=\"641\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/641/\">Tài khoản 641</a> - Chi phí bán hàng đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-25",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "26",
+   "anchor": "ms-26",
+   "label": "10. Chi phí quản lý doanh nghiệp",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "30",
+   "accounts": [
+    {
+     "account": "642",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/642/",
+     "title": "TK 642 - Chi phí quản lý doanh nghiệp"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-26",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.11. Chi phí quản lý doanh nghiệp (Mã số 26):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng chi phí quản lý doanh nghiệp phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là tổng cộng số phát sinh bên Có của <a class=\"xref\" data-account=\"642\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/642/\">Tài khoản 642</a> - Chi phí quản lý doanh nghiệp đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-26",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "30",
+   "anchor": "ms-30",
+   "label": "11. Lợi nhuận thuần từ hoạt động kinh doanh {30 = 20 +21 + 22 - (23 + 25 + 26)}",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "20",
+    "21",
+    "22",
+    "23",
+    "25",
+    "26"
+   ],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-30",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"30\"><span class=\"bctc-formula-lhs\">30</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"20\" href=\"#ms-20\" title=\"5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10-11)\">20</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"21\" href=\"#ms-21\" title=\"6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư\">21</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"22\" href=\"#ms-22\" title=\"7. Doanh thu hoạt động tài chính\">22</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"23\" href=\"#ms-23\" title=\"8. Chi phí tài chính\">23</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"25\" href=\"#ms-25\" title=\"9. Chi phí bán hàng\">25</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"26\" href=\"#ms-26\" title=\"10. Chi phí quản lý doanh nghiệp\">26</a></p>",
+   "formula": "30 = 20 + 21 + 22 − 23 − 25 − 26",
+   "guidanceHtml": "<p><strong><em>3.12. Lợi nhuận thuần từ hoạt động kinh doanh (Mã số 30):</em></strong></p>\n<p>Chỉ tiêu này phản ánh kết quả hoạt động kinh doanh của doanh nghiệp trong kỳ báo cáo.</p>\n<p>Mã số 30 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"20\" data-ref=\"line\" href=\"#ms-20\">Mã số 20</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"21\" data-ref=\"line\" href=\"#ms-21\">Mã số 21</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"22\" data-ref=\"line\" href=\"#ms-22\">Mã số 22</a> - (<a class=\"xref\" data-form=\"B02-DN\" data-line=\"23\" data-ref=\"line\" href=\"#ms-23\">Mã số 23</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"25\" data-ref=\"line\" href=\"#ms-25\">Mã số 25</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"26\" data-ref=\"line\" href=\"#ms-26\">Mã số 26</a>).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-30",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "31",
+   "anchor": "ms-31",
+   "label": "12. Thu nhập khác",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "711",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/",
+     "title": "TK 711 - Thu nhập khác"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-31",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.13. Thu nhập khác (Mã số 31):</em></strong></p>\n<p>Chỉ tiêu này phản ánh các khoản thu nhập khác, phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào tổng số phát sinh bên Nợ của <a class=\"xref\" data-account=\"711\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">Tài khoản 711</a> - Thu nhập khác đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng đối với giao dịch thanh lý, nhượng bán TSCĐ thì số liệu để ghi vào chỉ tiêu này là phần chênh lệch giữa khoản thu từ việc thanh lý, nhượng bán TSCĐ cao hơn giá trị còn lại của TSCĐ và chi phí thanh lý TSCĐ trong kỳ báo cáo.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản thu nhập khác phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-31",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "32",
+   "anchor": "ms-32",
+   "label": "13. Chi phí khác",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "40",
+   "accounts": [
+    {
+     "account": "811",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/",
+     "title": "TK 811 - Chi phí khác"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-32",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.14. Chi phí khác (Mã số 32):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng các khoản chi phí khác phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào tổng số phát sinh bên Có của <a class=\"xref\" data-account=\"811\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">Tài khoản 811</a> - Chi phí khác đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng đối với giao dịch thanh lý, nhượng bán TSCĐ thì số liệu để ghi vào chỉ tiêu này là phần chênh lệch giữa khoản thu từ việc thanh lý, nhượng bán TSCĐ nhỏ hơn giá trị còn lại của TSCĐ và chi phí thanh lý TSCĐ trong kỳ báo cáo.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn trực thuộc, các khoản chi phí khác phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-32",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "40",
+   "anchor": "ms-40",
+   "label": "14. Lợi nhuận khác (40 = 31 - 32)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "31",
+    "32"
+   ],
+   "parent": "50",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-40",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"40\"><span class=\"bctc-formula-lhs\">40</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"31\" href=\"#ms-31\" title=\"12. Thu nhập khác\">31</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"32\" href=\"#ms-32\" title=\"13. Chi phí khác\">32</a></p>",
+   "formula": "40 = 31 − 32",
+   "guidanceHtml": "<p><strong><em>3.15. Lợi nhuận khác (Mã số 40):</em></strong></p>\n<p>Chỉ tiêu này phản ánh số chênh lệch giữa thu nhập khác (sau khi đã trừ thuế GTGT phải nộp tính theo phương pháp trực tiếp) với chi phí khác phát sinh trong kỳ báo cáo.</p>\n<p>Mã số 40 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a> - <a class=\"xref\" data-form=\"B02-DN\" data-line=\"32\" data-ref=\"line\" href=\"#ms-32\">Mã số 32</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-40",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "50",
+   "anchor": "ms-50",
+   "label": "15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "30",
+    "40"
+   ],
+   "parent": "60",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-50",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"50\"><span class=\"bctc-formula-lhs\">50</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"30\" href=\"#ms-30\" title=\"11. Lợi nhuận thuần từ hoạt động kinh doanh {30 = 20 +21 + 22 - (23 + 25 + 26)}\">30</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"40\" href=\"#ms-40\" title=\"14. Lợi nhuận khác (40 = 31 - 32)\">40</a></p>",
+   "formula": "50 = 30 + 40",
+   "guidanceHtml": "<p><strong><em>3.16. Tổng lợi nhuận kế toán trước thuế (Mã số 50):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng số lợi nhuận kế toán thực hiện trong năm báo cáo của doanh nghiệp trước khi trừ chi phí thuế thu nhập doanh nghiệp từ hoạt động kinh doanh, hoạt động khác phát sinh trong kỳ báo cáo.</p>\n<p>Mã số 50 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"30\" data-ref=\"line\" href=\"#ms-30\">Mã số 30</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"40\" data-ref=\"line\" href=\"#ms-40\">Mã số 40</a>.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-50",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "51",
+   "anchor": "ms-51",
+   "label": "16. Chi phí thuế TNDN hiện hành",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "60",
+   "accounts": [
+    {
+     "account": "8211",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8211",
+     "title": "TK 8211 - Chi phí thuế TNDN hiện hành"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-51",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.17. Chi phí thuế thu nhập doanh nghiệp hiện hành (Mã số 51):</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí thuế thu nhập doanh nghiệp hiện hành phát sinh trong năm báo cáo. Số liệu để ghi vào chỉ tiêu này được cán cứ vào tổng số phát sinh bên Có của <a class=\"xref\" data-account=\"8211\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8211\">Tài khoản 8211</a> - Chi phí thuế thu nhập doanh nghiệp hiện hành đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh hoặc căn cứ vào số phát sinh bên Nợ của <a class=\"xref\" data-account=\"8211\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8211\">Tài khoản 8211</a> - Chi phí thuế thu nhập doanh nghiệp hiện hành đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo (trường hợp này số liệu được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...)).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-51",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "52",
+   "anchor": "ms-52",
+   "label": "17. Chi phí thuế TNDN hoãn lại",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": "60",
+   "accounts": [
+    {
+     "account": "8212",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8212",
+     "title": "TK 8212 - Chi phí thuế TNDN hoãn lại"
+    },
+    {
+     "account": "911",
+     "href": "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/",
+     "title": "TK 911 - Xác định kết quả kinh doanh"
+    }
+   ],
+   "guidanceAnchor": "pp-ms-52",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.18. Chi phí thuế thu nhập doanh nghiệp hoãn lại (Mã số 52):</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí thuế thu nhập doanh nghiệp hoãn lại hoặc thu nhập thuế thu nhập hoãn lại phát sinh trong năm báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào tổng số phát sinh bên Có của <a class=\"xref\" data-account=\"8212\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8212\">Tài khoản 8212</a> - Chi phí thuế thu nhập doanh nghiệp hoãn lại đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a>- Xác định kết quả kinh doanh hoặc căn cứ vào số phát sinh bên Nợ của <a class=\"xref\" data-account=\"8212\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8212\">Tài khoản 8212</a> - Chi phí thuế thu nhập doanh nghiệp hoãn lại đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo (trường hợp này số liệu được ghi vào chỉ tiêu này bằng số âm dưới hình thức ghi trong ngoặc đơn (…)).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-52",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "60",
+   "anchor": "ms-60",
+   "label": "18. Lợi nhuận sau thuế thu nhập doanh nghiệp (60 = 50 - 51 - 52)",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "50",
+    "51",
+    "52"
+   ],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-60",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"60\"><span class=\"bctc-formula-lhs\">60</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"50\" href=\"#ms-50\" title=\"15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)\">50</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"51\" href=\"#ms-51\" title=\"16. Chi phí thuế TNDN hiện hành\">51</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"52\" href=\"#ms-52\" title=\"17. Chi phí thuế TNDN hoãn lại\">52</a></p>",
+   "formula": "60 = 50 − 51 − 52",
+   "guidanceHtml": "<p><strong><em>3.19. Lợi nhuận sau thuế thu nhập doanh nghiệp (Mã số 60):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng số lợi nhuận thuần (hoặc lỗ) sau thuế từ các hoạt động của doanh nghiệp (sau khi trừ chi phí thuế thu nhập doanh nghiệp) phát sinh trong năm báo cáo.</p>\n<p>Mã số 60 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a> - (<a class=\"xref\" data-form=\"B02-DN\" data-line=\"51\" data-ref=\"line\" href=\"#ms-51\">Mã số 51</a>+ <a class=\"xref\" data-form=\"B02-DN\" data-line=\"52\" data-ref=\"line\" href=\"#ms-52\">Mã số 52</a>).</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-60",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "70",
+   "anchor": "ms-70",
+   "label": "19. Lãi cơ bản trên cổ phiếu (*)",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-70",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.20. Lãi cơ bản trên cổ phiếu (Mã số 70):</em></strong></p>\n<p>Chỉ tiêu này phản ánh lãi cơ bản trên cổ phiếu, chưa tính đến các công cụ được phát hành trong tương lai có khả năng pha loãng giá trị cổ phiếu. Chỉ tiêu này được trình bày trên Báo cáo tài chính của công ty cổ phần là doanh nghiệp độc lập. Đối với công ty mẹ là công ty cổ phần, chỉ tiêu này chỉ được trình bày trên Báo cáo tài chính hợp nhất, không trình bày trên Báo cáo tài chính riêng của công ty mẹ.</p>\n<p>Trường hợp Quỹ khen thưởng, phúc lợi được trích từ lợi nhuận sau thuế, lãi cơ bản trên cổ phiếu được xác định theo công thức sau:</p>\n<table>\n<tr><td rowspan=\"2\">Lãi cơ bản trên cổ phiếu</td><td rowspan=\"2\">=</td><td>Lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông</td><td>-</td><td>Số trích quỹ khen thưởng, phúc lợi</td></tr>\n<tr><td colspan=\"3\">Số lượng bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ</td></tr>\n</table>\n<p>Việc xác định lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông và số lượng bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ được thực hiện theo hướng dẫn của Thông tư số 21/2006/TT-BTC ngày 20/3/2006 của Bộ Tài chính và các văn bản sửa đổi, bổ sung thay thế (nếu có).</p>\n<p>Số trích quỹ khen thưởng, phúc lợi là số ước tính Quỹ khen thưởng, phúc lợi trích trong năm báo cáo, nếu năm sau số trích Quỹ khen thưởng, phúc lợi được phê duyệt có chênh lệch với số đã ước tính của năm báo cáo, khoản chênh lệch đó được điều chỉnh hồi tố, tính vào lãi cơ bản trên cổ phiếu của năm trước.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-70",
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "71",
+   "anchor": "ms-71",
+   "label": "20. Lãi suy giảm trên cổ phiếu (*)",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-71",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": "<p><strong><em>3.21. Lãi suy giảm trên cổ phiếu (Mã số 71)</em></strong></p>\n<p>3.21.1. Chỉ tiêu này phản ánh lãi suy giảm trên cổ phiếu, có tính đến sự tác động của các công cụ trong tương lai có thể được chuyển đổi thành cổ phiếu và pha loãng giá trị cổ phiếu.</p>\n<p>Chỉ tiêu này được trình bày trên Báo cáo tài chính của công ty cổ phần là doanh nghiệp độc lập. Đối với công ty mẹ là công ty cổ phần, chỉ tiêu này chỉ được trình bày trên Báo cáo tài chính hợp nhất, không trình bày trên Báo cáo tài chính riêng của công ty mẹ.</p>\n<p>3.21.2. Lãi suy giảm trên cổ phiếu được xác định như sau:</p>\n<table>\n<tr><td rowspan=\"2\">Lãi suy giảm trên cổ phiếu</td><td rowspan=\"2\">=</td><td>Lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông</td><td>-</td><td>Số trích quỹ khen thưởng, phúc lợi</td></tr>\n<tr><td>Số bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ</td><td>+</td><td>Số lượng cổ phiếu phổ thông dự kiến được phát hành thêm</td></tr>\n</table>\n<p>Số trích quỹ khen thưởng, phúc lợi là số ước tính Quỹ khen thưởng, phúc lợi trích trong năm báo cáo, nếu năm sau số trích Quỹ khen thưởng, phúc lợi được phê duyệt có chênh lệch với số đã ước tính của năm báo cáo, khoản chênh lệch đó được điều chỉnh hồi tố, tính vào lãi suy giảm trên cổ phiếu của năm trước.</p>\n<p>3.21.3. Xác định lợi nhuận (hoặc lỗ) phân bổ cho cổ đông sở hữu cổ phiếu phổ thông để tính lãi suy giảm trên cổ phiếu:</p>\n<table>\n<tr><td>Lợi nhuận hoặc lỗ phân bổ cho cổ phiếu phổ thông</td><td>=</td><td>Lợi nhuận hoặc lỗ sau thuế TNDN</td><td>-</td><td>Các khoản điều chỉnh giảm</td><td>+</td><td>Các khoản điều chỉnh tăng</td></tr>\n</table>\n<p>Trường hợp công ty trình bày lãi cơ bản trên cổ phiếu trên Báo cáo tài chính hợp nhất thì lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp trong kỳ là lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp được tính trên cơ sở thông tin hợp nhất. Trường hợp công ty trình bày trên Báo cáo tài chính riêng thì lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp trong kỳ là lợi nhuận hoặc lỗ sau thuế của riêng công ty.</p>\n<p>a) Các khoản điều chỉnh giảm lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp để tính lợi nhuận hoặc lỗ phân bổ cho cổ phiếu phổ thông khi xác định lãi suy giảm trên cổ phiếu.</p>\n<p>- Cổ tức của cổ phiếu ưu đãi: cổ tức của cổ phiếu ưu đãi bao gồm: cổ tức của cổ phiếu ưu đãi không lũy kế được thông báo trong kỳ báo cáo và cổ tức của cổ phiếu ưu đãi lũy kế phát sinh trong kỳ báo cáo. Cổ tức của cổ phiếu ưu đãi được tính như sau:</p>\n<table>\n<tr><td>Cổ tức của cổ phiếu ưu đãi</td><td>=</td><td>Tỷ lệ cổ tức của cổ phiếu ưu đãi</td><td>x</td><td>Mệnh giá cổ phiếu ưu đãi</td></tr>\n</table>\n<p>- Khoản chênh lệch lớn hơn giữa giá trị hợp lý của khoản thanh toán cho người sở hữu với giá trị ghi số của cổ phiếu ưu đãi khi công ty cổ phần mua lại cổ phiếu ưu đãi của người sở hữu.</p>\n<p>- Khoản chênh lệch lớn hơn giữa giá trị hợp lý của cổ phiếu phổ thông hoặc các khoản thanh toán khác thực hiện theo điều kiện chuyển đổi có lợi tại thời điểm thanh toán với giá trị hợp lý của cổ phiếu phổ thông được phát hành theo điều kiện chuyển đổi gốc.</p>\n<p>- Các khoản cổ tức hoặc các khoản khác liên quan tới cổ phiếu phổ thông tiềm năng có tác động suy giảm;</p>\n<p>- Các khoản lãi được ghi nhận trong kỳ liên quan tới cổ phiếu phổ thông tiềm năng có tác động suy giảm; và</p>\n<p>- Các yếu tố khác làm giảm lợi nhuận sau thuế nếu chuyển đổi cổ phiếu phổ thông tiềm năng có tác động suy giảm thành cổ phiếu phổ thông. Ví dụ, các khoản chi phí để chuyển đổi trái phiếu chuyển đổi thành cổ phiếu phổ thông làm giảm lợi nhuận sau thuế thu nhập doanh nghiệp trong kỳ.</p>\n<p>b) Xác định các khoản điều chỉnh tăng lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp:</p>\n<p>- Khoản chênh lệch lớn hơn giữa giá trị hợp lý của khoản thanh toán cho người sở hữu với giá trị ghi sổ của cổ phiếu ưu đãi khi công ty cổ phần mua lại cổ phiếu ưu đãi của người sở hữu.</p>\n<p>- Các yếu tố làm tăng lợi nhuận sau thuế nếu chuyển đổi cổ phiếu phổ thông tiềm năng có tác động suy giảm thành cổ phiếu phổ thông. Ví dụ, khi chuyển đổi trái phiếu chuyển đổi thành cổ phiếu phổ thông thì doanh nghiệp sẽ được giảm chi phí lãi vay liên quan tới trái phiếu chuyển đổi và làm tăng lợi nhuận sau thuế thu nhập doanh nghiệp trong kỳ.</p>\n<p>3.21.4. Số lượng cổ phiếu để tính lãi suy giảm trên cổ phiếu</p>\n<p>Số lượng cổ phiếu để tính lãi suy giảm trên cổ phiếu được xác định là số bình quân gia quyền của cổ phiếu phổ thông lưu hành trong kỳ cộng (+) với số bình quân gia quyền của cổ phiếu phổ thông sẽ được phát hành thêm trong trường hợp tất cả các cổ phiếu phổ thông tiềm năng có tác động suy giảm đều được chuyển đổi thành cổ phiếu phổ thông.</p>\n<p>a) Việc xác định số lượng bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ được thực hiện theo hướng dẫn của Thông tư số 21/2006/TT-BTC ngày 20/3/2006 của Bộ Tài chính và các văn bản sửa đổi, bổ sung, thay thế (nếu có).</p>\n<p>b) Xác định số lượng bình quân gia quyền của cổ phiếu phổ thông sẽ được phát hành thêm trong kỳ</p>\n<p>Cổ phiếu phổ thông sẽ được phát hành thêm trong kỳ được coi là cổ phiếu phổ thông tiềm năng có tác động làm suy giảm lãi trên cổ phiếu, gồm:</p>\n<p>- Quyền chọn mua chứng quyền và các công cụ tương đương;</p>\n<p>- Công cụ tài chính có thể chuyển đổi;</p>\n<p>- Cổ phiếu phổ thông phát hành có điều kiện;</p>\n<p>- Hợp đồng được thanh toán bằng cổ phiếu phổ thông hoặc bằng tiền;</p>\n<p>- Các quyền chọn đã được mua;</p>\n<p>- Quyền chọn bán đã phát hành.</p>\n<p>Việc xác định số lượng cổ phiếu phổ thông sẽ được phát hành thêm trong kỳ được thực hiện theo quy định của Chuẩn mực kế toán Việt Nam số 30 - Lãi trên cổ phiếu.</p>",
+   "guidanceSourceHref": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-71",
+   "seeAlso": null,
+   "note": null
+  }
+ ],
+ "lineItemCount": 21,
+ "contentHtml": "<p><strong>3. Báo cáo kết quả hoạt động kinh doanh năm</strong></p><table>\n<tr><td><strong>Đơn vị báo cáo:……………………….</strong><br/><strong>Địa chỉ:…………………………………</strong></td><td><strong>Mẫu số B 02 - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH</strong></p><p><em>Kỳ kế toán từ ngày.... đến ngày...</em></p><p><em>Đơn vị tính:………..</em></p><table>\n<tr><td><strong>CHỈ TIÊU</strong></td><td><strong>Mã số</strong></td><td><strong>Thuyết minh</strong></td><td><strong>Năm nay</strong></td><td><strong>Năm trước</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td></tr>\n<tr data-line=\"01\" id=\"ms-01\"><td><strong>1. Doanh thu bán hàng và cung cấp dịch vụ</strong></td><td><a class=\"bctc-line-link\" data-line=\"01\" href=\"#pp-ms-01\"><strong>01</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"02\" id=\"ms-02\"><td><strong>2. Các khoản giảm trừ doanh thu</strong></td><td><a class=\"bctc-line-link\" data-line=\"02\" href=\"#pp-ms-02\"><strong>02</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"10\" id=\"ms-10\"><td><strong>3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)</strong></td><td><a class=\"bctc-line-link\" data-line=\"10\" href=\"#pp-ms-10\"><strong>10</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"11\" id=\"ms-11\"><td><strong>4. Giá vốn hàng bán</strong></td><td><a class=\"bctc-line-link\" data-line=\"11\" href=\"#pp-ms-11\"><strong>11</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"20\" id=\"ms-20\"><td><strong>5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10-11)</strong></td><td><a class=\"bctc-line-link\" data-line=\"20\" href=\"#pp-ms-20\"><strong>20</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"21\" id=\"ms-21\"><td><strong>6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư</strong></td><td><a class=\"bctc-line-link\" data-line=\"21\" href=\"#pp-ms-21\"><strong>21</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"22\" id=\"ms-22\"><td><strong>7. Doanh thu hoạt động tài chính</strong></td><td><a class=\"bctc-line-link\" data-line=\"22\" href=\"#pp-ms-22\"><strong>22</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"23\" id=\"ms-23\"><td><strong>8. Chi phí tài chính</strong></td><td><a class=\"bctc-line-link\" data-line=\"23\" href=\"#pp-ms-23\"><strong>23</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"24\" id=\"ms-24\"><td>- <em>Trong đó:</em> Chi phí đi vay</td><td><a class=\"bctc-line-link\" data-line=\"24\" href=\"#pp-ms-24\">24</a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"25\" id=\"ms-25\"><td><strong>9. Chi phí bán hàng</strong></td><td><a class=\"bctc-line-link\" data-line=\"25\" href=\"#pp-ms-25\"><strong>25</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"26\" id=\"ms-26\"><td><strong>10. Chi phí quản lý doanh nghiệp</strong></td><td><a class=\"bctc-line-link\" data-line=\"26\" href=\"#pp-ms-26\"><strong>26</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"30\" id=\"ms-30\"><td><strong>11. Lợi nhuận thuần từ hoạt động kinh doanh {30 = 20 +21 + 22 - (23 + 25 + 26)}</strong></td><td><a class=\"bctc-line-link\" data-line=\"30\" href=\"#pp-ms-30\"><strong>30</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"31\" id=\"ms-31\"><td><strong>12. Thu nhập khác</strong></td><td><a class=\"bctc-line-link\" data-line=\"31\" href=\"#pp-ms-31\"><strong>31</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"32\" id=\"ms-32\"><td><strong>13. Chi phí khác</strong></td><td><a class=\"bctc-line-link\" data-line=\"32\" href=\"#pp-ms-32\"><strong>32</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"40\" id=\"ms-40\"><td><strong>14. Lợi nhuận khác (40 = 31 - 32)</strong></td><td><a class=\"bctc-line-link\" data-line=\"40\" href=\"#pp-ms-40\"><strong>40</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"50\" id=\"ms-50\"><td><strong>15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)</strong></td><td><a class=\"bctc-line-link\" data-line=\"50\" href=\"#pp-ms-50\"><strong>50</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"51\" id=\"ms-51\"><td><strong>16. Chi phí thuế TNDN hiện hành</strong></td><td><a class=\"bctc-line-link\" data-line=\"51\" href=\"#pp-ms-51\"><strong>51</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"52\" id=\"ms-52\"><td><strong>17. Chi phí thuế TNDN hoãn lại</strong></td><td><a class=\"bctc-line-link\" data-line=\"52\" href=\"#pp-ms-52\"><strong>52</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"60\" id=\"ms-60\"><td><strong>18. Lợi nhuận sau thuế thu nhập doanh nghiệp (60 = 50 - 51 - 52)</strong></td><td><a class=\"bctc-line-link\" data-line=\"60\" href=\"#pp-ms-60\"><strong>60</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"70\" id=\"ms-70\"><td><strong>19. Lãi cơ bản trên cổ phiếu (*)</strong></td><td><a class=\"bctc-line-link\" data-line=\"70\" href=\"#pp-ms-70\"><strong>70</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"71\" id=\"ms-71\"><td><strong>20. Lãi suy giảm trên cổ phiếu (*)</strong></td><td><a class=\"bctc-line-link\" data-line=\"71\" href=\"#pp-ms-71\"><strong>71</strong></a></td><td></td><td></td><td></td></tr>\n</table><table>\n<tr><td>(*) Chỉ áp dụng tại công ty cổ phần</td><td></td><td><em>Phê duyệt, ngày... tháng... năm...</em></td></tr>\n<tr><td><strong>NGƯỜI LẬP</strong></td><td><strong>KẾ TOÁN TRƯỞNG</strong></td><td><strong>NGƯỜI ĐẠI DIỆN THEO</strong> <br/><strong>PHÁP LUẬT</strong></td></tr>\n<tr><td><em>(Ký, họ tên)</em></td><td><em>(Ký, họ tên)</em></td><td><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-01\" data-line=\"01\">\n<h3><a href=\"#ms-01\">01</a> 1. Doanh thu bán hàng và cung cấp dịch vụ</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.1. Doanh thu bán hàng và cung cấp dịch vụ (Mã số 01):</em></strong></p>\n<p>- Chỉ tiêu này phản ánh tổng doanh thu bán hàng hóa, sản phẩm (bao gồm cả bán thành phẩm bất động sản và hàng hóa bất động sản); doanh thu bán tài sản sinh học (trừ tài sản sinh học là cây lâu năm cho sản phẩm định kỳ, súc vật làm việc); doanh thu cung cấp dịch vụ (bao gồm cả dịch vụ cho thuê BĐSĐT và TSCĐ) và doanh thu khác trong kỳ báo cáo của doanh nghiệp, số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh chi tiết bên Có của <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ trong kỳ báo cáo.</p>\n<p>Doanh thu bán hàng và cung cấp dịch vụ ghi vào chỉ tiêu này không bao gồm doanh thu thanh lý, nhượng bán BĐSĐT (kể cả BĐSĐT nắm giữ để cho thuê và BĐSĐT nắm giữ chờ tăng giá để bán).</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản doanh thu bán hàng và cung cấp dịch vụ phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<p>- Chỉ tiêu này không bao gồm các loại thuế gián thu, như thuế GTGT (kể cả thuế GTGT nộp theo phương pháp trực tiếp), thuế tiêu thụ đặc biệt, thuế xuất khẩu, thuế bảo vệ môi trường và các loại thuế, phí gián thu khác phát sinh khi bán hàng hóa, cung cấp dịch vụ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">511</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-01\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-02\" data-line=\"02\">\n<h3><a href=\"#ms-02\">02</a> 2. Các khoản giảm trừ doanh thu</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.2. Các khoản giảm trừ doanh thu (Mã số 02):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng hợp các khoản giảm trừ doanh thu trong kỳ kế toán, bao gồm: Các khoản chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh bên Nợ của <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ đối ứng với số phát sinh bên Có của <a class=\"xref\" data-account=\"521\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/521/\">Tài khoản 521</a> - Các khoản giảm trừ doanh thu, chi tiết các khoản chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại trong kỳ báo cáo.</p>\n<p>Chỉ tiêu này không bao gồm khoản giảm trừ của doanh thu bán BĐSĐT (nếu có); các khoản thuế gián thu, phí mà doanh nghiệp không được hưởng phải nộp NSNN (được ghi giảm doanh thu trên sổ kế toán <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ) do các khoản này về bản chất là các khoản thu hộ Nhà nước, không nằm trong cơ cấu doanh thu và không được coi là khoản giảm trừ doanh thu.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">511</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/521/\">521</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-02\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-10\" data-line=\"10\">\n<h3><a href=\"#ms-10\">10</a> 3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"10\"><span class=\"bctc-formula-lhs\">10</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"01\" href=\"#ms-01\" title=\"1. Doanh thu bán hàng và cung cấp dịch vụ\">01</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"02\" href=\"#ms-02\" title=\"2. Các khoản giảm trừ doanh thu\">02</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (Mã số 10):</em></strong></p>\n<p>Chỉ tiêu này phản ánh số doanh thu bán sản phẩm, hàng hóa (bao gồm cả bán thành phẩm bất động sản và hàng hóa bất động sản), doanh thu cung cấp dịch vụ (bao gồm cả dịch vụ cho thuê BĐSĐT và TSCĐ) và doanh thu khác sau khi đã trừ các khoản ước tính giảm trừ doanh thu (chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại) trong kỳ báo cáo, làm căn cứ tính kết quả hoạt động kinh doanh của doanh nghiệp.</p>\n<p>Mã số 10 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"01\" data-ref=\"line\" href=\"#ms-01\">Mã số 01</a> - <a class=\"xref\" data-form=\"B02-DN\" data-line=\"02\" data-ref=\"line\" href=\"#ms-02\">Mã số 02</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-10\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-11\" data-line=\"11\">\n<h3><a href=\"#ms-11\">11</a> 4. Giá vốn hàng bán</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.4. Giá vốn hàng bán (Mã số 11):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng giá vốn của sản phẩm, hàng hóa (bao gồm cả giá vốn của thành phẩm bất động sản và hàng hóa bất động sản); giá vốn tài sản sinh học (trừ tài sản sinh học là cây lâu năm cho sản phẩm định kỳ); chi phí trực tiếp của khối lượng dịch vụ hoàn thành đã cung cấp (bao gồm cả dịch vụ cho thuê BĐSĐT và TSCĐ), chi phí khác được tính vào giá vốn hoặc ghi giảm giá vốn hàng bán trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh chi tiết bên Có của <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán trong kỳ báo cáo đối ứng bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh.</p>\n<p>Giá vốn hàng bán ghi vào chỉ tiêu này không bao gồm giá trị còn lại và chi phí liên quan trực tiếp đến BĐSĐT thanh lý, nhượng bán (kể cả BĐSĐT nắm giữ để cho thuê và BĐSĐT nắm giữ chờ tăng giá để bán).</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản giá vốn hàng bán phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">632</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-11\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-20\" data-line=\"20\">\n<h3><a href=\"#ms-20\">20</a> 5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10-11)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"20\"><span class=\"bctc-formula-lhs\">20</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"10\" href=\"#ms-10\" title=\"3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)\">10</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"11\" href=\"#ms-11\" title=\"4. Giá vốn hàng bán\">11</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (Mã số 20):</em></strong></p>\n<p>Chỉ tiêu này phản ánh số chênh lệch giữa doanh thu thuần về bán sản phẩm, hàng hóa, tài sản sinh học, cung cấp dịch vụ cho thuê BĐSĐT và TSCĐ với giá vốn hàng bán phát sinh trong kỳ báo cáo.</p>\n<p>Mã số 20 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"10\" data-ref=\"line\" href=\"#ms-10\">Mã số 10</a> - <a class=\"xref\" data-form=\"B02-DN\" data-line=\"11\" data-ref=\"line\" href=\"#ms-11\">Mã số 11</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-20\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-21\" data-line=\"21\">\n<h3><a href=\"#ms-21\">21</a> 6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư (Mã số 21):</em></strong></p>\n<p>Chỉ tiêu này phản ánh khoản chênh lệch giữa doanh thu bán, thanh lý BĐSĐT (bao gồm BĐSĐT nắm giữ để cho thuê và BĐSĐT nắm giữ chờ tăng giá để bán) với giá trị còn lại và chi phí bán, thanh lý BĐSĐT trong kỳ. Trường hợp doanh thu bán, thanh lý BĐSĐT cao hơn chi phí bán và giá trị còn lại của BĐSĐT thì chỉ tiêu này trình bày là số dương (+). Trường hợp doanh thu bán, thanh lý BĐSĐT thấp hơn chi phí bán và giá trị còn lại của BĐSĐT thì chỉ tiêu này trình bày là số âm (-). Chi phí bán, thanh lý BĐSĐT là các chi phí liên quan trực tiếp đến bán, thanh lý BĐSĐT trong kỳ của doanh nghiệp.</p>\n<p>Số liệu để ghi vào chỉ tiêu này được căn cứ vào chi tiết số phát sinh bên Nợ của <a class=\"xref\" data-account=\"511\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">Tài khoản 511</a> - Doanh thu bán hàng và cung cấp dịch vụ đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh (nếu lãi) hoặc căn cứ vào chi tiết số phát sinh bên Có của <a class=\"xref\" data-account=\"632\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">Tài khoản 632</a> - Giá vốn hàng bán đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh (nếu lỗ) trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/511/\">511</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/632/\">632</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-21\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-22\" data-line=\"22\">\n<h3><a href=\"#ms-22\">22</a> 7. Doanh thu hoạt động tài chính</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.7. Doanh thu hoạt động tài chính (Mã số 22):</em></strong></p>\n<p>Chỉ tiêu này phản ánh doanh thu hoạt động tài chính phát sinh trong kỳ báo cáo của doanh nghiệp, số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh bên Nợ của <a class=\"xref\" data-account=\"515\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">Tài khoản 515</a> - Doanh thu hoạt động tài chính đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng trường hợp trong kỳ báo cáo, doanh nghiệp có tổng số lãi lớn hơn tổng số lỗ chênh lệch tỷ giá hối đoái do đánh giá lại khoản mục tiền tệ có gốc ngoại tệ cuối kỳ thì doanh nghiệp phải trình bày vào chỉ tiêu này số lãi thuần về chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ cuối kỳ.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản doanh thu hoạt động tài chính phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/515/\">515</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-22\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-23\" data-line=\"23\">\n<h3><a href=\"#ms-23\">23</a> 8. Chi phí tài chính</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.8. Chi phí tài chính (Mã số 23):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng chi phí tài chính phát sinh trong kỳ báo cáo của doanh nghiệp, số liệu để ghi vào chỉ tiêu này là lũy kế số phát sinh bên Có của <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a>- Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng trường hợp trong kỳ báo cáo, doanh nghiệp có tổng số lỗ lớn hơn tổng số lãi chênh lệch tỷ giá hối đoái do đánh giá lại khoản mục tiền tệ có gốc ngoại tệ cuối kỳ thì doanh nghiệp phải trình bày vào chỉ tiêu này số lỗ thuần về chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ cuối kỳ.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản chi phí tài chính phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">635</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-23\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-24\" data-line=\"24\">\n<h3><a href=\"#ms-24\">24</a> - Trong đó: Chi phí đi vay</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.9. Chi phí đi vay (Mã số 24):</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí đi vay phải trả được tính vào chi phí tài chính trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào Sổ kế toán chi tiết <a class=\"xref\" data-account=\"635\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">Tài khoản 635</a> - Chi phí tài chính trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/635/\">635</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-24\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-25\" data-line=\"25\">\n<h3><a href=\"#ms-25\">25</a> 9. Chi phí bán hàng</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.10. Chi phí bán hàng (Mã số 25):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng chi phí bán hàng hóa, sản phẩm, dịch vụ đã cung cấp phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là tổng cộng số phát sinh bên Có của <a class=\"xref\" data-account=\"641\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/641/\">Tài khoản 641</a> - Chi phí bán hàng đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/641/\">641</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-25\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-26\" data-line=\"26\">\n<h3><a href=\"#ms-26\">26</a> 10. Chi phí quản lý doanh nghiệp</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.11. Chi phí quản lý doanh nghiệp (Mã số 26):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng chi phí quản lý doanh nghiệp phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này là tổng cộng số phát sinh bên Có của <a class=\"xref\" data-account=\"642\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/642/\">Tài khoản 642</a> - Chi phí quản lý doanh nghiệp đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/642/\">642</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-26\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-30\" data-line=\"30\">\n<h3><a href=\"#ms-30\">30</a> 11. Lợi nhuận thuần từ hoạt động kinh doanh {30 = 20 +21 + 22 - (23 + 25 + 26)}</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"30\"><span class=\"bctc-formula-lhs\">30</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"20\" href=\"#ms-20\" title=\"5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10-11)\">20</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"21\" href=\"#ms-21\" title=\"6. Lãi/lỗ của hoạt động bán, thanh lý bất động sản đầu tư\">21</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"22\" href=\"#ms-22\" title=\"7. Doanh thu hoạt động tài chính\">22</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"23\" href=\"#ms-23\" title=\"8. Chi phí tài chính\">23</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"25\" href=\"#ms-25\" title=\"9. Chi phí bán hàng\">25</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"26\" href=\"#ms-26\" title=\"10. Chi phí quản lý doanh nghiệp\">26</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.12. Lợi nhuận thuần từ hoạt động kinh doanh (Mã số 30):</em></strong></p>\n<p>Chỉ tiêu này phản ánh kết quả hoạt động kinh doanh của doanh nghiệp trong kỳ báo cáo.</p>\n<p>Mã số 30 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"20\" data-ref=\"line\" href=\"#ms-20\">Mã số 20</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"21\" data-ref=\"line\" href=\"#ms-21\">Mã số 21</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"22\" data-ref=\"line\" href=\"#ms-22\">Mã số 22</a> - (<a class=\"xref\" data-form=\"B02-DN\" data-line=\"23\" data-ref=\"line\" href=\"#ms-23\">Mã số 23</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"25\" data-ref=\"line\" href=\"#ms-25\">Mã số 25</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"26\" data-ref=\"line\" href=\"#ms-26\">Mã số 26</a>).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-30\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-31\" data-line=\"31\">\n<h3><a href=\"#ms-31\">31</a> 12. Thu nhập khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.13. Thu nhập khác (Mã số 31):</em></strong></p>\n<p>Chỉ tiêu này phản ánh các khoản thu nhập khác, phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào tổng số phát sinh bên Nợ của <a class=\"xref\" data-account=\"711\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">Tài khoản 711</a> - Thu nhập khác đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng đối với giao dịch thanh lý, nhượng bán TSCĐ thì số liệu để ghi vào chỉ tiêu này là phần chênh lệch giữa khoản thu từ việc thanh lý, nhượng bán TSCĐ cao hơn giá trị còn lại của TSCĐ và chi phí thanh lý TSCĐ trong kỳ báo cáo.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn vị trực thuộc, các khoản thu nhập khác phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/711/\">711</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-31\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-32\" data-line=\"32\">\n<h3><a href=\"#ms-32\">32</a> 13. Chi phí khác</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.14. Chi phí khác (Mã số 32):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng các khoản chi phí khác phát sinh trong kỳ báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào tổng số phát sinh bên Có của <a class=\"xref\" data-account=\"811\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">Tài khoản 811</a> - Chi phí khác đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo.</p>\n<p>Riêng đối với giao dịch thanh lý, nhượng bán TSCĐ thì số liệu để ghi vào chỉ tiêu này là phần chênh lệch giữa khoản thu từ việc thanh lý, nhượng bán TSCĐ nhỏ hơn giá trị còn lại của TSCĐ và chi phí thanh lý TSCĐ trong kỳ báo cáo.</p>\n<p>Khi doanh nghiệp lập Báo cáo kết quả hoạt động kinh doanh tổng hợp với các đơn trực thuộc, các khoản chi phí khác phát sinh từ các giao dịch nội bộ đều phải loại trừ.</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/811/\">811</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-32\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-40\" data-line=\"40\">\n<h3><a href=\"#ms-40\">40</a> 14. Lợi nhuận khác (40 = 31 - 32)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"40\"><span class=\"bctc-formula-lhs\">40</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"31\" href=\"#ms-31\" title=\"12. Thu nhập khác\">31</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"32\" href=\"#ms-32\" title=\"13. Chi phí khác\">32</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.15. Lợi nhuận khác (Mã số 40):</em></strong></p>\n<p>Chỉ tiêu này phản ánh số chênh lệch giữa thu nhập khác (sau khi đã trừ thuế GTGT phải nộp tính theo phương pháp trực tiếp) với chi phí khác phát sinh trong kỳ báo cáo.</p>\n<p>Mã số 40 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"31\" data-ref=\"line\" href=\"#ms-31\">Mã số 31</a> - <a class=\"xref\" data-form=\"B02-DN\" data-line=\"32\" data-ref=\"line\" href=\"#ms-32\">Mã số 32</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-40\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-50\" data-line=\"50\">\n<h3><a href=\"#ms-50\">50</a> 15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"50\"><span class=\"bctc-formula-lhs\">50</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"30\" href=\"#ms-30\" title=\"11. Lợi nhuận thuần từ hoạt động kinh doanh {30 = 20 +21 + 22 - (23 + 25 + 26)}\">30</a> + <a class=\"xref\" data-ref=\"line\" data-line=\"40\" href=\"#ms-40\" title=\"14. Lợi nhuận khác (40 = 31 - 32)\">40</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.16. Tổng lợi nhuận kế toán trước thuế (Mã số 50):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng số lợi nhuận kế toán thực hiện trong năm báo cáo của doanh nghiệp trước khi trừ chi phí thuế thu nhập doanh nghiệp từ hoạt động kinh doanh, hoạt động khác phát sinh trong kỳ báo cáo.</p>\n<p>Mã số 50 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"30\" data-ref=\"line\" href=\"#ms-30\">Mã số 30</a> + <a class=\"xref\" data-form=\"B02-DN\" data-line=\"40\" data-ref=\"line\" href=\"#ms-40\">Mã số 40</a>.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-50\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-51\" data-line=\"51\">\n<h3><a href=\"#ms-51\">51</a> 16. Chi phí thuế TNDN hiện hành</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.17. Chi phí thuế thu nhập doanh nghiệp hiện hành (Mã số 51):</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí thuế thu nhập doanh nghiệp hiện hành phát sinh trong năm báo cáo. Số liệu để ghi vào chỉ tiêu này được cán cứ vào tổng số phát sinh bên Có của <a class=\"xref\" data-account=\"8211\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8211\">Tài khoản 8211</a> - Chi phí thuế thu nhập doanh nghiệp hiện hành đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh hoặc căn cứ vào số phát sinh bên Nợ của <a class=\"xref\" data-account=\"8211\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8211\">Tài khoản 8211</a> - Chi phí thuế thu nhập doanh nghiệp hiện hành đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo (trường hợp này số liệu được ghi bằng số âm dưới hình thức ghi trong ngoặc đơn (...)).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8211\">8211</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-51\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-52\" data-line=\"52\">\n<h3><a href=\"#ms-52\">52</a> 17. Chi phí thuế TNDN hoãn lại</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.18. Chi phí thuế thu nhập doanh nghiệp hoãn lại (Mã số 52):</em></strong></p>\n<p>Chỉ tiêu này phản ánh chi phí thuế thu nhập doanh nghiệp hoãn lại hoặc thu nhập thuế thu nhập hoãn lại phát sinh trong năm báo cáo. Số liệu để ghi vào chỉ tiêu này được căn cứ vào tổng số phát sinh bên Có của <a class=\"xref\" data-account=\"8212\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8212\">Tài khoản 8212</a> - Chi phí thuế thu nhập doanh nghiệp hoãn lại đối ứng với bên Nợ của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a>- Xác định kết quả kinh doanh hoặc căn cứ vào số phát sinh bên Nợ của <a class=\"xref\" data-account=\"8212\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8212\">Tài khoản 8212</a> - Chi phí thuế thu nhập doanh nghiệp hoãn lại đối ứng với bên Có của <a class=\"xref\" data-account=\"911\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">Tài khoản 911</a> - Xác định kết quả kinh doanh trong kỳ báo cáo (trường hợp này số liệu được ghi vào chỉ tiêu này bằng số âm dưới hình thức ghi trong ngoặc đơn (…)).</p>\n<h4>Tài khoản liên quan</h4><ul class=\"bctc-accounts\"><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/821/#tk-8212\">8212</a></li><li><a class=\"xref\" data-ref=\"account\" href=\"/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/911/\">911</a></li></ul>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-52\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-60\" data-line=\"60\">\n<h3><a href=\"#ms-60\">60</a> 18. Lợi nhuận sau thuế thu nhập doanh nghiệp (60 = 50 - 51 - 52)</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"60\"><span class=\"bctc-formula-lhs\">60</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"50\" href=\"#ms-50\" title=\"15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)\">50</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"51\" href=\"#ms-51\" title=\"16. Chi phí thuế TNDN hiện hành\">51</a> − <a class=\"xref\" data-ref=\"line\" data-line=\"52\" href=\"#ms-52\" title=\"17. Chi phí thuế TNDN hoãn lại\">52</a></p>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.19. Lợi nhuận sau thuế thu nhập doanh nghiệp (Mã số 60):</em></strong></p>\n<p>Chỉ tiêu này phản ánh tổng số lợi nhuận thuần (hoặc lỗ) sau thuế từ các hoạt động của doanh nghiệp (sau khi trừ chi phí thuế thu nhập doanh nghiệp) phát sinh trong năm báo cáo.</p>\n<p>Mã số 60 = <a class=\"xref\" data-form=\"B02-DN\" data-line=\"50\" data-ref=\"line\" href=\"#ms-50\">Mã số 50</a> - (<a class=\"xref\" data-form=\"B02-DN\" data-line=\"51\" data-ref=\"line\" href=\"#ms-51\">Mã số 51</a>+ <a class=\"xref\" data-form=\"B02-DN\" data-line=\"52\" data-ref=\"line\" href=\"#ms-52\">Mã số 52</a>).</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-60\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-70\" data-line=\"70\">\n<h3><a href=\"#ms-70\">70</a> 19. Lãi cơ bản trên cổ phiếu (*)</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.20. Lãi cơ bản trên cổ phiếu (Mã số 70):</em></strong></p>\n<p>Chỉ tiêu này phản ánh lãi cơ bản trên cổ phiếu, chưa tính đến các công cụ được phát hành trong tương lai có khả năng pha loãng giá trị cổ phiếu. Chỉ tiêu này được trình bày trên Báo cáo tài chính của công ty cổ phần là doanh nghiệp độc lập. Đối với công ty mẹ là công ty cổ phần, chỉ tiêu này chỉ được trình bày trên Báo cáo tài chính hợp nhất, không trình bày trên Báo cáo tài chính riêng của công ty mẹ.</p>\n<p>Trường hợp Quỹ khen thưởng, phúc lợi được trích từ lợi nhuận sau thuế, lãi cơ bản trên cổ phiếu được xác định theo công thức sau:</p>\n<table>\n<tr><td rowspan=\"2\">Lãi cơ bản trên cổ phiếu</td><td rowspan=\"2\">=</td><td>Lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông</td><td>-</td><td>Số trích quỹ khen thưởng, phúc lợi</td></tr>\n<tr><td colspan=\"3\">Số lượng bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ</td></tr>\n</table>\n<p>Việc xác định lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông và số lượng bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ được thực hiện theo hướng dẫn của Thông tư số 21/2006/TT-BTC ngày 20/3/2006 của Bộ Tài chính và các văn bản sửa đổi, bổ sung thay thế (nếu có).</p>\n<p>Số trích quỹ khen thưởng, phúc lợi là số ước tính Quỹ khen thưởng, phúc lợi trích trong năm báo cáo, nếu năm sau số trích Quỹ khen thưởng, phúc lợi được phê duyệt có chênh lệch với số đã ước tính của năm báo cáo, khoản chênh lệch đó được điều chỉnh hồi tố, tính vào lãi cơ bản trên cổ phiếu của năm trước.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-70\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-71\" data-line=\"71\">\n<h3><a href=\"#ms-71\">71</a> 20. Lãi suy giảm trên cổ phiếu (*)</h3>\n<h4>Nội dung và phương pháp lập</h4><p><strong><em>3.21. Lãi suy giảm trên cổ phiếu (Mã số 71)</em></strong></p>\n<p>3.21.1. Chỉ tiêu này phản ánh lãi suy giảm trên cổ phiếu, có tính đến sự tác động của các công cụ trong tương lai có thể được chuyển đổi thành cổ phiếu và pha loãng giá trị cổ phiếu.</p>\n<p>Chỉ tiêu này được trình bày trên Báo cáo tài chính của công ty cổ phần là doanh nghiệp độc lập. Đối với công ty mẹ là công ty cổ phần, chỉ tiêu này chỉ được trình bày trên Báo cáo tài chính hợp nhất, không trình bày trên Báo cáo tài chính riêng của công ty mẹ.</p>\n<p>3.21.2. Lãi suy giảm trên cổ phiếu được xác định như sau:</p>\n<table>\n<tr><td rowspan=\"2\">Lãi suy giảm trên cổ phiếu</td><td rowspan=\"2\">=</td><td>Lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông</td><td>-</td><td>Số trích quỹ khen thưởng, phúc lợi</td></tr>\n<tr><td>Số bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ</td><td>+</td><td>Số lượng cổ phiếu phổ thông dự kiến được phát hành thêm</td></tr>\n</table>\n<p>Số trích quỹ khen thưởng, phúc lợi là số ước tính Quỹ khen thưởng, phúc lợi trích trong năm báo cáo, nếu năm sau số trích Quỹ khen thưởng, phúc lợi được phê duyệt có chênh lệch với số đã ước tính của năm báo cáo, khoản chênh lệch đó được điều chỉnh hồi tố, tính vào lãi suy giảm trên cổ phiếu của năm trước.</p>\n<p>3.21.3. Xác định lợi nhuận (hoặc lỗ) phân bổ cho cổ đông sở hữu cổ phiếu phổ thông để tính lãi suy giảm trên cổ phiếu:</p>\n<table>\n<tr><td>Lợi nhuận hoặc lỗ phân bổ cho cổ phiếu phổ thông</td><td>=</td><td>Lợi nhuận hoặc lỗ sau thuế TNDN</td><td>-</td><td>Các khoản điều chỉnh giảm</td><td>+</td><td>Các khoản điều chỉnh tăng</td></tr>\n</table>\n<p>Trường hợp công ty trình bày lãi cơ bản trên cổ phiếu trên Báo cáo tài chính hợp nhất thì lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp trong kỳ là lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp được tính trên cơ sở thông tin hợp nhất. Trường hợp công ty trình bày trên Báo cáo tài chính riêng thì lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp trong kỳ là lợi nhuận hoặc lỗ sau thuế của riêng công ty.</p>\n<p>a) Các khoản điều chỉnh giảm lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp để tính lợi nhuận hoặc lỗ phân bổ cho cổ phiếu phổ thông khi xác định lãi suy giảm trên cổ phiếu.</p>\n<p>- Cổ tức của cổ phiếu ưu đãi: cổ tức của cổ phiếu ưu đãi bao gồm: cổ tức của cổ phiếu ưu đãi không lũy kế được thông báo trong kỳ báo cáo và cổ tức của cổ phiếu ưu đãi lũy kế phát sinh trong kỳ báo cáo. Cổ tức của cổ phiếu ưu đãi được tính như sau:</p>\n<table>\n<tr><td>Cổ tức của cổ phiếu ưu đãi</td><td>=</td><td>Tỷ lệ cổ tức của cổ phiếu ưu đãi</td><td>x</td><td>Mệnh giá cổ phiếu ưu đãi</td></tr>\n</table>\n<p>- Khoản chênh lệch lớn hơn giữa giá trị hợp lý của khoản thanh toán cho người sở hữu với giá trị ghi số của cổ phiếu ưu đãi khi công ty cổ phần mua lại cổ phiếu ưu đãi của người sở hữu.</p>\n<p>- Khoản chênh lệch lớn hơn giữa giá trị hợp lý của cổ phiếu phổ thông hoặc các khoản thanh toán khác thực hiện theo điều kiện chuyển đổi có lợi tại thời điểm thanh toán với giá trị hợp lý của cổ phiếu phổ thông được phát hành theo điều kiện chuyển đổi gốc.</p>\n<p>- Các khoản cổ tức hoặc các khoản khác liên quan tới cổ phiếu phổ thông tiềm năng có tác động suy giảm;</p>\n<p>- Các khoản lãi được ghi nhận trong kỳ liên quan tới cổ phiếu phổ thông tiềm năng có tác động suy giảm; và</p>\n<p>- Các yếu tố khác làm giảm lợi nhuận sau thuế nếu chuyển đổi cổ phiếu phổ thông tiềm năng có tác động suy giảm thành cổ phiếu phổ thông. Ví dụ, các khoản chi phí để chuyển đổi trái phiếu chuyển đổi thành cổ phiếu phổ thông làm giảm lợi nhuận sau thuế thu nhập doanh nghiệp trong kỳ.</p>\n<p>b) Xác định các khoản điều chỉnh tăng lợi nhuận hoặc lỗ sau thuế thu nhập doanh nghiệp:</p>\n<p>- Khoản chênh lệch lớn hơn giữa giá trị hợp lý của khoản thanh toán cho người sở hữu với giá trị ghi sổ của cổ phiếu ưu đãi khi công ty cổ phần mua lại cổ phiếu ưu đãi của người sở hữu.</p>\n<p>- Các yếu tố làm tăng lợi nhuận sau thuế nếu chuyển đổi cổ phiếu phổ thông tiềm năng có tác động suy giảm thành cổ phiếu phổ thông. Ví dụ, khi chuyển đổi trái phiếu chuyển đổi thành cổ phiếu phổ thông thì doanh nghiệp sẽ được giảm chi phí lãi vay liên quan tới trái phiếu chuyển đổi và làm tăng lợi nhuận sau thuế thu nhập doanh nghiệp trong kỳ.</p>\n<p>3.21.4. Số lượng cổ phiếu để tính lãi suy giảm trên cổ phiếu</p>\n<p>Số lượng cổ phiếu để tính lãi suy giảm trên cổ phiếu được xác định là số bình quân gia quyền của cổ phiếu phổ thông lưu hành trong kỳ cộng (+) với số bình quân gia quyền của cổ phiếu phổ thông sẽ được phát hành thêm trong trường hợp tất cả các cổ phiếu phổ thông tiềm năng có tác động suy giảm đều được chuyển đổi thành cổ phiếu phổ thông.</p>\n<p>a) Việc xác định số lượng bình quân gia quyền của cổ phiếu phổ thông đang lưu hành trong kỳ được thực hiện theo hướng dẫn của Thông tư số 21/2006/TT-BTC ngày 20/3/2006 của Bộ Tài chính và các văn bản sửa đổi, bổ sung, thay thế (nếu có).</p>\n<p>b) Xác định số lượng bình quân gia quyền của cổ phiếu phổ thông sẽ được phát hành thêm trong kỳ</p>\n<p>Cổ phiếu phổ thông sẽ được phát hành thêm trong kỳ được coi là cổ phiếu phổ thông tiềm năng có tác động làm suy giảm lãi trên cổ phiếu, gồm:</p>\n<p>- Quyền chọn mua chứng quyền và các công cụ tương đương;</p>\n<p>- Công cụ tài chính có thể chuyển đổi;</p>\n<p>- Cổ phiếu phổ thông phát hành có điều kiện;</p>\n<p>- Hợp đồng được thanh toán bằng cổ phiếu phổ thông hoặc bằng tiền;</p>\n<p>- Các quyền chọn đã được mua;</p>\n<p>- Quyền chọn bán đã phát hành.</p>\n<p>Việc xác định số lượng cổ phiếu phổ thông sẽ được phát hành thêm trong kỳ được thực hiện theo quy định của Chuẩn mực kế toán Việt Nam số 30 - Lãi trên cổ phiếu.</p>\n<p class=\"bctc-source\"><a href=\"/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-2/#pp-b02-dn-71\">Nguyên văn trong Phụ lục IV, Mục 2 ›</a></p>\n</section>\n</section>",
+ "wordCount": 5002,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}

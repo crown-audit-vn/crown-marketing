@@ -1,0 +1,11 @@
+{
+ "id": "home",
+ "path": "/",
+ "section": "home",
+ "docType": "crown_original",
+ "title": "Trang chủ thư viện",
+ "metadata": null,
+ "contentHtml": null,
+ "wordCount": 0,
+ "instructions": "Trang không chứa văn bản pháp luật chính thức. CloudAgent/Crown tự viết nội dung 100% nguyên bản cho Crown."
+}

@@ -1,0 +1,94 @@
+{
+ "id": "ke-toan__che-do-ke-toan__tt99-2025__bctc__b01a-dn",
+ "path": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01a-dn/",
+ "section": "tt99-2025",
+ "docType": "bctc",
+ "title": "Báo cáo tình hình tài chính giữa niên độ (dạng đầy đủ) - B01a-DN",
+ "sourceNote": "Trích nguyên văn biểu mẫu từ Phụ lục IV, Mục 1 của Thông tư 99/2025/TT-BTC",
+ "verbatimSourcePath": "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-4/muc-1/",
+ "lineItems": [
+  {
+   "code": "100",
+   "anchor": "ms-100",
+   "label": "A - TÀI SẢN NGẮN HẠN (100)=110+120+130+140+150",
+   "level": 0,
+   "isTotal": true,
+   "children": [
+    "110",
+    "120",
+    "130",
+    "140",
+    "150"
+   ],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-100",
+   "formulaHtml": "<p class=\"bctc-formula\" data-line=\"100\"><span class=\"bctc-formula-lhs\">100</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"110\" href=\"#ms-110\" title=\"I. Tiền và các khoản tương đương tiền\">110</a> + 120 + 130 + 140 + 150</p>",
+   "formula": "100 = 110 + 120 + 130 + 140 + 150",
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": null,
+   "note": null
+  },
+  {
+   "code": "110",
+   "anchor": "ms-110",
+   "label": "I. Tiền và các khoản tương đương tiền",
+   "level": 1,
+   "isTotal": false,
+   "children": [],
+   "parent": "100",
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-110",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-110",
+    "code": "110",
+    "form": "B01-DN"
+   },
+   "note": null
+  },
+  {
+   "code": "111",
+   "anchor": "ms-111",
+   "label": "1 .Tiền",
+   "level": 0,
+   "isTotal": false,
+   "children": [],
+   "parent": null,
+   "accounts": [],
+   "guidanceAnchor": "pp-ms-111",
+   "formulaHtml": null,
+   "formula": null,
+   "guidanceHtml": null,
+   "guidanceSourceHref": null,
+   "seeAlso": {
+    "href": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-111",
+    "code": "111",
+    "form": "B01-DN"
+   },
+   "note": null
+  }
+ ],
+ "lineItemCount": 3,
+ "contentHtml": "<p><strong>7. Báo cáo tình hình tài chính giữa niên độ (dạng đầy đủ)</strong></p><table id=\"mau-b01a-dn\">\n<tr><td><strong>Đơn vị báo cáo:………………</strong><br/><strong>Địa chỉ:…………………………</strong></td><td><strong>Mẫu số B 01a - DN</strong><br/><em>(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)</em></td></tr>\n</table><p><strong>BÁO CÁO TÌNH HÌNH TÀI CHÍNH GIỮA NIÊN ĐỘ</strong></p><p><strong>(Dạng đầy đủ)</strong></p><p><strong><em>Tại ngày.... tháng.... năm………</em></strong></p><p><em>Đơn vị tính:………</em></p><table>\n<tr><td><strong>TÀI SẢN</strong></td><td><strong>Mã số</strong></td><td><strong>Thuyết minh</strong></td><td><strong>Số cuối quý</strong></td><td><strong>Số đầu năm</strong></td></tr>\n<tr><td><em>1</em></td><td><em>2</em></td><td><em>3</em></td><td><em>4</em></td><td><em>5</em></td></tr>\n<tr data-line=\"100\" id=\"ms-100\"><td><strong>A - TÀI SẢN NGẮN HẠN (100)=110+120+130+140+150</strong></td><td><a class=\"bctc-line-link\" data-line=\"100\" href=\"#pp-ms-100\"><strong>100</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"110\" id=\"ms-110\"><td><strong>I. Tiền và các khoản tương đương tiền</strong></td><td><a class=\"bctc-line-link\" data-line=\"110\" href=\"#pp-ms-110\"><strong>110</strong></a></td><td></td><td></td><td></td></tr>\n<tr data-line=\"111\" id=\"ms-111\"><td>1 .Tiền</td><td><a class=\"bctc-line-link\" data-line=\"111\" href=\"#pp-ms-111\">111</a></td><td></td><td></td><td></td></tr>\n<tr><td>... (*)</td><td></td><td></td><td></td><td></td></tr>\n</table><p><em>Phê duyệt, ngày... tháng... năm ...</em></p><table>\n<tr><td><strong>NGƯỜI LẬP</strong><br/><em>(Ký, họ tên)</em></td><td><strong>KẾ TOÁN TRƯỞNG</strong><br/><em>(Ký, họ tên)</em></td><td><strong>NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT</strong><br/><em>(Ký, họ tên, đóng dấu)</em></td></tr>\n</table>\n<section class=\"bctc-guidance\" id=\"pp-store\"><h2>Nội dung và phương pháp lập từng chỉ tiêu</h2>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-100\" data-line=\"100\">\n<h3><a href=\"#ms-100\">100</a> A - TÀI SẢN NGẮN HẠN (100)=110+120+130+140+150</h3>\n<h4>Công thức</h4><p class=\"bctc-formula\" data-line=\"100\"><span class=\"bctc-formula-lhs\">100</span> = <a class=\"xref\" data-ref=\"line\" data-line=\"110\" href=\"#ms-110\" title=\"I. Tiền và các khoản tương đương tiền\">110</a> + 120 + 130 + 140 + 150</p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-110\" data-line=\"110\">\n<h3><a href=\"#ms-110\">110</a> I. Tiền và các khoản tương đương tiền</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 110, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-110\">xem hướng dẫn ›</a></p>\n</section>\n<section class=\"bctc-line-guidance\" id=\"pp-ms-111\" data-line=\"111\">\n<h3><a href=\"#ms-111\">111</a> 1 .Tiền</h3>\n<p class=\"bctc-seealso\">Phương pháp lập: theo chỉ tiêu Mã số 111, Mẫu B01-DN <a href=\"/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/#ms-111\">xem hướng dẫn ›</a></p>\n</section>\n</section>",
+ "wordCount": 201,
+ "metadata": {
+  "documentNumber": "99/2025/TT-BTC",
+  "documentTitle": "Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp",
+  "documentType": "Thông tư",
+  "issuingAuthority": "Bộ Tài chính",
+  "issueDate": "2025-10-27",
+  "effectiveDate": "2026-01-01",
+  "status": "Còn hiệu lực",
+  "replaces": [
+   "200/2014/TT-BTC",
+   "75/2015/TT-BTC",
+   "53/2016/TT-BTC",
+   "195/2012/TT-BTC"
+  ]
+ }
+}
