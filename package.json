@@ -49,6 +49,7 @@
   "devDependencies": {
     "googleapis": "^190.0.0",
     "linkedom": "^0.18.15",
+    "playwright": "^1.66.1",
     "serve": "^14.2.4",
     "vercel": "^67.0.0"
   }
