@@ -245,18 +245,22 @@ h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;font-weight:700;color:v
 .term-popover.open{display:block}
 .term-popover h4{margin:0 0 8px;font-size:15px}
 
-/* BCTC drawer */
+/* BCTC drawer — clip reveal (not translateX) so the box never extends past the viewport */
 .bctc-drawer{
-  position:fixed;top:0;right:0;bottom:0;
+  position:fixed;top:0;right:0;bottom:0;left:auto;
   width:min(480px,100vw);max-width:100vw;
   box-sizing:border-box;
+  margin:0;
   background:#fff;border-left:1px solid var(--line);box-shadow:-8px 0 32px rgba(0,0,0,.08);z-index:900;
-  transform:translateX(100%);transition:transform .25s ease;
+  clip-path:inset(0 0 0 100%);
+  transition:clip-path .25s ease;
   overflow-x:hidden;overflow-y:auto;
   padding:calc(var(--header-h) + 16px) 16px 24px;
+  pointer-events:none;
 }
-.bctc-drawer.open{transform:translateX(0)}
-.bctc-drawer h3{word-wrap:break-word;overflow-wrap:anywhere;padding-right:40px}
+.bctc-drawer.open{clip-path:inset(0 0 0 0);pointer-events:auto}
+.bctc-drawer h3,.bctc-drawer p{word-wrap:break-word;overflow-wrap:anywhere;max-width:100%}
+.bctc-drawer h3{margin:0 40px 12px 0;padding-right:0}
 .bctc-drawer-close{
   position:absolute;top:calc(var(--header-h) + 12px);right:12px;
   border:none;background:var(--cream);border-radius:8px;padding:6px 10px;cursor:pointer;z-index:1;

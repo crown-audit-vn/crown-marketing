@@ -35,6 +35,20 @@ await page.waitForFunction(
 );
 await page.click('a.bctc-line-link[data-line="110"]');
 await page.waitForSelector("#bctcDrawer.open");
+await page.waitForFunction(() => {
+  const drawer = document.getElementById("bctcDrawer");
+  const close = drawer?.querySelector(".bctc-drawer-close");
+  if (!drawer?.classList.contains("open") || !close) return false;
+  const dr = drawer.getBoundingClientRect();
+  const cr = close.getBoundingClientRect();
+  const w = window.innerWidth;
+  return (
+    dr.right <= w &&
+    dr.left >= 0 &&
+    cr.right <= w &&
+    drawer.scrollWidth <= drawer.clientWidth
+  );
+});
 await page.screenshot({ path: `${out}/upgrade-b01.png` });
 await page.setViewportSize({ width: 1440, height: 900 });
 console.log("saved upgrade-b01.png");

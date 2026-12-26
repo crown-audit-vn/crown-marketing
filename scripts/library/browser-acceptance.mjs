@@ -93,8 +93,23 @@ async function main() {
     null,
     { timeout: 15000 }
   );
+  await page.setViewportSize({ width: 1280, height: 900 });
   await page.click('a.bctc-line-link[data-line="110"]');
   await page.waitForSelector("#bctcDrawer.open", { timeout: 5000 });
+  await page.waitForFunction(() => {
+    const drawer = document.getElementById("bctcDrawer");
+    const close = drawer?.querySelector(".bctc-drawer-close");
+    if (!drawer || !close) return false;
+    const dr = drawer.getBoundingClientRect();
+    const cr = close.getBoundingClientRect();
+    const w = window.innerWidth;
+    return (
+      dr.right <= w &&
+      dr.left >= 0 &&
+      cr.right <= w &&
+      drawer.scrollWidth <= drawer.clientWidth
+    );
+  });
 
   // Glossary popover click + link
   await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });
