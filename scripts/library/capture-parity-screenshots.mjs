@@ -35,11 +35,7 @@ await snap("parity-b01-drawer.png", "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-
     () => window.CROWN_LIBRARY?.bctcLines && Object.keys(window.CROWN_LIBRARY.bctcLines).length > 0
   );
   await page.click('a.bctc-line-link[data-line="110"]');
-  await page.waitForSelector("#bctcDrawer.open");
-  await page.waitForFunction(() => {
-    const drawer = document.getElementById("bctcDrawer");
-    return drawer?.dataset.transitionState === "open" || drawer?.classList.contains("open");
-  });
+  await page.waitForSelector("#bpanel.open");
   await page.waitForTimeout(300);
 });
 

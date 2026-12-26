@@ -1,0 +1,160 @@
+import { esc, escAttr } from "./escape.mjs";
+import { icon } from "./icon.mjs";
+
+export function buildHeader(pagePath) {
+  const keOn = pagePath.startsWith("/ke-toan");
+  const ktOn = pagePath.startsWith("/kiem-toan");
+  const gdlkOn = pagePath.startsWith("/giao-dich-lien-ket");
+  return `<header class="top">
+  <div class="top-in">
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false">${icon("i-menu")}<span class="menu-lbl">☰</span></button>
+    <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
+    <div class="library-picker" data-ui data-glossary>
+      <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
+        ${icon("i-lib")} Thư viện ${icon("i-chev")}
+      </button>
+      <nav class="mega" id="library-pop" aria-label="Các lĩnh vực trong thư viện" hidden>
+        <div class="mega-cols">
+          <section class="mega-field${keOn ? " on" : ""}">
+            <h2><span class="ic">${icon("i-book")}</span><a href="/ke-toan/"${keOn ? ' aria-current="true"' : ""}>Kế toán</a></h2>
+            <p>Luật, chế độ và chuẩn mực kế toán</p>
+            <ul>
+              <li><a href="/ke-toan/thuat-ngu/">Thuật ngữ</a></li>
+              <li class="soon">Luật Kế toán 88/2015/QH13 <small>sắp có</small></li>
+              <li><a href="/ke-toan/che-do-ke-toan/">Chế độ kế toán</a></li>
+              <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/">Thông tư 99/2025/TT-BTC</a></li>
+              <li class="soon">Thông tư 200/2014/TT-BTC <small>sắp có</small></li>
+              <li class="soon">Chế độ kế toán DNNVV <small>sắp có</small></li>
+              <li><a href="/ke-toan/chuan-muc-ke-toan/">Chuẩn mực kế toán (VAS) <small>27 chuẩn mực</small></a></li>
+            </ul>
+          </section>
+          <section class="mega-field${ktOn ? " on" : ""}">
+            <h2><span class="ic">${icon("i-audit")}</span><a href="/kiem-toan/">Kiểm toán</a></h2>
+            <p>Luật kiểm toán độc lập, chuẩn mực kiểm toán</p>
+            <ul>
+              <li><a href="/kiem-toan/thuat-ngu/">Thuật ngữ</a></li>
+              <li class="soon">Luật Kiểm toán độc lập <small>sắp có</small></li>
+              <li><a href="/kiem-toan/chuan-muc-kiem-toan/">Chuẩn mực kiểm toán (VSA) <small>47 chuẩn mực</small></a></li>
+              <li><a href="/kiem-toan/chuan-muc-khac/">Chuẩn mực khác <small>9 chuẩn mực</small></a></li>
+            </ul>
+          </section>
+          <section class="mega-field${gdlkOn ? " on" : ""}">
+            <h2><span class="ic">${icon("i-swap")}</span><a href="/giao-dich-lien-ket/">Giao dịch liên kết</a></h2>
+            <p>Quy định về xác định giá giao dịch liên kết</p>
+            <ul>
+              <li class="soon">Nghị định, thông tư hướng dẫn <small>sắp có</small></li>
+              <li class="soon">Hồ sơ xác định giá <small>sắp có</small></li>
+            </ul>
+          </section>
+        </div>
+        <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
+      </nav>
+    </div>
+    <label class="search" data-ui id="searchTrigger">${icon("i-search")}<input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
+  </div>
+</header>`;
+}
+
+export function buildAaPopover() {
+  return `<div class="aa-pop" id="aa-pop" role="dialog" aria-label="Tùy chọn đọc" hidden>
+  <p class="aa-h">Đọc thoải mái</p>
+  <div class="aa-grp"><span>Cỡ chữ</span>
+    <button type="button" data-fs="sm">A−</button>
+    <button type="button" data-fs="" class="on">A</button>
+    <button type="button" data-fs="lg">A+</button>
+  </div>
+  <div class="aa-grp"><span>Kiểu</span>
+    <button type="button" data-font="sans" class="on">Sans</button>
+    <button type="button" data-font="serif">Serif</button>
+  </div>
+  <div class="aa-grp"><span>Nền</span>
+    <button type="button" data-bg="" class="on">Sáng</button>
+    <button type="button" data-bg="ivory">Sepia</button>
+    <button type="button" data-bg="dark">Tối</button>
+  </div>
+</div>`;
+}
+
+export function buildFooter() {
+  const y = new Date().getFullYear();
+  return `<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand"><img src="/assets/crown-logo-header.png" alt="" width="120" height="36"><p>Thư viện pháp luật kế toán &amp; kiểm toán — nguyên văn từ nguồn cơ quan ban hành.</p></div>
+    <nav class="foot-links" aria-label="Liên kết">
+      <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a>
+      <a href="https://acc.crown.com.vn/" rel="noopener noreferrer">Crown Accounting</a>
+      <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a>
+      <a href="/dieu-khoan-su-dung/">Điều khoản</a>
+      <a href="/chinh-sach-quyen-rieng-tu/">Quyền riêng tư</a>
+    </nav>
+  </div>
+  <p class="foot-copy">© ${y} Crown Audit and Advisory Co., Ltd.</p>
+</footer>`;
+}
+
+export function buildSearchDialog() {
+  return `<dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
+  <div class="search-dlg-in">
+    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
+    <div class="search-results" id="searchResults"></div>
+    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+  </div>
+</dialog>`;
+}
+
+/**
+ * @param {{ titles: string[], paths: string[] }} bc
+ * @param {object} page
+ */
+export function buildLocbar(bc, page) {
+  const md = page.metadata;
+  const status = md?.status || (page.docType === "legal_full" ? "Còn hiệu lực" : "");
+  const chips = [];
+  if (status && !shellNoRailPage(page.path)) chips.push(`<span class="tag ok"><span class="dot" aria-hidden="true"></span>${esc(status)}</span>`);
+  const steps = bc.paths
+    .slice(0, -1)
+    .map((p, i) => `<span class="crumb-step">${icon("i-sep")}<a href="${escAttr(p)}">${esc(bc.titles[i])}</a></span>`)
+    .join("");
+  const last = bc.titles[bc.titles.length - 1];
+  const infoDl = md
+    ? `<dl>${[
+        md.documentNumber && ["Số hiệu", md.documentNumber],
+        md.documentType && ["Loại", md.documentType],
+        md.issuingAuthority && ["Cơ quan", md.issuingAuthority],
+        md.issueDate && ["Ban hành", md.issueDate],
+        md.effectiveDate && ["Hiệu lực", md.effectiveDate],
+        md.status && ["Tình trạng", md.status],
+      ]
+        .filter(Boolean)
+        .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`)
+        .join("")}</dl>`
+    : "";
+  return `<div class="locbar">
+  <nav class="crumb crumb-mobile" aria-label="Đường dẫn">
+    <a class="crumb-home" href="/" aria-label="Thư viện">${icon("i-home")}</a>
+    <span class="crumb-toggle">${icon("i-sep")}<button type="button" class="more" aria-label="Hiện đủ đường dẫn" aria-expanded="false" aria-controls="crumb-middle">…</button></span>
+    <span class="crumb-middle" id="crumb-middle">${steps}</span>
+    <span class="crumb-step">${icon("i-sep")}<span aria-current="page">${esc(last)}</span></span>
+  </nav>
+  <div class="doc-status">${chips.join("")}
+    ${infoDl ? `<div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop">${icon("i-info")}</button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden>${infoDl}</div></div>` : ""}
+  </div>
+</div>`;
+}
+
+function shellNoRailPage(path) {
+  return (
+    path === "/" ||
+    ["/ke-toan/", "/kiem-toan/", "/giao-dich-lien-ket/", "/ke-toan/che-do-ke-toan/"].includes(path) ||
+    path.startsWith("/ke-toan/che-do-ke-toan/tt99-2025/bctc/")
+  );
+}
+
+export function buildRail(tocHtml, extraHtml = "") {
+  if (!tocHtml && !extraHtml) return "";
+  return `<aside class="rail" aria-label="Mục lục trang">
+  <nav class="ontoc" aria-label="Trên trang này">${tocHtml || '<p class="muted">—</p>'}</nav>
+  ${extraHtml}
+</aside>`;
+}

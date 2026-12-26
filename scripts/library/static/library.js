@@ -268,7 +268,7 @@
   /* BCTC line drawer */
   /** @type {Record<string, object>} */
   let lineMap = SITE.bctcLines || {};
-  const drawer = document.getElementById("bctcDrawer");
+  const drawer = document.getElementById("bctcDrawer") || document.getElementById("bpanel");
   const backdrop = document.getElementById("bctcBackdrop");
   let bctcBound = false;
 
@@ -347,7 +347,7 @@
   }
 
   /* Search */
-  const overlay = document.getElementById("searchOverlay");
+  const overlay = document.getElementById("searchOverlay") || document.getElementById("kvn-search-dialog");
   const searchInput = document.getElementById("searchInput");
   const searchResults = document.getElementById("searchResults");
   let searchBundles = {};
@@ -369,14 +369,23 @@
   }
 
   function openSearch() {
-    overlay?.classList.add("open");
+    if (overlay?.showModal) {
+      overlay.showModal();
+    } else {
+      overlay?.classList.add("open");
+    }
     searchInput?.focus();
     ensureSearch();
   }
   function closeSearch() {
-    overlay?.classList.remove("open");
+    if (overlay?.close) overlay.close();
+    else overlay?.classList.remove("open");
   }
   document.getElementById("searchOpenBtn")?.addEventListener("click", openSearch);
+  document.getElementById("searchTrigger")?.addEventListener("click", (e) => {
+    if (e.target.tagName !== "INPUT") openSearch();
+  });
+  document.querySelector(".hero .big input")?.addEventListener("focus", openSearch);
   document.getElementById("searchCloseBtn")?.addEventListener("click", closeSearch);
   overlay?.addEventListener("click", (e) => {
     if (e.target === overlay) closeSearch();
