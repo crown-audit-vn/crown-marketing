@@ -203,6 +203,12 @@ export function treeKind(path) {
   if (path.includes("/tai-khoan/") || path === `${TT99}phu-luc-2/` || path.startsWith(`${TT99}phu-luc-2/`)) {
     return "tk";
   }
+  const libHubs = [
+    "/ke-toan/chuan-muc-ke-toan/",
+    "/kiem-toan/chuan-muc-kiem-toan/",
+    "/kiem-toan/chuan-muc-khac/",
+  ];
+  if (libHubs.includes(path)) return "lib";
   if (path.startsWith("/ke-toan/chuan-muc-ke-toan/") || path.startsWith("/kiem-toan/chuan-muc")) {
     return "standard";
   }
@@ -229,43 +235,60 @@ export function shellNoRail(path) {
   return false;
 }
 
-function tw(open) {
-  return `<button type="button" class="tw${open ? "" : " leaf"}" aria-label="Mở hoặc đóng nhánh" aria-expanded="${open ? "true" : "false"}${open ? "" : '" tabindex="-1" aria-hidden="true"'}">▶</button>`;
+function tw(hasChildren, isOpen = false) {
+  if (!hasChildren) {
+    return `<button type="button" class="tw leaf" aria-label="Mở hoặc đóng nhánh" aria-expanded="false" tabindex="-1" aria-hidden="true">▶</button>`;
+  }
+  return `<button type="button" class="tw" aria-label="Mở hoặc đóng nhánh" aria-expanded="${isOpen ? "true" : "false"}">▶</button>`;
+}
+
+function navGo() {
+  return `<span class="nav-go" aria-hidden="true">${icon("i-arrow")}</span>`;
+}
+
+/** @param {string} href @param {string} inner @param {{ cur?: boolean, title?: string }} [opts] */
+function treeA(href, inner, opts = {}) {
+  const { cur, title } = opts;
+  const cls = cur ? "cur tree-nav" : "tree-nav";
+  const t = title ? ` title="${escAttr(title)}"` : "";
+  return `<a href="${escAttr(href)}" class="${cls}"${t}>${inner}${navGo()}</a>`;
 }
 
 export function buildLibraryTree(currentPath) {
   const keOpen = currentPath === "/" || currentPath.startsWith("/ke-toan");
   const cdOpen = currentPath.startsWith("/ke-toan/che-do-ke-toan");
   const ttCur = currentPath.startsWith(TT99);
+  const ktOpen = currentPath.startsWith("/kiem-toan");
+  const gdlkOpen = currentPath.startsWith("/giao-dich-lien-ket");
   return `<input class="flt" type="search" placeholder="Lọc thư viện… (vd: 99, kiểm toán)" aria-label="Lọc cây thư viện" autocomplete="off" id="treeFilter">
     <div class="tree-actions"><button type="button" data-a="open">Mở tất cả</button><button type="button" data-a="close">Thu gọn</button></div>
     <div class="nodes"><ul>
-  <li class="l0${keOpen ? " open acc" : " acc"}" data-key="ke-toan">
-    <div class="row">${tw(keOpen)}<a href="/ke-toan/"${currentPath === "/ke-toan/" ? ' class="cur"' : ""} title="Kế toán">Kế toán</a></div>
+  <li class="l0${keOpen ? " open acc" : " acc"}" data-branch-id="ke-toan">
+    <div class="row">${tw(true, keOpen)}${treeA("/ke-toan/", "Kế toán", { cur: currentPath === "/ke-toan/", title: "Kế toán" })}</div>
     <ul>
-  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật kế toán</span></div>
+  <li class="l1 soon" data-branch-id="ke-toan-luat"><div class="row">${tw(true, false)}<span class="lbl" title="Sắp có">Luật kế toán</span></div>
     <ul><li class="l2 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật Kế toán 88/2015/QH13</span></div></li></ul>
   </li>
-  <li class="l1${cdOpen ? " open" : ""}"><div class="row">${tw(cdOpen)}<a href="/ke-toan/che-do-ke-toan/" title="Chế độ kế toán">Chế độ kế toán</a></div>
+  <li class="l1${cdOpen ? " open" : ""}" data-branch-id="ke-toan-che-do"><div class="row">${tw(true, cdOpen)}${treeA("/ke-toan/che-do-ke-toan/", "Chế độ kế toán", { cur: currentPath === "/ke-toan/che-do-ke-toan/", title: "Chế độ kế toán" })}</div>
     <ul>
-  <li class="l2${cdOpen ? " open" : ""}"><div class="row">${tw(cdOpen)}<span class="lbl" title="Chế độ kế toán doanh nghiệp">Chế độ kế toán doanh nghiệp</span></div>
+  <li class="l2${cdOpen ? " open" : ""}" data-branch-id="ke-toan-che-do-dn"><div class="row">${tw(true, cdOpen)}<span class="lbl" title="Chế độ kế toán doanh nghiệp">Chế độ kế toán doanh nghiệp</span></div>
     <ul>
-  <li class="l3${ttCur ? " cur" : ""}"><div class="row">${tw(false)}<a href="${TT99}" title="Thông tư 99/2025/TT-BTC">Thông tư 99/2025/TT-BTC</a><span class="go" aria-hidden="true">mở ›</span></div></li>
+  <li class="l3"><div class="row">${tw(false)}${treeA(TT99, "Thông tư 99/2025/TT-BTC", { cur: ttCur, title: "Thông tư 99/2025/TT-BTC" })}</div></li>
   <li class="l3 soon expired"><div class="row">${tw(false)}<span class="lbl expired" title="Hết hiệu lực">Thông tư 200/2014/TT-BTC</span></div></li>
     </ul></li>
   <li class="l2 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Chế độ kế toán doanh nghiệp nhỏ và vừa</span></div></li>
     </ul></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="/ke-toan/chuan-muc-ke-toan/" title="Chuẩn mực kế toán (VAS)">Chuẩn mực kế toán (VAS)</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="/ke-toan/thuat-ngu/" title="Thuật ngữ chuẩn mực kế toán">Thuật ngữ chuẩn mực kế toán</a></div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA("/ke-toan/chuan-muc-ke-toan/", "Chuẩn mực kế toán (VAS)", { cur: currentPath === "/ke-toan/chuan-muc-ke-toan/", title: "Chuẩn mực kế toán (VAS)" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA("/ke-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kế toán", { cur: currentPath === "/ke-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kế toán" })}</div></li>
     </ul></li>
-  <li class="l0 acc" data-key="kiem-toan"><div class="row">${tw(false)}<a href="/kiem-toan/" title="Kiểm toán">Kiểm toán</a></div>
+  <li class="l0 acc${ktOpen ? " open" : ""}" data-branch-id="kiem-toan"><div class="row">${tw(true, ktOpen)}${treeA("/kiem-toan/", "Kiểm toán", { cur: currentPath === "/kiem-toan/", title: "Kiểm toán" })}</div>
     <ul>
   <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật Kiểm toán độc lập</span></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="/kiem-toan/chuan-muc-kiem-toan/" title="Chuẩn mực kiểm toán (VSA)">Chuẩn mực kiểm toán (VSA)</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="/kiem-toan/chuan-muc-khac/" title="Chuẩn mực khác">Chuẩn mực khác</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="/kiem-toan/thuat-ngu/" title="Thuật ngữ chuẩn mực kiểm toán">Thuật ngữ chuẩn mực kiểm toán</a></div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-kiem-toan/", "Chuẩn mực kiểm toán (VSA)", { cur: currentPath === "/kiem-toan/chuan-muc-kiem-toan/", title: "Chuẩn mực kiểm toán (VSA)" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-khac/", "Chuẩn mực khác", { cur: currentPath === "/kiem-toan/chuan-muc-khac/", title: "Chuẩn mực khác" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kiểm toán", { cur: currentPath === "/kiem-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kiểm toán" })}</div></li>
     </ul></li>
-  <li class="l0 acc" data-key="giao-dich-lien-ket"><div class="row">${tw(false)}<a href="/giao-dich-lien-ket/" title="Giao dịch liên kết">Giao dịch liên kết</a></div>
+  <li class="l0 acc${gdlkOpen ? " open" : ""}" data-branch-id="giao-dich-lien-ket"><div class="row">${tw(true, gdlkOpen)}${treeA("/giao-dich-lien-ket/", "Giao dịch liên kết", { cur: currentPath === "/giao-dich-lien-ket/", title: "Giao dịch liên kết" })}</div>
     <ul>
   <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Nghị định, thông tư hướng dẫn</span></div></li>
   <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Hồ sơ xác định giá</span></div></li>
@@ -308,38 +331,37 @@ export function buildTt99DocTree(currentPath, pagesByPath) {
     const dieu = dieuLinks(ch.path, page?.contentHtml);
     let inner = "";
     for (const d of dieu) {
-      const cur = currentPath === ch.path && currentPath.includes("#") ? false : false;
-      inner += `<li class="l1" data-key="${escAttr(d.id)}"><div class="row">${tw(false)}<a href="${escAttr(d.href)}" title="${escAttr(d.text)}">${esc(d.text)}</a></div></li>`;
+      inner += `<li class="l1" data-branch-id="${escAttr(d.id)}"><div class="row">${tw(false)}${treeA(d.href, esc(d.text), { title: d.text })}</div></li>`;
     }
-    chUl += `<li class="l0${open ? " open acc" : " acc"}" data-key="${ch.key}"><div class="row">${tw(open)}<a href="${escAttr(ch.path)}" title="${escAttr(ch.label)}"${currentPath === ch.path ? ' class="cur"' : ""}>${esc(ch.label)}</a></div>${inner ? `<ul>${inner}</ul>` : ""}</li>`;
+    chUl += `<li class="l0${open ? " open acc" : " acc"}" data-branch-id="${ch.key}"><div class="row">${tw(true, open)}${treeA(ch.path, esc(ch.label), { cur: currentPath === ch.path, title: ch.label })}</div>${inner ? `<ul>${inner}</ul>` : ""}</li>`;
   }
 
   const plOpen = currentPath.includes("phu-luc") || currentPath.includes("/bctc/") || currentPath.includes("so-sanh");
   const phuLuc = `
-  <li class="l0${plOpen ? " open acc" : " acc"}" data-key="phu-luc"><div class="row">${tw(plOpen)}<span class="lbl">Phụ lục</span></div><ul>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}phu-luc-1/">Phụ lục I</a><span class="go">›</span></div></li>
-  <li class="l1${currentPath.startsWith(`${TT99}phu-luc-2`) ? " cur" : ""}"><div class="row">${tw(false)}<a href="${TT99}phu-luc-2/">Phụ lục II</a><span class="go">›</span></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}phu-luc-3/">Phụ lục III</a><span class="go">›</span></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}phu-luc-4/">Phụ lục IV</a><span class="go">›</span></div></li>
+  <li class="l0${plOpen ? " open acc" : " acc"}" data-branch-id="phu-luc"><div class="row">${tw(true, plOpen)}<span class="lbl">Phụ lục</span></div><ul>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}phu-luc-1/`, "Phụ lục I", { cur: currentPath.startsWith(`${TT99}phu-luc-1`) })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}phu-luc-2/`, "Phụ lục II", { cur: currentPath.startsWith(`${TT99}phu-luc-2`) })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}phu-luc-3/`, "Phụ lục III", { cur: currentPath.startsWith(`${TT99}phu-luc-3/`) })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}phu-luc-4/`, "Phụ lục IV", { cur: currentPath.startsWith(`${TT99}phu-luc-4/`) })}</div></li>
   </ul></li>`;
 
   const bctcOpen = currentPath.includes("/bctc/");
   const bctc = `
-  <li class="l0${bctcOpen ? " open acc" : " acc"}"><div class="row">${tw(bctcOpen)}<span class="lbl">BCTC năm · DN hoạt động liên tục</span></div><ul>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}bctc/b01-dn/">B01-DN</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}bctc/b02-dn/">B02-DN</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}bctc/b03-dn/">B03-DN</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}bctc/b03-dn-gian-tiep/">B03-DN gián tiếp</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}bctc/b09-dn/">B09-DN</a></div></li>
+  <li class="l0${bctcOpen ? " open acc" : " acc"}" data-branch-id="bctc"><div class="row">${tw(true, bctcOpen)}<span class="lbl">BCTC năm · DN hoạt động liên tục</span></div><ul>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}bctc/b01-dn/`, "B01-DN", { cur: currentPath === `${TT99}bctc/b01-dn/` })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}bctc/b02-dn/`, "B02-DN", { cur: currentPath === `${TT99}bctc/b02-dn/` })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}bctc/b03-dn/`, "B03-DN", { cur: currentPath === `${TT99}bctc/b03-dn/` })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}bctc/b03-dn-gian-tiep/`, "B03-DN gián tiếp", { cur: currentPath === `${TT99}bctc/b03-dn-gian-tiep/` })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}bctc/b09-dn/`, "B09-DN", { cur: currentPath === `${TT99}bctc/b09-dn/` })}</div></li>
   </ul></li>`;
 
   const toolsOpen = currentPath.includes("so-sanh-tt200");
-  const tools = `<li class="l0${toolsOpen ? " open acc" : " acc"}"><div class="row">${tw(toolsOpen)}<span class="lbl">Công cụ</span></div><ul>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}so-sanh-tt200/">So sánh TT200</a></div></li>
-  <li class="l1"><div class="row">${tw(false)}<a href="${TT99}so-sanh-tt200/chuyen-doi-ma-so/">Bảng chuyển đổi mã số</a></div></li>
+  const tools = `<li class="l0${toolsOpen ? " open acc" : " acc"}" data-branch-id="cong-cu"><div class="row">${tw(true, toolsOpen)}<span class="lbl">Công cụ</span></div><ul>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}so-sanh-tt200/`, "So sánh TT200", { cur: currentPath === `${TT99}so-sanh-tt200/` })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${TT99}so-sanh-tt200/chuyen-doi-ma-so/`, "Bảng chuyển đổi mã số", { cur: currentPath === `${TT99}so-sanh-tt200/chuyen-doi-ma-so/` })}</div></li>
   </ul></li>`;
 
-  return `<a class="back" href="/">${icon("i-home")}Thư viện</a>
+  return `<a class="back tree-nav" href="/">${icon("i-home")}Thư viện${navGo()}</a>
     <div class="docname">Thông tư 99/2025/TT-BTC</div>
     <div class="docmeta">Chế độ kế toán doanh nghiệp · Hiệu lực 01/01/2026</div>
     <input class="flt" type="search" placeholder="Tìm Điều… (vd: ky lap)" aria-label="Tìm Điều trong văn bản" autocomplete="off" id="treeFilter">
@@ -401,7 +423,7 @@ export function buildAccountTree(currentPath, level1) {
     if (item.type === "p") {
       const p = PRINCIPLES.find((x) => x.n === item.n);
       if (!p) continue;
-      nav += `<a class="it principle" href="${TT99}phu-luc-2/nguyen-tac-${p.n}/" data-s="${escAttr(normSearch(p.short))}" title="${escAttr(p.short)}"><span class="principle-name"><i>${esc(p.short)}</i></span></a>`;
+      nav += `<a class="it principle tree-nav" href="${TT99}phu-luc-2/nguyen-tac-${p.n}/" data-s="${escAttr(normSearch(p.short))}" title="${escAttr(p.short)}"><span class="principle-name"><i>${esc(p.short)}</i></span>${navGo()}</a>`;
       continue;
     }
     const row = codeMap.get(item.code);
@@ -417,12 +439,12 @@ export function buildAccountTree(currentPath, level1) {
     let pip = "";
     if (st.kind === "new") pip = '<span class="pip new" aria-hidden="true" title="Mới so với TT200"></span><span class="sr">Mới so với TT200</span>';
     if (st.kind === "renamed") pip = '<span class="pip ren" aria-hidden="true" title="Đổi tên so với TT200"></span><span class="sr">Đổi tên so với TT200</span>';
-    nav += `<a class="it${on ? " on" : ""}" href="${escAttr(row.href)}" data-s="${escAttr(normSearch(row.code + " " + row.name))}" title="${escAttr(row.code + " - " + row.name)}"${on ? ' aria-current="page"' : ""}><span class="n">${esc(row.code)}</span><span class="nm">${esc(row.name)}</span>${pip}</a>`;
+    nav += `<a class="it tree-nav${on ? " on" : ""}" href="${escAttr(row.href)}" data-s="${escAttr(normSearch(row.code + " " + row.name))}" title="${escAttr(row.code + " - " + row.name)}"${on ? ' aria-current="page"' : ""}><span class="n">${esc(row.code)}</span><span class="nm">${esc(row.name)}</span>${pip}${navGo()}</a>`;
   }
   closeGrp();
 
-  return `<a class="back" href="${TT99}">${icon("i-k")}TT 99/2025/TT-BTC</a>
-    <div class="docname"><a href="${TT99}phu-luc-2/">Phụ lục II - Hệ thống tài khoản</a></div>
+  return `<a class="back tree-nav" href="${TT99}">${icon("i-k")}TT 99/2025/TT-BTC${navGo()}</a>
+    <div class="docname">${treeA(`${TT99}phu-luc-2/`, "Phụ lục II - Hệ thống tài khoản", { cur: currentPath.startsWith(`${TT99}phu-luc-2`) })}</div>
     <div class="docmeta">71 tài khoản cấp 1 · nguyên văn từng tài khoản</div>
     <input class="flt" type="search" placeholder="Lọc số hoặc tên TK… (vd: 331, phai tra)" aria-label="Lọc tài khoản" autocomplete="off" id="treeFilter">
     <select class="loai-flt" aria-label="Lọc theo Loại tài khoản" id="loaiFlt">${loaiOpts}</select>
@@ -433,7 +455,7 @@ function standardItem(slug, code, name, base, currentPath, customHref) {
   const href = customHref || `${base}${slug}/`;
   const on = currentPath === href;
   const ds = normSearch(`${code} ${name}`);
-  return `<a class="it${on ? " on" : ""}" href="${escAttr(href)}" data-s="${escAttr(ds)}" title="${escAttr(code + " - " + name)}"${on ? ' aria-current="page"' : ""}><span class="n">${esc(code)}</span><span class="nm">${esc(name)}</span></a>`;
+  return `<a class="it tree-nav${on ? " on" : ""}" href="${escAttr(href)}" data-s="${escAttr(ds)}" title="${escAttr(code + " - " + name)}"${on ? ' aria-current="page"' : ""}><span class="n">${esc(code)}</span><span class="nm">${esc(name)}</span>${navGo()}</a>`;
 }
 
 export function buildStandardTree(currentPath, mode) {
@@ -454,7 +476,7 @@ export function buildStandardTree(currentPath, mode) {
     nav += `</div>`;
   }
 
-  return `<a class="back" href="${escAttr(hub)}">${icon("i-list")}Danh mục chuẩn mực</a>
+  return `<a class="back tree-nav" href="${escAttr(hub)}">${icon("i-list")}Danh mục chuẩn mực${navGo()}</a>
     <div class="docname">${esc(title)}</div>
     <div class="docmeta">${esc(count)} · lọc theo số hoặc tên</div>
     <input class="flt" type="search" placeholder="Lọc số hoặc tên… (vd: 315, gian lan)" aria-label="Lọc chuẩn mực" autocomplete="off" id="treeFilter">
