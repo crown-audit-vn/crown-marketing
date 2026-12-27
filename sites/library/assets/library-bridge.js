@@ -13,6 +13,8 @@
     menuBtn.setAttribute("aria-expanded", on ? "true" : "false");
   });
 
+  const persistTree = () => window.CROWN_TREE?.save?.(tree);
+
   tree?.querySelectorAll(".tw:not(.leaf)").forEach((btn) => {
     btn.addEventListener("click", (e) => {
       e.preventDefault();
@@ -21,16 +23,18 @@
       if (!li) return;
       const open = li.classList.toggle("open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
+      persistTree();
     });
   });
 
   tree?.querySelectorAll("[data-a=open],[data-a=close]").forEach((b) => {
     b.addEventListener("click", () => {
       const open = b.dataset.a === "open";
-      tree.querySelectorAll("li.l0,li.l1,li.l2").forEach((li) => {
+      tree.querySelectorAll("li.l0,li.l1,li.l2,li.l3").forEach((li) => {
         li.classList.toggle("open", open);
         li.querySelectorAll(".tw:not(.leaf)").forEach((tw) => tw.setAttribute("aria-expanded", open ? "true" : "false"));
       });
+      persistTree();
     });
   });
 

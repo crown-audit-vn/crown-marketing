@@ -1,12 +1,21 @@
 #!/usr/bin/env node
 /** Generate library.css from Kreston site.css with Crown palette (no Kreston branding in output). */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const src = process.argv[2] || "/tmp/kreston-site.css";
+const CROWN_MARKER = "/* Crown library overrides */";
+const bundled = join(__dirname, "static", "library.css");
+const src =
+  process.argv[2] ||
+  (existsSync("/tmp/kreston-site.css") ? "/tmp/kreston-site.css" : bundled);
 let css = readFileSync(src, "utf8");
+const fromBundled = src === bundled;
+if (fromBundled) {
+  const cut = css.indexOf(CROWN_MARKER);
+  if (cut >= 0) css = css.slice(0, cut);
+}
 
 const replacements = [
   ["#0B2E4F", "#163823"],
@@ -41,16 +50,30 @@ const replacements = [
   ["var(--kv-teal-50)", "var(--cr-soft-b)"],
 ];
 
-for (const [a, b] of replacements) css = css.split(a).join(b);
-css = css.split("/assets/img/k-logo.svg").join("/assets/crown-logo-header.png");
+if (!fromBundled) {
+  for (const [a, b] of replacements) css = css.split(a).join(b);
+  css = css.split("/assets/img/k-logo.svg").join("/assets/crown-logo-header.png");
+}
 
 css += `
-/* Crown library overrides */
+${CROWN_MARKER}
 .lockbar,.print-head{display:none!important}
 html.js #pp-store,html.js .pp-store{display:none!important}
 .bctc-table-wrap,.reading table{display:block;max-width:100%;overflow-x:auto}
 .brand img{object-fit:contain}
 .hero{background:linear-gradient(145deg,#163823 0%,#1F6B3F 55%,#2F8C55 100%)}
+html.js:not(.tree-restored) .tree .nodes,html.js:not(.tree-restored) .tree > .acc-list{visibility:hidden}
+.tree .row a.tree-nav{display:flex;align-items:center;gap:6px;flex:1;min-width:0;cursor:pointer;padding:5px 6px 5px 0;line-height:1.4;font-size:13px;color:var(--ink-2)}
+.tree .row a.tree-nav:hover{text-decoration:none;color:var(--cr-green-700)}
+.tree .row a.tree-nav.cur,.tree .row a.tree-nav.on{background:var(--cr-soft-a);box-shadow:inset 3px 0 0 var(--cr-accent);color:var(--cr-green-700);font-weight:600;border-radius:6px}
+.tree .row a.tree-nav .nav-go,.tree .back .nav-go,.acc-list .it .nav-go{margin-left:auto;flex-shrink:0;display:flex;align-items:center;color:color-mix(in srgb,var(--term) 85%,var(--cr-accent));opacity:.85;transition:transform .15s ease,color .15s ease,opacity .15s ease}
+.tree .row a.tree-nav .nav-go .i,.tree .back .nav-go .i,.acc-list .it .nav-go .i{width:14px;height:14px}
+.tree .row a.tree-nav:hover .nav-go,.tree .back:hover .nav-go,.acc-list .it:hover .nav-go{color:var(--cr-accent);opacity:1;transform:translateX(2px)}
+.tree li.soon > .row .lbl,.tree li.soon.expired > .row .lbl{cursor:default;color:var(--muted)}
+.tree .back.tree-nav{align-items:center;margin-bottom:4px}
+.tree .docname .tree-nav{font:700 14px/1.35 var(--font-ui);color:var(--ink);padding:0 4px 2px;display:flex}
+.acc-list .it.tree-nav{align-items:center}
+.acc-list .it.tree-nav .nm{flex:1;min-width:0}
 `;
 
 const out = join(__dirname, "static", "library.css");

@@ -344,6 +344,7 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 ${buildHeader(page.path)}
 <div class="shell${noRail ? " no-rail" : ""}">
 ${sidebar}
+<script src="/assets/tree-state.js"></script>
 <main class="main" id="main" tabindex="-1">
 ${locbar}
 ${accountQuick}
@@ -557,6 +558,7 @@ function main() {
   cpSync(join(__dirname, "library", "static", "library.css"), join(OUT, "assets", "library.css"));
   cpSync(join(__dirname, "library", "static", "library.js"), join(OUT, "assets", "library.js"));
   cpSync(join(__dirname, "library", "static", "library-bridge.js"), join(OUT, "assets", "library-bridge.js"));
+  cpSync(join(__dirname, "library", "static", "tree-state.js"), join(OUT, "assets", "tree-state.js"));
   cpSync(join(__dirname, "library", "static", "img"), join(OUT, "assets", "img"), { recursive: true });
   if (existsSync(join(__dirname, "library", "static", "fonts"))) {
     cpSync(join(__dirname, "library", "static", "fonts"), join(OUT, "assets", "fonts"), { recursive: true });

@@ -92,6 +92,41 @@ async function main() {
   await page.fill("#treeFilter", "BCTC");
   await page.click('[data-a="open"]');
 
+  // Sidebar clickable icons + tree expand persistence (Library tree)
+  await page.evaluate(() => sessionStorage.removeItem("crown-tree:lib"));
+  await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  const soonIcons = await page.locator("#tree li.soon a.tree-nav .nav-go").count();
+  if (soonIcons > 0) assertions.push(`soon items must not have nav-go icons, found ${soonIcons}`);
+  const hubIcons = await page.locator('#tree a.tree-nav[href="/kiem-toan/"] .nav-go').count();
+  if (hubIcons !== 1) assertions.push(`expected nav-go on Kiểm toán link, got ${hubIcons}`);
+  await page.locator('#tree li[data-branch-id="kiem-toan"] > .row > .tw').click();
+  await page.locator('#tree a.tree-nav[href="/ke-toan/chuan-muc-ke-toan/"]').click();
+  await page.waitForURL("**/ke-toan/chuan-muc-ke-toan/**");
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  const ktOpen = await page.locator('#tree li[data-branch-id="kiem-toan"].open').count();
+  if (ktOpen !== 1) assertions.push("Kiểm toán branch should stay expanded after hub navigation");
+  const vasCur = await page.locator('#tree a.tree-nav.cur[href="/ke-toan/chuan-muc-ke-toan/"]').count();
+  if (vasCur !== 1) assertions.push("VAS hub should be marked .cur after navigation");
+
+  // TT99 doc tree: multi-chapter expand + link navigation
+  await page.evaluate(() => sessionStorage.removeItem("crown-tree:doc"));
+  await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/chuong-1/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  await page.locator('#tree li[data-branch-id="c2"] > .row > .tw').click();
+  await page.locator('#tree li[data-branch-id="phu-luc"] > .row > .tw').click();
+  const dieu1 = page.locator('#tree a.tree-nav[href*="chuong-1#dieu-1"]').first();
+  if (await dieu1.count()) {
+    await dieu1.click();
+    await page.waitForURL("**/chuong-1/**");
+    await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+    const c2Open = await page.locator('#tree li[data-branch-id="c2"].open').count();
+    const plOpen = await page.locator('#tree li[data-branch-id="phu-luc"].open').count();
+    if (c2Open !== 1 || plOpen !== 1) {
+      assertions.push(`TT99 branches collapsed after Điều click (c2=${c2Open}, phu-luc=${plOpen})`);
+    }
+  }
+
   // Account explorer on TK111
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/", { waitUntil: "domcontentloaded" });
   const bc = await page.locator(".locbar .crumb a").count();
