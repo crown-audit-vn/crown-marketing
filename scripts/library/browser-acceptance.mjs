@@ -32,6 +32,71 @@ async function noHorizontalOverflow(page, label) {
   if (bad) assertions.push(`horizontal overflow: ${label}`);
 }
 
+/** @type {{ path: string, name: string, checks: string[] }[]} */
+const layoutRoutes = [
+  { name: "vas-hub", path: "/ke-toan/chuan-muc-ke-toan/", checks: ["hub-grid", "hub-card", "crown-block", "doc-nav"] },
+  { name: "vsa-hub", path: "/kiem-toan/chuan-muc-kiem-toan/", checks: ["hub-grid", "hub-card"] },
+  { name: "ke-toan-hub", path: "/ke-toan/", checks: ["crown-block", "hub-grid"] },
+  { name: "bctc-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/", checks: ["bctc-hub-grid", "crown-block"] },
+  { name: "compare-tt200", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", checks: ["compare-table", "crown-block"] },
+  { name: "gdlk-hub", path: "/giao-dich-lien-ket/", checks: ["crown-block", "hub-outline"] },
+];
+
+async function assertMainLayout(page, route, vpTag) {
+  const url = base + route.path;
+  const res = await page.goto(url, { waitUntil: "networkidle" });
+  if (!res || res.status() >= 400) {
+    assertions.push(`HTTP ${res?.status()} layout ${route.name} (${vpTag})`);
+    return;
+  }
+  await noHorizontalOverflow(page, `layout ${route.name} (${vpTag})`);
+  for (const sel of route.checks) {
+    const el = page.locator(`.${sel}`).first();
+    if ((await el.count()) === 0) {
+      assertions.push(`missing .${sel} on ${route.name} (${vpTag})`);
+      continue;
+    }
+    const info = await el.evaluate((node, className) => {
+      const s = getComputedStyle(node);
+      const r = node.getBoundingClientRect();
+      return {
+        className,
+        display: s.display,
+        paddingTop: parseFloat(s.paddingTop) || 0,
+        gap: s.gap,
+        width: r.width,
+        height: r.height,
+      };
+    }, sel);
+    if (sel === "hub-grid" && info.display !== "grid") {
+      assertions.push(`${route.name} (${vpTag}): .hub-grid display=${info.display}, expected grid`);
+    }
+    if (sel === "hub-card") {
+      if (info.display === "inline") {
+        assertions.push(`${route.name} (${vpTag}): .hub-card still inline`);
+      }
+      if (info.paddingTop < 8) {
+        assertions.push(`${route.name} (${vpTag}): .hub-card padding too small (${info.paddingTop}px)`);
+      }
+      if (info.height < 48) {
+        assertions.push(`${route.name} (${vpTag}): .hub-card height ${info.height}px too small`);
+      }
+    }
+    if (sel === "doc-nav" && info.display !== "grid") {
+      assertions.push(`${route.name} (${vpTag}): .doc-nav display=${info.display}, expected grid`);
+    }
+    if (sel === "crown-block" && info.paddingTop < 8) {
+      assertions.push(`${route.name} (${vpTag}): .crown-block unstyled padding`);
+    }
+    if (sel === "bctc-hub-grid" && info.display !== "grid") {
+      assertions.push(`${route.name} (${vpTag}): .bctc-hub-grid display=${info.display}`);
+    }
+    if (sel === "compare-table" && info.display !== "table") {
+      assertions.push(`${route.name} (${vpTag}): .compare-table display=${info.display}`);
+    }
+  }
+}
+
 async function main() {
   const browser = await chromium.launch({ headless: true });
 
@@ -61,6 +126,12 @@ async function main() {
       const res = await page.goto(url, { waitUntil: "networkidle" });
       if (!res || res.status() >= 400) assertions.push(`HTTP ${res?.status()} for ${r.name} (${vp.tag})`);
       await noHorizontalOverflow(page, `${r.name} (${vp.tag})`);
+    }
+
+    if (vp.tag === "desktop" || vp.tag === "mobile390") {
+      for (const lr of layoutRoutes) {
+        await assertMainLayout(page, lr, vp.tag);
+      }
     }
 
     await context.close();

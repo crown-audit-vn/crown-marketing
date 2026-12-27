@@ -6,14 +6,18 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const CROWN_MARKER = "/* Crown library overrides */";
+const MAIN_COMPONENTS_MARKER = "/* Crown main components */";
 const bundled = join(__dirname, "static", "library.css");
+const mainComponentsPath = join(__dirname, "static", "crown-main-components.css");
 const src =
   process.argv[2] ||
   (existsSync("/tmp/kreston-site.css") ? "/tmp/kreston-site.css" : bundled);
 let css = readFileSync(src, "utf8");
 const fromBundled = src === bundled;
 if (fromBundled) {
-  const cut = css.indexOf(CROWN_MARKER);
+  let cut = css.indexOf(CROWN_MARKER);
+  if (cut >= 0) css = css.slice(0, cut);
+  cut = css.indexOf(MAIN_COMPONENTS_MARKER);
   if (cut >= 0) css = css.slice(0, cut);
 }
 
@@ -75,6 +79,13 @@ html.js:not(.tree-restored) .tree .nodes,html.js:not(.tree-restored) .tree > .ac
 .acc-list .it.tree-nav{align-items:center}
 .acc-list .it.tree-nav .nm{flex:1;min-width:0}
 `;
+
+const mainComponents = existsSync(mainComponentsPath)
+  ? readFileSync(mainComponentsPath, "utf8").trim()
+  : "";
+if (mainComponents) {
+  css += `\n${MAIN_COMPONENTS_MARKER}\n${mainComponents}\n`;
+}
 
 const out = join(__dirname, "static", "library.css");
 writeFileSync(out, css);
