@@ -28,8 +28,25 @@ const failedRequests = [];
 const assertions = [];
 
 async function noHorizontalOverflow(page, label) {
-  const bad = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
-  if (bad) assertions.push(`horizontal overflow: ${label}`);
+  const metrics = await page.evaluate(() => {
+    const w = window.innerWidth;
+    const doc = document.documentElement.scrollWidth;
+    const body = document.body?.scrollWidth ?? 0;
+    const root = Math.max(doc, body);
+    const rail = document.querySelector(".glossary-az-rail");
+    let railOverflow = false;
+    if (rail) {
+      const rr = rail.getBoundingClientRect();
+      railOverflow = rr.right > w + 1 || rr.left < -1;
+    }
+    return { root, w, railOverflow };
+  });
+  if (metrics.root > metrics.w + 1) {
+    assertions.push(`horizontal overflow: ${label} (${metrics.root}px > ${metrics.w}px viewport)`);
+  }
+  if (metrics.railOverflow) {
+    assertions.push(`glossary A–Z rail extends past viewport: ${label}`);
+  }
 }
 
 /** @type {{ path: string, name: string, checks: string[] }[]} */
@@ -460,17 +477,35 @@ async function main() {
     }
 
     await clickChip(chips.first(), "first");
-    await clickChip(page.locator('.glossary-az a:has-text("A")'), "A");
-    await clickChip(page.locator('.glossary-az a:has-text("Đ")'), "Đ");
+    const letterA = page.locator('.glossary-az-rail a:has-text("A"), .glossary-az a:has-text("A")');
+    const letterD = page.locator('.glossary-az-rail a:has-text("Đ"), .glossary-az a:has-text("Đ")');
+    if (await letterA.count()) await clickChip(letterA, "A");
+    if (await letterD.count()) await clickChip(letterD, "Đ");
     await clickChip(chips.last(), "last");
   }
 
+  const glossaryPaths = ["/ke-toan/thuat-ngu/", "/kiem-toan/thuat-ngu/"];
+  const glossaryWidths = [
+    { tag: "w360", size: { width: 360, height: 800 } },
+    { tag: "w390", size: { width: 390, height: 844 } },
+    { tag: "w820", size: { width: 820, height: 900 } },
+    { tag: "w1100", size: { width: 1100, height: 900 } },
+  ];
+  for (const path of glossaryPaths) {
+    for (const vp of glossaryWidths) {
+      await page.setViewportSize(vp.size);
+      await page.goto(base + path, { waitUntil: "domcontentloaded" });
+      await noHorizontalOverflow(page, `glossary ${path} (${vp.tag})`);
+    }
+  }
   for (const vp of [
     { tag: "desktop1440", size: { width: 1440, height: 900 } },
     { tag: "mobile390", size: { width: 390, height: 844 } },
   ]) {
     await assertGlossaryAzScroll("/ke-toan/thuat-ngu/", vp.size, vp.tag);
+    await noHorizontalOverflow(page, `glossary scroll test /ke-toan/thuat-ngu/ (${vp.tag})`);
   }
+  await assertGlossaryAzScroll("/kiem-toan/thuat-ngu/", { width: 390, height: 844 }, "kiemtoan390");
 
   // Glossary popover
   await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });

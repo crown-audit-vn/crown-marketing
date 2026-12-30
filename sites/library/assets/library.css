@@ -27,6 +27,8 @@
 
 
 
+
+
 /* Crown library overrides */
 .lockbar,.print-head{display:none!important}
 html.js #pp-store,html.js .pp-store{display:none!important}
@@ -293,6 +295,7 @@ html{scroll-padding-top:calc(var(--top-h, 60px) + 10px)}
 }
 .glossary-layout{
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 14px;align-items:start;max-width:min(960px,100%);
+  width:100%;min-width:0;box-sizing:border-box;
 }
 .glossary-main{min-width:0}
 .glossary-term{margin:0 0 1.35rem;padding-bottom:.85rem;border-bottom:1px solid var(--line)}
@@ -553,13 +556,16 @@ html[data-bg="dark"] .search-mark{color:var(--cr-mint)}
   .iconbtn,.menu-btn,.search-mobile-btn,.aa{min-width:40px;min-height:40px}
   .brand>span{font-size:13px;max-width:7.5em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .library-picker .libbtn span:not(.i){display:none}
-  .glossary-layout{grid-template-columns:1fr}
-  .glossary-layout{display:flex;flex-direction:column}
+  .glossary-layout{grid-template-columns:1fr;overflow-x:clip}
+  .glossary-layout{display:flex;flex-direction:column;width:100%;max-width:100%}
   .glossary-az-rail{
     position:sticky;top:var(--top-h,60px);z-index:5;order:-1;display:flex;flex-wrap:nowrap;gap:6px;
-    max-height:none;overflow-x:auto;overflow-y:hidden;padding:6px 0 8px;margin:0 0 6px;
-    background:var(--bg-page);border-bottom:1px solid var(--line);
+    width:100%;max-width:100%;min-width:0;align-self:stretch;box-sizing:border-box;
+    max-height:none;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+    padding:6px 0 8px;margin:0 0 6px;-webkit-overflow-scrolling:touch;
+    background:var(--bg-page);border-bottom:1px solid var(--line);scrollbar-gutter:stable;
   }
+  .glossary-az-rail a{flex:0 0 auto;min-width:34px}
   .glossary-letter,.glossary-term[id]{scroll-margin-top:calc(var(--top-h, 60px) + 52px)}
   .crumb-step[aria-current="page"]>span{max-width:min(62vw,100%)}
   .header .toc-btn,.top-in>.toc-btn{display:none!important}
