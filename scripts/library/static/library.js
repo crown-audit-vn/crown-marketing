@@ -142,12 +142,17 @@
   function applyAccountFilter() {
     const q = norm(accountFilter?.value || "");
     const loai = accountLoai?.value || "";
+    let any = false;
     accountNav?.querySelectorAll(".account-nav-item").forEach((a) => {
       const text = norm(a.textContent);
       const matchLoai = !loai || a.dataset.loai === loai;
       const matchQ = !q || text.includes(q) || norm(a.dataset.code).includes(q);
-      a.style.display = matchLoai && matchQ ? "" : "none";
+      const show = matchLoai && matchQ;
+      a.style.display = show ? "" : "none";
+      if (show) any = true;
     });
+    const empty = document.getElementById("accountFilterEmpty");
+    if (empty) empty.hidden = !(q || loai) || any;
   }
   accountFilter?.addEventListener("input", applyAccountFilter);
   accountLoai?.addEventListener("change", applyAccountFilter);
@@ -396,19 +401,169 @@
     await Promise.all(manifest.sections.map((s) => loadSection(s.id)));
   }
 
-  const SEARCH_HINTS = [
-    "112 — tài khoản hoặc mã BCTC",
-    "hàng tồn kho — VAS / chỉ tiêu BCTC",
-    "VAS 01 — chuẩn mực kế toán",
-    "doanh thu — thuật ngữ",
+  const SEARCH_SUGGESTIONS = [
+    { q: "112", title: "112", sub: "Tài khoản hoặc mã BCTC" },
+    { q: "hàng tồn kho", title: "Hàng tồn kho", sub: "VAS / chỉ tiêu BCTC" },
+    { q: "VAS 01", title: "VAS 01", sub: "Chuẩn mực kế toán" },
+    { q: "doanh thu", title: "Doanh thu", sub: "Thuật ngữ" },
   ];
+  const RECENT_KEY = "crown-library-search-recent";
+  const RECENT_MAX = 5;
   let searchFocusIdx = -1;
+  let lastSearchHits = [];
+  let lastSearchQuery = "";
+
+  function svgIcon(id, size) {
+    const s = size || 16;
+    return `<svg class="i" width="${s}" height="${s}" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#${id}"></use></svg>`;
+  }
+
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function loadRecentSearches() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]");
+      return Array.isArray(raw) ? raw.filter((x) => typeof x === "string" && x.trim()).slice(0, RECENT_MAX) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveRecentSearch(q) {
+    const t = (q || "").trim();
+    if (t.length < 2) return;
+    const prev = loadRecentSearches().filter((x) => norm(x) !== norm(t));
+    prev.unshift(t);
+    localStorage.setItem(RECENT_KEY, JSON.stringify(prev.slice(0, RECENT_MAX)));
+  }
+
+  function normIndexMap(text) {
+    const origForNorm = [];
+    let normStr = "";
+    for (let i = 0; i < text.length; i++) {
+      const piece = norm(text[i]);
+      for (let j = 0; j < piece.length; j++) origForNorm.push(i);
+      normStr += piece;
+    }
+    return { normStr, origForNorm };
+  }
+
+  function highlightQuery(text, qRaw) {
+    const plain = String(text || "");
+    if (!plain) return "";
+    const parts = String(qRaw || "")
+      .trim()
+      .split(/\s+/)
+      .filter((p) => p.length > 0);
+    if (!parts.length) return escapeHtml(plain);
+    const mark = new Set();
+    for (const part of parts) {
+      const nq = norm(part);
+      if (!nq) continue;
+      const { normStr, origForNorm } = normIndexMap(plain);
+      let from = 0;
+      while (from <= normStr.length - nq.length) {
+        const idx = normStr.indexOf(nq, from);
+        if (idx === -1) break;
+        for (let k = idx; k < idx + nq.length; k++) {
+          if (origForNorm[k] !== undefined) mark.add(origForNorm[k]);
+        }
+        from = idx + 1;
+      }
+    }
+    let html = "";
+    for (let i = 0; i < plain.length; i++) {
+      const esc = escapeHtml(plain[i]);
+      html += mark.has(i) ? `<mark class="search-mark">${esc}</mark>` : esc;
+    }
+    return html;
+  }
+
+  function kindIcon(kind) {
+    if (kind === "account") return "i-chart";
+    if (kind === "standard") return "i-book";
+    if (kind === "glossary") return "i-open";
+    if (kind === "bctc-line") return "i-scale";
+    return "i-file";
+  }
+
+  function searchRowHtml({ href, query, title, sub, iconId, active }) {
+    const hlTitle = query ? highlightQuery(title, query) : escapeHtml(title);
+    const hlSub = sub ? (query ? highlightQuery(sub, query) : escapeHtml(sub)) : "";
+    const tag = href ? "a" : "button";
+    const extra = href ? ` href="${escapeHtml(href)}"` : ` type="button" data-search-q="${escapeHtml(query || title)}"`;
+    return `<${tag} class="search-row${active ? " is-active" : ""}"${extra}>
+      <span class="search-row-ico">${svgIcon(iconId || "i-file")}</span>
+      <span class="search-row-body">
+        <span class="search-row-title">${hlTitle}</span>
+        ${hlSub ? `<span class="search-row-sub">${hlSub}</span>` : ""}
+      </span>
+      <span class="search-row-enter" aria-hidden="true">${svgIcon("i-return")}</span>
+    </${tag}>`;
+  }
+
+  function searchRows() {
+    return searchResults ? [...searchResults.querySelectorAll("a.search-row, button.search-row[data-search-q]")] : [];
+  }
+
+  function setSearchActive(idx) {
+    const rows = searchRows();
+    searchFocusIdx = rows.length ? Math.max(0, Math.min(idx, rows.length - 1)) : -1;
+    rows.forEach((el, i) => {
+      el.classList.toggle("is-active", i === searchFocusIdx);
+    });
+    const active = rows[searchFocusIdx];
+    active?.scrollIntoView({ block: "nearest" });
+  }
+
+  function bindSearchRows() {
+    searchResults?.querySelectorAll("button.search-row[data-search-q]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const q = btn.dataset.searchQ || "";
+        if (searchInput) searchInput.value = q;
+        syncSearchClear();
+        searchInput?.dispatchEvent(new Event("input", { bubbles: true }));
+        searchInput?.focus();
+      });
+    });
+    searchResults?.querySelectorAll("a.search-row").forEach((a) => {
+      a.addEventListener("click", () => {
+        const q = (searchInput?.value || "").trim();
+        if (q) saveRecentSearch(q);
+      });
+    });
+  }
 
   function renderSearchIdle() {
     if (!searchResults) return;
-    searchResults.innerHTML = `<div class="search-idle"><p class="muted">Gợi ý tra cứu</p><ul>${SEARCH_HINTS.map(
-      (h) => `<li>${escapeHtml(h)}</li>`
-    ).join("")}</ul></div>`;
+    const recent = loadRecentSearches();
+    let html = '<div class="search-panel">';
+    if (recent.length) {
+      html += `<p class="search-group-h">Tra cứu gần đây</p>`;
+      html += recent
+        .map((q) => searchRowHtml({ query: q, title: q, sub: "Tìm lại", iconId: "i-search" }))
+        .join("");
+    }
+    html += `<p class="search-group-h">${recent.length ? "Gợi ý" : "Gợi ý tra cứu"}</p>`;
+    html += SEARCH_SUGGESTIONS.map((s) =>
+      searchRowHtml({ query: s.q, title: s.title, sub: s.sub, iconId: "i-zap" })
+    ).join("");
+    html += "</div>";
+    searchResults.innerHTML = html;
+    searchFocusIdx = -1;
+    bindSearchRows();
+  }
+
+  function syncSearchClear() {
+    const btn = document.getElementById("searchClearBtn");
+    const has = !!(searchInput?.value || "").trim();
+    if (btn) btn.hidden = !has;
   }
 
   function openSearch() {
@@ -419,6 +574,7 @@
     }
     searchInput?.focus();
     ensureSearch();
+    syncSearchClear();
     if (!searchInput?.value?.trim()) renderSearchIdle();
   }
   function closeSearch() {
@@ -438,7 +594,6 @@
     }
   });
   document.querySelector(".hero .big input")?.addEventListener("focus", openSearch);
-  document.getElementById("searchCloseBtn")?.addEventListener("click", closeSearch);
   overlay?.addEventListener("click", (e) => {
     if (e.target === overlay) closeSearch();
   });
@@ -477,38 +632,89 @@
     return score;
   }
 
-  const SEARCH_SHOW = 40;
+  const SEARCH_SHOW = 12;
+  let searchShowAll = false;
 
-  function renderSearchHits(hits, q) {
-    const visible = hits.slice(0, SEARCH_SHOW);
-    const more = hits.length > SEARCH_SHOW;
-    const kindLabel = (h) => {
-      const k = h.kind || "";
-      if (k === "account") return "Tài khoản";
-      if (k === "standard") return "Chuẩn mực";
-      if (k === "glossary") return "Thuật ngữ";
-      if (k === "bctc-line") return "BCTC";
-      return "Trang";
-    };
-    searchResults.innerHTML = visible.length
-      ? visible
-          .map(
-            (h) =>
-              `<a href="${escapeHtml(h.u)}" class="search-hit"><div class="search-hit-top"><strong>${escapeHtml(h.t)}</strong><span class="search-kind">${escapeHtml(kindLabel(h))}</span></div><div class="meta">${escapeHtml(h.s || "")}</div></a>`
-          )
-          .join("") +
-        (more
-          ? `<p class="search-more muted">+${hits.length - SEARCH_SHOW} kết quả khác — thu hẹp từ khóa</p>`
-          : "")
-      : `<div class="search-empty"><p>Không có kết quả cho <strong>${escapeHtml(q)}</strong>.</p><p class="muted">Thử mã tài khoản (111), mã BCTC (112), VAS/VSA hoặc tên thuật ngữ không dấu.</p></div>`;
-    searchResults.querySelectorAll("a").forEach((a, i) => {
-      a.dataset.idx = String(i);
-    });
+  const kindLabel = (h) => {
+    const k = h.kind || "";
+    if (k === "account") return "Tài khoản";
+    if (k === "standard") return "Chuẩn mực";
+    if (k === "glossary") return "Thuật ngữ";
+    if (k === "bctc-line") return "BCTC";
+    return "Trang";
+  };
+
+  function dedupeSearchHits(hits) {
+    const byUrl = new Map();
+    for (const h of hits) {
+      const key = h.u;
+      const prev = byUrl.get(key);
+      if (!prev || h.score > prev.score) byUrl.set(key, h);
+    }
+    return [...byUrl.values()];
   }
 
+  function renderSearchHits(hits, q) {
+    lastSearchHits = hits;
+    lastSearchQuery = q;
+    const limit = searchShowAll ? hits.length : SEARCH_SHOW;
+    const visible = hits.slice(0, limit);
+    const more = hits.length > limit;
+    if (!visible.length) {
+      searchResults.innerHTML = `<div class="search-empty"><p>Không có kết quả cho <strong>${escapeHtml(q)}</strong></p><p class="muted">Thử mã tài khoản (111), mã BCTC (112), VAS/VSA hoặc tên thuật ngữ.</p></div>`;
+      searchFocusIdx = -1;
+      return;
+    }
+    const groups = new Map();
+    for (const h of visible) {
+      const label = kindLabel(h);
+      if (!groups.has(label)) groups.set(label, []);
+      groups.get(label).push(h);
+    }
+    let html = '<div class="search-panel">';
+    for (const label of [...groups.keys()]) {
+      html += `<p class="search-group-h">${escapeHtml(label)}</p>`;
+      html += groups
+        .get(label)
+        .map((h) =>
+          searchRowHtml({
+            href: h.u,
+            query: q,
+            title: h.t,
+            sub: h.s || kindLabel(h),
+            iconId: kindIcon(h.kind),
+          })
+        )
+        .join("");
+    }
+    if (more) {
+      html += `<button type="button" class="search-more-btn" id="searchMoreBtn">Xem thêm (${hits.length - limit} kết quả)</button>`;
+    } else if (searchShowAll && hits.length > SEARCH_SHOW) {
+      html += `<button type="button" class="search-more-btn" id="searchMoreBtn">Thu gọn danh sách</button>`;
+    }
+    html += "</div>";
+    searchResults.innerHTML = html;
+    document.getElementById("searchMoreBtn")?.addEventListener("click", () => {
+      searchShowAll = !searchShowAll;
+      renderSearchHits(hits, q);
+    });
+    bindSearchRows();
+    if (searchFocusIdx >= 0) setSearchActive(searchFocusIdx);
+    else searchFocusIdx = -1;
+  }
+
+  document.getElementById("searchClearBtn")?.addEventListener("click", () => {
+    if (searchInput) searchInput.value = "";
+    syncSearchClear();
+    renderSearchIdle();
+    searchInput?.focus();
+  });
+
   searchInput?.addEventListener("input", () => {
+    syncSearchClear();
     const qRaw = searchInput.value.trim();
     const q = norm(qRaw);
+    searchShowAll = false;
     if (!q || q.length < 2) {
       renderSearchIdle();
       return;
@@ -521,32 +727,36 @@
       }
     }
     hits.sort((a, b) => b.score - a.score || a.t.localeCompare(b.t, "vi"));
-    renderSearchHits(hits, qRaw);
     searchFocusIdx = -1;
+    renderSearchHits(dedupeSearchHits(hits), qRaw);
   });
 
   searchInput?.addEventListener("keydown", (e) => {
-    const links = [...searchResults.querySelectorAll("a.search-hit")];
-    if (!links.length) return;
-    if (e.key === "ArrowDown") {
+    const rows = searchRows();
+    if (e.key === "ArrowDown" && rows.length) {
       e.preventDefault();
-      searchFocusIdx = Math.min(links.length - 1, searchFocusIdx + 1);
-      links[searchFocusIdx].focus();
+      setSearchActive(searchFocusIdx < 0 ? 0 : searchFocusIdx + 1);
+      return;
     }
-    if (e.key === "ArrowUp") {
+    if (e.key === "ArrowUp" && rows.length) {
       e.preventDefault();
-      searchFocusIdx = Math.max(0, searchFocusIdx - 1);
-      links[searchFocusIdx].focus();
+      setSearchActive(searchFocusIdx < 0 ? rows.length - 1 : searchFocusIdx - 1);
+      return;
+    }
+    if (e.key === "Enter") {
+      const rowsNow = searchRows();
+      const el = rowsNow[searchFocusIdx];
+      if (el) {
+        e.preventDefault();
+        if (el.tagName === "A") {
+          saveRecentSearch(searchInput?.value?.trim() || "");
+          location.href = el.href;
+        } else {
+          el.click();
+        }
+      }
     }
   });
-
-  function escapeHtml(s) {
-    return String(s)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
 
   /* Archetype tabs (TT99 TK, Phụ lục II, …) */
   function activateTab(group, tabId, opts = {}) {
@@ -615,6 +825,7 @@
 
   /* Glossary page filter + collapsible defs */
   const glossaryFilter = document.getElementById("glossaryFilter");
+  const glossaryStandardFilter = document.getElementById("glossaryStandardFilter");
   const glossaryEmpty = document.getElementById("glossaryFilterEmpty");
 
   function applyGlossaryCollapse(section) {
@@ -648,23 +859,25 @@
 
   document.querySelectorAll(".glossary-term").forEach(applyGlossaryCollapse);
 
-  function glossaryFilterMatch(section, q) {
-    if (!q) return true;
+  function glossaryFilterMatch(section, q, std) {
     const title = section.querySelector(".glossary-term-title")?.textContent || "";
-  const defs = [...section.querySelectorAll(".glossary-definition p")].map((p) => p.textContent).join(" ");
+    const defs = [...section.querySelectorAll(".glossary-definition p")].map((p) => p.textContent).join(" ");
     const src = section.querySelector(".glossary-term-sources")?.textContent || "";
+    if (std && !src.includes(std)) return false;
+    if (!q) return true;
     return norm(`${title} ${defs} ${src}`).includes(q);
   }
 
-  glossaryFilter?.addEventListener("input", () => {
-    const q = norm(glossaryFilter.value.trim());
+  function applyGlossaryFilters() {
+    const q = norm(glossaryFilter?.value.trim() || "");
+    const std = glossaryStandardFilter?.value || "";
     let any = false;
     document.querySelectorAll(".glossary-letter").forEach((h) => {
       let letterAny = false;
       let el = h.nextElementSibling;
       while (el && !el.classList.contains("glossary-letter")) {
         if (el.classList?.contains("glossary-term")) {
-          const show = glossaryFilterMatch(el, q);
+          const show = glossaryFilterMatch(el, q, std);
           el.style.display = show ? "" : "none";
           if (show) {
             letterAny = true;
@@ -681,10 +894,13 @@
         }
         el = el.nextElementSibling;
       }
-      h.style.display = !q || letterAny ? "" : "none";
+      h.style.display = !(q || std) || letterAny ? "" : "none";
     });
-    if (glossaryEmpty) glossaryEmpty.hidden = !q || any;
-  });
+    if (glossaryEmpty) glossaryEmpty.hidden = !(q || std) || any;
+  }
+
+  glossaryFilter?.addEventListener("input", applyGlossaryFilters);
+  glossaryStandardFilter?.addEventListener("change", applyGlossaryFilters);
 
   if (location.hash.startsWith("#term-")) {
     const term = document.querySelector(location.hash);
@@ -708,7 +924,7 @@
   applyGlossaryScrollMargin();
   window.matchMedia("(max-width: 900px)").addEventListener("change", applyGlossaryScrollMargin);
 
-  const glossaryAz = document.querySelector(".glossary-az-sticky");
+  const glossaryAz = document.querySelector(".glossary-az-rail,.glossary-az-sticky");
   if (glossaryAz) {
     glossaryAz.querySelectorAll('a[href^="#"]').forEach((a) => {
       a.addEventListener("click", (e) => {
@@ -749,6 +965,26 @@
     wrap.setAttribute("tabindex", "0");
     wrap.setAttribute("role", "region");
     wrap.setAttribute("aria-label", "Bảng có thể cuộn ngang");
+    const syncScrollCue = () => {
+      const atEnd = wrap.scrollWidth - wrap.scrollLeft <= wrap.clientWidth + 2;
+      wrap.classList.toggle("is-scrolled-end", atEnd);
+    };
+    wrap.addEventListener("scroll", syncScrollCue, { passive: true });
+    syncScrollCue();
+  });
+
+  const hubFilter = document.getElementById("hubFilter");
+  const hubFilterEmpty = document.getElementById("hubFilterEmpty");
+  hubFilter?.addEventListener("input", () => {
+    const q = norm(hubFilter.value.trim());
+    let any = false;
+    document.querySelectorAll("#hubCardGrid .hub-card").forEach((card) => {
+      const blob = norm(card.getAttribute("data-hub-filter") || card.textContent);
+      const show = !q || blob.includes(q);
+      card.style.display = show ? "" : "none";
+      if (show) any = true;
+    });
+    if (hubFilterEmpty) hubFilterEmpty.hidden = !q || any;
   });
 
   /* Back to top */

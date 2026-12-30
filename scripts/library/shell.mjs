@@ -9,7 +9,6 @@ export function buildHeader(pagePath) {
   return `<header class="top">
   <div class="top-in">
     <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false">${icon("i-menu")}</button>
-    <button type="button" class="iconbtn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden>${icon("i-list")}<span class="toc-lbl">Mục lục</span></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -99,9 +98,18 @@ export function buildFooter() {
 export function buildSearchDialog() {
   return `<dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput">${icon("i-search")}<span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa">${icon("i-x")}</button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>`;
 }
@@ -110,7 +118,7 @@ export function buildSearchDialog() {
  * @param {{ titles: string[], paths: string[] }} bc
  * @param {object} page
  */
-export function buildLocbar(bc, page) {
+export function buildLocbar(bc, page, withTocBtn = false) {
   const md = page.metadata;
   const status = md?.status || (page.docType === "legal_full" ? "Còn hiệu lực" : "");
   const chips = [];
@@ -141,6 +149,7 @@ export function buildLocbar(bc, page) {
     <span class="crumb-step">${icon("i-sep")}<span aria-current="page">${esc(last)}</span></span>
   </nav>
   <div class="doc-status">${chips.join("")}
+    ${withTocBtn ? `<button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden>${icon("i-list")} Mục lục</button>` : ""}
     ${infoDl ? `<div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop">${icon("i-info")}</button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden>${infoDl}</div></div>` : ""}
   </div>
 </div>`;

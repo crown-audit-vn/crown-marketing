@@ -252,7 +252,7 @@ function treeA(href, inner, opts = {}) {
   const { cur, title } = opts;
   const cls = cur ? "cur tree-nav" : "tree-nav";
   const t = title ? ` title="${escAttr(title)}"` : "";
-  return `<a href="${escAttr(href)}" class="${cls}"${t}>${inner}${navGo()}</a>`;
+  return `<a href="${escAttr(href)}" class="${cls}"${t}><span class="lbl">${inner}</span>${navGo()}</a>`;
 }
 
 export function buildLibraryTree(currentPath) {
@@ -294,7 +294,7 @@ export function buildLibraryTree(currentPath) {
   <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Nghị định, thông tư hướng dẫn</span></div></li>
   <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Hồ sơ xác định giá</span></div></li>
     </ul></li>
-</ul></div>`;
+</ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
 }
 
 function dieuLinks(chapterPath, html) {
@@ -367,7 +367,7 @@ export function buildTt99DocTree(currentPath, pagesByPath) {
     <div class="docmeta">Chế độ kế toán doanh nghiệp · Hiệu lực 01/01/2026</div>
     <input class="flt" type="search" placeholder="Tìm Điều… (vd: ky lap)" aria-label="Tìm Điều trong văn bản" autocomplete="off" id="treeFilter">
     <ul class="res" hidden></ul>
-    <div class="nodes"><ul>${chUl}${phuLuc}${bctc}${tools}</ul></div>`;
+    <div class="nodes"><ul>${chUl}${phuLuc}${bctc}${tools}</ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
 }
 
 export function buildAccountTree(currentPath, level1) {

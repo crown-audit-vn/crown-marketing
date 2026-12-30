@@ -20,20 +20,42 @@ export function renderGlossaryTermSection(t) {
   return `<section class="glossary-term" id="term-${escAttr(t.id)}"><h2 class="glossary-term-title">${esc(t.term)}</h2>${tags}\n${defs}\n</section>`;
 }
 
+function glossaryStandardOptions(terms) {
+  const labels = new Set();
+  for (const t of terms || []) {
+    for (const d of t.definitions || []) {
+      for (const s of d.sources || []) {
+        if (s.label) labels.add(s.label);
+      }
+    }
+  }
+  return [...labels].sort((a, b) => a.localeCompare(b, "vi"));
+}
+
 export function buildGlossaryPageIntro(page) {
   const n = page.terms?.length || 0;
+  const stdOpts = glossaryStandardOptions(page.terms)
+    .map((l) => `<option value="${escAttr(l)}">${esc(l)}</option>`)
+    .join("");
   return `<header class="glossary-page-head crown-block">
 <h1>${esc(page.title || "Thuật ngữ")}</h1>
-<p class="glossary-page-meta"><strong>${n}</strong> thuật ngữ · tra cứu theo tên, định nghĩa (có/không dấu) và nguồn chuẩn mực</p>
-<label class="glossary-filter-wrap">Lọc thuật ngữ
-<input type="search" id="glossaryFilter" placeholder="Ví dụ: doanh thu, VAS 01, hợp nhất…" autocomplete="off" aria-controls="glossary-main"/>
+<p class="glossary-page-meta"><strong>${n}</strong> thuật ngữ · tra theo tên, nghĩa hoặc chuẩn mực nguồn</p>
+<div class="glossary-filters">
+<label class="glossary-filter-wrap">Từ khóa
+<input type="search" id="glossaryFilter" placeholder="Ví dụ: doanh thu, hợp nhất, 07…" autocomplete="off" aria-controls="glossary-main"/>
 </label>
-<p class="glossary-filter-empty muted" id="glossaryFilterEmpty" hidden>Không có thuật ngữ phù hợp — thử từ khóa ngắn hơn hoặc không dấu.</p>
-</header><div id="glossary-main" class="glossary-main">`;
+<label class="glossary-filter-wrap">Chuẩn mực
+<select id="glossaryStandardFilter" aria-label="Lọc theo chuẩn mực nguồn">
+<option value="">Tất cả chuẩn mực</option>${stdOpts}
+</select>
+</label>
+</div>
+<p class="glossary-filter-empty muted" id="glossaryFilterEmpty" hidden>Không có thuật ngữ phù hợp — thử từ khóa ngắn hơn hoặc bỏ bộ lọc chuẩn mực.</p>
+</header>`;
 }
 
 export function buildGlossaryPageClose() {
-  return `</div>`;
+  return `</div></div>`;
 }
 import { accountHref, nguyenTacForAccount } from "./accounts-data.mjs";
 import { groupGlossaryTermsByLetter, sortGlossaryTerms } from "./glossary-vi.mjs";
@@ -183,14 +205,14 @@ export function buildGlossaryBody(page) {
   const groups = groupGlossaryTermsByLetter(sorted);
   let html = buildGlossaryPageIntro(page);
   const azInner = buildGlossaryAz(page).replace(/^<nav[^>]*>|<\/nav>$/g, "");
-  html += `<nav class="glossary-az glossary-az-sticky" aria-label="Chữ cái">${azInner}</nav>`;
+  html += `<div class="glossary-layout"><div id="glossary-main" class="glossary-main">`;
   for (const g of groups) {
     html += `<h2 class="glossary-letter" id="${escAttr(g.anchorId)}">${esc(g.letter)}</h2>\n`;
     for (const t of g.terms) {
       html += `${renderGlossaryTermSection(t)}\n`;
     }
   }
-  html += buildGlossaryPageClose();
+  html += `</div><nav class="glossary-az glossary-az-rail" aria-label="Chữ cái">${azInner}</nav></div>`;
   return html;
 }
 

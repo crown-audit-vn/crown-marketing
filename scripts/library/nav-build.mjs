@@ -131,7 +131,7 @@ export function buildAccountExplorerSidebar(level1, loaiLabels, currentPath) {
   <option value="">Tất cả loại TK</option>
   ${opts}
 </select>
-<nav class="account-nav" id="accountNav">${links}</nav>
+<nav class="account-nav" id="accountNav">${links}<p class="acc-empty" id="accountFilterEmpty" hidden>Không có tài khoản nào khớp.</p></nav>
 <details class="sidebar-sub"><summary>Nguyên tắc kế toán (§B)</summary>${nguyenTac}</details>`;
 }
 
@@ -251,17 +251,24 @@ export function hubCardSubtitle(ch, pagesByPath) {
  * @param {object} node manifest tree node
  * @param {Map<string, object>} pagesByPath
  */
-export function buildHubCardsHtml(node, pagesByPath) {
+export function buildHubCardsHtml(node, pagesByPath, opts = {}) {
   const children = (node.children || []).filter((c) => c.path && (pagesByPath.has(c.path) || c.children?.length));
   if (!children.length) return "";
   const cards = children
     .map((ch) => {
       const href = ch.path;
       const sub = hubCardSubtitle(ch, pagesByPath);
-      return `<a class="hub-card" href="${escAttr(href)}"><strong>${esc(ch.title)}</strong><span>${esc(sub)}</span></a>`;
+      const meta = pagesByPath.get(ch.path);
+      const code = meta?.standardCode || ch.title?.match(/\b(VAS|VSA|VSRS|VSRE|VSAE)\s*[\w.]+/i)?.[0] || "";
+      return `<a class="hub-card" href="${escAttr(href)}" data-hub-filter="${escAttr(`${ch.title} ${sub} ${code}`.toLowerCase())}"><strong>${esc(ch.title)}</strong><span>${esc(sub)}</span></a>`;
     })
     .join("");
-  return `<nav class="hub-grid" aria-label="Điều hướng con">${cards}</nav>`;
+  if (opts.hubFilter === "vas" || opts.hubFilter === "vsa") {
+    return `<div class="hub-filter-panel"><label class="hub-filter-wrap">Lọc danh sách
+<input type="search" id="hubFilter" placeholder="Số hoặc tên chuẩn mực…" autocomplete="off" aria-controls="hubCardGrid"/>
+</label><p class="hub-filter-empty" id="hubFilterEmpty" hidden>Không có chuẩn mực nào khớp.</p><nav class="hub-grid" id="hubCardGrid" aria-label="Điều hướng con">${cards}</nav></div>`;
+  }
+  return `<nav class="hub-grid" id="hubCardGrid" aria-label="Điều hướng con">${cards}</nav>`;
 }
 
 /**

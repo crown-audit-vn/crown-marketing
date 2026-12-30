@@ -14,7 +14,7 @@
     "dev:fas": "serve sites/fas -l 5005",
     "dev:esg": "serve sites/esg -l 5006",
     "dev:up": "serve sites/up -l 5007",
-    "dev:library": "serve sites/library -l 5008",
+    "dev:library": "node scripts/library/dev-library.mjs",
     "build:library": "node scripts/library/gen-site-css.mjs && node scripts/build-library.mjs",
     "library:verify": "node scripts/library/verify-jsonld.mjs && node scripts/library/verify-dataset-links.mjs && node scripts/library/verify-main-css.mjs && node scripts/library/verify-glossary.mjs",
     "library:acceptance": "node scripts/library/browser-acceptance.mjs",

@@ -51,6 +51,7 @@ import {
   accountPrevNext,
   accountTt200Badge,
   buildChapterArticleIndex,
+  buildPhuLuc2Toc,
   buildTt99MucLuc,
   renderChuyenDoiMaSoBody,
   renderTt200CompareBody,
@@ -235,7 +236,15 @@ function renderPage(page) {
         ? manifest.tree
         : findTreeSubtree(manifest.tree, page.path) ||
           manifest.tree.children?.find((c) => c.path === page.path);
-    if (hubNode && page.path !== "/") hubCards = buildHubCardsHtml(hubNode, pagesByPath);
+    if (hubNode && page.path !== "/") {
+      const hubFilter =
+        page.path === "/ke-toan/chuan-muc-ke-toan/"
+          ? "vas"
+          : page.path === "/kiem-toan/chuan-muc-kiem-toan/"
+            ? "vsa"
+            : "";
+      hubCards = buildHubCardsHtml(hubNode, pagesByPath, { hubFilter });
+    }
   } else if (page.docType !== "account") {
     faq = getSupplementFaq(page.id);
   }
@@ -284,7 +293,10 @@ function renderPage(page) {
     accountNavExtra = accountPrevNext(accCode, accountIndexes.level1);
   }
 
-  const toc = extractToc(bodyContent);
+  const toc =
+    page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" && accountIndexes
+      ? buildPhuLuc2Toc(accountIndexes.level1)
+      : extractToc(bodyContent);
   const tocHtml = buildTocAnchors(toc);
 
   const { titles: bcTitles, paths: bcPaths } = breadcrumbsFor(
@@ -315,7 +327,7 @@ function renderPage(page) {
     page
   );
   const locbar =
-    page.path === "/" ? "" : buildLocbar({ titles: bcTitles, paths: bcPaths }, page);
+    page.path === "/" ? "" : buildLocbar({ titles: bcTitles, paths: bcPaths }, page, !noRail);
   const rail = noRail ? "" : buildRail(tocHtml, relatedRail);
   const bpanel =
     page.docType === "bctc"
@@ -395,14 +407,18 @@ function buildSearchIndexes() {
   for (const page of pagesByPath.values()) {
     const sec = page.section || "home";
     const bucket = bySection.get(sec) || bySection.get("home");
+    const accCode = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
     const entry = {
-      t: page.title,
+      t:
+        page.docType === "account" && accCode
+          ? `Tài khoản ${accCode}`
+          : page.title,
       u: page.path,
       s: stripHtml(page.contentHtml).slice(0, 160),
-      k: [page.docType, page.metadata?.documentNumber, page.standardCode]
+      k: [page.docType, page.metadata?.documentNumber, page.standardCode, accCode && `TK ${accCode}`]
         .filter(Boolean)
         .join(" "),
-      kind: page.docType,
+      kind: page.docType === "account" ? "account" : page.docType,
     };
     bucket.push(entry);
     if (page.lineItems) {
@@ -425,18 +441,6 @@ function buildSearchIndexes() {
         k: "chuẩn mực",
         kind: "standard",
       });
-    }
-    if (page.docType === "account") {
-      const code = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
-      if (code) {
-        bucket.push({
-          t: `Tài khoản ${code}`,
-          u: page.path,
-          s: page.title,
-          k: `TK ${code}`,
-          kind: "account",
-        });
-      }
     }
   }
 

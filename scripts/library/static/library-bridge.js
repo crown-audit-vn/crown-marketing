@@ -39,22 +39,103 @@
   });
 
   const flt = document.getElementById("treeFilter");
-  flt?.addEventListener("input", () => {
-    const q = norm(flt.value);
-    tree?.querySelectorAll("a,.lbl").forEach((a) => {
-      const row = a.closest(".row") || a;
-      const show = !q || norm(a.textContent).includes(q);
-      row.style.display = show ? "" : "none";
-    });
-  });
-
   const loaiFlt = document.getElementById("loaiFlt");
-  loaiFlt?.addEventListener("change", () => {
-    const v = loaiFlt.value;
-    tree?.querySelectorAll(".grp").forEach((g) => {
-      g.style.display = !v || g.dataset.loai === v ? "" : "none";
+
+  function filterBlob(el) {
+    return norm(el?.dataset?.s || el?.textContent || "");
+  }
+
+  function applyAccListFilter(list, q, loai) {
+    let any = false;
+    list.querySelectorAll(":scope > a.principle").forEach((a) => {
+      const show = (!loai || loai === "") && (!q || filterBlob(a).includes(q));
+      a.style.display = show ? "" : "none";
+      if (show) any = true;
     });
-  });
+    list.querySelectorAll(".grp").forEach((grp) => {
+      const loaiOk = !loai || grp.dataset.loai === loai;
+      let grpAny = false;
+      grp.querySelectorAll("a.it").forEach((a) => {
+        const show = loaiOk && (!q || filterBlob(a).includes(q));
+        a.style.display = show ? "" : "none";
+        if (show) grpAny = true;
+      });
+      grp.style.display = loaiOk && (!q || grpAny) ? "" : "none";
+      if (grpAny && loaiOk) any = true;
+    });
+    const empty = list.querySelector(".acc-empty");
+    if (empty) empty.hidden = !q || any;
+    return any;
+  }
+
+  function resetNodesFilter(nodes) {
+    nodes.querySelectorAll(".row").forEach((row) => {
+      row.style.display = "";
+      delete row.dataset.filterMatch;
+    });
+    nodes.querySelectorAll("li").forEach((li) => {
+      li.style.display = "";
+      li.classList.remove("hide");
+    });
+    const empty = nodes.querySelector(".tree-filter-empty");
+    if (empty) empty.hidden = true;
+  }
+
+  function applyNodesFilter(nodes, q) {
+    if (!q) {
+      resetNodesFilter(nodes);
+      return true;
+    }
+    nodes.querySelectorAll(".row").forEach((row) => {
+      const link = row.querySelector("a.tree-nav");
+      const lbl = row.querySelector(".lbl");
+      const blob = norm(link?.textContent || lbl?.textContent || "");
+      row.dataset.filterMatch = blob.includes(q) ? "1" : "0";
+    });
+    function branchVisible(li) {
+      const row = li.querySelector(":scope > .row");
+      const selfMatch = row?.dataset.filterMatch === "1";
+      const kids = li.querySelector(":scope > ul > li");
+      let childAny = false;
+      if (kids) {
+        li.querySelectorAll(":scope > ul > li").forEach((child) => {
+          if (branchVisible(child)) childAny = true;
+        });
+      }
+      const show = selfMatch || childAny;
+      if (row) row.style.display = show ? "" : "none";
+      return show;
+    }
+    let any = false;
+    nodes.querySelectorAll(":scope > ul > li").forEach((li) => {
+      if (branchVisible(li)) any = true;
+    });
+    if (any) {
+      nodes.querySelectorAll("li").forEach((li) => {
+        if (li.querySelector(":scope > .row")?.style.display !== "none") {
+          li.classList.add("open");
+        }
+      });
+    }
+    const empty = nodes.querySelector(".tree-filter-empty");
+    if (empty) empty.hidden = any;
+    return any;
+  }
+
+  function applyTreeFilter() {
+    if (!tree) return;
+    const q = norm(flt?.value || "");
+    const loai = loaiFlt?.value || "";
+    tree.querySelectorAll(".acc-list").forEach((list) => applyAccListFilter(list, q, loai));
+    const nodes = tree.querySelector(".nodes");
+    if (nodes) applyNodesFilter(nodes, q);
+    tree.querySelectorAll(".back,.docname,.docmeta,.flt,.loai-flt,.tree-legend,.tree-actions").forEach((el) => {
+      el.style.display = "";
+    });
+  }
+
+  flt?.addEventListener("input", applyTreeFilter);
+  loaiFlt?.addEventListener("change", applyTreeFilter);
 
   const aaBtn = document.getElementById("aa-btn");
   const aaPop = document.getElementById("aa-pop");

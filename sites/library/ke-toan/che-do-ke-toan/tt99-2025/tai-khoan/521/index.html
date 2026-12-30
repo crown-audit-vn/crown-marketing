@@ -36,7 +36,6 @@
 <header class="top">
   <div class="top-in">
     <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
-    <button type="button" class="iconbtn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg><span class="toc-lbl">Mục lục</span></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -86,7 +85,7 @@
 </header>
 <div class="shell">
 <aside class="tree doc tk" id="tree" aria-label="Danh sách tài khoản Phụ lục II"><a class="back tree-nav" href="/ke-toan/che-do-ke-toan/tt99-2025/"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-k"></use></svg>TT 99/2025/TT-BTC<span class="nav-go" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow"></use></svg></span></a>
-    <div class="docname"><a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" class="tree-nav">Phụ lục II - Hệ thống tài khoản<span class="nav-go" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow"></use></svg></span></a></div>
+    <div class="docname"><a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" class="tree-nav"><span class="lbl">Phụ lục II - Hệ thống tài khoản</span><span class="nav-go" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-arrow"></use></svg></span></a></div>
     <div class="docmeta">71 tài khoản cấp 1 · nguyên văn từng tài khoản</div>
     <input class="flt" type="search" placeholder="Lọc số hoặc tên TK… (vd: 331, phai tra)" aria-label="Lọc tài khoản" autocomplete="off" id="treeFilter">
     <select class="loai-flt" aria-label="Lọc theo Loại tài khoản" id="loaiFlt"><option value="">Tất cả các Loại</option><option value="0">Loại tài khoản tài sản</option><option value="1">Loại tài khoản nợ phải trả</option><option value="2">Loại tài khoản vốn chủ sở hữu</option><option value="3">Loại tài khoản doanh thu</option><option value="4">Loại tài khoản chi phí sản xuất, kinh doanh</option><option value="5">Loại tài khoản thu nhập khác</option><option value="6">Loại tài khoản chi phí khác</option><option value="7">Tài khoản xác định kết quả kinh doanh</option></select>
@@ -102,6 +101,7 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">Tài khoản 521 - Các khoản giảm trừ doanh thu</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
     <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>99/2025/TT-BTC</dd><dt>Loại</dt><dd>Thông tư</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>27/10/2025</dd><dt>Hiệu lực</dt><dd>01/01/2026</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
@@ -204,9 +204,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

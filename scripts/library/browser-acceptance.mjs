@@ -163,6 +163,69 @@ async function main() {
   await page.fill("#treeFilter", "BCTC");
   await page.click('[data-a="open"]');
 
+  // Library tree scroll persists on inner .nodes (expanded branches)
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await page.evaluate(() => sessionStorage.removeItem("crown-tree:lib"));
+  await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  await page.click('[data-a="open"]');
+  const targetScroll = await page.evaluate(() => {
+    const tree = document.getElementById("tree");
+    const port = window.CROWN_TREE?.scrollPort?.(tree) || tree?.querySelector(".nodes");
+    if (!port) return { v: 0, max: 0 };
+    const max = port.scrollHeight - port.clientHeight;
+    if (max < 24) return { v: 0, max };
+    port.scrollTop = max;
+    window.CROWN_TREE?.save?.(tree);
+    return { v: port.scrollTop, max };
+  });
+  if (targetScroll.max < 24) {
+    assertions.push("library tree: .nodes not scrollable enough for persistence test");
+  }
+  await page.goto(base + "/ke-toan/chuan-muc-ke-toan/", { waitUntil: "domcontentloaded" });
+  await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  const restoredScroll = await page.evaluate(() => {
+    const port = document.querySelector("#tree .nodes");
+    return port?.scrollTop ?? 0;
+  });
+  if (targetScroll.v >= 24 && restoredScroll < targetScroll.v - 15) {
+    assertions.push(
+      `library tree: scroll not restored (${restoredScroll}px vs saved ~${targetScroll.v}px)`
+    );
+  }
+
+  // Mobile drawer uses same scroll port
+  await page.setViewportSize({ width: 390, height: 720 });
+  await page.evaluate(() => sessionStorage.removeItem("crown-tree:lib"));
+  await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  await page.click(".menu-btn");
+  await page.waitForFunction(() => document.body.classList.contains("tree-open"));
+  await page.click('[data-a="open"]');
+  const mobileScrollTarget = await page.evaluate(() => {
+    const tree = document.getElementById("tree");
+    const port = window.CROWN_TREE?.scrollPort?.(tree);
+    if (!port) return { v: 0, max: 0 };
+    const max = port.scrollHeight - port.clientHeight;
+    if (max < 24) return { v: 0, max };
+    port.scrollTop = max;
+    window.CROWN_TREE?.save?.(tree);
+    return { v: port.scrollTop, max };
+  });
+  await page.goto(base + "/kiem-toan/", { waitUntil: "domcontentloaded" });
+  await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  await page.click(".menu-btn");
+  await page.waitForFunction(() => document.body.classList.contains("tree-open"));
+  const mobileRestored = await page.evaluate(() => document.querySelector("#tree .nodes")?.scrollTop ?? 0);
+  if (mobileScrollTarget.v >= 24 && mobileRestored < mobileScrollTarget.v - 15) {
+    assertions.push(
+      `mobile tree drawer: scroll not restored (${mobileRestored}px vs ~${mobileScrollTarget.v}px)`
+    );
+  }
+  await page.setViewportSize({ width: 1440, height: 900 });
+
   // Sidebar clickable icons + tree expand persistence (Library tree)
   await page.evaluate(() => sessionStorage.removeItem("crown-tree:lib"));
   await page.goto(base + "/", { waitUntil: "domcontentloaded" });
@@ -184,6 +247,34 @@ async function main() {
   await page.evaluate(() => sessionStorage.removeItem("crown-tree:doc"));
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/chuong-1/", { waitUntil: "domcontentloaded" });
   await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  const dieuLbl = await page.evaluate(() => {
+    const a = [...document.querySelectorAll("#tree .nodes a.tree-nav")].find((el) =>
+      (el.querySelector(".lbl")?.textContent || "").includes("Điều 3")
+    );
+    if (!a) return null;
+    const lbl = a.querySelector(".lbl");
+    const go = a.querySelector(".nav-go");
+    if (!lbl || !go) return { ok: false, reason: "missing lbl or nav-go" };
+    const ls = getComputedStyle(lbl);
+    const lr = lbl.getBoundingClientRect();
+    const gr = go.getBoundingClientRect();
+  const port = document.querySelector("#tree .nodes");
+    return {
+      ok: true,
+      lineClamp: ls.webkitLineClamp || ls.lineClamp,
+      goVisible: gr.width > 0 && gr.height > 0 && gr.right <= (port?.getBoundingClientRect().right ?? gr.right) + 2,
+      wraps: lbl.scrollHeight > ls.lineHeight * 1.2,
+      hardClip: lbl.scrollWidth > lr.width + 2 && ls.overflowX === "hidden" && ls.webkitLineClamp === "none",
+    };
+  });
+  if (!dieuLbl?.ok) assertions.push("chuong-1 sidebar: missing Điều 3 nav row");
+  else {
+    if (String(dieuLbl.lineClamp) !== "2") {
+      assertions.push(`chuong-1 sidebar: expected 2-line clamp, got ${dieuLbl.lineClamp}`);
+    }
+    if (!dieuLbl.goVisible) assertions.push("chuong-1 sidebar: nav-go arrow not visible on long Điều label");
+    if (dieuLbl.hardClip) assertions.push("chuong-1 sidebar: label hard-clipped without line clamp");
+  }
   await page.locator('#tree li[data-branch-id="c2"] > .row > .tw').click();
   await page.locator('#tree li[data-branch-id="phu-luc"] > .row > .tw').click();
   const dieu1 = page.locator('#tree a.tree-nav[href*="chuong-1#dieu-1"]').first();
@@ -197,6 +288,85 @@ async function main() {
       assertions.push(`TT99 branches collapsed after Điều click (c2=${c2Open}, phu-luc=${plOpen})`);
     }
   }
+
+  // VAS standard sidebar — stable filter chrome, hide empty groups (classic scrollbar gutter)
+  await page.addStyleTag({
+    content:
+      ".tree > .acc-list{overflow-y:scroll!important}.tree > .nodes{overflow-y:scroll!important}",
+  });
+  await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
+  const vasFltBefore = await page.evaluate(() => {
+    const flt = document.querySelector("#tree .flt");
+    const back = document.querySelector("#tree a.back.tree-nav");
+    if (!flt) return null;
+    const r = flt.getBoundingClientRect();
+    return {
+      top: Math.round(r.top),
+      w: Math.round(r.width),
+      back: !!(back && getComputedStyle(back).display !== "none"),
+    };
+  });
+  if (!vasFltBefore?.back) assertions.push("VAS sidebar: missing back link before filter");
+  await page.fill("#treeFilter", "01");
+  await page.waitForTimeout(250);
+  const vasFltAfter = await page.evaluate(() => {
+    const flt = document.querySelector("#tree .flt");
+    const back = document.querySelector("#tree a.back.tree-nav");
+    const visibleGrps = [...document.querySelectorAll("#tree .grp")].filter(
+      (g) => getComputedStyle(g).display !== "none"
+    ).length;
+    const visibleItems = [...document.querySelectorAll("#tree .acc-list a.it")].filter(
+      (a) => getComputedStyle(a).display !== "none"
+    ).length;
+    const empty = document.querySelector("#tree .acc-empty");
+    const r = flt.getBoundingClientRect();
+    return {
+      top: Math.round(r.top),
+      w: Math.round(r.width),
+      back: !!(back && getComputedStyle(back).display !== "none"),
+      visibleGrps,
+      visibleItems,
+      emptyHidden: empty ? empty.hidden : true,
+    };
+  });
+  if (!vasFltAfter?.back) assertions.push("VAS sidebar: back link hidden while filtering");
+  if (vasFltBefore && vasFltAfter) {
+    if (Math.abs(vasFltAfter.top - vasFltBefore.top) > 2) {
+      assertions.push(
+        `VAS sidebar: filter input jumped vertically ${vasFltAfter.top}px vs ${vasFltBefore.top}px`
+      );
+    }
+    if (Math.abs(vasFltAfter.w - vasFltBefore.w) > 2) {
+      assertions.push(
+        `VAS sidebar: filter input width changed ${vasFltAfter.w}px vs ${vasFltBefore.w}px`
+      );
+    }
+  }
+  if ((vasFltAfter?.visibleGrps ?? 0) !== 1) {
+    assertions.push(`VAS filter 01: expected 1 visible group, got ${vasFltAfter?.visibleGrps}`);
+  }
+  if ((vasFltAfter?.visibleItems ?? 0) !== 1) {
+    assertions.push(`VAS filter 01: expected 1 visible item, got ${vasFltAfter?.visibleItems}`);
+  }
+  if (!vasFltAfter?.emptyHidden) assertions.push("VAS filter 01: empty message should be hidden when matched");
+  await page.fill("#treeFilter", "zzz-no-match-xyz");
+  await page.waitForTimeout(200);
+  const vasNoMatch = await page.evaluate(() => {
+    const empty = document.querySelector("#tree .acc-empty");
+    return { emptyShown: empty ? !empty.hidden : false };
+  });
+  if (!vasNoMatch.emptyShown) assertions.push("VAS sidebar: empty message missing for no matches");
+  await page.fill("#treeFilter", "");
+  await page.waitForTimeout(150);
+  const vasRestored = await page.evaluate(() => {
+    const grps = document.querySelectorAll("#tree .grp").length;
+    const hidden = [...document.querySelectorAll("#tree .grp")].filter(
+      (g) => getComputedStyle(g).display === "none"
+    ).length;
+    return { grps, hidden };
+  });
+  if (vasRestored.hidden > 0) assertions.push("VAS sidebar: groups not restored after clear");
 
   // Account explorer on TK111
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/tai-khoan/111/", { waitUntil: "domcontentloaded" });
@@ -247,7 +417,7 @@ async function main() {
       const topH = parseFloat(getComputedStyle(html).getPropertyValue("--top-h")) || 60;
       return scrollPad > 0 ? scrollPad : topH;
     }, "letter-a");
-    const chips = page.locator(".glossary-az a");
+    const chips = page.locator(".glossary-az-rail a, .glossary-az a");
     const count = await chips.count();
     if (count < 2) {
       assertions.push(`glossary ${glossaryPath} (${vpTag}): A–Z bar has too few chips (${count})`);
@@ -323,7 +493,123 @@ async function main() {
   await page.goto(base + "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/", { waitUntil: "domcontentloaded" });
   await page.fill("#mapSearch", "215");
 
-  // Search dialog
+  // Glossary: terms visible under first letter (desktop)
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(base + "/ke-toan/thuat-ngu/", { waitUntil: "networkidle" });
+  const letterA = page.locator("#letter-a");
+  const firstTerm = page.locator(".glossary-term").first();
+  if ((await letterA.count()) && (await firstTerm.count())) {
+    const gap = await page.evaluate(() => {
+      const a = document.getElementById("letter-a");
+      const t = document.querySelector(".glossary-term");
+      if (!a || !t) return 9999;
+      return t.getBoundingClientRect().top - a.getBoundingClientRect().bottom;
+    });
+    if (gap > 120) assertions.push(`glossary desktop: large gap under letter A (${Math.round(gap)}px)`);
+    const termTop = await firstTerm.boundingBox();
+    if (termTop && termTop.y > 900) assertions.push("glossary desktop: first term not in first viewport");
+  }
+  const rail = page.locator(".glossary-az-rail");
+  if ((await rail.count()) === 0) assertions.push("glossary desktop: missing .glossary-az-rail");
+
+  async function searchDlgMetrics() {
+    return page.evaluate(() => {
+      const d = document.getElementById("kvn-search-dialog");
+      if (!d) return null;
+      const r = d.getBoundingClientRect();
+      const field = d.querySelector(".search-field");
+      const hints = d.querySelectorAll(".search-kbd-hint").length;
+      const rows = document.querySelectorAll("#searchResults .search-row").length;
+      const marks = document.querySelectorAll("#searchResults .search-mark").length;
+      return {
+        w: Math.round(r.width),
+        h: Math.round(r.height),
+        top: Math.round(r.top),
+        hasField: !!field,
+        hints,
+        rows,
+        marks,
+      };
+    });
+  }
+
+  // Search dialog — DocSearch-style: fixed width, top-anchored, compact height, footer hints
+  await page.keyboard.press("Control+k");
+  await page.waitForFunction(() => document.getElementById("kvn-search-dialog")?.open);
+  await page.waitForTimeout(250);
+  const mIdle = await searchDlgMetrics();
+  if (!mIdle?.hasField) assertions.push("search dialog: missing .search-field");
+  if (mIdle && mIdle.hints < 3) assertions.push("search dialog: missing keyboard hints in footer");
+  const idleRows = mIdle?.rows ?? 0;
+  if (idleRows < 4) assertions.push(`search dialog idle: expected suggestion rows (got ${idleRows})`);
+  if (mIdle && mIdle.h > 420) assertions.push(`search dialog idle: excessive empty height (${mIdle.h}px)`);
+
+  await page.fill("#searchInput", "ab");
+  await page.waitForTimeout(400);
+  const mEmpty = await searchDlgMetrics();
+  const emptyBox = await page.locator(".search-empty").count();
+  if (!emptyBox) assertions.push("search dialog: missing compact empty state");
+
+  await page.fill("#searchInput", "112");
+  await page.waitForTimeout(600);
+  const mHits = await searchDlgMetrics();
+  if ((mHits?.marks ?? 0) < 1) assertions.push("search dialog 112: missing highlighted match marks");
+  await page.keyboard.press("ArrowDown");
+  await page.waitForTimeout(100);
+  const hasActive = await page.evaluate(() => !!document.querySelector("#searchResults .search-row.is-active"));
+  if (!hasActive) assertions.push("search dialog: arrow navigation missing active row");
+
+  const moreBtn = page.locator("#searchMoreBtn");
+  if (await moreBtn.count()) {
+    await moreBtn.click();
+    await page.waitForTimeout(200);
+  }
+  const mMore = await searchDlgMetrics();
+  for (const [label, m] of [
+    ["empty", mEmpty],
+    ["hits", mHits],
+    ["more", mMore],
+  ]) {
+    if (!m || !mIdle) continue;
+    if (Math.abs(m.w - mIdle.w) > 2) {
+      assertions.push(`search dialog: width changed ${label} ${m.w}px vs idle ${mIdle.w}px`);
+    }
+    if (Math.abs(m.top - mIdle.top) > 3) {
+      assertions.push(`search dialog: top shifted ${label} ${m.top}px vs idle ${mIdle.top}px`);
+    }
+  }
+
+  // Search 112 — no duplicate URLs in top account hits
+  const dup112 = await page.evaluate(() => {
+    const links = [...document.querySelectorAll("#searchResults a.search-row")].map((a) => a.getAttribute("href"));
+    const tk = links.filter((u) => u && u.includes("/tai-khoan/112/"));
+    return tk.length;
+  });
+  if (dup112 > 1) assertions.push(`search 112: duplicate TK 112 rows (${dup112})`);
+
+  await page.click("#searchClearBtn");
+  await page.waitForTimeout(150);
+  const cleared = await page.evaluate(() => !(document.getElementById("searchInput")?.value || "").trim());
+  if (!cleared) assertions.push("search dialog: clear button did not reset input");
+
+  // 820px + themes
+  await page.keyboard.press("Escape");
+  await page.setViewportSize({ width: 820, height: 900 });
+  await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });
+  await noHorizontalOverflow(page, "vas01 tablet820");
+  await page.goto(base + "/ke-toan/thuat-ngu/", { waitUntil: "domcontentloaded" });
+  await noHorizontalOverflow(page, "glossary tablet820");
+
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });
+  await page.click("#aa-btn", { force: true });
+  await page.waitForSelector("#aa-pop.open");
+  await page.click('#aa-pop button[data-bg="ivory"]');
+  await noHorizontalOverflow(page, "vas01 sepia1440");
+  await page.click('#aa-pop button[data-bg="dark"]');
+  await noHorizontalOverflow(page, "vas01 dark1440");
+  await page.keyboard.press("Escape");
+
   await page.keyboard.press("Control+k");
   await page.waitForFunction(() => document.getElementById("kvn-search-dialog")?.open);
   await page.fill("#searchInput", "Thông tư");

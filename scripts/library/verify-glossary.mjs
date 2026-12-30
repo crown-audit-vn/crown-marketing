@@ -40,6 +40,12 @@ for (const { path, json } of GLOSSARY_PATHS) {
     errors.push(`${path}: missing .glossary-az nav`);
     continue;
   }
+  if (!html.includes("glossary-layout")) {
+    errors.push(`${path}: missing .glossary-layout wrapper`);
+  }
+  if (!html.includes("glossaryStandardFilter")) {
+    errors.push(`${path}: missing standard filter #glossaryStandardFilter`);
+  }
   const chipLinks = [...azMatch[1].matchAll(/<a href="#([^"]+)">([^<]+)<\/a>/g)].map((m) => ({
     href: m[1],
     label: m[2],
