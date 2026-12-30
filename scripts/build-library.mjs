@@ -38,6 +38,7 @@ import {
 import {
   buildAccountQuickBar,
   buildGlossaryAz,
+  buildGlossaryBody,
   buildRelatedRail,
   enhanceBctcTable,
 } from "./library/content-enhance.mjs";
@@ -208,6 +209,10 @@ function renderPage(page) {
   let bodyContent = page.contentHtml || "";
   let faq = [];
   let hubCards = "";
+
+  if (page.docType === "glossary" && page.terms?.length) {
+    bodyContent = buildGlossaryBody(page);
+  }
 
   if (page.docType === "crown_original") {
     const crown = getCrownOriginalContent(page.id, page);

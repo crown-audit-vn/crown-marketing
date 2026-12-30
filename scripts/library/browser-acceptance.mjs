@@ -229,6 +229,67 @@ async function main() {
   await page.click('a.bctc-line-link[data-line="110"]');
   await page.waitForSelector("#bpanel.open", { timeout: 5000 });
 
+  async function assertGlossaryAzScroll(glossaryPath, viewport, vpTag) {
+    await page.setViewportSize(viewport);
+    await page.goto(base + glossaryPath, { waitUntil: "domcontentloaded" });
+    const anchorMargin = await page.evaluate(() => {
+      const html = document.documentElement;
+      const scrollPad = parseFloat(getComputedStyle(html).scrollPaddingTop) || 0;
+      const topH = parseFloat(getComputedStyle(html).getPropertyValue("--top-h")) || 60;
+      return scrollPad > 0 ? scrollPad : topH;
+    });
+    const chips = page.locator(".glossary-az a");
+    const count = await chips.count();
+    if (count < 2) {
+      assertions.push(`glossary ${glossaryPath} (${vpTag}): A–Z bar has too few chips (${count})`);
+      return;
+    }
+
+    async function clickChip(locator, name) {
+      if ((await locator.count()) === 0) {
+        assertions.push(`glossary ${glossaryPath} (${vpTag}): missing chip ${name}`);
+        return;
+      }
+      const chip = locator.first();
+      const href = await chip.getAttribute("href");
+      if (!href?.startsWith("#")) {
+        assertions.push(`glossary ${glossaryPath} (${vpTag}): chip ${name} has no hash href`);
+        return;
+      }
+      const id = decodeURIComponent(href.slice(1));
+      await chip.click();
+      const ok = await page
+        .waitForFunction(
+          ({ targetId, margin }) => {
+            const el = document.getElementById(targetId);
+            if (!el) return false;
+            return Math.abs(el.getBoundingClientRect().top - margin) < 12;
+          },
+          { targetId: id, margin: anchorMargin },
+          { timeout: 4000 }
+        )
+        .then(() => true)
+        .catch(() => false);
+      if (!ok) {
+        assertions.push(
+          `glossary ${glossaryPath} (${vpTag}): chip "${name}" target #${id} not aligned below sticky header`
+        );
+      }
+    }
+
+    await clickChip(chips.first(), "first");
+    await clickChip(page.locator('.glossary-az a:has-text("A")'), "A");
+    await clickChip(page.locator('.glossary-az a:has-text("Đ")'), "Đ");
+    await clickChip(chips.last(), "last");
+  }
+
+  for (const vp of [
+    { tag: "desktop1440", size: { width: 1440, height: 900 } },
+    { tag: "mobile390", size: { width: 390, height: 844 } },
+  ]) {
+    await assertGlossaryAzScroll("/ke-toan/thuat-ngu/", vp.size, vp.tag);
+  }
+
   // Glossary popover
   await page.goto(base + "/ke-toan/chuan-muc-ke-toan/vas-01/", { waitUntil: "domcontentloaded" });
   const term = page.locator(".term-ref").first();

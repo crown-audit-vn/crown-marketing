@@ -1,3 +1,5 @@
+import { sortGlossaryTerms } from "./glossary-vi.mjs";
+
 const DOMAIN = "library.crown.com.vn";
 const BASE = `https://${DOMAIN}`;
 
@@ -109,13 +111,14 @@ export function legislationJsonLd(page) {
 
 export function definedTermSetJsonLd(page) {
   if (page.docType !== "glossary" || !page.terms?.length) return null;
+  const ordered = sortGlossaryTerms(page.terms);
   return {
     "@context": "https://schema.org",
     "@type": "DefinedTermSet",
     name: page.title,
     inLanguage: "vi",
     url: canonicalUrl(page.path),
-    hasDefinedTerm: page.terms.slice(0, 50).map((t) => ({
+    hasDefinedTerm: ordered.slice(0, 50).map((t) => ({
       "@type": "DefinedTerm",
       name: t.term,
       url: canonicalUrl(page.path) + "#term-" + t.id,

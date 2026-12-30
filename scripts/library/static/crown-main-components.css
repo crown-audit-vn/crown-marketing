@@ -195,6 +195,11 @@
   border:1px solid var(--line);font-size:13px;font-weight:600;text-decoration:none;color:var(--cr-green-700);
 }
 .glossary-az a:hover{background:var(--cr-soft-a)}
+.glossary-letter{
+  font:700 1.35rem/1.2 var(--font-ui);color:var(--cr-navy);margin:1.75rem 0 .65rem;padding-top:.25rem;
+  border-bottom:2px solid var(--line);
+}
+.glossary-letter:first-of-type{margin-top:.5rem}
 .glossary-term{font-weight:600;color:var(--cr-navy)}
 .glossary-definition{margin:.35em 0 1rem;padding-left:.5rem;border-left:3px solid var(--line)}
 

@@ -1,5 +1,10 @@
 import { esc, escAttr } from "./escape.mjs";
 import { accountHref, nguyenTacForAccount } from "./accounts-data.mjs";
+import {
+  groupGlossaryTermsByLetter,
+  parseGlossarySections,
+  sortGlossaryTerms,
+} from "./glossary-vi.mjs";
 
 /**
  * Link level-1 accounts in Phụ lục II table + explorer wrapper.
@@ -137,13 +142,38 @@ export function buildRelatedRail(code, coaRow, counterparts, pagesByPath) {
 }
 
 /**
+ * Glossary body: terms in Vietnamese sort order with per-letter headings.
+ * @param {object} page
+ */
+export function buildGlossaryBody(page) {
+  const sorted = sortGlossaryTerms(page.terms || []);
+  if (!sorted.length) return page.contentHtml || "";
+  const sections = parseGlossarySections(page.contentHtml || "");
+  const groups = groupGlossaryTermsByLetter(sorted);
+  let html = "";
+  for (const g of groups) {
+    html += `<h2 class="glossary-letter" id="${escAttr(g.anchorId)}">${esc(g.letter)}</h2>\n`;
+    for (const t of g.terms) {
+      const block = sections.get(t.id);
+      if (!block) {
+        throw new Error(`Glossary section missing for term id "${t.id}" on ${page.path}`);
+      }
+      html += `${block}\n`;
+    }
+  }
+  return html;
+}
+
+/**
  * A–Z jump list for glossary pages
  * @param {object} page
  */
 export function buildGlossaryAz(page) {
-  const terms = page.terms || [];
-  const letters = [...new Set(terms.map((t) => (t.term || "").charAt(0).toUpperCase()).filter((x) => /[A-ZÀ-Ỹ]/.test(x)))].sort();
-  if (!letters.length) return "";
-  const links = letters.map((l) => `<a href="#az-${l}">${l}</a>`).join("");
+  const sorted = sortGlossaryTerms(page.terms || []);
+  const groups = groupGlossaryTermsByLetter(sorted);
+  if (!groups.length) return "";
+  const links = groups
+    .map((g) => `<a href="#${escAttr(g.anchorId)}">${esc(g.letter)}</a>`)
+    .join("");
   return `<nav class="glossary-az" aria-label="Chữ cái">${links}</nav>`;
 }
