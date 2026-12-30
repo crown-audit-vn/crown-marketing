@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +99,12 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VAS 27: Báo cáo tài chính giữa niên độ</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2005-02-15</dd><dt>Hiệu lực</dt><dd>2005-03-23</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>15/02/2005</dd><dt>Hiệu lực</dt><dd>23/03/2005</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-chuan-muc-ke-toan-viet-nam-so-27">CHUẨN MỰC KẾ TOÁN VIỆT NAM SỐ 27</span><span id="muc-bao-cao-tai-chinh-giua-nien-do">BÁO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ</span><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005 )</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-chuan-muc-ke-toan-viet-nam-so-27">CHUẨN MỰC KẾ TOÁN VIỆT NAM SỐ 27</span><span class="doc-title-line" id="muc-bao-cao-tai-chinh-giua-nien-do">BÁO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ</span></h1><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005 )</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
 <p id="doan-1">1. Mục đích của Chuẩn mực này là quy định nội dung tối thiểu của một báo cáo tài chính tóm lược giữa niên độ, các nguyên tắc ghi nhận và đánh giá cần phải được áp dụng khi lập và trình bày <span class="term-ref" data-term="bao-cao-tai-chinh-giua-nien-do" data-term-href="/ke-toan/thuat-ngu/#term-bao-cao-tai-chinh-giua-nien-do">báo cáo tài chính giữa niên độ</span>. Báo cáo tài chính giữa niên độ được lập kịp thời và đáng tin cậy sẽ cho phép các nhà đầu tư, các chủ nợ và những người sử dụng khác hiểu rõ hơn về khả năng tạo ra các nguồn thu, các <span class="term-ref" data-term="luong-tien" data-term-href="/ke-toan/thuat-ngu/#term-luong-tien">luồng tiền</span>, về tình hình tài chính và khả năng thanh toán của doanh nghiệp.</p>
 <p id="doan-2"><em><strong>2. Chuẩn mực này áp dụng cho các doanh nghiệp theo qui định của pháp luật phải lập báo cáo tài chính quý.</strong></em></p>
 <p><em><strong>Chuẩn mực này cũng được áp dụng cho các doanh nghiệp tự nguyện lập <span class="term-ref" data-term="bao-cao-tai-chinh-giua-nien-do" data-term-href="/ke-toan/thuat-ngu/#term-bao-cao-tai-chinh-giua-nien-do">báo cáo tài chính giữa niên độ</span>. </strong></em></p>
@@ -190,8 +192,8 @@
 <p>  </p></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/ke-toan/chuan-muc-ke-toan/vas-26/">← VAS 26: Thông tin về các bên liên quan</a><a href="/ke-toan/chuan-muc-ke-toan/vas-28/">VAS 28: Báo cáo bộ phận →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a href="#muc-noi-dung-bao-cao-tai-chinh-giua-nien-do">Nội dung báo cáo tài chính giữa niên độ</a><a href="#muc-noi-dung-bao-cao-tai-chinh-tom-luoc-giua-nien-do">Nội dung báo cáo tài chính tóm lược giữa niên độ</a><a href="#muc-hinh-thuc-va-noi-dung-cua-cac-bao-cao-tai-chinh-giua-nien-do">Hình thức và nội dung của các báo cáo tài chính giữa niên độ</a><a href="#muc-phan-thuyet-minh-duoc-lua-chon">Phần thuyết minh được lựa chọn</a><a href="#muc-trinh-bay-viec-tuan-thu-cac-chuan-muc-ke-toan-va-che-do-ke-toan-viet-nam">Trình bày việc tuân thủ các chuẩn mực kế toán và chế độ kế toán Việt Nam</a><a href="#muc-cac-ky-ke-toan-phai-trinh-bay-trong-bao-cao-tai-chinh-giua-nien-do">Các kỳ kế toán phải trình bày trong báo cáo tài chính giữa niên độ</a><a href="#muc-tinh-trong-yeu">Tính trọng yếu</a><a href="#muc-thong-tin-duoc-trinh-bay-trong-ban-thuyet-minh-bao-cao-tai-chinh-nam">Thông tin được trình bày trong Bản thuyết minh báo cáo tài chính năm</a><a href="#muc-ghi-nhan-va-xac-dinh-gia-tri">Ghi nhận và xác định giá trị</a><a href="#muc-ap-dung-chinh-sach-ke-toan-giong-chinh-sach-ke-toan-trong-bao-cao-tai-ch">Áp dụng chính sách kế toán giống chính sách kế toán trong báo cáo tài chính năm</a><a href="#muc-doanh-thu-mang-tinh-thoi-vu-chu-ky-hoac-thoi-co">Doanh thu mang tính thời vụ, chu kỳ hoặc thời cơ</a><a href="#muc-chi-phi-phat-sinh-dot-xuat-trong-nien-do">Chi phí phát sinh đột xuất trong niên độ</a><a href="#muc-su-dung-cac-uoc-tinh">Sử dụng các ước tính</a><a href="#muc-dieu-chinh-bao-cao-tai-chinh-giua-nien-do-da-duoc-bao-cao-truoc-day">Điều chỉnh báo cáo tài chính giữa niên độ đã được báo cáo trước đây</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a class="ontoc-depth-0" href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-1" href="#muc-noi-dung-bao-cao-tai-chinh-giua-nien-do">Nội dung báo cáo tài chính giữa niên độ</a><a class="ontoc-depth-1" href="#muc-noi-dung-bao-cao-tai-chinh-tom-luoc-giua-nien-do">Nội dung báo cáo tài chính tóm lược giữa niên độ</a><a class="ontoc-depth-1" href="#muc-hinh-thuc-va-noi-dung-cua-cac-bao-cao-tai-chinh-giua-nien-do">Hình thức và nội dung của các báo cáo tài chính giữa niên độ</a><a class="ontoc-depth-1" href="#muc-phan-thuyet-minh-duoc-lua-chon">Phần thuyết minh được lựa chọn</a><a class="ontoc-depth-1" href="#muc-trinh-bay-viec-tuan-thu-cac-chuan-muc-ke-toan-va-che-do-ke-toan-viet-nam">Trình bày việc tuân thủ các chuẩn mực kế toán và chế độ kế toán Việt Nam</a><a class="ontoc-depth-1" href="#muc-cac-ky-ke-toan-phai-trinh-bay-trong-bao-cao-tai-chinh-giua-nien-do">Các kỳ kế toán phải trình bày trong báo cáo tài chính giữa niên độ</a><a class="ontoc-depth-1" href="#muc-tinh-trong-yeu">Tính trọng yếu</a><a class="ontoc-depth-1" href="#muc-thong-tin-duoc-trinh-bay-trong-ban-thuyet-minh-bao-cao-tai-chinh-nam">Thông tin được trình bày trong Bản thuyết minh báo cáo tài chính năm</a><a class="ontoc-depth-1" href="#muc-ghi-nhan-va-xac-dinh-gia-tri">Ghi nhận và xác định giá trị</a><a class="ontoc-depth-1" href="#muc-ap-dung-chinh-sach-ke-toan-giong-chinh-sach-ke-toan-trong-bao-cao-tai-ch">Áp dụng chính sách kế toán giống chính sách kế toán trong báo cáo tài chính năm</a><a class="ontoc-depth-1" href="#muc-doanh-thu-mang-tinh-thoi-vu-chu-ky-hoac-thoi-co">Doanh thu mang tính thời vụ, chu kỳ hoặc thời cơ</a><a class="ontoc-depth-1" href="#muc-chi-phi-phat-sinh-dot-xuat-trong-nien-do">Chi phí phát sinh đột xuất trong niên độ</a><a class="ontoc-depth-1" href="#muc-su-dung-cac-uoc-tinh">Sử dụng các ước tính</a><a class="ontoc-depth-1" href="#muc-dieu-chinh-bao-cao-tai-chinh-giua-nien-do-da-duoc-bao-cao-truoc-day">Điều chỉnh báo cáo tài chính giữa niên độ đã được báo cáo trước đây</a></nav>
   
 </aside>
 
@@ -228,9 +230,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +99,12 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VAS 28: Báo cáo bộ phận</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2005-02-15</dd><dt>Hiệu lực</dt><dd>2005-03-23</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>15/02/2005</dd><dt>Hiệu lực</dt><dd>23/03/2005</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-chuan-muc-ke-toan-viet-nam-so-28">CHUẨN MỰC KẾ TOÁN VIỆT NAM SỐ 28</span><span id="muc-bao-cao-bo-phan">BÁO CÁO BỘ PHẬN</span><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005 )</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG </strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-chuan-muc-ke-toan-viet-nam-so-28">CHUẨN MỰC KẾ TOÁN VIỆT NAM SỐ 28</span><span class="doc-title-line" id="muc-bao-cao-bo-phan">BÁO CÁO BỘ PHẬN</span></h1><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005 )</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG </strong></h2>
 <p id="doan-1">01. Mục đích của chuẩn mực này là quy định nguyên tắc và phương pháp lập báo cáo các thông tin tài chính theo bộ phận, lĩnh vực kinh doanh và các khu vực địa lý khác nhau của doanh nghiệp nhằm hỗ trợ người sử dụng báo cáo tài chính:</p>
 <p id="doan-1-a">a) Hiểu rõ về tình hình hoạt động các năm trước của doanh nghiệp;</p>
 <p id="doan-1-b">b) Đánh giá đúng về những rủi ro và lợi ích kinh tế của doanh nghiệp; và</p>
@@ -263,8 +265,8 @@
 <p>  </p></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/ke-toan/chuan-muc-ke-toan/vas-27/">← VAS 27: Báo cáo tài chính giữa niên độ</a><a href="/ke-toan/chuan-muc-ke-toan/vas-29/">VAS 29: Thay đổi chính sách kế toán, ước tính kế toán và các sai sót →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a href="#muc-dinh-nghia-bo-phan-theo-linh-vuc-kinh-doanh-va-bo-phan-theo-khu-vuc-dia-">Định nghĩa bộ phận theo lĩnh vực kinh doanh và bộ phận theo khu vực địa lý</a><a href="#muc-dinh-nghia-doanh-thu-chi-phi-ket-qua-tai-san-va-no-phai-tra-bo-phan">Định nghĩa doanh thu, chi phí, kết quả, tài sản và nợ phải trả bộ phận</a><a href="#muc-xac-dinh-cac-bo-phan-phai-bao-cao">Xác định các bộ phận phải báo cáo</a><a href="#muc-bao-cao-chinh-yeu-va-thu-yeu">Báo cáo chính yếu và thứ yếu</a><a href="#muc-cac-linh-vuc-kinh-doanh-va-khu-vuc-dia-ly">Các lĩnh vực kinh doanh và khu vực địa lý</a><a href="#muc-cac-bo-phan-can-bao-cao">Các bộ phận cần báo cáo</a><a href="#muc-chinh-sach-ke-toan-cua-bo-phan">Chính sách kế toán của bộ phận</a><a href="#muc-trinh-bay">Trình bày</a><a href="#muc-bao-cao-doi-voi-bo-phan-chinh-yeu">Báo cáo đối với bộ phận chính yếu</a><a href="#muc-bao-cao-doi-voi-bo-phan-thu-yeu">Báo cáo đối với bộ phận thứ yếu</a><a href="#muc-cac-thuyet-minh-khac">Các thuyết minh khác</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a class="ontoc-depth-1" href="#muc-dinh-nghia-bo-phan-theo-linh-vuc-kinh-doanh-va-bo-phan-theo-khu-vuc-dia-">Định nghĩa bộ phận theo lĩnh vực kinh doanh và bộ phận theo khu vực địa lý</a><a class="ontoc-depth-1" href="#muc-dinh-nghia-doanh-thu-chi-phi-ket-qua-tai-san-va-no-phai-tra-bo-phan">Định nghĩa doanh thu, chi phí, kết quả, tài sản và nợ phải trả bộ phận</a><a class="ontoc-depth-1" href="#muc-xac-dinh-cac-bo-phan-phai-bao-cao">Xác định các bộ phận phải báo cáo</a><a class="ontoc-depth-1" href="#muc-bao-cao-chinh-yeu-va-thu-yeu">Báo cáo chính yếu và thứ yếu</a><a class="ontoc-depth-1" href="#muc-cac-linh-vuc-kinh-doanh-va-khu-vuc-dia-ly">Các lĩnh vực kinh doanh và khu vực địa lý</a><a class="ontoc-depth-1" href="#muc-cac-bo-phan-can-bao-cao">Các bộ phận cần báo cáo</a><a class="ontoc-depth-1" href="#muc-chinh-sach-ke-toan-cua-bo-phan">Chính sách kế toán của bộ phận</a><a class="ontoc-depth-1" href="#muc-trinh-bay">Trình bày</a><a class="ontoc-depth-1" href="#muc-bao-cao-doi-voi-bo-phan-chinh-yeu">Báo cáo đối với bộ phận chính yếu</a><a class="ontoc-depth-1" href="#muc-bao-cao-doi-voi-bo-phan-thu-yeu">Báo cáo đối với bộ phận thứ yếu</a><a class="ontoc-depth-1" href="#muc-cac-thuyet-minh-khac">Các thuyết minh khác</a></nav>
   
 </aside>
 
@@ -301,9 +303,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +99,12 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VAS 23: Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2005-02-15</dd><dt>Hiệu lực</dt><dd>2005-03-23</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>15/02/2005</dd><dt>Hiệu lực</dt><dd>23/03/2005</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-chuan-muc-ke-toan-viet-nam-so-23">CHUẨN MỰC KẾ TOÁN VIỆT NAM SỐ 23</span><span id="muc-cac-su-kien-phat-sinh-sau-ngay">CÁC SỰ KIỆN PHÁT SINH SAU NGÀY KẾT THÚC KỲ KẾ TOÁN NĂM<span id="muc-ket-thuc-ky-ke-toan-nam"></span></span><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005)</p><h2 id="quy-dinh-chung"><strong> QUY ĐỊNH CHUNG</strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-chuan-muc-ke-toan-viet-nam-so-23">CHUẨN MỰC KẾ TOÁN VIỆT NAM SỐ 23</span><span class="doc-title-line" id="muc-cac-su-kien-phat-sinh-sau-ngay">CÁC SỰ KIỆN PHÁT SINH SAU NGÀY KẾT THÚC KỲ KẾ TOÁN NĂM<span id="muc-ket-thuc-ky-ke-toan-nam"></span></h1></span><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005)</p><h2 id="quy-dinh-chung"><strong> QUY ĐỊNH CHUNG</strong></h2>
 <p id="doan-1">  01.     Mục đích của chuẩn mực này là quy định và hướng dẫn các trường hợp doanh nghiệp phải điều chỉnh báo cáo tài chính, các nguyên tắc và phương pháp điều chỉnh báo cáo tài chính khi có những sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm; giải trình về ngày phát hành báo cáo tài chính và các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm.   Nếu các sự kiện xảy ra sau ngày kết thúc kỳ kế toán năm không phù hợp với nguyên tắc hoạt động liên tục thì doanh nghiệp không được lập báo cáo tài chính trên cơ sở hoạt động liên tục.  </p>
 <p id="doan-2"> <strong><em>02.     </em></strong><strong><em>Chuẩn mực này áp dụng cho việc kế toán và trình bày thông tin về các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm.</em></strong> </p>
 <p id="doan-3"> <strong><em>03.     </em></strong><strong><em>Các thuật ngữ trong chuẩn mực này được hiểu như sau:</em></strong> <strong><em>Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm: </em></strong><strong>Là những sự kiện có ảnh hưởng tích cực hoặc tiêu cực đến báo cáo tài chính đã phát sinh trong khoảng thời gian từ sau ngày kết thúc kỳ kế toán năm đến ngày phát hành báo cáo tài chính. </strong> <strong>Có hai loại sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm:</strong> <strong>(a) <em>Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm cần điều chỉnh:</em> Là những sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm cung cấp bằng chứng về các sự việc đã tồn tại trong năm tài chính cần phải điều chỉnh trước khi lập báo cáo tài chính.</strong> <strong>(b) <em>Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm không cần điều chỉnh:</em> Là những sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm cung cấp bằng chứng về các sự việc đã tồn tại trong năm tài chính nhưng không phải điều chỉnh trước khi lập báo cáo tài chính.</strong> <strong><em>Ngày phát hành báo cáo tài chính: </em></strong><strong>Là ngày, tháng, năm ghi trên báo cáo tài chính mà Giám đốc (hoặc người được ủy quyền) của đơn vị kế toán ký duyệt báo cáo tài chính để gửi ra bên ngoài doanh nghiệp.</strong> </p>
@@ -135,8 +137,8 @@
 <p id="doan-20">  20.     Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm không cần điều chỉnh cần phải trình bày trên báo cáo tài chính, như:   (a) Việc <span class="term-ref" data-term="hop-nhat-kinh-doanh" data-term-href="/ke-toan/thuat-ngu/#term-hop-nhat-kinh-doanh">hợp nhất kinh doanh</span> theo quy định của Chuẩn mực kế toán "Hợp nhất kinh doanh" hoặc việc thanh lý <span class="term-ref" data-term="cong-ty-con" data-term-href="/ke-toan/thuat-ngu/#term-cong-ty-con">công ty con</span> của tập đoàn;   (b) Việc công bố kế hoạch ngừng hoạt động, việc thanh lý tài sản hoặc thanh toán các khoản nợ liên quan đến ngừng hoạt động; hoặc việc tham gia vào một hợp đồng ràng buộc để bán tài sản hoặc thanh toán các khoản nợ;   (c) Mua sắm hoặc thanh lý tài sản có giá trị lớn;   (d) Nhà xưởng sản xuất bị phá hủy vì hỏa hoạn, bão lụt;    (e) Thực hiện tái cơ cấu chủ yếu;   (f) Các giao dịch chủ yếu và tiềm năng của cổ phiếu thường;   (g) Thay đổi bất thường, quan trọng về giá bán tài sản hoặc <span class="term-ref" data-term="ty-gia-hoi-doai" data-term-href="/ke-toan/thuat-ngu/#term-ty-gia-hoi-doai">tỷ giá hối đoái</span>.   (h) Thay đổi về thuế có ảnh hưởng quan trọng đến tài sản, nợ thuế hiện hành hoặc thuế hoãn lại;   (i) Tham gia những cam kết, thỏa thuận quan trọng hoặc những khoản nợ tiềm tàng;   (j) Xuất hiện những vụ kiện tụng lớn./.  </p></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/ke-toan/chuan-muc-ke-toan/vas-22/">← VAS 22: Trình bày bổ sung báo cáo tài chính của các ngân hàng và tổ chức tài chính tương tự</a><a href="/ke-toan/chuan-muc-ke-toan/vas-24/">VAS 24: Báo cáo lưu chuyển tiền tệ →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a href="#muc-ghi-nhan-va-xac-dinh">Ghi nhận và xác định</a><a href="#muc-cac-su-kien-phat-sinh-sau-ngay-ket-thuc-ky-ke-toan-nam-can-dieu-chinh">Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm cần điều chỉnh</a><a href="#muc-cac-su-kien-phat-sinh-sau-ngay-ket-thuc-ky-ke-toan-nam-khong-can-dieu-ch">Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm không cần điều chỉnh</a><a href="#muc-co-tuc">Cổ tức</a><a href="#muc-hoat-dong-lien-tuc">Hoạt động liên tục</a><a href="#muc-trinh-bay-bao-cao-tai-chinh">Trình bày báo cáo tài chính</a><a href="#muc-ngay-phat-hanh-bao-cao-tai-chinh">Ngày phát hành báo cáo tài chính</a><a href="#muc-trinh-bay-ve-su-kien-ton-tai-trong-ky-ke-toan-nam">Trình bày về sự kiện tồn tại trong kỳ kế toán năm</a><a href="#muc-cac-su-kien-phat-sinh-sau-ngay-ket-thuc-ky-ke-toan-nam-khong-can-dieu-ch-lan-2">Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm không cần điều chỉnh</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a class="ontoc-depth-0" href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-1" href="#muc-ghi-nhan-va-xac-dinh">Ghi nhận và xác định</a><a class="ontoc-depth-1" href="#muc-cac-su-kien-phat-sinh-sau-ngay-ket-thuc-ky-ke-toan-nam-can-dieu-chinh">Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm cần điều chỉnh</a><a class="ontoc-depth-1" href="#muc-cac-su-kien-phat-sinh-sau-ngay-ket-thuc-ky-ke-toan-nam-khong-can-dieu-ch">Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm không cần điều chỉnh</a><a class="ontoc-depth-1" href="#muc-co-tuc">Cổ tức</a><a class="ontoc-depth-1" href="#muc-hoat-dong-lien-tuc">Hoạt động liên tục</a><a class="ontoc-depth-1" href="#muc-trinh-bay-bao-cao-tai-chinh">Trình bày báo cáo tài chính</a><a class="ontoc-depth-1" href="#muc-ngay-phat-hanh-bao-cao-tai-chinh">Ngày phát hành báo cáo tài chính</a><a class="ontoc-depth-1" href="#muc-trinh-bay-ve-su-kien-ton-tai-trong-ky-ke-toan-nam">Trình bày về sự kiện tồn tại trong kỳ kế toán năm</a><a class="ontoc-depth-1" href="#muc-cac-su-kien-phat-sinh-sau-ngay-ket-thuc-ky-ke-toan-nam-khong-can-dieu-ch-lan-2">Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm không cần điều chỉnh</a></nav>
   
 </aside>
 
@@ -173,9 +175,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

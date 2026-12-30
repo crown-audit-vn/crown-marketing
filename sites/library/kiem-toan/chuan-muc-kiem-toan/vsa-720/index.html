@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +99,12 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VSA 720: Các thông tin khác trong tài liệu có báo cáo tài chính đã được kiểm toán</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>214/2012/TT-BTC</dd><dt>Loại</dt><dd>Thông tư</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2012-12-06</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>214/2012/TT-BTC</dd><dt>Loại</dt><dd>Thông tư</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>06/12/2012</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-he-thong-chuan-muc-kiem-toan-viet-nam">HỆ THỐNG CHUẨN MỰC KIỂM TOÁN VIỆT NAM</span><span id="muc-chuan-muc-kiem-toan-so-720-cac-thong-tin-khac-trong-tai-lieu-co">Chuẩn mực kiểm toán số 720: Các thông tin khác trong tài liệu có báo cáo tài chính đã được kiểm toán<span id="muc-bao-cao-tai-chinh-da-duoc-kiem-toan"></span></span><p>(Ban hành kèm theo Thông tư số 214/2012/TT-BTC ngày 06 tháng 12 năm 2012 của Bộ Tài chính)</p><h2 id="phan-i"><strong>I/ QUY ĐỊNH CHUNG</strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-he-thong-chuan-muc-kiem-toan-viet-nam">HỆ THỐNG CHUẨN MỰC KIỂM TOÁN VIỆT NAM</span><span class="doc-title-line" id="muc-chuan-muc-kiem-toan-so-720-cac-thong-tin-khac-trong-tai-lieu-co">Chuẩn mực kiểm toán số 720: Các thông tin khác trong tài liệu có báo cáo tài chính đã được kiểm toán<span id="muc-bao-cao-tai-chinh-da-duoc-kiem-toan"></span></h1></span><p>(Ban hành kèm theo Thông tư số 214/2012/TT-BTC ngày 06 tháng 12 năm 2012 của Bộ Tài chính)</p><h2 id="phan-i"><strong>I/ QUY ĐỊNH CHUNG</strong></h2>
 <h3 id="muc-pham-vi-ap-dung"><strong>Phạm vi áp dụng </strong></h3>
 <p id="doan-1">01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của <span class="term-ref" data-term="kiem-toan-vien" data-term-href="/kiem-toan/thuat-ngu/#term-kiem-toan-vien">kiểm toán viên</span> <em>và <span class="term-ref" data-term="doanh-nghiep-kiem-toan" data-term-href="/kiem-toan/thuat-ngu/#term-doanh-nghiep-kiem-toan">doanh nghiệp kiểm toán</span> (sau đây gọi là “kiểm toán viên”)</em> liên quan đến <span class="term-ref" data-term="cac-thong-tin-khac" data-term-href="/kiem-toan/thuat-ngu/#term-cac-thong-tin-khac">các thông tin khác</span> trong tài liệu có <span class="term-ref" data-term="bao-cao-tai-chinh" data-term-href="/kiem-toan/thuat-ngu/#term-bao-cao-tai-chinh">báo cáo tài chính</span> đã được kiểm toán và báo cáo kiểm toán. Nếu không có yêu cầu cụ thể nào khác nêu trong hợp đồng kiểm toán thì kiểm toán viên không phải đưa ra ý kiến về các thông tin khác và kiểm toán viên cũng không có trách nhiệm phải xác định liệu các thông tin khác trong tài liệu có báo cáo tài chính đã kiểm toán đã được trình bày đúng hay chưa. Tuy nhiên, kiểm toán viên cần xem xét các thông tin khác này vì tính tin cậy của báo cáo tài chính đã được kiểm toán có thể bị suy giảm do có thể tồn tại những <span class="term-ref" data-term="diem-khong-nhat-quan" data-term-href="/kiem-toan/thuat-ngu/#term-diem-khong-nhat-quan">điểm không nhất quán</span> <span class="term-ref" data-term="trong-yeu" data-term-href="/kiem-toan/thuat-ngu/#term-trong-yeu">trọng yếu</span> giữa báo cáo tài chính đã được kiểm toán và các thông tin khác (xem hướng dẫn tại <a class="xref" data-ref="paragraph" data-ref-ids="doan-a1" href="#doan-a1">đoạn A1</a> Chuẩn mực này).</p>
 <p id="doan-2">02. Trong Chuẩn mực này, “Tài liệu có <span class="term-ref" data-term="bao-cao-tai-chinh" data-term-href="/kiem-toan/thuat-ngu/#term-bao-cao-tai-chinh">báo cáo tài chính</span> đã được kiểm toán” được hiểu là các báo cáo thường niên (hay các tài liệu tương tự) được phát hành cho các chủ sở hữu <em>(hoặc các bên thứ ba như ngân hàng, nhà cung cấp, khách hàng, cơ quan thuế, nhà đầu tư tương lai ...)</em>, trong đó có báo cáo tài chính đã được kiểm toán và báo cáo kiểm toán kèm theo. Chuẩn mực này cũng có thể được áp dụng cho các tài liệu khác như bản thông tin công bố khi phát hành chứng khoán <em>(<span class="term-ref" data-term="ban-cao-bach" data-term-href="/kiem-toan/thuat-ngu/#term-ban-cao-bach">bản cáo bạch</span>) </em>như quy định tại <a class="xref" data-ref="standard" data-ref-ids="doan-2" href="/kiem-toan/chuan-muc-kiem-toan/vsa-200/#doan-2">đoạn 02 Chuẩn mực kiểm toán Việt Nam số 200</a> (xem hướng dẫn tại <a class="xref" data-ref="paragraph" data-ref-ids="doan-a2" href="#doan-a2">đoạn A2</a> Chuẩn mực này).</p>
@@ -173,8 +175,8 @@
 <h3 id="muc-muc"><strong>*****</strong></h3></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/kiem-toan/chuan-muc-kiem-toan/vsa-710/">← VSA 710: Thông tin so sánh - Dữ liệu tương ứng và báo cáo tài chính so sánh</a><a href="/kiem-toan/chuan-muc-kiem-toan/vsa-800/">VSA 800: Lưu ý khi kiểm toán báo cáo tài chính được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#phan-i">I/ QUY ĐỊNH CHUNG</a><a href="#muc-pham-vi-ap-dung">Phạm vi áp dụng</a><a href="#muc-muc-tieu">Mục tiêu</a><a href="#muc-giai-thich-thuat-ngu">Giải thích thuật ngữ</a><a href="#phan-ii">II/ NỘI DUNG CHUẨN MỰC</a><a href="#muc-yeu-cau">Yêu cầu</a><a href="#muc-xem-xet-cac-thong-tin-khac">Xem xét các thông tin khác</a><a href="#muc-diem-khong-nhat-quan-trong-yeu">Điểm không nhất quán trọng yếu</a><a href="#muc-thong-tin-sai-lech-trong-yeu">Thông tin sai lệch trọng yếu</a><a href="#phan-iii">III/ HƯỚNG DẪN ÁP DỤNG</a><a href="#muc-pham-vi-ap-dung-lan-2">Phạm vi áp dụng</a><a href="#muc-diem-khong-nhat-quan-trong-yeu-lan-2">Điểm không nhất quán trọng yếu</a><a href="#muc-muc">*****</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#phan-i">I/ QUY ĐỊNH CHUNG</a><a class="ontoc-depth-1" href="#muc-pham-vi-ap-dung">Phạm vi áp dụng</a><a class="ontoc-depth-1" href="#muc-muc-tieu">Mục tiêu</a><a class="ontoc-depth-1" href="#muc-giai-thich-thuat-ngu">Giải thích thuật ngữ</a><a class="ontoc-depth-0" href="#phan-ii">II/ NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-1" href="#muc-yeu-cau">Yêu cầu</a><a class="ontoc-depth-1" href="#muc-xem-xet-cac-thong-tin-khac">Xem xét các thông tin khác</a><a class="ontoc-depth-1" href="#muc-diem-khong-nhat-quan-trong-yeu">Điểm không nhất quán trọng yếu</a><a class="ontoc-depth-1" href="#muc-thong-tin-sai-lech-trong-yeu">Thông tin sai lệch trọng yếu</a><a class="ontoc-depth-0" href="#phan-iii">III/ HƯỚNG DẪN ÁP DỤNG</a><a class="ontoc-depth-1" href="#muc-pham-vi-ap-dung-lan-2">Phạm vi áp dụng</a><a class="ontoc-depth-1" href="#muc-diem-khong-nhat-quan-trong-yeu-lan-2">Điểm không nhất quán trọng yếu</a><a class="ontoc-depth-1" href="#muc-muc">*****</a></nav>
   
 </aside>
 
@@ -211,9 +213,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

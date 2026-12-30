@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,7 +99,8 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VSRS 4410: Dịch vụ tổng hợp thông tin tài chính</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>68/2015/TT-BTC</dd><dt>Loại</dt><dd>Thông tư</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2015-05-08</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>68/2015/TT-BTC</dd><dt>Loại</dt><dd>Thông tư</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>08/05/2015</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
@@ -612,8 +614,8 @@
 <h3 id="muc-muc"><strong><em>* * * * *</em></strong><strong></strong></h3></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/kiem-toan/chuan-muc-khac/vsrs-4400/">← VSRS 4400: Hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính</a><a href="/kiem-toan/thuat-ngu/">Thuật ngữ chuẩn mực kiểm toán →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#phan-i">I/ QUY ĐỊNH CHUNG</a><a href="#muc-pham-vi-ap-dung">Phạm vi áp dụng</a><a href="#muc-dich-vu-tong-hop-thong-tin-tai-chinh">Dịch vụ tổng hợp thông tin tài chính</a><a href="#muc-co-so-ap-dung">Cơ sở áp dụng</a><a href="#phan-ii">II/ NỘI DUNG CHUẨN MỰC</a><a href="#muc-muc-tieu">Mục tiêu</a><a href="#muc-giai-thich-thuat-ngu">Giải thích thuật ngữ</a><a href="#muc-yeu-cau">Yêu cầu</a><a href="#muc-thuc-hien-dich-vu-tong-hop-thong-tin-tai-chinh-tuan-thu-theo-chuan-muc-n">Thực hiện dịch vụ tổng hợp thông tin tài chính tuân thủ theo Chuẩn mực này</a><a href="#muc-chuan-muc-va-cac-quy-dinh-ve-dao-duc-nghe-nghiep">Chuẩn mực và các quy định về đạo đức nghề nghiệp</a><a href="#muc-xet-doan-chuyen-mon">Xét đoán chuyên môn</a><a href="#muc-kiem-soat-chat-luong-hop-dong-dich-vu">Kiểm soát chất lượng hợp đồng dịch vụ</a><a href="#muc-chap-nhan-va-duy-tri-hop-dong-dich-vu">Chấp nhận và duy trì hợp đồng dịch vụ</a><a href="#muc-trao-doi-voi-ban-giam-doc-hoac-ban-quan-tri-don-vi-su-dung-dich-vu">Trao đổi với Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ</a><a href="#muc-thuc-hien-hop-dong-dich-vu">Thực hiện hợp đồng dịch vụ</a><a href="#muc-tai-lieu-ho-so-ve-hop-dong-dich-vu">Tài liệu, hồ sơ về hợp đồng dịch vụ</a><a href="#muc-bao-cao-dich-vu-tong-hop-cua-nguoi-hanh-nghe">Báo cáo dịch vụ tổng hợp của người hành nghề</a><a href="#phan-iii">III/ HƯỚNG DẪN ÁP DỤNG</a><a href="#muc-pham-vi-ap-dung-lan-2">Phạm vi áp dụng</a><a href="#muc-dich-vu-tong-hop-thong-tin-tai-chinh-lan-2">Dịch vụ tổng hợp thông tin tài chính</a><a href="#muc-chap-nhan-va-duy-tri-hop-dong-dich-vu-lan-2">Chấp nhận và duy trì hợp đồng dịch vụ</a><a href="#muc-thuc-hien-hop-dong-dich-vu-lan-2">Thực hiện hợp đồng dịch vụ</a><a href="#phu-luc-1">PHỤ LỤC 01</a><a href="#muc-vi-du-ve-mau-hop-dong-dich-vu-tong-hop">VÍ DỤ VỀ MẪU "HỢP ĐỒNG DỊCH VỤ TỔNG HỢP"</a><a href="#phu-luc-2">PHỤ LỤC 02</a><a href="#muc-vi-du-ve-mau-bao-cao-dich-vu-tong-hop-cua-nguoi-hanh-nghe">VÍ DỤ VỀ MẪU BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA NGƯỜI HÀNH NGHỀ</a><a href="#muc-dich-vu-tong-hop-bao-cao-tai-chinh-cho-muc-dich-chung">Dịch vụ tổng hợp báo cáo tài chính cho mục đích chung</a><a href="#muc-n-vi-du-1-bao-cao-cua-nguoi-hanh-nghe-cho-hop-dong-dich-vu-tong-hop-bao-">ñ Ví dụ 1: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung.</a><a href="#muc-dich-vu-tong-hop-bao-cao-tai-chinh-cho-muc-dich-dac-biet">Dịch vụ tổng hợp báo cáo tài chính cho mục đích đặc biệt</a><a href="#muc-muc">* * * * *</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-2" href="#phan-i">I/ QUY ĐỊNH CHUNG</a><a class="ontoc-depth-0" href="#muc-pham-vi-ap-dung">Phạm vi áp dụng</a><a class="ontoc-depth-0" href="#muc-dich-vu-tong-hop-thong-tin-tai-chinh">Dịch vụ tổng hợp thông tin tài chính</a><a class="ontoc-depth-0" href="#muc-co-so-ap-dung">Cơ sở áp dụng</a><a class="ontoc-depth-2" href="#phan-ii">II/ NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-2" href="#muc-muc-tieu">Mục tiêu</a><a class="ontoc-depth-0" href="#muc-giai-thich-thuat-ngu">Giải thích thuật ngữ</a><a class="ontoc-depth-0" href="#muc-yeu-cau">Yêu cầu</a><a class="ontoc-depth-0" href="#muc-thuc-hien-dich-vu-tong-hop-thong-tin-tai-chinh-tuan-thu-theo-chuan-muc-n">Thực hiện dịch vụ tổng hợp thông tin tài chính tuân thủ theo Chuẩn mực này</a><a class="ontoc-depth-0" href="#muc-chuan-muc-va-cac-quy-dinh-ve-dao-duc-nghe-nghiep">Chuẩn mực và các quy định về đạo đức nghề nghiệp</a><a class="ontoc-depth-0" href="#muc-xet-doan-chuyen-mon">Xét đoán chuyên môn</a><a class="ontoc-depth-0" href="#muc-kiem-soat-chat-luong-hop-dong-dich-vu">Kiểm soát chất lượng hợp đồng dịch vụ</a><a class="ontoc-depth-0" href="#muc-chap-nhan-va-duy-tri-hop-dong-dich-vu">Chấp nhận và duy trì hợp đồng dịch vụ</a><a class="ontoc-depth-0" href="#muc-trao-doi-voi-ban-giam-doc-hoac-ban-quan-tri-don-vi-su-dung-dich-vu">Trao đổi với Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ</a><a class="ontoc-depth-0" href="#muc-thuc-hien-hop-dong-dich-vu">Thực hiện hợp đồng dịch vụ</a><a class="ontoc-depth-0" href="#muc-tai-lieu-ho-so-ve-hop-dong-dich-vu">Tài liệu, hồ sơ về hợp đồng dịch vụ</a><a class="ontoc-depth-0" href="#muc-bao-cao-dich-vu-tong-hop-cua-nguoi-hanh-nghe">Báo cáo dịch vụ tổng hợp của người hành nghề</a><a class="ontoc-depth-0" href="#phan-iii">III/ HƯỚNG DẪN ÁP DỤNG</a><a class="ontoc-depth-1" href="#muc-pham-vi-ap-dung-lan-2">Phạm vi áp dụng</a><a class="ontoc-depth-1" href="#muc-dich-vu-tong-hop-thong-tin-tai-chinh-lan-2">Dịch vụ tổng hợp thông tin tài chính</a><a class="ontoc-depth-1" href="#muc-chap-nhan-va-duy-tri-hop-dong-dich-vu-lan-2">Chấp nhận và duy trì hợp đồng dịch vụ</a><a class="ontoc-depth-1" href="#muc-thuc-hien-hop-dong-dich-vu-lan-2">Thực hiện hợp đồng dịch vụ</a><a class="ontoc-depth-0" href="#phu-luc-1">PHỤ LỤC 01</a><a class="ontoc-depth-1" href="#muc-vi-du-ve-mau-hop-dong-dich-vu-tong-hop">VÍ DỤ VỀ MẪU "HỢP ĐỒNG DỊCH VỤ TỔNG HỢP"</a><a class="ontoc-depth-0" href="#phu-luc-2">PHỤ LỤC 02</a><a class="ontoc-depth-1" href="#muc-vi-du-ve-mau-bao-cao-dich-vu-tong-hop-cua-nguoi-hanh-nghe">VÍ DỤ VỀ MẪU BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA NGƯỜI HÀNH NGHỀ</a><a class="ontoc-depth-1" href="#muc-dich-vu-tong-hop-bao-cao-tai-chinh-cho-muc-dich-chung">Dịch vụ tổng hợp báo cáo tài chính cho mục đích chung</a><a class="ontoc-depth-2" href="#muc-n-vi-du-1-bao-cao-cua-nguoi-hanh-nghe-cho-hop-dong-dich-vu-tong-hop-bao-">ñ Ví dụ 1: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung.</a><a class="ontoc-depth-1" href="#muc-dich-vu-tong-hop-bao-cao-tai-chinh-cho-muc-dich-dac-biet">Dịch vụ tổng hợp báo cáo tài chính cho mục đích đặc biệt</a><a class="ontoc-depth-1" href="#muc-muc">* * * * *</a></nav>
   
 </aside>
 
@@ -650,9 +652,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

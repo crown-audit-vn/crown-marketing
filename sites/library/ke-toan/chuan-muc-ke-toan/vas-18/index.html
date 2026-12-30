@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +99,12 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VAS 18: Các khoản dự phòng, tài sản và nợ tiềm tàng</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>100/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2005-12-28</dd><dt>Hiệu lực</dt><dd>2006-02-05</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>100/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>28/12/2005</dd><dt>Hiệu lực</dt><dd>05/02/2006</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-chuan-muc-ke-toan-viet-nam-so-18">CHUẨN MỰC KÊ TOÁN VIỆT NAM SỐ 18</span><span id="muc-cac-khoan-du-phong-tai-san-va-no-tiem-tang">CÁC KHOẢN DỰ PHÒNG, TÀI SẢN VÀ NỢ TIỀM TÀNG</span><p>(Ban hành và công bố theo Quyết định số 100/2005/QĐ-BTC ngày 28 tháng 12 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 05/02/2006)</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-chuan-muc-ke-toan-viet-nam-so-18">CHUẨN MỰC KÊ TOÁN VIỆT NAM SỐ 18</span><span class="doc-title-line" id="muc-cac-khoan-du-phong-tai-san-va-no-tiem-tang">CÁC KHOẢN DỰ PHÒNG, TÀI SẢN VÀ NỢ TIỀM TÀNG</span></h1><p>(Ban hành và công bố theo Quyết định số 100/2005/QĐ-BTC ngày 28 tháng 12 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 05/02/2006)</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
 <p id="doan-1">01. Mục đích của chuẩn mực này là quy định và hướng dẫn các nguyên tắc, phương pháp kế toán các khoản dự phòng, tài sản và nợ tiềm tàng, gồm: Nguyên tắc ghi nhận; xác định giá trị; các khoản bồi hoàn; thay đổi các khoản dự phòng; sử dụng các khoản dự phòng; áp dụng nguyên tắc ghi nhận và xác định giá trị các khoản dự phòng làm cơ sở lập và trình bày báo cáo tài chính.</p>
 <p id="doan-2">02. Chuẩn mực này áp dụng cho tất cả các doanh nghiệp để kế toán các khoản dự phòng, tài sản và nợ tiềm tàng, ngoại trừ:</p>
 <p id="doan-2-a">a) Các khoản mục phát sinh từ các hợp đồng thông thường, không kể các <span class="term-ref" data-term="hop-dong-co-rui-ro-lon" data-term-href="/ke-toan/thuat-ngu/#term-hop-dong-co-rui-ro-lon">hợp đồng có rủi ro lớn</span>;</p>
@@ -283,8 +285,8 @@
 <p id="doan-87"><em><strong>87. Trong một số trường hợp, việc trình bày một số hay toàn bộ các thông tin như quy định trong các đoạn 79 - 84 có thể gây ảnh hưởng nghiêm trọng đến vị thế của doanh nghiệp trong việc tranh chấp với các chủ thể khác liên quan đến nội dung của khoản dự phòng, tài sản và nợ tiềm tàng thì doanh nghiệp phải trình bày bản chất chung của vấn đề đang tranh chấp và lý do không trình bày những thông tin này.</strong></em></p></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/ke-toan/chuan-muc-ke-toan/vas-17/">← VAS 17: Thuế thu nhập doanh nghiệp</a><a href="/ke-toan/chuan-muc-ke-toan/vas-19/">VAS 19: Hợp đồng bảo hiểm →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a href="#muc-cac-khoan-du-phong-va-cac-khoan-no-phai-tra">Các khoản dự phòng và các khoản nợ phải trả</a><a href="#muc-moi-quan-he-giua-cac-khoan-du-phong-va-no-tiem-tang">Mối quan hệ giữa các khoản dự phòng và nợ tiềm tàng</a><a href="#muc-nguyen-tac-ghi-nhan">Nguyên tắc ghi nhận</a><a href="#muc-cac-khoan-du-phong">Các khoản dự phòng</a><a href="#muc-nghia-vu-no">Nghĩa vụ nợ</a><a href="#muc-su-kien-da-xay-ra">Sự kiện đã xảy ra</a><a href="#muc-su-giam-sut-loi-ich-kinh-te-co-the-xay-ra">Sự giảm sút lợi ích kinh tế có thể xảy ra</a><a href="#muc-uoc-tinh-dang-tin-cay-ve-nghia-vu-no-phai-tra">Ước tính đáng tin cậy về nghĩa vụ nợ phải trả</a><a href="#muc-no-tiem-tang">Nợ tiềm tàng</a><a href="#muc-tai-san-tiem-tang">Tài sản tiềm tàng</a><a href="#muc-xac-dinh-gia-tri">Xác định giá trị</a><a href="#muc-gia-tri-uoc-tinh-hop-ly">Giá trị ước tính hợp lý</a><a href="#muc-rui-ro-va-cac-yeu-to-khong-chac-chan">Rủi ro và các yếu tố không chắc chắn</a><a href="#muc-gia-tri-hien-tai">Giá trị hiện tại</a><a href="#muc-cac-su-kien-xay-ra-trong-tuong-lai">Các sự kiện xảy ra trong tương lai</a><a href="#muc-thanh-ly-tai-san-du-tinh">Thanh lý tài sản dự tính</a><a href="#muc-cac-khoan-boi-hoan">Các khoản bồi hoàn</a><a href="#muc-thay-doi-cac-khoan-du-phong">Thay đổi các khoản dự phòng</a><a href="#muc-su-dung-cac-khoan-du-phong">Sử dụng các khoản dự phòng</a><a href="#muc-ap-dung-nguyen-tac-ghi-nhan-va-xac-dinh-gia-tri">Áp dụng nguyên tắc ghi nhận và xác định giá trị</a><a href="#muc-cac-khoan-lo-hoat-dong-trong-tuong-lai">Các khoản lỗ hoạt động trong tương lai</a><a href="#muc-cac-hop-dong-co-rui-ro-lon">Các hợp đồng có rủi ro lớn</a><a href="#muc-tai-co-cau-doanh-nghiep">Tái cơ cấu doanh nghiệp</a><a href="#muc-trinh-bay-bao-cao-tai-chinh">Trình bày báo cáo tài chính</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a class="ontoc-depth-0" href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-1" href="#muc-cac-khoan-du-phong-va-cac-khoan-no-phai-tra">Các khoản dự phòng và các khoản nợ phải trả</a><a class="ontoc-depth-1" href="#muc-moi-quan-he-giua-cac-khoan-du-phong-va-no-tiem-tang">Mối quan hệ giữa các khoản dự phòng và nợ tiềm tàng</a><a class="ontoc-depth-1" href="#muc-nguyen-tac-ghi-nhan">Nguyên tắc ghi nhận</a><a class="ontoc-depth-1" href="#muc-cac-khoan-du-phong">Các khoản dự phòng</a><a class="ontoc-depth-1" href="#muc-nghia-vu-no">Nghĩa vụ nợ</a><a class="ontoc-depth-1" href="#muc-su-kien-da-xay-ra">Sự kiện đã xảy ra</a><a class="ontoc-depth-1" href="#muc-su-giam-sut-loi-ich-kinh-te-co-the-xay-ra">Sự giảm sút lợi ích kinh tế có thể xảy ra</a><a class="ontoc-depth-1" href="#muc-uoc-tinh-dang-tin-cay-ve-nghia-vu-no-phai-tra">Ước tính đáng tin cậy về nghĩa vụ nợ phải trả</a><a class="ontoc-depth-1" href="#muc-no-tiem-tang">Nợ tiềm tàng</a><a class="ontoc-depth-1" href="#muc-tai-san-tiem-tang">Tài sản tiềm tàng</a><a class="ontoc-depth-1" href="#muc-xac-dinh-gia-tri">Xác định giá trị</a><a class="ontoc-depth-1" href="#muc-gia-tri-uoc-tinh-hop-ly">Giá trị ước tính hợp lý</a><a class="ontoc-depth-1" href="#muc-rui-ro-va-cac-yeu-to-khong-chac-chan">Rủi ro và các yếu tố không chắc chắn</a><a class="ontoc-depth-1" href="#muc-gia-tri-hien-tai">Giá trị hiện tại</a><a class="ontoc-depth-1" href="#muc-cac-su-kien-xay-ra-trong-tuong-lai">Các sự kiện xảy ra trong tương lai</a><a class="ontoc-depth-1" href="#muc-thanh-ly-tai-san-du-tinh">Thanh lý tài sản dự tính</a><a class="ontoc-depth-1" href="#muc-cac-khoan-boi-hoan">Các khoản bồi hoàn</a><a class="ontoc-depth-1" href="#muc-thay-doi-cac-khoan-du-phong">Thay đổi các khoản dự phòng</a><a class="ontoc-depth-1" href="#muc-su-dung-cac-khoan-du-phong">Sử dụng các khoản dự phòng</a><a class="ontoc-depth-1" href="#muc-ap-dung-nguyen-tac-ghi-nhan-va-xac-dinh-gia-tri">Áp dụng nguyên tắc ghi nhận và xác định giá trị</a><a class="ontoc-depth-1" href="#muc-cac-khoan-lo-hoat-dong-trong-tuong-lai">Các khoản lỗ hoạt động trong tương lai</a><a class="ontoc-depth-1" href="#muc-cac-hop-dong-co-rui-ro-lon">Các hợp đồng có rủi ro lớn</a><a class="ontoc-depth-1" href="#muc-tai-co-cau-doanh-nghiep">Tái cơ cấu doanh nghiệp</a><a class="ontoc-depth-1" href="#muc-trinh-bay-bao-cao-tai-chinh">Trình bày báo cáo tài chính</a></nav>
   
 </aside>
 
@@ -321,9 +323,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

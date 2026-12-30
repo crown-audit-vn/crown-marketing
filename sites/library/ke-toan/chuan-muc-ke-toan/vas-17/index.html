@@ -35,7 +35,7 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +99,12 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VAS 17: Thuế thu nhập doanh nghiệp</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2005-02-15</dd><dt>Hiệu lực</dt><dd>2005-03-23</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <button type="button" class="iconbtn toc-locbar-btn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg> Mục lục</button>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>12/2005/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>15/02/2005</dd><dt>Hiệu lực</dt><dd>23/03/2005</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-chuan-muc-ke-toan-viet-nam-so-17">CHUẨN MỰC KÊ TOÁN VIỆT NAM SỐ 17</span><span id="muc-thue-thu-nhap-doanh-nghiep">THUẾ THU NHẬP DOANH NGHIỆP</span><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005)</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-chuan-muc-ke-toan-viet-nam-so-17">CHUẨN MỰC KÊ TOÁN VIỆT NAM SỐ 17</span><span class="doc-title-line" id="muc-thue-thu-nhap-doanh-nghiep">THUẾ THU NHẬP DOANH NGHIỆP</span></h1><p>(Ban hành và công bố theo Quyết định số 12/2005/QĐ-BTC ngày 15 tháng 02 năm 2005 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 23/03/2005)</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
 <p id="doan-1">01. Mục đích của chuẩn mực này là quy định và hướng dẫn các nguyên tắc, phương pháp kế toán thuế thu nhập doanh nghiệp. Kế toán thuế thu nhập doanh nghiệp là kế toán những nghiệp vụ do ảnh hưởng của thuế thu nhập doanh nghiệp trong năm hiện hành và trong tương lai của:</p>
 <p id="doan-1-a">a) Việc thu hồi hoặc thanh toán trong tương lai giá trị ghi sổ của các khoản mục tài sản hoặc nợ phải trả đã được ghi nhận trong Bảng cân đối kế toán của doanh nghiệp;</p>
 <p id="doan-1-b">b) Các giao dịch và sự kiện khác trong năm hiện tại đã được ghi nhận trong báo cáo kết quả kinh doanh.</p>
@@ -293,8 +295,8 @@
 <p>* * *</p></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/ke-toan/chuan-muc-ke-toan/vas-16/">← VAS 16: Chi phí đi vay</a><a href="/ke-toan/chuan-muc-ke-toan/vas-18/">VAS 18: Các khoản dự phòng, tài sản và nợ tiềm tàng →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a href="#muc-co-so-tinh-thue-thu-nhap-doanh-nghiep">Cơ sở tính thuế thu nhập doanh nghiệp</a><a href="#muc-ghi-nhan-thue-thu-nhap-hien-hanh-phai-nop-va-tai-san-thue-thu-nhap-hien-">Ghi nhận thuế thu nhập hiện hành phải nộp và tài sản thuế thu nhập hiện hành</a><a href="#muc-ghi-nhan-thue-thu-nhap-hoan-lai-phai-tra-va-tai-san-thue-thu-nhap-hoan-l">Ghi nhận thuế thu nhập hoãn lại phải trả và tài sản thuế thu nhập hoãn lại</a><a href="#muc-chenh-lech-tam-thoi-chiu-thue-thu-nhap-doanh-nghiep">Chênh lệch tạm thời chịu thuế thu nhập doanh nghiệp</a><a href="#muc-ghi-nhan-ban-dau-cua-tai-san-va-no-phai-tra">Ghi nhận ban đầu của tài sản và nợ phải trả</a><a href="#muc-chenh-lech-tam-thoi-duoc-khau-tru">Chênh lệch tạm thời được khấu trừ</a><a href="#muc-cac-khoan-lo-tinh-thue-va-cac-khoan-uu-dai-thue-chua-su-dung">Các khoản lỗ tính thuế và các khoản ưu đãi thuế chưa sử dụng</a><a href="#muc-danh-gia-lai-tai-san-thue-thu-nhap-hoan-lai-chua-duoc-ghi-nhan">Đánh giá lại tài sản thuế thu nhập hoãn lại chưa được ghi nhận</a><a href="#muc-khoan-dau-tu-vao-cong-ty-con-chi-nhanh-cong-ty-lien-ket-va-cac-khoan-von">Khoản đầu tư vào công ty con, chi nhánh, công ty liên kết và các khoản vốn góp liên doanh</a><a href="#muc-xac-dinh-gia-tri">Xác định giá trị</a><a href="#muc-ghi-nhan-thue-thu-nhap-hien-hanh-va-thue-thu-nhap-hoan-lai">Ghi nhận thuế thu nhập hiện hành và thuế thu nhập hoãn lại</a><a href="#muc-bao-cao-ket-qua-hoat-dong-kinh-doanh">Báo cáo kết quả hoạt động kinh doanh</a><a href="#muc-cac-khoan-muc-ghi-thang-vao-von-chu-so-huu">Các khoản mục ghi thẳng vào vốn chủ sở hữu</a><a href="#muc-trinh-bay">Trình bày</a><a href="#muc-tai-san-thue-thu-nhap-hoan-lai-va-no-thue-thu-nhap-hoan-lai-phai-tra">Tài sản thuế thu nhập hoãn lại và nợ thuế thu nhập hoãn lại phải trả</a><a href="#muc-bu-tru">Bù trừ</a><a href="#muc-chi-phi-thue">Chi phí thuế</a><a href="#muc-chi-phi-hoac-thu-nhap-thue-thu-nhap-lien-quan-den-lai-hoac-lo-tu-cac-hoa">Chi phí (hoặc thu nhập) thuế thu nhập liên quan đến lãi hoặc lỗ từ các hoạt động kinh doanh thông thường</a><a href="#muc-chenh-lech-ty-gia-tu-thue-thu-nhap-hoan-lai-phai-tra-o-nuoc-ngoai-hoac-t">Chênh lệch tỷ giá từ thuế thu nhập hoãn lại phải trả ở nước ngoài hoặc tài sản thuế thu nhập hoãn lại ở nước ngoài</a><a href="#muc-thuyet-minh">Thuyết minh</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a class="ontoc-depth-0" href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-1" href="#muc-co-so-tinh-thue-thu-nhap-doanh-nghiep">Cơ sở tính thuế thu nhập doanh nghiệp</a><a class="ontoc-depth-1" href="#muc-ghi-nhan-thue-thu-nhap-hien-hanh-phai-nop-va-tai-san-thue-thu-nhap-hien-">Ghi nhận thuế thu nhập hiện hành phải nộp và tài sản thuế thu nhập hiện hành</a><a class="ontoc-depth-1" href="#muc-ghi-nhan-thue-thu-nhap-hoan-lai-phai-tra-va-tai-san-thue-thu-nhap-hoan-l">Ghi nhận thuế thu nhập hoãn lại phải trả và tài sản thuế thu nhập hoãn lại</a><a class="ontoc-depth-1" href="#muc-chenh-lech-tam-thoi-chiu-thue-thu-nhap-doanh-nghiep">Chênh lệch tạm thời chịu thuế thu nhập doanh nghiệp</a><a class="ontoc-depth-1" href="#muc-ghi-nhan-ban-dau-cua-tai-san-va-no-phai-tra">Ghi nhận ban đầu của tài sản và nợ phải trả</a><a class="ontoc-depth-1" href="#muc-chenh-lech-tam-thoi-duoc-khau-tru">Chênh lệch tạm thời được khấu trừ</a><a class="ontoc-depth-1" href="#muc-cac-khoan-lo-tinh-thue-va-cac-khoan-uu-dai-thue-chua-su-dung">Các khoản lỗ tính thuế và các khoản ưu đãi thuế chưa sử dụng</a><a class="ontoc-depth-1" href="#muc-danh-gia-lai-tai-san-thue-thu-nhap-hoan-lai-chua-duoc-ghi-nhan">Đánh giá lại tài sản thuế thu nhập hoãn lại chưa được ghi nhận</a><a class="ontoc-depth-1" href="#muc-khoan-dau-tu-vao-cong-ty-con-chi-nhanh-cong-ty-lien-ket-va-cac-khoan-von">Khoản đầu tư vào công ty con, chi nhánh, công ty liên kết và các khoản vốn góp liên doanh</a><a class="ontoc-depth-1" href="#muc-xac-dinh-gia-tri">Xác định giá trị</a><a class="ontoc-depth-1" href="#muc-ghi-nhan-thue-thu-nhap-hien-hanh-va-thue-thu-nhap-hoan-lai">Ghi nhận thuế thu nhập hiện hành và thuế thu nhập hoãn lại</a><a class="ontoc-depth-1" href="#muc-bao-cao-ket-qua-hoat-dong-kinh-doanh">Báo cáo kết quả hoạt động kinh doanh</a><a class="ontoc-depth-1" href="#muc-cac-khoan-muc-ghi-thang-vao-von-chu-so-huu">Các khoản mục ghi thẳng vào vốn chủ sở hữu</a><a class="ontoc-depth-1" href="#muc-trinh-bay">Trình bày</a><a class="ontoc-depth-1" href="#muc-tai-san-thue-thu-nhap-hoan-lai-va-no-thue-thu-nhap-hoan-lai-phai-tra">Tài sản thuế thu nhập hoãn lại và nợ thuế thu nhập hoãn lại phải trả</a><a class="ontoc-depth-1" href="#muc-bu-tru">Bù trừ</a><a class="ontoc-depth-1" href="#muc-chi-phi-thue">Chi phí thuế</a><a class="ontoc-depth-1" href="#muc-chi-phi-hoac-thu-nhap-thue-thu-nhap-lien-quan-den-lai-hoac-lo-tu-cac-hoa">Chi phí (hoặc thu nhập) thuế thu nhập liên quan đến lãi hoặc lỗ từ các hoạt động kinh doanh thông thường</a><a class="ontoc-depth-1" href="#muc-chenh-lech-ty-gia-tu-thue-thu-nhap-hoan-lai-phai-tra-o-nuoc-ngoai-hoac-t">Chênh lệch tỷ giá từ thuế thu nhập hoãn lại phải trả ở nước ngoài hoặc tài sản thuế thu nhập hoãn lại ở nước ngoài</a><a class="ontoc-depth-1" href="#muc-thuyet-minh">Thuyết minh</a></nav>
   
 </aside>
 
@@ -331,9 +333,18 @@
 </footer>
 <dialog class="search-dlg" id="kvn-search-dialog" aria-label="Tìm kiếm thư viện">
   <div class="search-dlg-in">
-    <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off"/>
-    <div class="search-results" id="searchResults"></div>
-    <button type="button" class="iconbtn" id="searchCloseBtn">Đóng (Esc)</button>
+    <div class="search-dlg-head">
+      <label class="search-field" for="searchInput"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><span class="sr-only">Tìm kiếm</span>
+        <input type="search" id="searchInput" placeholder="Tìm TT99, tài khoản, VAS, mã BCTC, thuật ngữ…" autocomplete="off" spellcheck="false"/>
+      </label>
+      <button type="button" class="search-clear-btn" id="searchClearBtn" hidden aria-label="Xóa từ khóa"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="search-results" id="searchResults" role="presentation"></div>
+    <div class="search-dlg-foot" aria-hidden="true">
+      <span class="search-kbd-hint"><kbd class="search-kbd">↵</kbd> chọn</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">↑</kbd><kbd class="search-kbd">↓</kbd> di chuyển</span>
+      <span class="search-kbd-hint"><kbd class="search-kbd">esc</kbd> đóng</span>
+    </div>
   </div>
 </dialog>
 <div class="term-popover" id="termPopover" role="tooltip"></div>

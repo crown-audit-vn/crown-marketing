@@ -67,7 +67,9 @@ html.js #pp-store,html.js .pp-store{display:none!important}
 .brand img{object-fit:contain}
 .hero{background:linear-gradient(145deg,#163823 0%,#1F6B3F 55%,#2F8C55 100%)}
 html.js:not(.tree-restored) .tree .nodes,html.js:not(.tree-restored) .tree > .acc-list{visibility:hidden}
-.tree .row a.tree-nav{display:flex;align-items:center;gap:6px;flex:1;min-width:0;cursor:pointer;padding:5px 6px 5px 0;line-height:1.4;font-size:13px;color:var(--ink-2)}
+.tree .row a.tree-nav{display:flex;align-items:flex-start;gap:4px;flex:1;min-width:0;cursor:pointer;padding:5px 4px 5px 0;line-height:1.4;font-size:13px;color:var(--ink-2)}
+.tree .row a.tree-nav > .lbl{flex:1;min-width:0;margin:0;padding:0}
+.tree .row a.tree-nav .nav-go{margin-top:2px;align-self:flex-start}
 .tree .row a.tree-nav:hover{text-decoration:none;color:var(--cr-green-700)}
 .tree .row a.tree-nav.cur,.tree .row a.tree-nav.on{background:var(--cr-soft-a);box-shadow:inset 3px 0 0 var(--cr-accent);color:var(--cr-green-700);font-weight:600;border-radius:6px}
 .tree .row a.tree-nav .nav-go,.tree .back .nav-go,.acc-list .it .nav-go{margin-left:auto;flex-shrink:0;display:flex;align-items:center;color:color-mix(in srgb,var(--term) 85%,var(--cr-accent));opacity:.85;transition:transform .15s ease,color .15s ease,opacity .15s ease}
@@ -77,7 +79,34 @@ html.js:not(.tree-restored) .tree .nodes,html.js:not(.tree-restored) .tree > .ac
 .tree .back.tree-nav{align-items:center;margin-bottom:4px}
 .tree .docname .tree-nav{font:700 14px/1.35 var(--font-ui);color:var(--ink);padding:0 4px 2px;display:flex}
 .acc-list .it.tree-nav{align-items:center}
-.acc-list .it.tree-nav .nm{flex:1;min-width:0}
+.acc-list .it.tree-nav{
+  align-items:flex-start;padding:7px 8px;border-radius:8px;line-height:1.35;
+}
+.acc-list .it.tree-nav.on,.acc-list .it.tree-nav.cur{
+  background:var(--cr-soft-a);box-shadow:inset 3px 0 0 var(--cr-accent);color:var(--cr-green-700);font-weight:600;
+}
+.acc-list .it.tree-nav .nm{
+  flex:1;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  white-space:normal;line-height:1.35;
+}
+.acc-list .it.tree-nav .n{flex-shrink:0;margin-top:1px}
+.tree .row a.tree-nav.cur,.tree .row a.tree-nav.on{border-radius:0 8px 8px 0}
+.tree .row a.tree-nav .lbl,.tree .row .lbl{
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;line-height:1.35;
+}
+.tree .row a.tree-nav .lbl{title:inherit}
+.tree .dot-account-new{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--chg);margin-left:4px;vertical-align:middle}
+.tree-legend{font-size:11px;color:var(--muted);padding:6px 10px 8px;line-height:1.35}
+.tree{display:flex;flex-direction:column;overflow:hidden;scrollbar-gutter:stable}
+.tree > .flt,.tree > .tree-actions,.tree > .back,.tree > .docname,.tree > .docmeta,.tree > .loai-flt,.tree > .tree-legend,.tree > .sidebar-head,.tree > .sidebar-filter,.tree > .sidebar-select,.tree > .res,.tree > .sidebar-sub{flex-shrink:0}
+.tree > .nodes,.tree > .acc-list,.tree > .account-nav{flex:1 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable;-webkit-overflow-scrolling:touch}
+.tree .flt::-webkit-search-cancel-button,.tree .sidebar-filter::-webkit-search-cancel-button{display:none}
+.acc-empty,.tree-filter-empty{margin:6px 4px 8px;padding:10px 12px;font-size:13px;line-height:1.45;color:var(--muted);text-align:center}
+.hub-filter-panel{display:flex;flex-direction:column;gap:0;scrollbar-gutter:stable}
+.hub-filter-panel .hub-filter-wrap{flex-shrink:0}
+#hubCardGrid{scrollbar-gutter:stable}
+.hub-filter-empty,.glossary-filter-empty{margin:.35em 0 0;font-size:14px;color:var(--muted)}
+.compare-filter,.glossary-filter-wrap input,.hub-filter-wrap input,.sidebar-filter{scrollbar-gutter:stable}
 `;
 
 const mainComponents = existsSync(mainComponentsPath)

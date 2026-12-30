@@ -37,14 +37,21 @@ import {
 } from "./library/shell.mjs";
 import {
   buildAccountQuickBar,
-  buildGlossaryAz,
+  buildGlossaryBody,
   buildRelatedRail,
   enhanceBctcTable,
 } from "./library/content-enhance.mjs";
 import {
+  buildTocAnchors,
+  enhanceReadingBody,
+  repairGlossaryDataset,
+} from "./library/page-enhance.mjs";
+import { render404Page } from "./library/render-404.mjs";
+import {
   accountPrevNext,
   accountTt200Badge,
   buildChapterArticleIndex,
+  buildPhuLuc2Toc,
   buildTt99MucLuc,
   renderChuyenDoiMaSoBody,
   renderTt200CompareBody,
@@ -72,7 +79,7 @@ const DOMAIN = "library.crown.com.vn";
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 const BRAND_COPY = [
-  { from: "assets/logo/crown-wordmark-white-on-black.png", name: "crown-logo-header.png" },
+  { from: "assets/logo/crown-icon-green-on-black.png", name: "crown-logo-header.png" },
   { from: "assets/logo/crown-icon-green-on-black.png", name: "crown-favicon.png" },
   { from: "assets/seo/crown-og-share.jpg", name: "crown-og-share.jpg" },
 ];
@@ -155,6 +162,13 @@ function wrapReadingHtml(html, page) {
 }
 
 function prevNext(path) {
+  if (path === "/giao-dich-lien-ket/") {
+    return `<nav class="doc-nav doc-nav-themed" aria-label="Điều hướng tài liệu">
+<a href="/ke-toan/che-do-ke-toan/tt99-2025/">← Thông tư 99/2025</a>
+<a href="/ke-toan/chuan-muc-ke-toan/vas-26/">VAS 26 — Bên liên quan →</a>
+</nav>
+<p class="gdlk-services muted">Tư vấn giao dịch liên kết: <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a> · <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a></p>`;
+  }
   const idx = flatNav.findIndex((x) => x.path === path);
   const prev = idx > 0 ? flatNav[idx - 1] : null;
   const next = idx >= 0 && idx < flatNav.length - 1 ? flatNav[idx + 1] : null;
@@ -209,6 +223,10 @@ function renderPage(page) {
   let faq = [];
   let hubCards = "";
 
+  if (page.docType === "glossary" && page.terms?.length) {
+    bodyContent = buildGlossaryBody(page);
+  }
+
   if (page.docType === "crown_original") {
     const crown = getCrownOriginalContent(page.id, page);
     bodyContent = crown.bodyHtml;
@@ -218,7 +236,15 @@ function renderPage(page) {
         ? manifest.tree
         : findTreeSubtree(manifest.tree, page.path) ||
           manifest.tree.children?.find((c) => c.path === page.path);
-    if (hubNode && page.path !== "/") hubCards = buildHubCardsHtml(hubNode, pagesByPath);
+    if (hubNode && page.path !== "/") {
+      const hubFilter =
+        page.path === "/ke-toan/chuan-muc-ke-toan/"
+          ? "vas"
+          : page.path === "/kiem-toan/chuan-muc-kiem-toan/"
+            ? "vsa"
+            : "";
+      hubCards = buildHubCardsHtml(hubNode, pagesByPath, { hubFilter });
+    }
   } else if (page.docType !== "account") {
     faq = getSupplementFaq(page.id);
   }
@@ -226,15 +252,16 @@ function renderPage(page) {
   if (crossLinkMaps && bodyContent) {
     bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps);
   }
+  bodyContent = enhanceReadingBody(bodyContent, page);
 
   const accCode = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
-  const rawAccountHtml = accCode ? bodyContent : "";
 
   if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/") {
     bodyContent += buildTt99MucLuc(pagesByPath);
   }
   if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" && accountIndexes) {
-    bodyContent = wrapPhuLuc2Tabs(bodyContent, accountIndexes.level1);
+    const pl2 = bodyContent.replace(/<h1[^>]*>[\s\S]*?<\/h1>\s*/i, "");
+    bodyContent = `<h1 class="doc-page-title">Phụ lục II — Hệ thống tài khoản kế toán</h1>${wrapPhuLuc2Tabs(pl2, accountIndexes.level1)}`;
   }
   if (page.id === "ke-toan__che-do-ke-toan__tt99-2025__so-sanh-tt200" && accountIndexes) {
     bodyContent = bodyContent.replace(
@@ -260,17 +287,17 @@ function renderPage(page) {
     const bctcRefs = accountIndexes.bctcByAccount.get(accCode) || [];
     const badge = coa ? accountTt200Badge(accCode, coa.name) : "";
     accountQuick = buildAccountQuickBar(accCode, coa, bctcRefs, pagesByPath, badge);
-    bodyContent = wrapAccountPageTabs(rawAccountHtml, accCode, bctcRefs);
+    bodyContent = wrapAccountPageTabs(bodyContent, accCode, bctcRefs);
     const counterparts = extractCounterpartAccounts(page.contentHtml || "", accCode);
     relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath);
     accountNavExtra = accountPrevNext(accCode, accountIndexes.level1);
   }
 
-  let glossaryAz = "";
-  if (page.docType === "glossary") glossaryAz = buildGlossaryAz(page);
-
-  const toc = extractToc(bodyContent);
-  const tocHtml = toc.map((t) => `<a href="#${escAttr(t.id)}">${esc(t.text)}</a>`).join("");
+  const toc =
+    page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" && accountIndexes
+      ? buildPhuLuc2Toc(accountIndexes.level1)
+      : extractToc(bodyContent);
+  const tocHtml = buildTocAnchors(toc);
 
   const { titles: bcTitles, paths: bcPaths } = breadcrumbsFor(
     page.path,
@@ -296,11 +323,11 @@ function renderPage(page) {
   const level1 = accountIndexes?.level1 || [];
   const sidebar = buildKrestonSidebar(page.path, pagesByPath, level1);
   const mainInner = wrapReadingHtml(
-    `${glossaryAz}${bodyContent}${hubCards}`,
+    `${bodyContent}${hubCards}`,
     page
   );
   const locbar =
-    page.path === "/" ? "" : buildLocbar({ titles: bcTitles, paths: bcPaths }, page);
+    page.path === "/" ? "" : buildLocbar({ titles: bcTitles, paths: bcPaths }, page, !noRail);
   const rail = noRail ? "" : buildRail(tocHtml, relatedRail);
   const bpanel =
     page.docType === "bctc"
@@ -380,13 +407,18 @@ function buildSearchIndexes() {
   for (const page of pagesByPath.values()) {
     const sec = page.section || "home";
     const bucket = bySection.get(sec) || bySection.get("home");
+    const accCode = page.path.match(/\/tai-khoan\/(\d{3})\//)?.[1];
     const entry = {
-      t: page.title,
+      t:
+        page.docType === "account" && accCode
+          ? `Tài khoản ${accCode}`
+          : page.title,
       u: page.path,
       s: stripHtml(page.contentHtml).slice(0, 160),
-      k: [page.docType, page.metadata?.documentNumber, page.standardCode]
+      k: [page.docType, page.metadata?.documentNumber, page.standardCode, accCode && `TK ${accCode}`]
         .filter(Boolean)
         .join(" "),
+      kind: page.docType === "account" ? "account" : page.docType,
     };
     bucket.push(entry);
     if (page.lineItems) {
@@ -397,6 +429,7 @@ function buildSearchIndexes() {
           u: page.path + "#ms-" + li.code,
           s: `${formLabel}${li.formula ? " · " + li.formula : ""}`,
           k: `BCTC ${li.code}`,
+          kind: "bctc-line",
         });
       }
     }
@@ -406,6 +439,7 @@ function buildSearchIndexes() {
         u: page.path,
         s: page.title,
         k: "chuẩn mực",
+        kind: "standard",
       });
     }
   }
@@ -418,6 +452,7 @@ function buildSearchIndexes() {
       u: t.href,
       s: t.definitions?.[0]?.definition?.slice(0, 120) || "",
       k: "thuật ngữ",
+      kind: "glossary",
     });
   }
 
@@ -534,6 +569,7 @@ function verifyLinks() {
 function main() {
   console.log("Loading dataset…");
   loadPages();
+  repairGlossaryDataset(pagesByPath);
   walkTree(manifest.tree);
 
   const phuLuc2 = pagesByPath.get("/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/");
@@ -601,6 +637,9 @@ function main() {
     writeFileSync(out, renderPage(page), "utf8");
     count++;
   }
+
+  writeFileSync(join(OUT, "404.html"), render404Page(), "utf8");
+  count++;
 
   const searchManifest = buildSearchIndexes();
   writeGlossaryBoot(searchManifest);

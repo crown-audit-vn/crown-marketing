@@ -31,6 +31,16 @@
     return tree.querySelectorAll("li[data-branch-id], li[data-key]");
   }
 
+  function scrollPort(tree) {
+    if (!tree) return null;
+    return (
+      tree.querySelector(":scope > .nodes") ||
+      tree.querySelector(":scope > .acc-list") ||
+      tree.querySelector(":scope > .account-nav") ||
+      tree
+    );
+  }
+
   function setOpen(li, open) {
     li.classList.toggle("open", open);
     const tw = li.querySelector(":scope > .row > .tw:not(.leaf)");
@@ -64,10 +74,12 @@
   }
 
   function scrollCurIfNeeded(tree) {
+    const port = scrollPort(tree);
+    if (!port) return;
     const cur = tree.querySelector(".row a.cur, .acc-list .it.on, .acc-list .it[aria-current='page']");
     if (!cur) return;
     const cr = cur.getBoundingClientRect();
-    const tr = tree.getBoundingClientRect();
+    const tr = port.getBoundingClientRect();
     if (cr.top < tr.top + 8 || cr.bottom > tr.bottom - 8) {
       cur.scrollIntoView({ block: "nearest", behavior: "instant" });
     }
@@ -93,30 +105,35 @@
 
     document.documentElement.classList.add("tree-restored");
 
-    if (saved && typeof saved.scroll === "number" && saved.scroll >= 0) {
-      tree.scrollTop = saved.scroll;
+    const port = scrollPort(tree);
+    const hadScroll = saved && typeof saved.scroll === "number" && saved.scroll > 0;
+    if (hadScroll && port) {
+      port.scrollTop = saved.scroll;
+    } else {
+      scrollCurIfNeeded(tree);
     }
-    scrollCurIfNeeded(tree);
   }
 
   function save(tree) {
     if (!tree) return;
-    write({ open: collectOpen(tree), scroll: tree.scrollTop });
+    const port = scrollPort(tree);
+    write({ open: collectOpen(tree), scroll: port ? port.scrollTop : 0 });
   }
 
   function attach(tree) {
     if (!tree || tree.dataset.treeStateBound) return;
     tree.dataset.treeStateBound = "1";
 
+    const port = scrollPort(tree);
     let scrollT;
-    tree.addEventListener(
-      "scroll",
-      () => {
-        clearTimeout(scrollT);
-        scrollT = setTimeout(() => save(tree), 120);
-      },
-      { passive: true }
-    );
+    const onScroll = () => {
+      clearTimeout(scrollT);
+      scrollT = setTimeout(() => save(tree), 120);
+    };
+    port.addEventListener("scroll", onScroll, { passive: true });
+    if (port !== tree) {
+      tree.addEventListener("scroll", onScroll, { passive: true });
+    }
 
     tree.addEventListener("click", (e) => {
       const link = e.target.closest("a[href]");
@@ -130,7 +147,7 @@
   const tree = document.getElementById("tree");
   if (tree) restore(tree);
 
-  window.CROWN_TREE = { restore, attach, save };
+  window.CROWN_TREE = { restore, attach, save, scrollPort };
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => attach(document.getElementById("tree")));

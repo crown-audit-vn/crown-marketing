@@ -163,7 +163,7 @@ export function buildChapterArticleIndex(contentHtml) {
   const dieu = extractTocFromHtml(contentHtml).filter((d) => d.id.startsWith("dieu-"));
   if (!dieu.length) return "";
   const links = dieu.map((d) => `<a href="#${escAttr(d.id)}">${esc(d.text)}</a>`).join("");
-  return `<nav class="chapter-jump" aria-label="Danh sách Điều">${links}</nav>`;
+  return `<details class="chapter-jump-wrap"><summary class="chapter-jump-summary">Danh sách ${dieu.length} Điều trong chương</summary><nav class="chapter-jump" aria-label="Danh sách Điều">${links}</nav></details>`;
 }
 
 /**
@@ -194,7 +194,8 @@ function buildCoaInteractiveCatalog(level1) {
   }
   html += `</select>`;
   for (const [loai, rows] of byLoai) {
-    html += `<section class="coa-class-block" data-loai="${loai}"><h3>${esc(rows[0]?.loaiLabel || "Loại " + loai)}</h3><div class="coa-card-grid">`;
+    const loaiLabel = rows[0]?.loaiLabel || `Loại ${loai}`;
+    html += `<section class="coa-class-block" data-loai="${loai}" id="coa-loai-${loai}"><h3>${esc(loaiLabel)}</h3><div class="coa-card-grid">`;
     for (const r of rows) {
       html += `<a class="coa-card" href="${escAttr(r.href)}" data-loai="${r.loai}" data-code="${escAttr(r.code)}"><span class="coa-code">TK ${esc(r.code)}</span><span class="coa-name">${esc(r.name)}</span></a>`;
     }
@@ -202,6 +203,22 @@ function buildCoaInteractiveCatalog(level1) {
   }
   html += `</div>`;
   return html;
+}
+
+/** @param {import('./accounts-data.mjs').CoaRow[]} level1 */
+export function buildPhuLuc2Toc(level1) {
+  const toc = [{ id: "coaCatalog", text: "Danh mục tương tác", depth: 2 }];
+  const seen = new Set();
+  for (const row of level1 || []) {
+    if (seen.has(row.loai)) continue;
+    seen.add(row.loai);
+    toc.push({
+      id: `coa-loai-${row.loai}`,
+      text: row.loaiLabel || `Loại ${row.loai}`,
+      depth: 3,
+    });
+  }
+  return toc;
 }
 
 export function wrapPhuLuc2Tabs(bodyHtml, level1) {
