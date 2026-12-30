@@ -34,7 +34,8 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
+    <button type="button" class="iconbtn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg><span class="toc-lbl">Mục lục</span></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -77,7 +78,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -136,7 +138,11 @@
   <li><span class="badge-soon">Sắp có</span> Hồ sơ xác định giá</li>
 </ul></nav>
 <p class="muted">Dịch vụ tư vấn: <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a> · <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a></p></section>
-<nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/kiem-toan/thuat-ngu/">← Thuật ngữ chuẩn mực kiểm toán</a><a href="/dieu-khoan-su-dung/">Điều khoản sử dụng →</a></nav>
+<nav class="doc-nav doc-nav-themed" aria-label="Điều hướng tài liệu">
+<a href="/ke-toan/che-do-ke-toan/tt99-2025/">← Thông tư 99/2025</a>
+<a href="/ke-toan/chuan-muc-ke-toan/vas-26/">VAS 26 — Bên liên quan →</a>
+</nav>
+<p class="gdlk-services muted">Tư vấn giao dịch liên kết: <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a> · <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a></p>
 </main>
 
 

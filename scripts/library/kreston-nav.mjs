@@ -232,6 +232,7 @@ export function shellNoRail(path) {
   ];
   if (hubs.includes(path)) return true;
   if (path.startsWith(`${TT99}bctc/`)) return true;
+  if (path === "/ke-toan/thuat-ngu/" || path === "/kiem-toan/thuat-ngu/") return true;
   return false;
 }
 
@@ -448,6 +449,7 @@ export function buildAccountTree(currentPath, level1) {
     <div class="docmeta">71 tài khoản cấp 1 · nguyên văn từng tài khoản</div>
     <input class="flt" type="search" placeholder="Lọc số hoặc tên TK… (vd: 331, phai tra)" aria-label="Lọc tài khoản" autocomplete="off" id="treeFilter">
     <select class="loai-flt" aria-label="Lọc theo Loại tài khoản" id="loaiFlt">${loaiOpts}</select>
+    <p class="tree-legend"><span class="pip new" aria-hidden="true"></span> Mới so với TT200 · <span class="pip ren" aria-hidden="true"></span> Đổi tên so với TT200</p>
     <nav class="acc-list" aria-label="Tài khoản cấp 1">${nav}<p class="acc-empty" hidden>Không có tài khoản nào khớp.</p></nav>`;
 }
 

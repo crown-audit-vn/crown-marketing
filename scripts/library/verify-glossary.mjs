@@ -35,7 +35,7 @@ for (const { path, json } of GLOSSARY_PATHS) {
   const sorted = sortGlossaryTerms(page.terms || []);
   const html = readFileSync(outFile(path), "utf8");
 
-  const azMatch = html.match(/<nav class="glossary-az"[^>]*>([\s\S]*?)<\/nav>/);
+  const azMatch = html.match(/<nav class="[^"]*glossary-az[^"]*"[^>]*>([\s\S]*?)<\/nav>/);
   if (!azMatch) {
     errors.push(`${path}: missing .glossary-az nav`);
     continue;
@@ -58,7 +58,7 @@ for (const { path, json } of GLOSSARY_PATHS) {
   }
 
   const termHeads = [
-    ...html.matchAll(/<section class="glossary-term" id="term-[^"]+"><h2>([^<]+)<\/h2>/g),
+    ...html.matchAll(/<section class="glossary-term" id="term-[^"]+"><h2[^>]*>([^<]+)<\/h2>/g),
   ].map((m) => m[1]);
   const termNames = sorted.map((t) => t.term);
   if (termHeads.length !== termNames.length) {

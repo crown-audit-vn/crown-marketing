@@ -24,6 +24,8 @@ const REQUIRED = [
   "outline-tree",
   "term-popover",
   "account-quick",
+  "ontoc",
+  "glossary-page-head",
 ];
 
 function walk(dir, acc = []) {

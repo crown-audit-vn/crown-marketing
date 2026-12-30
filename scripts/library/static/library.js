@@ -53,13 +53,31 @@
 
   /* Mobile drawers */
   const side = document.getElementById("navSidebar");
-  const toc = document.getElementById("tocSidebar");
+  const toc = document.getElementById("pageTocRail") || document.getElementById("tocSidebar");
+  const tocBtn = document.querySelector(".toc-btn");
+  function syncTocBtn() {
+    if (!tocBtn || !toc) return;
+    const hasLinks = toc.querySelector(".ontoc a[href^='#']");
+    const narrow = window.matchMedia("(max-width: 1100px)").matches;
+    tocBtn.hidden = !(hasLinks && narrow);
+  }
+  syncTocBtn();
+  window.addEventListener("resize", syncTocBtn);
   document.querySelectorAll("[data-drawer]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const t = btn.dataset.drawer;
       if (t === "nav") side?.classList.toggle("open");
-      if (t === "toc") toc?.classList.toggle("open");
+      if (t === "toc") {
+        toc?.classList.toggle("open");
+        btn.setAttribute("aria-expanded", toc?.classList.contains("open") ? "true" : "false");
+      }
     });
+  });
+  document.addEventListener("click", (e) => {
+    if (!toc?.classList.contains("open")) return;
+    if (e.target.closest(".toc-btn,.rail,#pageTocRail")) return;
+    toc.classList.remove("open");
+    tocBtn?.setAttribute("aria-expanded", "false");
   });
 
   function bindDropdown(btnId, menuId) {
@@ -237,6 +255,16 @@
     const id = el.dataset.term;
     if (!id) return;
     el.style.cursor = "help";
+    el.setAttribute("tabindex", "0");
+    el.setAttribute("role", "button");
+    el.setAttribute("aria-haspopup", "dialog");
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        void showTerm(id, el);
+      }
+      if (e.key === "Escape") hidePop();
+    });
     el.addEventListener("mouseenter", () => {
       void showTerm(id, el);
     });
@@ -368,6 +396,21 @@
     await Promise.all(manifest.sections.map((s) => loadSection(s.id)));
   }
 
+  const SEARCH_HINTS = [
+    "112 — tài khoản hoặc mã BCTC",
+    "hàng tồn kho — VAS / chỉ tiêu BCTC",
+    "VAS 01 — chuẩn mực kế toán",
+    "doanh thu — thuật ngữ",
+  ];
+  let searchFocusIdx = -1;
+
+  function renderSearchIdle() {
+    if (!searchResults) return;
+    searchResults.innerHTML = `<div class="search-idle"><p class="muted">Gợi ý tra cứu</p><ul>${SEARCH_HINTS.map(
+      (h) => `<li>${escapeHtml(h)}</li>`
+    ).join("")}</ul></div>`;
+  }
+
   function openSearch() {
     if (overlay?.showModal) {
       overlay.showModal();
@@ -376,14 +419,23 @@
     }
     searchInput?.focus();
     ensureSearch();
+    if (!searchInput?.value?.trim()) renderSearchIdle();
   }
   function closeSearch() {
     if (overlay?.close) overlay.close();
     else overlay?.classList.remove("open");
   }
-  document.getElementById("searchOpenBtn")?.addEventListener("click", openSearch);
-  document.getElementById("searchTrigger")?.addEventListener("click", (e) => {
-    if (e.target.tagName !== "INPUT") openSearch();
+  document.querySelectorAll("#searchOpenBtn,#searchOpenBtn404").forEach((el) => el.addEventListener("click", openSearch));
+  const searchTrigger = document.getElementById("searchTrigger");
+  searchTrigger?.addEventListener("click", (e) => {
+    e.preventDefault();
+    openSearch();
+  });
+  searchTrigger?.querySelector("input")?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      openSearch();
+    }
   });
   document.querySelector(".hero .big input")?.addEventListener("focus", openSearch);
   document.getElementById("searchCloseBtn")?.addEventListener("click", closeSearch);
@@ -404,37 +456,88 @@
       closeSearch();
       closeDrawer();
       hidePop();
+      document.getElementById("info-pop")?.setAttribute("hidden", "");
     }
   });
 
+  function searchScore(it, q, qRaw) {
+    const t = norm(it.t || "");
+    const k = norm(it.k || "");
+    const blob = `${t} ${k} ${norm(it.s || "")}`;
+    if (!blob.includes(q)) return -1;
+    let score = 10;
+    const kind = it.kind || "";
+    if (kind === "account" || /^tk\s*\d+/.test(k) || t.startsWith("tai khoan")) score += 80;
+    else if (kind === "standard" || k.includes("chuan muc")) score += 50;
+    else if (kind === "glossary") score += 35;
+    else if (kind === "bctc-line" || k.includes("bctc")) score += 20;
+    if (t === q || k === q || t.replace(/\s/g, "") === qRaw.replace(/\s/g, "")) score += 120;
+    if (t.startsWith(q) || k.startsWith(q)) score += 40;
+  if (/^\d{2,3}$/.test(qRaw) && (t.includes(q) || k.includes(q))) score += 30;
+    return score;
+  }
+
+  const SEARCH_SHOW = 40;
+
+  function renderSearchHits(hits, q) {
+    const visible = hits.slice(0, SEARCH_SHOW);
+    const more = hits.length > SEARCH_SHOW;
+    const kindLabel = (h) => {
+      const k = h.kind || "";
+      if (k === "account") return "Tài khoản";
+      if (k === "standard") return "Chuẩn mực";
+      if (k === "glossary") return "Thuật ngữ";
+      if (k === "bctc-line") return "BCTC";
+      return "Trang";
+    };
+    searchResults.innerHTML = visible.length
+      ? visible
+          .map(
+            (h) =>
+              `<a href="${escapeHtml(h.u)}" class="search-hit"><div class="search-hit-top"><strong>${escapeHtml(h.t)}</strong><span class="search-kind">${escapeHtml(kindLabel(h))}</span></div><div class="meta">${escapeHtml(h.s || "")}</div></a>`
+          )
+          .join("") +
+        (more
+          ? `<p class="search-more muted">+${hits.length - SEARCH_SHOW} kết quả khác — thu hẹp từ khóa</p>`
+          : "")
+      : `<div class="search-empty"><p>Không có kết quả cho <strong>${escapeHtml(q)}</strong>.</p><p class="muted">Thử mã tài khoản (111), mã BCTC (112), VAS/VSA hoặc tên thuật ngữ không dấu.</p></div>`;
+    searchResults.querySelectorAll("a").forEach((a, i) => {
+      a.dataset.idx = String(i);
+    });
+  }
+
   searchInput?.addEventListener("input", () => {
-    const q = norm(searchInput.value.trim());
+    const qRaw = searchInput.value.trim();
+    const q = norm(qRaw);
     if (!q || q.length < 2) {
-      searchResults.innerHTML = "<p class=\"muted\" style=\"padding:12px\">Nhập ít nhất 2 ký tự…</p>";
+      renderSearchIdle();
       return;
     }
     const hits = [];
     for (const items of Object.values(searchBundles)) {
       for (const it of items) {
-        if (norm(it.t + " " + (it.k || "") + " " + (it.s || "")).includes(q)) hits.push(it);
-        if (hits.length >= 40) break;
+        const score = searchScore(it, q, qRaw);
+        if (score >= 0) hits.push({ ...it, score });
       }
-      if (hits.length >= 40) break;
     }
-    searchResults.innerHTML = hits.length
-      ? hits
-          .map(
-            (h) =>
-              '<a href="' +
-              escapeHtml(h.u) +
-              '"><strong>' +
-              escapeHtml(h.t) +
-              "</strong><div class=\"meta\">" +
-              escapeHtml(h.s || "") +
-              "</div></a>"
-          )
-          .join("")
-      : "<p style=\"padding:12px\">Không có kết quả.</p>";
+    hits.sort((a, b) => b.score - a.score || a.t.localeCompare(b.t, "vi"));
+    renderSearchHits(hits, qRaw);
+    searchFocusIdx = -1;
+  });
+
+  searchInput?.addEventListener("keydown", (e) => {
+    const links = [...searchResults.querySelectorAll("a.search-hit")];
+    if (!links.length) return;
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      searchFocusIdx = Math.min(links.length - 1, searchFocusIdx + 1);
+      links[searchFocusIdx].focus();
+    }
+    if (e.key === "ArrowUp") {
+      e.preventDefault();
+      searchFocusIdx = Math.max(0, searchFocusIdx - 1);
+      links[searchFocusIdx].focus();
+    }
   });
 
   function escapeHtml(s) {
@@ -509,6 +612,163 @@
     });
   }
   document.querySelectorAll(".compare-filter,#mapSearch").forEach(bindCompareFilter);
+
+  /* Glossary page filter + collapsible defs */
+  const glossaryFilter = document.getElementById("glossaryFilter");
+  const glossaryEmpty = document.getElementById("glossaryFilterEmpty");
+
+  function applyGlossaryCollapse(section) {
+    const blocks = [...section.querySelectorAll(".glossary-definition")];
+    blocks.forEach((bq, i) => {
+      if (bq.dataset.glossaryBound) return;
+      bq.dataset.glossaryBound = "1";
+      const p = bq.querySelector("p");
+      const text = p?.textContent || "";
+      const long = text.length > 320;
+      const extra = blocks.length > 1 && i > 0;
+      if (!long && !extra) return;
+      const full = text;
+      bq.dataset.fullText = full;
+      const short = full.length > 220 ? full.slice(0, 220).trim() + "…" : full;
+      if (long) p.textContent = short;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "glossary-more";
+      btn.textContent = "Xem thêm";
+      let open = false;
+      btn.addEventListener("click", () => {
+        open = !open;
+        p.textContent = open ? full : short;
+        btn.textContent = open ? "Thu gọn" : "Xem thêm";
+        bq.classList.toggle("is-expanded", open);
+      });
+      bq.appendChild(btn);
+    });
+  }
+
+  document.querySelectorAll(".glossary-term").forEach(applyGlossaryCollapse);
+
+  function glossaryFilterMatch(section, q) {
+    if (!q) return true;
+    const title = section.querySelector(".glossary-term-title")?.textContent || "";
+  const defs = [...section.querySelectorAll(".glossary-definition p")].map((p) => p.textContent).join(" ");
+    const src = section.querySelector(".glossary-term-sources")?.textContent || "";
+    return norm(`${title} ${defs} ${src}`).includes(q);
+  }
+
+  glossaryFilter?.addEventListener("input", () => {
+    const q = norm(glossaryFilter.value.trim());
+    let any = false;
+    document.querySelectorAll(".glossary-letter").forEach((h) => {
+      let letterAny = false;
+      let el = h.nextElementSibling;
+      while (el && !el.classList.contains("glossary-letter")) {
+        if (el.classList?.contains("glossary-term")) {
+          const show = glossaryFilterMatch(el, q);
+          el.style.display = show ? "" : "none";
+          if (show) {
+            letterAny = true;
+            any = true;
+            if (q) {
+              el.querySelectorAll(".glossary-definition").forEach((bq) => {
+                bq.classList.add("is-expanded");
+                const btn = bq.querySelector(".glossary-more");
+                const p = bq.querySelector("p");
+                if (btn && p && bq.dataset.fullText) p.textContent = bq.dataset.fullText;
+              });
+            }
+          }
+        }
+        el = el.nextElementSibling;
+      }
+      h.style.display = !q || letterAny ? "" : "none";
+    });
+    if (glossaryEmpty) glossaryEmpty.hidden = !q || any;
+  });
+
+  if (location.hash.startsWith("#term-")) {
+    const term = document.querySelector(location.hash);
+    term?.querySelectorAll(".glossary-definition").forEach((bq) => {
+      bq.classList.add("is-expanded");
+      const btn = bq.querySelector(".glossary-more");
+      if (btn) btn.click();
+    });
+  }
+
+  const glossaryScrollMargin = () =>
+    window.matchMedia("(max-width: 900px)").matches
+      ? "calc(var(--top-h, 60px) + 52px)"
+      : "calc(var(--top-h, 60px) + 12px)";
+  const applyGlossaryScrollMargin = () => {
+    const m = glossaryScrollMargin();
+    document.querySelectorAll(".glossary-letter,[id^='term-']").forEach((el) => {
+      el.style.scrollMarginTop = m;
+    });
+  };
+  applyGlossaryScrollMargin();
+  window.matchMedia("(max-width: 900px)").addEventListener("change", applyGlossaryScrollMargin);
+
+  const glossaryAz = document.querySelector(".glossary-az-sticky");
+  if (glossaryAz) {
+    glossaryAz.querySelectorAll('a[href^="#"]').forEach((a) => {
+      a.addEventListener("click", (e) => {
+        const id = a.getAttribute("href")?.slice(1);
+        const target = id ? document.getElementById(id) : null;
+        if (!target) return;
+        e.preventDefault();
+        const margin =
+          parseFloat(getComputedStyle(target).scrollMarginTop) ||
+          parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) ||
+          72;
+        const y = target.getBoundingClientRect().top + window.scrollY - margin;
+        window.scrollTo({ top: y, behavior: "smooth" });
+        history.pushState(null, "", "#" + id);
+      });
+    });
+    const obs = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const id = e.target.id;
+          glossaryAz.querySelectorAll("a").forEach((a) =>
+            a.classList.toggle("is-active", a.getAttribute("href") === "#" + id)
+          );
+        }
+      },
+      { rootMargin: "-30% 0px -60% 0px", threshold: 0 }
+    );
+    document.querySelectorAll(".glossary-letter").forEach((h) => obs.observe(h));
+  }
+
+  /* Wide tables — scroll cue + focus ring */
+  document.querySelectorAll(".reading table,.legal-verbatim table,.coa-table-wrap table").forEach((table) => {
+    const wrap = table.closest(".bctc-table-wrap,.coa-table-wrap") || table.parentElement;
+    if (!wrap || wrap.dataset.tableScroll) return;
+    wrap.dataset.tableScroll = "1";
+    wrap.classList.add("table-scroll-wrap");
+    wrap.setAttribute("tabindex", "0");
+    wrap.setAttribute("role", "region");
+    wrap.setAttribute("aria-label", "Bảng có thể cuộn ngang");
+  });
+
+  /* Back to top */
+  if (document.body.dataset.page && document.body.dataset.page !== "/") {
+    const topBtn = document.createElement("button");
+    topBtn.type = "button";
+    topBtn.className = "back-to-top";
+    topBtn.setAttribute("aria-label", "Lên đầu trang");
+    topBtn.textContent = "↑";
+    topBtn.hidden = true;
+    document.body.appendChild(topBtn);
+    topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    window.addEventListener(
+      "scroll",
+      () => {
+        topBtn.hidden = window.scrollY < 600;
+      },
+      { passive: true }
+    );
+  }
 
   /* Wait for BCTC drawer transition before external tests measure bounds */
   drawer?.addEventListener("transitionend", () => {

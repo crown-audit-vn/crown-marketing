@@ -78,6 +78,12 @@ html.js:not(.tree-restored) .tree .nodes,html.js:not(.tree-restored) .tree > .ac
 .tree .docname .tree-nav{font:700 14px/1.35 var(--font-ui);color:var(--ink);padding:0 4px 2px;display:flex}
 .acc-list .it.tree-nav{align-items:center}
 .acc-list .it.tree-nav .nm{flex:1;min-width:0}
+.tree .row a.tree-nav .lbl,.tree .row .lbl{
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;line-height:1.35;
+}
+.tree .row a.tree-nav .lbl{title:inherit}
+.tree .dot-account-new{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--chg);margin-left:4px;vertical-align:middle}
+.tree-legend{font-size:11px;color:var(--muted);padding:6px 10px 8px;line-height:1.35}
 `;
 
 const mainComponents = existsSync(mainComponentsPath)

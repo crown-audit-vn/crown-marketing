@@ -217,7 +217,9 @@ export function hubCardSubtitle(ch, pagesByPath) {
   if (childCount > 1) return `${childCount} trang tra cứu`;
 
   if (meta?.docType === "standard" && meta.standardCode) {
-    return `Chuẩn mực ${meta.standardCode}`;
+    return meta.metadata?.documentNumber
+      ? `Nguyên văn · ${meta.metadata.documentNumber}`
+      : "Văn bản chuẩn mực nguyên văn";
   }
   if (meta?.docType === "legal_full") {
     return meta.metadata?.documentNumber

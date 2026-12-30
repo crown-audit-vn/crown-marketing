@@ -35,7 +35,8 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg><span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
+    <button type="button" class="iconbtn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-list"></use></svg><span class="toc-lbl">Mục lục</span></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -78,7 +79,8 @@
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg></button>
+    <label class="search" data-ui id="searchTrigger"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>
@@ -98,11 +100,11 @@
     <span class="crumb-step"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-sep"></use></svg><span aria-current="page">VAS 14: Doanh thu và thu nhập khác</span></span>
   </nav>
   <div class="doc-status"><span class="tag ok"><span class="dot" aria-hidden="true"></span>Còn hiệu lực</span>
-    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>149/2001/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>2001-12-31</dd><dt>Hiệu lực</dt><dd>2002-01-01</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
+    <div class="info-picker" data-ui><button type="button" class="infobtn" aria-label="Thông tin văn bản" aria-expanded="false" aria-controls="info-pop"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-info"></use></svg></button><div class="infopop" id="info-pop" role="region" aria-label="Thông tin văn bản" hidden><dl><dt>Số hiệu</dt><dd>149/2001/QĐ-BTC</dd><dt>Loại</dt><dd>Quyết định</dd><dt>Cơ quan</dt><dd>Bộ Tài chính</dd><dt>Ban hành</dt><dd>31/12/2001</dd><dt>Hiệu lực</dt><dd>01/01/2002</dd><dt>Tình trạng</dt><dd>Còn hiệu lực</dd></dl></div></div>
   </div>
 </div>
 
-<article class="reading"><div class="nv"><span id="muc-chuan-muc-ke-toan-viet-nam-so-14">CHUẨN MỰC KÊ TOÁN VIỆT NAM SỐ 14</span><span id="muc-doanh-thu-va-thu-nhap-khac">DOANH THU VÀ THU NHẬP KHÁC</span><p>(Ban hành và công bố theo Quyết định số 149/2001/QĐ-BTC ngày 31 tháng 12 năm 2001 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 01/01/2002)</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
+<article class="reading"><div class="nv"><h1 class="doc-title doc-page-title"><span class="doc-title-line" id="muc-chuan-muc-ke-toan-viet-nam-so-14">CHUẨN MỰC KÊ TOÁN VIỆT NAM SỐ 14</span><span class="doc-title-line" id="muc-doanh-thu-va-thu-nhap-khac">DOANH THU VÀ THU NHẬP KHÁC</span></h1><p>(Ban hành và công bố theo Quyết định số 149/2001/QĐ-BTC ngày 31 tháng 12 năm 2001 của Bộ trưởng Bộ Tài chính, và có hiệu lực thi hành từ ngày 01/01/2002)</p><h2 id="quy-dinh-chung"><strong>QUY ĐỊNH CHUNG</strong></h2>
 <p id="doan-1">01. Mục đích của chuẩn mực này là quy định và hướng dẫn các nguyên tắc và phương pháp kế toán <span class="term-ref" data-term="doanh-thu" data-term-href="/ke-toan/thuat-ngu/#term-doanh-thu">doanh thu</span> và <span class="term-ref" data-term="thu-nhap-khac" data-term-href="/ke-toan/thuat-ngu/#term-thu-nhap-khac">thu nhập khác</span>, gồm: Các loại doanh thu, thời điểm ghi nhận doanh thu, phương pháp kế toán doanh thu và thu nhập khác làm cơ sở ghi sổ kế toán và lập báo cáo tài chính.</p>
 <p id="doan-2"><strong>02. <em>Chuẩn mực này áp dụng trong kế toán các khoản <span class="term-ref" data-term="doanh-thu" data-term-href="/ke-toan/thuat-ngu/#term-doanh-thu">doanh thu</span> và <span class="term-ref" data-term="thu-nhap-khac" data-term-href="/ke-toan/thuat-ngu/#term-thu-nhap-khac">thu nhập khác</span> phát sinh từ các giao dịch và nghiệp vụ sau:</em></strong></p>
 <p id="doan-2-a"><em><strong>(a) Bán hàng: Bán sản phẩm do doanh nghiệp sản xuất ra và bán hàng hóa mua vào;</strong></em></p>
@@ -203,8 +205,8 @@
 <p id="doan-34-d"><em><strong>(d) <span class="term-ref" data-term="thu-nhap-khac" data-term-href="/ke-toan/thuat-ngu/#term-thu-nhap-khac">Thu nhập khác</span>, trong đó trình bày cụ thể các khoản thu nhập bất thường.</strong></em></p></div></article>
 <nav class="doc-nav" aria-label="Điều hướng tài liệu"><a href="/ke-toan/chuan-muc-ke-toan/vas-11/">← VAS 11: Hợp nhất kinh doanh</a><a href="/ke-toan/chuan-muc-ke-toan/vas-15/">VAS 15: Hợp đồng xây dựng →</a></nav>
 </main>
-<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này"><a href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a href="#muc-xac-dinh-doanh-thu">Xác định doanh thu</a><a href="#muc-nhan-biet-giao-dich">Nhận biết giao dịch</a><a href="#muc-doanh-thu-ban-hang">Doanh thu bán hàng</a><a href="#muc-doanh-thu-cung-cap-dich-vu">Doanh thu cung cấp dịch vụ</a><a href="#muc-doanh-thu-tu-tien-lai-tien-ban-quyen-co-tuc-va-loi-nhuan-duoc-chia">Doanh thu từ tiền lãi, tiền bản quyền, cổ tức và lợi nhuận được chia</a><a href="#muc-thu-nhap-khac">Thu nhập khác</a><a href="#muc-trinh-bay-bao-cao-tai-chinh">Trình bày báo cáo tài chính</a></nav>
+<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này"><a class="ontoc-depth-0" href="#quy-dinh-chung">QUY ĐỊNH CHUNG</a><a class="ontoc-depth-0" href="#noi-dung-chuan-muc">NỘI DUNG CHUẨN MỰC</a><a class="ontoc-depth-1" href="#muc-xac-dinh-doanh-thu">Xác định doanh thu</a><a class="ontoc-depth-1" href="#muc-nhan-biet-giao-dich">Nhận biết giao dịch</a><a class="ontoc-depth-1" href="#muc-doanh-thu-ban-hang">Doanh thu bán hàng</a><a class="ontoc-depth-1" href="#muc-doanh-thu-cung-cap-dich-vu">Doanh thu cung cấp dịch vụ</a><a class="ontoc-depth-1" href="#muc-doanh-thu-tu-tien-lai-tien-ban-quyen-co-tuc-va-loi-nhuan-duoc-chia">Doanh thu từ tiền lãi, tiền bản quyền, cổ tức và lợi nhuận được chia</a><a class="ontoc-depth-1" href="#muc-thu-nhap-khac">Thu nhập khác</a><a class="ontoc-depth-1" href="#muc-trinh-bay-bao-cao-tai-chinh">Trình bày báo cáo tài chính</a></nav>
   
 </aside>
 

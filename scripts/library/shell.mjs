@@ -1,5 +1,6 @@
 import { esc, escAttr } from "./escape.mjs";
 import { icon } from "./icon.mjs";
+import { formatIsoDateVi } from "./page-enhance.mjs";
 
 export function buildHeader(pagePath) {
   const keOn = pagePath.startsWith("/ke-toan");
@@ -7,7 +8,8 @@ export function buildHeader(pagePath) {
   const gdlkOn = pagePath.startsWith("/giao-dich-lien-ket");
   return `<header class="top">
   <div class="top-in">
-    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false">${icon("i-menu")}<span class="menu-lbl">☰</span></button>
+    <button type="button" class="iconbtn menu-btn" aria-label="Mở cây thư viện" aria-controls="tree" aria-expanded="false">${icon("i-menu")}</button>
+    <button type="button" class="iconbtn toc-btn" data-drawer="toc" aria-label="Mục lục trang" aria-controls="pageTocRail" hidden>${icon("i-list")}<span class="toc-lbl">Mục lục</span></button>
     <a class="brand" href="/"><img src="/assets/crown-logo-header.png" alt="Crown" width="26" height="26"><span>Thư viện Crown</span></a>
     <div class="library-picker" data-ui data-glossary>
       <button type="button" class="libbtn iconbtn" aria-expanded="false" aria-controls="library-pop">
@@ -50,7 +52,8 @@ export function buildHeader(pagePath) {
         <div class="mega-foot"><a href="https://crown.com.vn/" rel="noopener noreferrer">Hệ sinh thái Crown ›</a></div>
       </nav>
     </div>
-    <label class="search" data-ui id="searchTrigger">${icon("i-search")}<input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly><kbd>Ctrl K · /</kbd></label>
+    <button type="button" class="iconbtn search-mobile-btn" id="searchOpenBtn" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog">${icon("i-search")}</button>
+    <label class="search" data-ui id="searchTrigger">${icon("i-search")}<input type="search" placeholder="Tìm văn bản, Điều, số TK, mã số…" aria-label="Mở tìm kiếm" aria-haspopup="dialog" aria-controls="kvn-search-dialog" readonly tabindex="0"><kbd>Ctrl K · /</kbd></label>
     <button type="button" class="iconbtn aa" id="aa-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="aa-pop" title="Cỡ chữ, kiểu chữ, nền">Aa</button>
   </div>
 </header>`;
@@ -122,8 +125,8 @@ export function buildLocbar(bc, page) {
         md.documentNumber && ["Số hiệu", md.documentNumber],
         md.documentType && ["Loại", md.documentType],
         md.issuingAuthority && ["Cơ quan", md.issuingAuthority],
-        md.issueDate && ["Ban hành", md.issueDate],
-        md.effectiveDate && ["Hiệu lực", md.effectiveDate],
+        md.issueDate && ["Ban hành", formatIsoDateVi(md.issueDate)],
+        md.effectiveDate && ["Hiệu lực", formatIsoDateVi(md.effectiveDate)],
         md.status && ["Tình trạng", md.status],
       ]
         .filter(Boolean)
@@ -153,8 +156,8 @@ function shellNoRailPage(path) {
 
 export function buildRail(tocHtml, extraHtml = "") {
   if (!tocHtml && !extraHtml) return "";
-  return `<aside class="rail" aria-label="Mục lục trang">
-  <nav class="ontoc" aria-label="Trên trang này">${tocHtml || '<p class="muted">—</p>'}</nav>
+  return `<aside class="rail" id="pageTocRail" aria-label="Mục lục trang">
+  <nav class="ontoc" id="onPageToc" aria-label="Trên trang này">${tocHtml || '<p class="muted">—</p>'}</nav>
   ${extraHtml}
 </aside>`;
 }

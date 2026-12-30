@@ -163,7 +163,7 @@ export function buildChapterArticleIndex(contentHtml) {
   const dieu = extractTocFromHtml(contentHtml).filter((d) => d.id.startsWith("dieu-"));
   if (!dieu.length) return "";
   const links = dieu.map((d) => `<a href="#${escAttr(d.id)}">${esc(d.text)}</a>`).join("");
-  return `<nav class="chapter-jump" aria-label="Danh sách Điều">${links}</nav>`;
+  return `<details class="chapter-jump-wrap"><summary class="chapter-jump-summary">Danh sách ${dieu.length} Điều trong chương</summary><nav class="chapter-jump" aria-label="Danh sách Điều">${links}</nav></details>`;
 }
 
 /**

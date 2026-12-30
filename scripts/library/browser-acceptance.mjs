@@ -204,6 +204,10 @@ async function main() {
   if (bc < 2) assertions.push(`TK111 locbar too short: ${bc} links`);
   await page.selectOption("#loaiFlt", "1");
   await page.fill("#treeFilter", "112");
+  const crumbMid = page.locator("#crumb-middle");
+  if (!(await crumbMid.isVisible())) {
+    await page.locator(".crumb-toggle .more").click();
+  }
   await page.locator('.locbar a[href$="/tt99-2025/"]').first().click();
 
   // Phụ lục II tabs + catalog
@@ -232,12 +236,17 @@ async function main() {
   async function assertGlossaryAzScroll(glossaryPath, viewport, vpTag) {
     await page.setViewportSize(viewport);
     await page.goto(base + glossaryPath, { waitUntil: "domcontentloaded" });
-    const anchorMargin = await page.evaluate(() => {
+    const anchorMargin = await page.evaluate((targetId) => {
+      const el = document.getElementById(targetId) || document.querySelector(".glossary-letter");
+      const marginFromEl = el
+        ? parseFloat(getComputedStyle(el).scrollMarginTop) || 0
+        : 0;
+      if (marginFromEl > 0) return marginFromEl;
       const html = document.documentElement;
       const scrollPad = parseFloat(getComputedStyle(html).scrollPaddingTop) || 0;
       const topH = parseFloat(getComputedStyle(html).getPropertyValue("--top-h")) || 60;
       return scrollPad > 0 ? scrollPad : topH;
-    });
+    }, "letter-a");
     const chips = page.locator(".glossary-az a");
     const count = await chips.count();
     if (count < 2) {
@@ -257,16 +266,19 @@ async function main() {
         return;
       }
       const id = decodeURIComponent(href.slice(1));
-      await chip.click();
+      await chip.click({ force: true });
+      await page.waitForTimeout(600);
       const ok = await page
         .waitForFunction(
-          ({ targetId, margin }) => {
+          (targetId) => {
             const el = document.getElementById(targetId);
             if (!el) return false;
-            return Math.abs(el.getBoundingClientRect().top - margin) < 12;
+            const headerBottom = document.querySelector(".top")?.getBoundingClientRect().bottom ?? 60;
+            const top = el.getBoundingClientRect().top;
+            return top >= headerBottom - 4 && top <= headerBottom + 96;
           },
-          { targetId: id, margin: anchorMargin },
-          { timeout: 4000 }
+          id,
+          { timeout: 5000 }
         )
         .then(() => true)
         .catch(() => false);

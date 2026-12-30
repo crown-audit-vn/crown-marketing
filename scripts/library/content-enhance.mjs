@@ -1,10 +1,42 @@
 import { esc, escAttr } from "./escape.mjs";
+
+function renderDefinitionBlock(d, index) {
+  const srcs = (d.sources || [])
+    .map((s) => `<a href="${escAttr(s.href)}">${esc(s.label)}</a>`)
+    .join(", ");
+  return `<blockquote class="glossary-definition" data-def-index="${index}"><p>${esc(d.definition)}</p>${
+    srcs ? `<footer class="glossary-source">Nguồn: ${srcs}</footer>` : ""
+  }</blockquote>`;
+}
+
+export function renderGlossaryTermSection(t) {
+  const defs = (t.definitions || []).map((d, i) => renderDefinitionBlock(d, i)).join("\n");
+  const srcLabels = [
+    ...new Set((t.definitions || []).flatMap((d) => (d.sources || []).map((s) => s.label))),
+  ];
+  const tags = srcLabels.length
+    ? `<p class="glossary-term-sources">${srcLabels.map((l) => `<span class="glossary-src-tag">${esc(l)}</span>`).join("")}</p>`
+    : "";
+  return `<section class="glossary-term" id="term-${escAttr(t.id)}"><h2 class="glossary-term-title">${esc(t.term)}</h2>${tags}\n${defs}\n</section>`;
+}
+
+export function buildGlossaryPageIntro(page) {
+  const n = page.terms?.length || 0;
+  return `<header class="glossary-page-head crown-block">
+<h1>${esc(page.title || "Thuật ngữ")}</h1>
+<p class="glossary-page-meta"><strong>${n}</strong> thuật ngữ · tra cứu theo tên, định nghĩa (có/không dấu) và nguồn chuẩn mực</p>
+<label class="glossary-filter-wrap">Lọc thuật ngữ
+<input type="search" id="glossaryFilter" placeholder="Ví dụ: doanh thu, VAS 01, hợp nhất…" autocomplete="off" aria-controls="glossary-main"/>
+</label>
+<p class="glossary-filter-empty muted" id="glossaryFilterEmpty" hidden>Không có thuật ngữ phù hợp — thử từ khóa ngắn hơn hoặc không dấu.</p>
+</header><div id="glossary-main" class="glossary-main">`;
+}
+
+export function buildGlossaryPageClose() {
+  return `</div>`;
+}
 import { accountHref, nguyenTacForAccount } from "./accounts-data.mjs";
-import {
-  groupGlossaryTermsByLetter,
-  parseGlossarySections,
-  sortGlossaryTerms,
-} from "./glossary-vi.mjs";
+import { groupGlossaryTermsByLetter, sortGlossaryTerms } from "./glossary-vi.mjs";
 
 /**
  * Link level-1 accounts in Phụ lục II table + explorer wrapper.
@@ -148,19 +180,17 @@ export function buildRelatedRail(code, coaRow, counterparts, pagesByPath) {
 export function buildGlossaryBody(page) {
   const sorted = sortGlossaryTerms(page.terms || []);
   if (!sorted.length) return page.contentHtml || "";
-  const sections = parseGlossarySections(page.contentHtml || "");
   const groups = groupGlossaryTermsByLetter(sorted);
-  let html = "";
+  let html = buildGlossaryPageIntro(page);
+  const azInner = buildGlossaryAz(page).replace(/^<nav[^>]*>|<\/nav>$/g, "");
+  html += `<nav class="glossary-az glossary-az-sticky" aria-label="Chữ cái">${azInner}</nav>`;
   for (const g of groups) {
     html += `<h2 class="glossary-letter" id="${escAttr(g.anchorId)}">${esc(g.letter)}</h2>\n`;
     for (const t of g.terms) {
-      const block = sections.get(t.id);
-      if (!block) {
-        throw new Error(`Glossary section missing for term id "${t.id}" on ${page.path}`);
-      }
-      html += `${block}\n`;
+      html += `${renderGlossaryTermSection(t)}\n`;
     }
   }
+  html += buildGlossaryPageClose();
   return html;
 }
 

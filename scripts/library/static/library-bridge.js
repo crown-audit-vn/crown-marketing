@@ -89,7 +89,25 @@
   } catch {
     prefs = {};
   }
+  function syncAaPressed() {
+    aaPop?.querySelectorAll("button[data-fs]").forEach((b) => {
+      b.classList.toggle("on", (prefs.fs || "") === (b.dataset.fs || ""));
+      b.setAttribute("aria-pressed", b.classList.contains("on") ? "true" : "false");
+    });
+    aaPop?.querySelectorAll("button[data-font]").forEach((b) => {
+      const on = (prefs.font || "sans") === b.dataset.font;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    aaPop?.querySelectorAll("button[data-bg]").forEach((b) => {
+      const on = (prefs.bg || "") === (b.dataset.bg || "");
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+  syncAaPressed();
   aaPop?.querySelectorAll("[data-fs],[data-font],[data-bg]").forEach((btn) => {
+    btn.setAttribute("type", "button");
     btn.addEventListener("click", () => {
       const fs = btn.dataset.fs;
       const font = btn.dataset.font;
@@ -98,10 +116,32 @@
       if (font) prefs.font = font;
       if (bg !== undefined) prefs.bg = bg || undefined;
       applyRead(prefs);
-      aaPop.querySelectorAll("button").forEach((b) => b.classList.remove("on"));
-      btn.classList.add("on");
+      syncAaPressed();
     });
   });
+
+  const crumbToggle = document.querySelector(".crumb-toggle .more");
+  const crumbMiddle = document.getElementById("crumb-middle");
+  crumbToggle?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const open = crumbMiddle?.classList.toggle("open");
+    crumbToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  document.querySelector(".info-picker .infobtn")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const pop = document.getElementById("info-pop");
+    const btn = e.currentTarget;
+    const open = pop?.hasAttribute("hidden");
+    if (open) pop.removeAttribute("hidden");
+    else pop?.setAttribute("hidden", "");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  document.addEventListener("click", () => {
+    document.getElementById("info-pop")?.setAttribute("hidden", "");
+    document.querySelector(".info-picker .infobtn")?.setAttribute("aria-expanded", "false");
+  });
+  document.getElementById("info-pop")?.addEventListener("click", (e) => e.stopPropagation());
 
   const libBtn = document.querySelector(".libbtn");
   const libPop = document.getElementById("library-pop");
