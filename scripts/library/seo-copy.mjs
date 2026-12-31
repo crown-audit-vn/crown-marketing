@@ -9,6 +9,7 @@ const TT210 = "Thông tư 210/2009/TT-BTC";
 const ROUTE_TITLE = {
   "/": "Thư viện kế toán và kiểm toán Việt Nam",
   "/kiem-toan/chuan-muc-khac/": "Chuẩn mực soát xét, đảm bảo và dịch vụ liên quan",
+  "/ifrs/": "IFRS & IAS — Tóm tắt Crown",
 };
 
 const ROUTE_DESC = {
@@ -58,6 +59,8 @@ const ROUTE_DESC = {
     "Văn bản hợp nhất Luật Doanh nghiệp hiện hành và Luật Doanh nghiệp 68/2014/QH13 đã hết hiệu lực.",
   "/doanh-nghiep-dau-tu/dau-tu/":
     "Luật Đầu tư 143/2025/QH15 và các luật tiền nhiệm 67/2014, 61/2020 đã thay thế.",
+  "/ifrs/":
+    "Tóm tắt IFRS, IAS, IFRIC và SIC do Crown biên soạn: mục tiêu, phạm vi, đối chiếu VAS, ngày hiệu lực. Không thay thế chuẩn mực chính thức IFRS Foundation.",
   "/dieu-khoan-su-dung/":
     "Điều khoản sử dụng Thư viện Crown: mục đích tra cứu, nguồn nguyên văn pháp luật, giới hạn trách nhiệm và quyền sở hữu trí tuệ.",
   "/chinh-sach-quyen-rieng-tu/":
@@ -453,9 +456,19 @@ function describeGlossary(page) {
   return metaDescription(`Thuật ngữ ${kind}, sắp xếp theo bảng chữ cái.`);
 }
 
+function describeIfrs(page) {
+  const code = normalizeSpace(page.standardCode || "");
+  const topic = stripCodePrefix(fullName(page), code) || fullName(page);
+  if ((page.path || "") === "/ifrs/") return routeDescription(page);
+  return metaDescription(
+    `Tóm tắt ${code}: ${topic}. Mục tiêu, phạm vi, đối chiếu VAS và ngày hiệu lực — bản Crown, không thay thế IFRS Foundation.`
+  );
+}
+
 export function describePage(page) {
   const routed = routeDescription(page);
   if (routed) return metaDescription(routed);
+  if ((page.path || "").startsWith("/ifrs/")) return describeIfrs(page);
   switch (page.docType) {
     case "standard":
       return describeStandard(page);
