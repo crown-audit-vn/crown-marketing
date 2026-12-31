@@ -1,6 +1,7 @@
 import { esc, escAttr } from "./escape.mjs";
 import { icon } from "./icon.mjs";
 import { compareStatus, loadTt200Level1 } from "./archetype-render.mjs";
+import { dieuHeadingText } from "./gdlk-html.mjs";
 
 const TT99 = "/ke-toan/che-do-ke-toan/tt99-2025/";
 const GDLK_HUB = "/giao-dich-lien-ket/nghi-dinh-thong-tu/";
@@ -278,24 +279,24 @@ export function buildLibraryTree(currentPath) {
   <li class="l0${keOpen ? " open acc" : " acc"}" data-branch-id="ke-toan">
     <div class="row">${tw(true, keOpen)}${treeA("/ke-toan/", "Kế toán", { cur: currentPath === "/ke-toan/", title: "Kế toán" })}</div>
     <ul>
-  <li class="l1${currentPath.startsWith("/ke-toan/luat-ke-toan") ? " open" : ""}" data-branch-id="ke-toan-luat"><div class="row">${tw(false)}${treeA("/ke-toan/luat-ke-toan/", "Luật Kế toán 88/2015", { cur: currentPath.startsWith("/ke-toan/luat-ke-toan/"), title: "Luật Kế toán" })}</div></li>
+  <li class="l1 soon" data-branch-id="ke-toan-luat"><div class="row">${tw(true, false)}<span class="lbl" title="Sắp có">Luật kế toán</span></div>
+    <ul><li class="l2 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật Kế toán 88/2015/QH13</span></div></li></ul>
+  </li>
   <li class="l1${cdOpen ? " open" : ""}" data-branch-id="ke-toan-che-do"><div class="row">${tw(true, cdOpen)}${treeA("/ke-toan/che-do-ke-toan/", "Chế độ kế toán", { cur: currentPath === "/ke-toan/che-do-ke-toan/", title: "Chế độ kế toán" })}</div>
     <ul>
   <li class="l2${cdOpen ? " open" : ""}" data-branch-id="ke-toan-che-do-dn"><div class="row">${tw(true, cdOpen)}<span class="lbl" title="Chế độ kế toán doanh nghiệp">Chế độ kế toán doanh nghiệp</span></div>
     <ul>
   <li class="l3"><div class="row">${tw(false)}${treeA(TT99, "Thông tư 99/2025/TT-BTC", { cur: ttCur, title: "Thông tư 99/2025/TT-BTC" })}</div></li>
-  <li class="l3${currentPath.startsWith("/ke-toan/che-do-ke-toan/tt200") ? " on" : ""} expired"><div class="row">${tw(false)}${treeA("/ke-toan/che-do-ke-toan/tt200-2014/", "Thông tư 200/2014 (hết hiệu lực)", { cur: currentPath.startsWith("/ke-toan/che-do-ke-toan/tt200-2014/") })}</div></li>
-  <li class="l3${currentPath.startsWith("/ke-toan/che-do-ke-toan/tt202") ? " on" : ""}"><div class="row">${tw(false)}${treeA("/ke-toan/che-do-ke-toan/tt202-2014/", "Thông tư 202/2014", { cur: currentPath.startsWith("/ke-toan/che-do-ke-toan/tt202-2014/") })}</div></li>
+  <li class="l3 soon expired"><div class="row">${tw(false)}<span class="lbl expired" title="Hết hiệu lực">Thông tư 200/2014/TT-BTC</span></div></li>
     </ul></li>
-  <li class="l2${currentPath.startsWith("/ke-toan/che-do-ke-toan/tt133") ? " open" : ""}"><div class="row">${tw(false)}${treeA("/ke-toan/che-do-ke-toan/tt133-2016/", "Chế độ kế toán DNNVV (TT 133/2016)", { cur: currentPath.startsWith("/ke-toan/che-do-ke-toan/tt133-2016/") })}</div></li>
+  <li class="l2 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Chế độ kế toán doanh nghiệp nhỏ và vừa</span></div></li>
     </ul></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/ke-toan/chuan-muc-ke-toan/", "Chuẩn mực kế toán (VAS)", { cur: currentPath === "/ke-toan/chuan-muc-ke-toan/", title: "Chuẩn mực kế toán (VAS)" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/ke-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kế toán", { cur: currentPath === "/ke-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kế toán" })}</div></li>
     </ul></li>
   <li class="l0 acc${ktOpen ? " open" : ""}" data-branch-id="kiem-toan"><div class="row">${tw(true, ktOpen)}${treeA("/kiem-toan/", "Kiểm toán", { cur: currentPath === "/kiem-toan/", title: "Kiểm toán" })}</div>
     <ul>
-  <li class="l1${currentPath.startsWith("/kiem-toan/luat-kiem-toan") || currentPath.startsWith("/kiem-toan/nd-17") ? " open" : ""}"><div class="row">${tw(true, currentPath.startsWith("/kiem-toan/luat") || currentPath.startsWith("/kiem-toan/nd-17"))}${treeA("/kiem-toan/luat-kiem-toan-doc-lap/", "Luật Kiểm toán độc lập", { cur: currentPath.startsWith("/kiem-toan/luat-kiem-toan-doc-lap/") })}</div>
-    <ul><li class="l2"><div class="row">${tw(false)}${treeA("/kiem-toan/nd-17-2012/", "NĐ 17/2012 (hợp nhất NĐ 90/2025)", { cur: currentPath.startsWith("/kiem-toan/nd-17-2012/") })}</div></li></ul></li>
+  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật Kiểm toán độc lập</span></div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-kiem-toan/", "Chuẩn mực kiểm toán (VSA)", { cur: currentPath === "/kiem-toan/chuan-muc-kiem-toan/", title: "Chuẩn mực kiểm toán (VSA)" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-khac/", "Chuẩn mực khác", { cur: currentPath === "/kiem-toan/chuan-muc-khac/", title: "Chuẩn mực khác" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kiểm toán", { cur: currentPath === "/kiem-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kiểm toán" })}</div></li>
@@ -313,7 +314,8 @@ function dieuLinks(chapterPath, html) {
   let m;
   while ((m = re.exec(html || ""))) {
     const id = m[1];
-    const text = m[2].replace(/<[^>]+>/g, "").trim();
+    const text = dieuHeadingText(m[2]);
+    if (text.includes("<") || /^&lt;a/i.test(text)) continue;
     if (!id.startsWith("dieu-")) continue;
     links.push({ id, text, href: `${chapterPath}#${id}` });
   }

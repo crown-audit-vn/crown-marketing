@@ -2,10 +2,11 @@
 /**
  * Crawl Kreston GDLK HTML (official text mirror) into data/library pages. Batch B.
  */
-import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
+import { writeFileSync, readFileSync, mkdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseHTML } from "linkedom";
+import { deriveGdlkPageTitle, normalizeGdlkNvHtml } from "./gdlk-html.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..", "..");
@@ -78,18 +79,6 @@ function wordCount(html) {
   return (html || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().split(" ").filter(Boolean).length;
 }
 
-function normalizeNvHtml(raw, pagePath) {
-  let h = raw;
-  h = h.replace(/\sclass="anchor"[\s\S]*?<\/a>/gi, "");
-  h = h.replace(/<h3(\s+class="dieu")/gi, "<h2$1");
-  h = h.replace(/<\/h3>/gi, "</h2>");
-  h = h.replace(/\sstyle="[^"]*"/gi, "");
-  h = h.replace(/\sdata-ui="[^"]*"/gi, "");
-  h = h.replace(/\bclass="xr"/g, 'class="xref"');
-  h = h.replace(/https?:\/\/thuvien\.kreston\.vn/gi, "");
-  h = h.replace(/\shref="\/giao-dich-lien-ket/g, ' href="/giao-dich-lien-ket');
-  return h.trim();
-}
 
 function extractBody(document, spec) {
   if (spec.hub) return null;
@@ -98,7 +87,7 @@ function extractBody(document, spec) {
     document.querySelector(".nv") ||
     document.querySelector("article.reading");
   if (!nv) return "";
-  return normalizeNvHtml(nv.innerHTML, spec.path);
+  return normalizeGdlkNvHtml(nv.innerHTML);
 }
 
 async function fetchPage(spec) {
@@ -110,8 +99,12 @@ async function fetchPage(spec) {
   const html = await res.text();
   const { document } = parseHTML(html);
   const titleEl = document.querySelector("title");
-  const title = spec.title || (titleEl?.textContent?.split("|")[0]?.trim() ?? spec.path);
   let contentHtml = extractBody(document, spec);
+  const title =
+    deriveGdlkPageTitle(contentHtml, spec.path, spec.title) ||
+    spec.title ||
+    titleEl?.textContent?.split("|")[0]?.trim() ||
+    spec.path;
   if (spec.docType === "crown_original") contentHtml = null;
   const id = pathToId(spec.path);
   const page = {
@@ -154,6 +147,17 @@ async function main() {
     console.log("OK", page.path, page.wordCount);
   }
   const out = join(root, "data", "library", ".gdlk-manifest-snippet.json");
+  const tkPl1 = join(PAGES, "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__to-khai__phu-luc-1.json");
+  const pl1 = join(PAGES, "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-1.json");
+  if (existsSync(pl1) && existsSync(tkPl1)) {
+    const src = JSON.parse(readFileSync(pl1, "utf8"));
+    const tk = JSON.parse(readFileSync(tkPl1, "utf8"));
+    tk.title = "Tờ khai — Phụ lục I (mẫu)";
+    tk.contentHtml = src.contentHtml;
+    tk.wordCount = src.wordCount;
+    writeFileSync(tkPl1, JSON.stringify(tk, null, 1) + "\n");
+  }
+
   writeFileSync(out, JSON.stringify({ manifestEntries, treeNodes }, null, 2));
   console.log("Wrote snippet", out);
 }

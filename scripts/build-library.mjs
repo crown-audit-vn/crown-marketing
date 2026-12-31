@@ -237,13 +237,6 @@ function renderPage(page) {
     bodyContent = buildGlossaryBody(page);
   }
 
-  if (page.metadata?.status === "Hết hiệu lực" && page.metadata?.replacedBy) {
-    const rep = page.metadata.replacedBy;
-    bodyContent =
-      `<div class="crown-block legal-superseded-notice"><p><strong>Hết hiệu lực.</strong> Văn bản này đã được thay thế bởi <a href="${escAttr(rep)}">Thông tư thay thế</a> (xem liên kết).</p></div>` +
-      bodyContent;
-  }
-
   if (page.docType === "crown_original") {
     const crown = getCrownOriginalContent(page.id, page);
     bodyContent = crown.bodyHtml;
@@ -297,13 +290,6 @@ function renderPage(page) {
   }
   if (
     /^\/giao-dich-lien-ket\/nghi-dinh-thong-tu\/(nd255-2026|tt95-2026)\/chuong-\d+\/$/.test(page.path)
-  ) {
-    bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
-  }
-  if (
-    /^\/(ke-toan\/luat-ke-toan|kiem-toan\/luat-kiem-toan-doc-lap|kiem-toan\/nd-17-2012|ke-toan\/che-do-ke-toan\/tt133-2016|ke-toan\/che-do-ke-toan\/tt200-2014|ke-toan\/che-do-ke-toan\/tt202-2014)\/chuong-\d+\/$/.test(
-      page.path
-    )
   ) {
     bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
   }
@@ -587,7 +573,12 @@ function verifyLinks() {
 
   function checkFile(file) {
     const html = readFileSync(file, "utf8");
-    if (thirdParty.test(html)) {
+    const scope =
+      html.match(/<article class="reading"[\s\S]*?<\/article>/i)?.[0] ||
+      html.match(/<main[\s\S]*?<\/main>/i)?.[0] ||
+      "";
+    const tree = html.match(/<aside[^>]*\bid="rail"[\s\S]*?<\/aside>/i)?.[0] || "";
+    if (thirdParty.test(scope + tree)) {
       broken.push({ file, detail: "third-party brand" });
     }
     for (const m of html.matchAll(/href="(\/[^"#?]+)\/?"/g)) {

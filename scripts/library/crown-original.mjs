@@ -195,7 +195,7 @@ ${buildGroupedHubList([
       bodyHtml = `<section class="crown-block hub-outline"><h1>Giao dịch liên kết &amp; giá chuyển nhượng</h1>
 <p class="muted">Tra cứu toàn văn Nghị định 255/2026/NĐ-CP và Thông tư 95/2026/TT-BTC về giao dịch liên kết, hồ sơ xác định giá và tờ khai kèm theo.</p>
 <nav class="outline-tree"><ul>
-  <li><a href="/giao-dich-lien-ket/nghi-dinh-thong-tu/">Nghị định &amp; Thông tư hướng dẫn</a> — ND 255/2026, TT 95/2026</li>
+  <li><a href="/giao-dich-lien-ket/nghi-dinh-thong-tu/">Nghị định &amp; Thông tư hướng dẫn</a> — NĐ 255/2026, TT 95/2026</li>
 </ul></nav></section>`;
       break;
 
@@ -207,7 +207,7 @@ ${buildGroupedHubList([
           title: "Văn bản quy phạm",
           items: [
             {
-              code: "ND 255",
+              code: "NĐ 255",
               title: "Nghị định 255/2026/NĐ-CP",
               href: "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/",
             },

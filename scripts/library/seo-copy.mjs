@@ -18,18 +18,6 @@ const ROUTE_DESC = {
     "Tra cứu chế độ kế toán doanh nghiệp theo Thông tư 99/2025/TT-BTC, 26 chuẩn mực kế toán Việt Nam (VAS) và thuật ngữ kế toán.",
   "/kiem-toan/":
     "Tra cứu chuẩn mực kiểm toán Việt Nam (VSA), VSQC 1, các chuẩn mực VSRE, VSAE, VSRS và thuật ngữ kiểm toán.",
-  "/ke-toan/luat-ke-toan/":
-    "Luật Kế toán 88/2015/QH13 kèm các quy định sửa đổi theo Luật 56/2024/QH15 — bản hợp nhất tra cứu trên Thư viện Crown.",
-  "/kiem-toan/luat-kiem-toan-doc-lap/":
-    "Luật Kiểm toán độc lập 67/2011/QH12 hợp nhất với Luật 56/2024/QH15 — toàn văn và điều khoản sửa đổi.",
-  "/kiem-toan/nd-17-2012/":
-    "Nghị định 17/2012/NĐ-CP thi hành Luật Kiểm toán độc lập, hợp nhất với Nghị định 90/2025/NĐ-CP.",
-  "/ke-toan/che-do-ke-toan/tt133-2016/":
-    "Thông tư 133/2016/TT-BTC hướng dẫn chế độ kế toán doanh nghiệp nhỏ và vừa.",
-  "/ke-toan/che-do-ke-toan/tt200-2014/":
-    "Thông tư 200/2014/TT-BTC (hết hiệu lực) — lưu trữ tra cứu, thay bằng Thông tư 99/2025/TT-BTC.",
-  "/ke-toan/che-do-ke-toan/tt202-2014/":
-    "Thông tư 202/2014/TT-BTC hướng dẫn BCTC hợp nhất, hợp nhất với Thông tư 43/2026/TT-BTC.",
   "/ke-toan/che-do-ke-toan/":
     "Tra cứu chế độ kế toán doanh nghiệp theo Thông tư 99/2025/TT-BTC, gồm chứng từ, hệ thống tài khoản, sổ kế toán và báo cáo tài chính.",
   "/ke-toan/che-do-ke-toan/tt99-2025/":
@@ -193,9 +181,31 @@ function formDisplayName(page, slug) {
   return { code, name };
 }
 
+function gdlkDocMeta(path) {
+  if (path.startsWith("/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/")) {
+    return "Nghị định 255/2026/NĐ-CP";
+  }
+  if (path.startsWith("/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/")) {
+    return "Thông tư 95/2026/TT-BTC";
+  }
+  return null;
+}
+
 function titleLegal(page) {
   const path = page.path || "";
   const raw = fullName(page);
+  const gdlkDoc = gdlkDocMeta(path);
+  if (gdlkDoc) {
+    const ch = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+)$/i);
+    if (ch) return `${ch[1]} ${gdlkDoc}: ${toSentenceCasePhrase(ch[2])}`;
+    const pl = raw.match(/^(Phụ lục\s+[IVXLC\d]+)(?:\.\s*(.+))?$/i);
+    if (pl) {
+      const tail = pl[2] ? `: ${toSentenceCasePhrase(pl[2])}` : "";
+      return `${pl[1]} ${gdlkDoc}${tail}`;
+    }
+    if (path.match(/\/nd255-2026\/?$/) || path.match(/\/tt95-2026\/?$/)) return raw;
+    return `${gdlkDoc}: ${raw}`;
+  }
   if (path.match(/\/tt99-2025\/?$/)) return raw;
   if (path.includes("/phu-luc-4/") && /\/muc-\d+/.test(path)) {
     const mucNum = path.match(/muc-(\d+)/)?.[1] || raw.match(/Mục\s+(\d+)/i)?.[1] || "1";

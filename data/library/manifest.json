@@ -1668,7 +1668,7 @@
     "children": [
      {
       "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/",
-      "title": "Nghị định & Thông tư giao dịch liên kết",
+      "title": "Nghị định & Thông tư hướng dẫn",
       "docType": "crown_original",
       "children": [
        {
@@ -1678,52 +1678,52 @@
         "children": [
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-1/",
-          "title": "Chương I — ND 255/2026: - Quy định chung",
+          "title": "Chương I. Quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-2/",
-          "title": "Chương II — ND 255/2026: - Giao dịch liên kết",
+          "title": "Chương II. Phân tích, so sánh, lựa chọn đối tượng so sánh độc lập và các phương pháp xác định giá giao dịch liên kết",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-3/",
-          "title": "Chương III — ND 255/2026: - Hồ sơ xác định giá",
+          "title": "Chương III. Xác định chi phí để tính thuế đối với doanh nghiệp có giao dịch liên kết; quyền và nghĩa vụ của người nộp thuế trong kê khai, lập hồ sơ xác định giá giao dịch liên kết; trách nhiệm của người nộp thuế liên quan đến báo cáo lợi nhuận liên quốc gia",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-4/",
-          "title": "Chương IV — ND 255/2026: - Điều khoản thi hành",
+          "title": "Chương IV. Điều khoản thi hành",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-1/",
-          "title": "Phụ lục I (ND 255/2026)",
+          "title": "Phụ lục I. Thông tin về quan hệ liên kết và giao dịch liên kết",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/",
-          "title": "Phụ lục II (ND 255/2026)",
+          "title": "Phụ lục II. Danh mục các thông tin, tài liệu cần cung cấp tại hồ sơ quốc gia",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/",
-          "title": "Phụ lục III (ND 255/2026)",
+          "title": "Phụ lục III. Danh mục các thông tin, tài liệu cần cung cấp tại hồ sơ toàn cầu",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/",
-          "title": "Phụ lục IV (ND 255/2026)",
+          "title": "Phụ lục IV. Kê khai thông tin báo cáo lợi nhuận liên quốc gia",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/",
-          "title": "Phụ lục V (ND 255/2026)",
+          "title": "Phụ lục V. Công thức tính giá trị giao dịch độc lập chuẩn",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-1/",
-          "title": "Tờ khai — Phụ lục I (mẫu)",
+          "title": "Phụ lục I",
           "docType": "voucher"
          },
          {
@@ -1740,32 +1740,32 @@
         "children": [
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-1/",
-          "title": "Chương I — TT 95/2026: - Quy định chung",
+          "title": "Chương I. Quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-2/",
-          "title": "Chương II — TT 95/2026: - Hiệp định thuế và APA",
+          "title": "Chương II. Hiệp định thuế",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-3/",
-          "title": "Chương III — TT 95/2026: - Hồ sơ, tờ khai và xác định giá",
+          "title": "Chương III. Thủ tục thỏa thuận song phương (map)",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-4/",
-          "title": "Chương IV — TT 95/2026: - Trách nhiệm và xử lý vi phạm",
+          "title": "Chương IV. Thỏa thuận trước về phương pháp xác định giá tính thuế",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-5/",
-          "title": "Chương V — TT 95/2026: - Điều khoản thi hành",
+          "title": "Chương V. Điều khoản thi hành",
           "docType": "legal_full"
          },
          {
           "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/phu-luc-1/",
-          "title": "Phụ lục I (TT 95/2026)",
+          "title": "Phụ lục I. Đề nghị thủ tục thỏa thuận song phương (map)",
           "docType": "legal_full"
          }
         ]
