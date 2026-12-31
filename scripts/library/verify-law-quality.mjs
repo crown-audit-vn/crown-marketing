@@ -222,8 +222,31 @@ if (existsSync(ENTERPRISE_VERIFY)) {
     if (spec.phuLuc != null) {
       const plPages = pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path));
       if (plPages.length !== spec.phuLuc) fail(`enterprise ${section}: ${plPages.length} phụ lục, expected ${spec.phuLuc}`);
+      for (const pl of plPages) {
+        const title = pl.title || "";
+        if (title.length > 160) fail(`enterprise ${section}: phụ lục title too long ${pl.path}`);
+        if (/\/\d{2,4}\/qh\d+/i.test(title)) fail(`enterprise ${section}: lowercased số hiệu in phụ lục title ${pl.path}`);
+        if (/ban hành kèm/i.test(title)) fail(`enterprise ${section}: phụ lục title has ban hành kèm ${pl.path}`);
+        if (/acetorphine|propionanilide|mã thông tin cas/i.test(title)) {
+          fail(`enterprise ${section}: phụ lục title swallowed table body ${pl.path}`);
+        }
+        if (section.startsWith("luat-dau-tu-")) {
+          if (!/^Phụ lục [IVXLCDM]+\. /.test(title)) {
+            fail(`enterprise ${section}: phụ lục title format ${pl.path}: ${title.slice(0, 80)}`);
+          }
+          if (!(pl.contentHtml || "").includes("<table")) {
+            fail(`enterprise ${section}: phụ lục body missing table ${pl.path}`);
+          }
+        }
+      }
     }
     for (const cp of chapterPages) {
+      if (/\[\d+\]/.test(cp.title || "")) {
+        fail(`enterprise ${section}: footnote marker in chapter title ${cp.path}`);
+      }
+      if (/tại việt nam\b/.test(cp.title || "")) {
+        fail(`enterprise ${section}: chapter title missing Việt Nam caps ${cp.path}`);
+      }
       if (/ — Luật | — Nghị định | — Thông tư | — VBHN/i.test(cp.title || "")) {
         fail(`enterprise ${section}: chapter title has doc suffix: ${cp.title}`);
       }

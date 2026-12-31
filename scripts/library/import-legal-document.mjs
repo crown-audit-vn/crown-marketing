@@ -155,27 +155,23 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
   }
   const loadPlain = (raw) => stripPortalBoilerplate(raw);
   let enterprisePlain = !!spec.enterpriseRel;
-  const polishPlain = (raw) => {
-    const loaded = loadPlain(raw);
-    return enterprisePlain
-      ? normalizePlainLawText(loaded)
-      : normalizePlainLawText(fixTaxOcrPlain(loaded));
-  };
   const officialPlainPath = join(officialBatchDir, `${section}.plain.txt`);
   if (spec.taxRel) {
-    text = polishPlain(readTaxText(spec.taxRel, section).text);
+    text = loadPlain(readTaxText(spec.taxRel, section).text);
   } else if (spec.enterpriseRel) {
     const folder = spec.enterpriseFolder === "dt" ? ENTERPRISE_DT : ENTERPRISE_DN;
-    text = polishPlain(readEnterpriseText(spec.enterpriseRel, folder, section).text);
+    text = loadPlain(readEnterpriseText(spec.enterpriseRel, folder, section).text);
+    enterprisePlain = true;
   } else if (!spec.source && existsSync(officialPlainPath)) {
     enterprisePlain = true;
-    text = polishPlain(readFileSync(officialPlainPath, "utf8"));
+    text = loadPlain(readFileSync(officialPlainPath, "utf8"));
   } else if (filePath?.endsWith?.(".txt") && existsSync(filePath)) {
-    text = polishPlain(readFileSync(filePath, "utf8"));
+    text = loadPlain(readFileSync(filePath, "utf8"));
+    enterprisePlain = enterprisePlain || existsSync(officialPlainPath);
   } else if (filePath && existsSync(filePath + ".txt")) {
-    text = polishPlain(readFileSync(filePath + ".txt", "utf8"));
+    text = loadPlain(readFileSync(filePath + ".txt", "utf8"));
   } else if (filePath && existsSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt")) {
-    text = polishPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8"));
+    text = loadPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8"));
   } else {
     throw new Error(`No plain text for ${spec.prefix}`);
   }
@@ -203,6 +199,7 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     chapterDieuRanges,
     maxStructuralDieu,
     expectedPhuLuc,
+    enterprisePhuLucTables: (expectedPhuLuc ?? 0) > 0 && /^luat-dau-tu-/.test(section),
   });
   registerVerify(section, prefix, r.dieu, manifestSnippet, r.chapters, r.phuLuc);
   return { format: "plain", ...r };

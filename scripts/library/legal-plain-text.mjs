@@ -42,14 +42,30 @@ export const ND_17_CHAPTERS = [
   { roman: "III", title: "TỔ CHỨC THỰC HIỆN" },
 ];
 
-/** Vietnamese sentence case (GDLK-style topic labels). */
+const PROPER_PHRASES = [
+  [/việt nam/gi, "Việt Nam"],
+  [/nhà nước/gi, "Nhà nước"],
+  [/quốc hội/gi, "Quốc hội"],
+  [/chính phủ/gi, "Chính phủ"],
+  [/luật đầu tư/gi, "Luật Đầu tư"],
+  [/luật doanh nghiệp/gi, "Luật Doanh nghiệp"],
+  [/(\d{2,3}\/\d{4})\/(qh)(\d+)/gi, (_, pre, _q, n) => `${pre}/QH${n}`],
+  [/nhóm\s+([ivxlcdm]+)/gi, (_, r) => `Nhóm ${r.toUpperCase()}`],
+];
+
+/** Vietnamese sentence case (GDLK-style topic labels) with official proper nouns. */
 export function vietnameseSentenceCase(s) {
-  const t = String(s || "")
+  let t = String(s || "")
     .replace(/\s+/g, " ")
+    .replace(/\[\d+\]/g, "")
     .trim();
   if (!t) return "";
   const lower = t.toLowerCase();
-  return lower.charAt(0).toUpperCase() + lower.slice(1);
+  t = lower.charAt(0).toUpperCase() + lower.slice(1);
+  for (const [re, rep] of PROPER_PHRASES) {
+    t = typeof rep === "function" ? t.replace(re, rep) : t.replace(re, rep);
+  }
+  return t;
 }
 
 export function chapterDisplayLabel(roman, titleRaw) {
@@ -614,8 +630,40 @@ const OCR_CHAPTER_ROMAN_FIX = new Map([
 /** Sentence-case phụ lục heading. */
 export function phuLucDisplayLabel(romanOrN, titleRaw) {
   const r = String(romanOrN).toUpperCase();
-  const topic = vietnameseSentenceCase(titleRaw);
-  return topic ? `Phụ lục ${r} — ${topic}` : `Phụ lục ${r}`;
+  const cleaned = String(titleRaw || "")
+    .replace(/\(ban hành kèm theo[^)]*\)/gi, "")
+    .replace(/\bSTT\b[\s\S]*/i, "")
+    .trim();
+  const topic = vietnameseSentenceCase(cleaned.slice(0, 160));
+  return topic ? `Phụ lục ${r}. ${topic}` : `Phụ lục ${r}`;
+}
+
+/** VBHN / hợp nhất footnote lines at chapter tail. */
+export function stripAndCollectFootnotes(text) {
+  const footnotes = new Map();
+  let body = String(text || "");
+  body = body.replace(/^\s*\[(\d+)\]\s*(.+)$/gm, (_, n, note) => {
+    footnotes.set(n, note.replace(/\s+/g, " ").trim());
+    return "";
+  });
+  return { text: body.trim(), footnotes };
+}
+
+export function injectLegalFootnotes(html, footnotes) {
+  if (!footnotes?.size) return html;
+  let out = html;
+  for (const n of footnotes.keys()) {
+    out = out.replace(
+      new RegExp(`\\[${n}\\]`, "g"),
+      `<sup><a href="#fn-${n}" class="legal-fn">${n}</a></sup>`
+    );
+  }
+  const items = [...footnotes.entries()]
+    .sort((a, b) => parseInt(a[0], 10) - parseInt(b[0], 10))
+    .map(([n, note]) => `<li id="fn-${n}" value="${n}"><span class="legal-fn-label">${n}.</span> ${esc(note)}</li>`)
+    .join("");
+  out += `<section class="legal-footnotes"><h3 class="sr-only">Chú thích hợp nhất</h3><ol class="legal-footnotes-list">${items}</ol></section>`;
+  return out;
 }
 
 function fixMisreadCapPlain(t) {

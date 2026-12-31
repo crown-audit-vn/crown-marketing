@@ -44,7 +44,7 @@ const DOCS = [
   {
     prefix: "/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/",
     section: "luat-dn-76-2025",
-    title: "Luật sửa đổi 76/2025/QH15 (Luật Doanh nghiệp)",
+    title: "Luật 76/2025/QH15 sửa đổi, bổ sung một số điều của Luật Doanh nghiệp",
     format: "plain",
     enterpriseRel: "76_2025_QH15_659899.doc",
     enterpriseFolder: "dn",

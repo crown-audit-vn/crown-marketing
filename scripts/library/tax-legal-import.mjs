@@ -20,7 +20,10 @@ import {
   splitPhuLucPlain,
   phuLucDisplayLabel,
   countArticlesInHtml,
+  stripAndCollectFootnotes,
+  injectLegalFootnotes,
 } from "./legal-plain-text.mjs";
+import { splitEnterprisePhuLuc } from "./enterprise-phu-luc.mjs";
 
 const ROMAN_PL_N = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10 };
 
@@ -279,18 +282,30 @@ export function importTaxPlainPages({
   maxDieuNumber = null,
   expectedPhuLuc = null,
   skipOcrFix = false,
+  enterprisePhuLucTables = false,
 }) {
   const dieuHtmlOpts = {
     ...(maxStructuralDieu ? { maxStructuralDieu } : {}),
     ...(maxDieuNumber != null ? { maxDieuNumber } : {}),
   };
-  const pre = skipOcrFix ? fixBrokenChapterHeaders(text) : text;
-  const fixed = skipOcrFix ? normalizePlainLawText(pre) : fixTaxOcrPlain(pre);
-  let { body, phuLuc } = splitPhuLucPlain(fixed, {
-    singlePhuLuc: expectedPhuLuc === 1,
-    ignoreAppendices: expectedPhuLuc == null || expectedPhuLuc === 0,
-    skipOcrFix,
-  });
+  const pre = skipOcrFix ? fixBrokenChapterHeaders(text) : fixBrokenChapterHeaders(text);
+  const ocrFixed = skipOcrFix ? pre : fixTaxOcrPlain(pre);
+  let body;
+  let phuLuc;
+  if (enterprisePhuLucTables && expectedPhuLuc > 0) {
+    const split = splitEnterprisePhuLuc(ocrFixed);
+    body = normalizePlainLawText(split.body);
+    phuLuc = split.phuLuc;
+  } else {
+    const fixed = skipOcrFix ? normalizePlainLawText(pre) : ocrFixed;
+    const split = splitPhuLucPlain(fixed, {
+      singlePhuLuc: expectedPhuLuc === 1,
+      ignoreAppendices: expectedPhuLuc == null || expectedPhuLuc === 0,
+      skipOcrFix,
+    });
+    body = split.body;
+    phuLuc = split.phuLuc;
+  }
   const chapters = chapterDieuRanges?.length
     ? splitLawByChapterSpec(body, chapterDieuRanges)
     : splitChaptersPlainNormalized(body, [], { skipOcrFix });
@@ -339,7 +354,9 @@ export function importTaxPlainPages({
 
   for (const ch of chapters) {
     const chPath = `${prefix}${ch.slug}/`;
-    const bodyHtml = banner + plainLawTextToHtml(ch.text, dieuHtmlOpts);
+    const { text: chText, footnotes } = stripAndCollectFootnotes(ch.text);
+    let bodyHtml = banner + plainLawTextToHtml(chText, dieuHtmlOpts);
+    bodyHtml = injectLegalFootnotes(bodyHtml, footnotes);
     const p = writePage(PAGES, {
       id: pathToId(chPath),
       path: chPath,
@@ -354,9 +371,10 @@ export function importTaxPlainPages({
   }
 
   for (const pl of phuLuc) {
-    if ((pl.text || "").replace(/\s/g, "").length < 30) continue;
+  const plBody = pl.html || pl.text || "";
+    if (String(plBody).replace(/\s/g, "").length < 30) continue;
     const plPath = `${prefix}phu-luc-${pl.n}/`;
-    const html = banner + plainLawTextToHtml(pl.text);
+    const html = banner + (pl.html || plainLawTextToHtml(pl.text));
     writePage(PAGES, {
       id: pathToId(plPath),
       path: plPath,
