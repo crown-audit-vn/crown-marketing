@@ -14,10 +14,7 @@ import {
 } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import {
-  getCrownOriginalContent,
-  getSupplementFaq,
-} from "./library/crown-original.mjs";
+import { getCrownOriginalContent } from "./library/crown-original.mjs";
 import { breadcrumbsFor } from "./library/breadcrumbs.mjs";
 import {
   buildAccountIndexes,
@@ -51,6 +48,8 @@ import {
   accountPrevNext,
   accountTt200Badge,
   buildChapterArticleIndex,
+  buildPhuLuc1Index,
+  buildPhuLuc3Index,
   buildPhuLuc2Toc,
   buildTt99MucLuc,
   renderChuyenDoiMaSoBody,
@@ -61,13 +60,24 @@ import {
 import {
   breadcrumbJsonLd,
   canonicalUrl,
+  collectionPageJsonLd,
   definedTermSetJsonLd,
-  faqJsonLd,
   homeJsonLd,
   legislationJsonLd,
   pageDescription,
   pageTitle,
+  webPageJsonLd,
 } from "./library/meta.mjs";
+import {
+  OG_HEIGHT,
+  OG_IMAGE,
+  OG_IMAGE_ALT,
+  OG_WIDTH,
+  buildOfficialSourcesBlock,
+  buildSeoRelatedBlock,
+  contentFingerprint,
+  lastmodFromFingerprint,
+} from "./library/seo.mjs";
 
 const TT99_ROOT = "/ke-toan/che-do-ke-toan/tt99-2025/";
 
@@ -76,7 +86,8 @@ const root = resolve(__dirname, "..");
 const DATA = join(root, "data", "library");
 const OUT = join(root, "sites", "library");
 const DOMAIN = "library.crown.com.vn";
-const BUILD_DATE = new Date().toISOString().slice(0, 10);
+/** @type {Map<string, string>} path -> lastmod ISO date */
+const pageLastmods = new Map();
 
 const BRAND_COPY = [
   { from: "assets/logo/crown-icon-green-on-black.png", name: "crown-logo-header.png" },
@@ -220,7 +231,6 @@ function renderPage(page) {
   const title = pageTitle(page, manifest.pages.find((p) => p.id === page.id));
   const desc = pageDescription(page);
   let bodyContent = page.contentHtml || "";
-  let faq = [];
   let hubCards = "";
 
   if (page.docType === "glossary" && page.terms?.length) {
@@ -230,7 +240,6 @@ function renderPage(page) {
   if (page.docType === "crown_original") {
     const crown = getCrownOriginalContent(page.id, page);
     bodyContent = crown.bodyHtml;
-    faq = crown.faq;
     const hubNode =
       manifest.tree.path === page.path
         ? manifest.tree
@@ -245,8 +254,6 @@ function renderPage(page) {
             : "";
       hubCards = buildHubCardsHtml(hubNode, pagesByPath, { hubFilter });
     }
-  } else if (page.docType !== "account") {
-    faq = getSupplementFaq(page.id);
   }
 
   if (crossLinkMaps && bodyContent) {
@@ -258,6 +265,12 @@ function renderPage(page) {
 
   if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/") {
     bodyContent += buildTt99MucLuc(pagesByPath);
+  }
+  if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-1/") {
+    bodyContent += buildPhuLuc1Index(pagesByPath);
+  }
+  if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-3/") {
+    bodyContent += buildPhuLuc3Index(pagesByPath);
   }
   if (page.path === "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/" && accountIndexes) {
     const pl2 = bodyContent.replace(/<h1[^>]*>[\s\S]*?<\/h1>\s*/i, "");
@@ -304,16 +317,23 @@ function renderPage(page) {
     pagesByPath,
     manifest.pages
   );
+  const fp = contentFingerprint(page);
+  const dateModified = lastmodFromFingerprint(fp);
+  pageLastmods.set(page.path, dateModified);
+
   const jsonLd = [];
   if (page.path === "/") {
     jsonLd.push(...homeJsonLd());
   } else {
     jsonLd.push(breadcrumbJsonLd(bcTitles, bcPaths));
   }
+  if (page.docType === "crown_original" && page.path !== "/") {
+    jsonLd.push(collectionPageJsonLd(page));
+  } else if (page.docType !== "standard" && page.docType !== "legal_full") {
+    jsonLd.push(webPageJsonLd(page, dateModified));
+  }
   const leg = legislationJsonLd(page);
   if (leg) jsonLd.push(leg);
-  const faqLd = faqJsonLd(faq);
-  if (faqLd) jsonLd.push(faqLd);
   const termSet = definedTermSetJsonLd(page);
   if (termSet) jsonLd.push(termSet);
 
@@ -322,8 +342,10 @@ function renderPage(page) {
   const tree = treeKind(page.path);
   const level1 = accountIndexes?.level1 || [];
   const sidebar = buildKrestonSidebar(page.path, pagesByPath, level1);
+  const officialBlock = buildOfficialSourcesBlock(page);
+  const seoRelated = buildSeoRelatedBlock(page);
   const mainInner = wrapReadingHtml(
-    `${bodyContent}${hubCards}`,
+    `${bodyContent}${hubCards}${officialBlock}${seoRelated}`,
     page
   );
   const locbar =
@@ -352,17 +374,21 @@ function renderPage(page) {
 <meta property="og:url" content="${escAttr(canon)}"/>
 <meta property="og:title" content="${escAttr(title)}"/>
 <meta property="og:description" content="${escAttr(desc)}"/>
-<meta property="og:image" content="https://${DOMAIN}/assets/crown-og-share.jpg"/>
-<meta property="og:image:width" content="1200"/>
-<meta property="og:image:height" content="675"/>
+<meta property="og:image" content="${OG_IMAGE}"/>
+<meta property="og:image:width" content="${OG_WIDTH}"/>
+<meta property="og:image:height" content="${OG_HEIGHT}"/>
+<meta property="og:image:alt" content="${escAttr(OG_IMAGE_ALT)}"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="${escAttr(title)}"/>
 <meta name="twitter:description" content="${escAttr(desc)}"/>
-<meta name="twitter:image" content="https://${DOMAIN}/assets/crown-og-share.jpg"/>
+<meta name="twitter:image" content="${OG_IMAGE}"/>
+<meta name="twitter:image:alt" content="${escAttr(OG_IMAGE_ALT)}"/>
 ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 <!-- crown-seo:end -->
 <link href="/assets/crown-favicon.png" rel="icon" type="image/png"/>
 <script src="/assets/runtime.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/library.css"/>
 </head>
@@ -491,7 +517,7 @@ function writeSitemap() {
     .map(
       (p) => `  <url>
     <loc>${esc(canonicalUrl(p))}</loc>
-    <lastmod>${BUILD_DATE}</lastmod>
+    <lastmod>${pageLastmods.get(p) || lastmodFromFingerprint(contentFingerprint(pagesByPath.get(p)))}</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="${escAttr(canonicalUrl(p))}"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="${escAttr(canonicalUrl(p))}"/>
   </url>`

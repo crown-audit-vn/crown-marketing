@@ -78,20 +78,63 @@ export function buildAaPopover() {
 </div>`;
 }
 
+function footOffice(title, address, phone, tel) {
+  return `<address class="crown-foot-col">
+    <h2 class="crown-foot-h">${esc(title)}</h2>
+    <p class="crown-foot-line">${icon("i-pin")}<span>${esc(address)}</span></p>
+    <p class="crown-foot-line">${icon("i-phone")}<a href="${escAttr(tel)}">${esc(phone)}</a></p>
+  </address>`;
+}
+
 export function buildFooter() {
   const y = new Date().getFullYear();
-  return `<footer class="foot">
-  <div class="foot-in">
-    <div class="foot-brand"><img src="/assets/crown-logo-header.png" alt="" width="120" height="36"><p>Thư viện pháp luật kế toán &amp; kiểm toán — nguyên văn từ nguồn cơ quan ban hành.</p></div>
-    <nav class="foot-links" aria-label="Liên kết">
-      <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a>
-      <a href="https://acc.crown.com.vn/" rel="noopener noreferrer">Crown Accounting</a>
-      <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a>
-      <a href="/dieu-khoan-su-dung/">Điều khoản</a>
-      <a href="/chinh-sach-quyen-rieng-tu/">Quyền riêng tư</a>
-    </nav>
+  return `<footer class="foot crown-foot">
+  <div class="crown-foot-in">
+    <div class="crown-foot-grid">
+      <div class="crown-foot-col crown-foot-brand">
+        <a class="crown-foot-logo" href="/">
+          <img src="/assets/crown-logo-header.png" alt="" width="40" height="40" decoding="async">
+          <span class="crown-foot-name">Thư viện Crown</span>
+        </a>
+        <p class="crown-foot-tag">Thư viện pháp luật kế toán &amp; kiểm toán — nguyên văn từ nguồn cơ quan ban hành.</p>
+        <p class="crown-foot-line">${icon("i-mail")}<a href="mailto:info@crown.com.vn">info@crown.com.vn</a></p>
+      </div>
+      ${footOffice(
+        "Trụ sở chính",
+        "Số 7, ngõ 699 Trương Định, Phường Hoàng Mai, TP. Hà Nội",
+        "0904 501 512",
+        "tel:+84904501512",
+      )}
+      ${footOffice(
+        "Văn phòng Hà Nội",
+        "Tầng 7, VIC Building, 18 Ngụy Như Kon Tum, Phường Thanh Xuân, TP. Hà Nội",
+        "0559 468 888",
+        "tel:+84559468888",
+      )}
+      ${footOffice(
+        "Văn phòng TP. Hồ Chí Minh",
+        "13 Đường N2, KDC Jamona Golden Silk, 16/9 Bùi Văn Ba, Khu phố 10, Phường Tân Thuận, TP. Hồ Chí Minh",
+        "0948 737 868",
+        "tel:+84948737868",
+      )}
+      <nav class="crown-foot-col crown-foot-svc" aria-label="Dịch vụ Crown">
+        <h2 class="crown-foot-h">Dịch vụ</h2>
+        <ul class="crown-foot-svc-list">
+          <li><a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a></li>
+          <li><a href="https://acc.crown.com.vn/" rel="noopener noreferrer">Crown Accounting</a></li>
+          <li><a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="crown-foot-bar">
+      <p class="crown-foot-copy">© ${y} Crown Audit and Advisory Co., Ltd.</p>
+      <nav class="crown-foot-legal" aria-label="Pháp lý">
+        <a href="/dieu-khoan-su-dung/">Điều khoản sử dụng</a>
+        <a href="/chinh-sach-quyen-rieng-tu/">Chính sách quyền riêng tư</a>
+        <a href="https://crown.com.vn/" rel="noopener noreferrer">crown.com.vn</a>
+      </nav>
+    </div>
   </div>
-  <p class="foot-copy">© ${y} Crown Audit and Advisory Co., Ltd.</p>
 </footer>`;
 }
 

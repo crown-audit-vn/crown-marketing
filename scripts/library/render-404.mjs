@@ -1,10 +1,10 @@
 import { buildHeader, buildSearchDialog, buildFooter, buildAaPopover } from "./shell.mjs";
 import { esc, escAttr } from "./escape.mjs";
+import { OG_HEIGHT, OG_IMAGE, OG_IMAGE_ALT, OG_WIDTH } from "./seo.mjs";
 
 const DOMAIN = "library.crown.com.vn";
 
 export function render404Page() {
-  const canon = `https://${DOMAIN}/`;
   const title = "Không tìm thấy trang | Thư viện Crown";
   const desc =
     "Trang không tồn tại trên Thư viện Crown. Tìm kiếm TT99, VAS, VSA, tài khoản và thuật ngữ.";
@@ -13,7 +13,7 @@ export function render404Page() {
     "@type": "WebPage",
     name: title,
     inLanguage: "vi",
-    url: canon,
+    url: `https://${DOMAIN}/404/`,
   };
   return `<!DOCTYPE html>
 <html lang="vi">
@@ -23,27 +23,27 @@ export function render404Page() {
 <title>${esc(title)}</title>
 <meta name="description" content="${escAttr(desc)}"/>
 <!-- crown-seo:start -->
-<link rel="canonical" href="${escAttr(canon)}"/>
-<link rel="alternate" hreflang="vi" href="${escAttr(canon)}"/>
-<link rel="alternate" hreflang="x-default" href="${escAttr(canon)}"/>
 <meta name="robots" content="noindex,follow"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Thư viện Crown"/>
 <meta property="og:locale" content="vi_VN"/>
-<meta property="og:url" content="${escAttr(canon)}"/>
 <meta property="og:title" content="${escAttr(title)}"/>
 <meta property="og:description" content="${escAttr(desc)}"/>
-<meta property="og:image" content="https://${DOMAIN}/assets/crown-og-share.jpg"/>
-<meta property="og:image:width" content="1200"/>
-<meta property="og:image:height" content="675"/>
+<meta property="og:image" content="${OG_IMAGE}"/>
+<meta property="og:image:width" content="${OG_WIDTH}"/>
+<meta property="og:image:height" content="${OG_HEIGHT}"/>
+<meta property="og:image:alt" content="${escAttr(OG_IMAGE_ALT)}"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="${escAttr(title)}"/>
 <meta name="twitter:description" content="${escAttr(desc)}"/>
-<meta name="twitter:image" content="https://${DOMAIN}/assets/crown-og-share.jpg"/>
+<meta name="twitter:image" content="${OG_IMAGE}"/>
+<meta name="twitter:image:alt" content="${escAttr(OG_IMAGE_ALT)}"/>
 <script type="application/ld+json">${JSON.stringify(webPageLd)}</script>
 <!-- crown-seo:end -->
 <link href="/assets/crown-favicon.png" rel="icon" type="image/png"/>
 <script src="/assets/runtime.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/library.css"/>
 </head>

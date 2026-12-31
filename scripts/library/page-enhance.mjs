@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { esc, escAttr } from "./escape.mjs";
+import { formDistinguishingLine, linkFirstGlossaryTerms, uiPageHeading } from "./seo.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA = join(__dirname, "..", "..", "data", "library");
@@ -82,7 +83,7 @@ export function repairGlossaryDataset(pagesByPath) {
 const STD_TITLE_SPANS =
   /<span id="(muc-[^"]+)">([\s\S]*?)<\/span>(\s*<span id="(muc-[^"]+)">([\s\S]*?)<\/span>)*/;
 
-function wrapStandardTitleSpans(html) {
+function wrapStandardTitleSpans(html, page) {
   if (!html?.includes('id="muc-')) return html;
   const m = html.match(
     /^((?:<span id="muc-[^"]+">[\s\S]*?<\/span>\s*)+)([\s\S]*)$/i
@@ -93,7 +94,8 @@ function wrapStandardTitleSpans(html) {
     (_, id, text) =>
       `<span class="doc-title-line" id="${id}">${text.trim()}</span>`
   );
-  return `<h1 class="doc-title doc-page-title">${spans}</h1>${m[2]}`;
+  const ui = esc(uiPageHeading(page));
+  return `<h1 class="doc-page-title">${ui}</h1><p class="legal-doc-heading">${spans}</p>${m[2]}`;
 }
 
 function promoteAccountH1(html) {
@@ -103,31 +105,54 @@ function promoteAccountH1(html) {
   );
 }
 
+function setUiH1(html, page) {
+  const h = uiPageHeading(page);
+  if (/<h1[\s>]/i.test(html)) {
+    return html.replace(/<h1[^>]*>[\s\S]*?<\/h1>/i, `<h1 class="doc-page-title">${esc(h)}</h1>`);
+  }
+  return `<h1 class="doc-page-title">${esc(h)}</h1>\n${html}`;
+}
+
 function promoteLegalH1(html, page) {
-  if (/<h1[\s>]/i.test(html)) return html;
-  if (page.docType === "standard" && html.includes('class="doc-title"')) return html;
-  if (page.docType === "account") return promoteAccountH1(html);
+  if (page.docType === "standard" && html.includes("doc-page-title")) return html;
+  if (page.docType === "account") {
+    if (page.path.includes("/nguyen-tac-")) return setUiH1(html, page);
+    if (/<h1[\s>]/i.test(html)) return setUiH1(html, page);
+    const promoted = promoteAccountH1(html);
+    if (promoted !== html) return promoted;
+    return setUiH1(html, page);
+  }
   if (page.docType === "bctc") {
-    return html.replace(
-      /<p><strong>(BÁO CÁO[^<]{0,120})<\/strong><\/p>/i,
-      `<h1 class="doc-page-title">$1</h1>`
+    let out = setUiH1(html, page);
+    out = out.replace(
+      /<p><strong>(BÁO CÁO[^<]{0,160})<\/strong><\/p>/i,
+      '<p class="legal-form-banner"><strong>$1</strong></p>'
     );
+    const note = formDistinguishingLine(page);
+    if (note && !out.includes("form-note")) {
+      out = out.replace(
+        /(<h1 class="doc-page-title">[\s\S]*?<\/h1>)/i,
+        `$1\n<p class="form-note muted">${esc(note)}</p>`
+      );
+    }
+    return out;
   }
   if (page.docType === "legal_full") {
-    const h2 = html.match(/<h2[^>]*id="[^"]*"[^>]*>([\s\S]*?)<\/h2>/i);
-    if (h2) {
-      const text = h2[1].replace(/<[^>]+>/g, "").trim();
-      if (text.length < 120) {
-        return html.replace(h2[0], `<h1 class="doc-page-title">${h2[1]}</h1>`);
-      }
-    }
-    if (page.title) {
-      return `<h1 class="doc-page-title">${esc(page.title)}</h1>\n${html}`;
-    }
+    return setUiH1(html, page);
   }
   if (page.docType === "voucher" || page.docType === "book") {
-    const h2 = html.match(/<h2>([^<]+)<\/h2>/);
-    if (h2) return html.replace(h2[0], `<h1 class="doc-page-title">${esc(h2[1])}</h1>`);
+    let out = setUiH1(html, page);
+    const note = formDistinguishingLine(page);
+    if (note && !out.includes("form-note")) {
+      out = out.replace(
+        /(<h1 class="doc-page-title">[\s\S]*?<\/h1>)/i,
+        `$1\n<p class="form-note muted">${esc(note)}</p>`
+      );
+    }
+    return out;
+  }
+  if (!/<h1[\s>]/i.test(html) && page.docType !== "crown_original" && page.docType !== "glossary") {
+    return setUiH1(html, page);
   }
   return html;
 }
@@ -135,8 +160,9 @@ function promoteLegalH1(html, page) {
 export function enhanceReadingBody(html, page) {
   if (!html || page.path === "/") return html;
   let out = html;
-  if (page.docType === "standard") out = wrapStandardTitleSpans(out);
+  if (page.docType === "standard") out = wrapStandardTitleSpans(out, page);
   out = promoteLegalH1(out, page);
+  out = linkFirstGlossaryTerms(out);
   return out;
 }
 
