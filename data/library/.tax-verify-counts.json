@@ -1,0 +1,147 @@
+{
+  "luat-qlt-108": {
+    "prefix": "/thue/quan-ly-thue/luat-108-2025/",
+    "expectedDieu": 53,
+    "chapters": 9
+  },
+  "nd-252-2026": {
+    "prefix": "/thue/quan-ly-thue/nd-252-2026/",
+    "expectedDieu": 75,
+    "chapters": 1
+  },
+  "tt-89-2026": {
+    "prefix": "/thue/quan-ly-thue/tt-89-2026/",
+    "expectedDieu": 101,
+    "chapters": 10
+  },
+  "nd-125-2020": {
+    "prefix": "/thue/hoa-don-dien-tu/nd-125-2020/",
+    "expectedDieu": 36,
+    "chapters": 1
+  },
+  "nd-310-2025": {
+    "prefix": "/thue/hoa-don-dien-tu/nd-310-2025/",
+    "expectedDieu": 7
+  },
+  "nd-254-2026": {
+    "prefix": "/thue/hoa-don-dien-tu/nd-254-2026/",
+    "expectedDieu": 39,
+    "chapters": 1
+  },
+  "tt-91-2026": {
+    "prefix": "/thue/hoa-don-dien-tu/tt-91-2026/",
+    "expectedDieu": 23,
+    "chapters": 4
+  },
+  "luat-gtgt-48": {
+    "prefix": "/thue/thue-gtgt/luat-48-2024/"
+  },
+  "luat-gtgt-149": {
+    "prefix": "/thue/thue-gtgt/luat-149-2025/"
+  },
+  "nd-181-2025": {
+    "prefix": "/thue/thue-gtgt/nd-181-2025/",
+    "expectedDieu": 40,
+    "chapters": 4
+  },
+  "nd-359-2025": {
+    "prefix": "/thue/thue-gtgt/nd-359-2025/",
+    "expectedDieu": 2
+  },
+  "nd-144-2026": {
+    "prefix": "/thue/thue-gtgt/nd-144-2026/",
+    "expectedDieu": 5
+  },
+  "tt-69-2025": {
+    "prefix": "/thue/thue-gtgt/tt-69-2025/",
+    "expectedDieu": 9
+  },
+  "nd-174-2025": {
+    "prefix": "/thue/thue-gtgt/nd-174-2025/"
+  },
+  "nd-117-2025": {
+    "prefix": "/thue/thue-gtgt/nd-117-2025/"
+  },
+  "luat-tncn-109": {
+    "prefix": "/thue/thue-tncn/luat-109-2025/"
+  },
+  "nd-253-2026": {
+    "prefix": "/thue/thue-tncn/nd-253-2026/",
+    "expectedDieu": 71,
+    "chapters": 7
+  },
+  "tt-87-2026": {
+    "prefix": "/thue/thue-tncn/tt-87-2026/",
+    "expectedDieu": 6
+  },
+  "luat-tncn-04-2007": {
+    "prefix": "/thue/thue-tncn/luat-04-2007/"
+  },
+  "nd-65-2013": {
+    "prefix": "/thue/thue-tncn/nd-65-2013/"
+  },
+  "luat-tndn-67": {
+    "prefix": "/thue/thue-tndn/luat-67-2025/",
+    "expectedDieu": 20,
+    "chapters": 4
+  },
+  "nd-320-2025": {
+    "prefix": "/thue/thue-tndn/nd-320-2025/",
+    "expectedDieu": 26,
+    "chapters": 6
+  },
+  "tt-20-2026": {
+    "prefix": "/thue/thue-tndn/tt-20-2026/",
+    "expectedDieu": 10
+  },
+  "nd-141-2026": {
+    "prefix": "/thue/thue-tndn/nd-141-2026/",
+    "expectedDieu": 5
+  },
+  "nq-43-2026": {
+    "prefix": "/thue/thue-tndn/nq-43-2026/",
+    "expectedDieu": 1
+  },
+  "luat-xnk-vbhn": {
+    "prefix": "/thue/thue-xnk/luat-vbhn-96-2026/"
+  },
+  "nd-134-2016": {
+    "prefix": "/thue/thue-xnk/nd-134-2016/"
+  },
+  "nd-18-2021": {
+    "prefix": "/thue/thue-xnk/nd-18-2021/"
+  },
+  "nd-182-2025": {
+    "prefix": "/thue/thue-xnk/nd-182-2025/"
+  },
+  "nd-26-2023": {
+    "prefix": "/thue/thue-xnk/nd-26-2023/",
+    "expectedDieu": 12
+  },
+  "nd-108-2025": {
+    "prefix": "/thue/thue-xnk/nd-108-2025/"
+  },
+  "nd-73-2025": {
+    "prefix": "/thue/thue-xnk/nd-73-2025/",
+    "expectedDieu": 2
+  },
+  "luat-ttdb-vbhn": {
+    "prefix": "/thue/thue-ttdb/luat-vbhn-111-2026/",
+    "expectedDieu": 11,
+    "chapters": 4
+  },
+  "nd-360-2025": {
+    "prefix": "/thue/thue-ttdb/nd-360-2025/"
+  },
+  "nq-45-2026": {
+    "prefix": "/thue/thue-ttdb/nq-45-2026/",
+    "expectedDieu": 3
+  },
+  "vbhn-tt-33-2026": {
+    "prefix": "/thue/thue-tai-nguyen/vbhn-33-2026/"
+  },
+  "tt-135-2026": {
+    "prefix": "/thue/thue-tai-nguyen/tt-135-2026/",
+    "expectedDieu": 3
+  }
+}

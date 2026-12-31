@@ -17,6 +17,9 @@ const routes = [
   { name: "vas01", path: "/ke-toan/chuan-muc-ke-toan/vas-01/" },
   { name: "vsa200", path: "/kiem-toan/chuan-muc-kiem-toan/vsa-200/" },
   { name: "gdlk", path: "/giao-dich-lien-ket/" },
+  { name: "thue-hub", path: "/thue/" },
+  { name: "thue-luat-108-ch1", path: "/thue/quan-ly-thue/luat-108-2025/chuong-1/" },
+  { name: "thue-gtgt-nd181", path: "/thue/thue-gtgt/nd-181-2025/chuong-1/" },
   { name: "tt99-tt200", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/" },
 ];
 
@@ -67,6 +70,12 @@ const layoutRoutes = [
     name: "gdlk-ndtt-hub",
     path: "/giao-dich-lien-ket/nghi-dinh-thong-tu/",
     checks: ["crown-block", "hub-list"],
+  },
+  { name: "thue-hub-layout", path: "/thue/", checks: ["crown-block", "hub-list"] },
+  {
+    name: "thue-nd255-style",
+    path: "/thue/quan-ly-thue/luat-108-2025/chuong-1/",
+    checks: ["reading", "tree.doc"],
   },
 ];
 

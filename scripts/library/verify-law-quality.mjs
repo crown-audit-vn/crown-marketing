@@ -2,7 +2,7 @@
 /**
  * OCR heuristics + điều/chapter counts for batch C laws.
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -106,6 +106,40 @@ for (const { prefix, specs } of BLEED_SPECS) {
     if (chapterBleedAtEnd(chapterPages[i].contentHtml, nextTitle)) {
       fail(`${chapterPages[i].path}: leaks next chapter title "${nextTitle}"`);
     }
+  }
+}
+
+const TAX_VERIFY = join(__dirname, "..", "..", "data", "library", ".tax-verify-counts.json");
+if (existsSync(TAX_VERIFY)) {
+  const taxCounts = JSON.parse(readFileSync(TAX_VERIFY, "utf8"));
+  for (const [section, spec] of Object.entries(taxCounts)) {
+    const filePrefix = spec.prefix?.replace(/^\//, "").replace(/\/$/, "").replace(/\//g, "__");
+    if (!filePrefix) continue;
+    const pages = loadPages(filePrefix);
+    if (!pages.length) {
+      fail(`tax ${section}: no pages for prefix ${spec.prefix}`);
+      continue;
+    }
+    const chapterPages = pages.filter((p) => /chuong-[ivx0-9]+\/?$/i.test(p.path));
+    const bodyHtml = chapterPages.length
+      ? chapterPages.map((p) => p.contentHtml || "").join("\n")
+      : (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
+    const dieu = new Set(countArticlesInHtml(bodyHtml));
+    const ocr = findOcrGarbage(bodyHtml);
+    if (ocr.length) fail(`tax ${section}: OCR garbage ${ocr.join(", ")}`);
+    if (spec.expectedDieu && dieu.size && dieu.size !== spec.expectedDieu) {
+      fail(`tax ${section}: ${dieu.size} điều, expected ${spec.expectedDieu}`);
+    }
+    if (spec.chapters && chapterPages.length !== spec.chapters) {
+      fail(`tax ${section}: ${chapterPages.length} chapters, expected ${spec.chapters}`);
+    }
+    const minWords = chapterPages.length ? 80 : 120;
+    for (const p of chapterPages.length ? chapterPages : pages.filter((x) => x.path === spec.prefix)) {
+      if ((p.wordCount || 0) < minWords) fail(`tax ${section}: thin page ${p.path} (${p.wordCount || 0} words)`);
+    }
+    console.log(
+      `OK tax ${section}: ${chapterPages.length || "—"} chapters, ${pages.length} pages, ${dieu.size} điều`
+    );
   }
 }
 
