@@ -2,10 +2,10 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 312,
+ "pageCount": 333,
  "countsByDocType": {
   "crown_original": 14,
-  "legal_full": 30,
+  "legal_full": 51,
   "bctc": 15,
   "voucher": 35,
   "account": 80,
@@ -59,6 +59,36 @@
    "id": "giao-dich-lien-ket",
    "title": "Giao dịch liên kết",
    "root": "/giao-dich-lien-ket/"
+  },
+  {
+   "id": "luat-ke-toan",
+   "title": "Luật Kế toán",
+   "root": "/ke-toan/luat-ke-toan/"
+  },
+  {
+   "id": "luat-kiem-toan-doc-lap",
+   "title": "Luật Kiểm toán độc lập",
+   "root": "/kiem-toan/luat-kiem-toan-doc-lap/"
+  },
+  {
+   "id": "nd-17-2012",
+   "title": "NĐ 17/2012 thi hành Luật KTDĐL",
+   "root": "/kiem-toan/nd-17-2012/"
+  },
+  {
+   "id": "tt133-2016",
+   "title": "Thông tư 133/2016/TT-BTC",
+   "root": "/ke-toan/che-do-ke-toan/tt133-2016/"
+  },
+  {
+   "id": "tt200-2014",
+   "title": "Thông tư 200/2014/TT-BTC",
+   "root": "/ke-toan/che-do-ke-toan/tt200-2014/"
+  },
+  {
+   "id": "tt202-2014",
+   "title": "Thông tư 202/2014/TT-BTC",
+   "root": "/ke-toan/che-do-ke-toan/tt202-2014/"
   }
  ],
  "tree": {
@@ -71,6 +101,12 @@
     "title": "Kế toán",
     "docType": "crown_original",
     "children": [
+     {
+      "path": "/ke-toan/luat-ke-toan/",
+      "title": "Luật Kế toán 88/2015 (hợp nhất)",
+      "docType": "legal_full",
+      "children": []
+     },
      {
       "path": "/ke-toan/che-do-ke-toan/",
       "title": "Chế độ kế toán",
@@ -1125,6 +1161,22 @@
             "docType": "crown_original"
            }
           ]
+         },
+         {
+          "path": "/ke-toan/che-do-ke-toan/tt133-2016/",
+          "title": "Thông tư 133/2016/TT-BTC",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/ke-toan/che-do-ke-toan/tt200-2014/",
+          "title": "Thông tư 200/2014/TT-BTC",
+          "docType": "legal_full",
+          "expired": true
+         },
+         {
+          "path": "/ke-toan/che-do-ke-toan/tt202-2014/",
+          "title": "Thông tư 202/2014/TT-BTC",
+          "docType": "legal_full"
          }
         ]
        }
@@ -1284,6 +1336,75 @@
     "title": "Kiểm toán",
     "docType": "crown_original",
     "children": [
+     {
+      "path": "/kiem-toan/luat-kiem-toan-doc-lap/",
+      "title": "Luật Kiểm toán độc lập",
+      "docType": "legal_full",
+      "children": [
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-1/",
+        "title": "Chương 1 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-2/",
+        "title": "Chương 2 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-3/",
+        "title": "Chương 3 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-4/",
+        "title": "Chương 4 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-5/",
+        "title": "Chương 5 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-6/",
+        "title": "Chương 6 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-7/",
+        "title": "Chương 7 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-8/",
+        "title": "Chương 8 — Luật Kiểm toán độc lập 67/2011",
+        "docType": "legal_full"
+       }
+      ]
+     },
+     {
+      "path": "/kiem-toan/nd-17-2012/",
+      "title": "NĐ 17/2012/NĐ-CP (hợp nhất NĐ 90/2025)",
+      "docType": "legal_full",
+      "children": [
+       {
+        "path": "/kiem-toan/nd-17-2012/chuong-1/",
+        "title": "Chương 1 — NĐ 17/2012/NĐ-CP",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/nd-17-2012/chuong-2/",
+        "title": "Chương 2 — NĐ 17/2012/NĐ-CP",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/kiem-toan/nd-17-2012/chuong-3/",
+        "title": "Chương 3 — NĐ 17/2012/NĐ-CP",
+        "docType": "legal_full"
+       }
+      ]
+     },
      {
       "path": "/kiem-toan/chuan-muc-kiem-toan/",
       "title": "Chuẩn mực kiểm toán Việt Nam (VSA)",
@@ -16238,6 +16359,267 @@
    "metadata": null,
    "wordCount": 4179,
    "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__phu-luc-1.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Luật Kiểm toán độc lập (hợp nhất 67/2011 – 56/2024)",
+   "metadata": {
+    "documentNumber": "67/2011/QH12",
+    "documentTitle": "Luật Kiểm toán độc lập",
+    "documentType": "Luật",
+    "issuingAuthority": "Quốc hội",
+    "issueDate": "2011-03-29",
+    "status": "Còn hiệu lực",
+    "consolidatedWith": [
+     "56/2024/QH15"
+    ]
+   },
+   "wordCount": 0,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-1",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-1/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 1 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 3018,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-1.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-2",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-2/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 2 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 1339,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-2.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-3",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-3/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 3 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 4487,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-3.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-4",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-4/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 4 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 1064,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-4.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-5",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-5/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 5 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 2292,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-5.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-6",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-6/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 6 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 722,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-6.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-7",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-7/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 7 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 843,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-7.json"
+  },
+  {
+   "id": "kiem-toan__luat-kiem-toan-doc-lap__chuong-8",
+   "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-8/",
+   "section": "luat-kiem-toan-doc-lap",
+   "docType": "legal_full",
+   "title": "Chương 8 — Luật Kiểm toán độc lập 67/2011",
+   "metadata": null,
+   "wordCount": 311,
+   "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-8.json"
+  },
+  {
+   "id": "kiem-toan__nd-17-2012",
+   "path": "/kiem-toan/nd-17-2012/",
+   "section": "nd-17-2012",
+   "docType": "legal_full",
+   "title": "Nghị định 17/2012/NĐ-CP (hợp nhất với NĐ 90/2025)",
+   "metadata": {
+    "documentNumber": "17/2012/NĐ-CP",
+    "documentType": "Nghị định",
+    "issuingAuthority": "Chính phủ",
+    "status": "Còn hiệu lực",
+    "consolidatedWith": [
+     "90/2025/NĐ-CP"
+    ]
+   },
+   "wordCount": 6005,
+   "file": "pages/kiem-toan__nd-17-2012.json"
+  },
+  {
+   "id": "kiem-toan__nd-17-2012__chuong-1",
+   "path": "/kiem-toan/nd-17-2012/chuong-1/",
+   "section": "nd-17-2012",
+   "docType": "legal_full",
+   "title": "Chương 1 — NĐ 17/2012/NĐ-CP",
+   "metadata": null,
+   "wordCount": 374,
+   "file": "pages/kiem-toan__nd-17-2012__chuong-1.json"
+  },
+  {
+   "id": "kiem-toan__nd-17-2012__chuong-2",
+   "path": "/kiem-toan/nd-17-2012/chuong-2/",
+   "section": "nd-17-2012",
+   "docType": "legal_full",
+   "title": "Chương 2 — NĐ 17/2012/NĐ-CP",
+   "metadata": null,
+   "wordCount": 5127,
+   "file": "pages/kiem-toan__nd-17-2012__chuong-2.json"
+  },
+  {
+   "id": "kiem-toan__nd-17-2012__chuong-3",
+   "path": "/kiem-toan/nd-17-2012/chuong-3/",
+   "section": "nd-17-2012",
+   "docType": "legal_full",
+   "title": "Chương 3 — NĐ 17/2012/NĐ-CP",
+   "metadata": null,
+   "wordCount": 394,
+   "file": "pages/kiem-toan__nd-17-2012__chuong-3.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan",
+   "path": "/ke-toan/luat-ke-toan/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Luật Kế toán (hợp nhất 88/2015 – 56/2024)",
+   "metadata": {
+    "documentNumber": "88/2015/QH13",
+    "documentType": "Luật",
+    "status": "Còn hiệu lực",
+    "consolidatedWith": [
+     "56/2024/QH15"
+    ]
+   },
+   "wordCount": 766,
+   "file": "pages/ke-toan__luat-ke-toan.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Thông tư 200/2014/TT-BTC (hết hiệu lực)",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1516,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chuong-1",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-1/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Thông tư 200/2014 — chuong-1 (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 311936,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-1.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "Thông tư 202/2014/TT-BTC (hợp nhất với TT 43/2026)",
+   "metadata": {
+    "documentNumber": "202/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "status": "Còn hiệu lực",
+    "consolidatedWith": [
+     "43/2026/TT-BTC"
+    ]
+   },
+   "wordCount": 65223,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-1",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-1/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-1",
+   "metadata": null,
+   "wordCount": 65223,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-1.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__sua-doi-tt43-2026",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/sua-doi-tt43-2026/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "Thông tư 43/2026/TT-BTC — sửa đổi TT 202/2014",
+   "metadata": {
+    "documentNumber": "43/2026/TT-BTC",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 27812,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__sua-doi-tt43-2026.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "Thông tư 133/2016/TT-BTC",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 102523,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__chuong-1",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-1/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "TT 133/2016 — chuong-1",
+   "metadata": null,
+   "wordCount": 102523,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-1.json"
   }
  ]
 }
