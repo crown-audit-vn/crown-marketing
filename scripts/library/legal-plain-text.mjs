@@ -250,6 +250,13 @@ export function extractPlainChapterSubtitle(chunk) {
   return sub.join(" ").trim();
 }
 
+/** Repair antiword/HTML chapter breaks (leading spaces, Chương\\nIII). */
+export function fixBrokenChapterHeaders(text) {
+  return String(text || "")
+    .replace(/Chương\s*\r?\n\s*([IVXLCDM]+)/gi, "Chương $1")
+    .replace(/^[ \t]+((?:CHƯƠNG|Chương)\s+[IVXLCDM]+)\s*$/gim, "$1.");
+}
+
 function stripLeadingChapterHeader(chunk, subtitle) {
   let rest = chunk.replace(/^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\b\s*/im, "").trim();
   if (subtitle) {
@@ -263,15 +270,16 @@ function stripLeadingChapterHeader(chunk, subtitle) {
 }
 
 /** Split doc.txt with inline CHƯƠNG markers (NĐ 17). */
-export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS) {
-  const normalized = normalizePlainLawText(fixTaxOcrPlain(text));
+export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS, opts = {}) {
+  const raw = opts.skipOcrFix ? fixBrokenChapterHeaders(text) : text;
+  const normalized = opts.skipOcrFix
+    ? normalizePlainLawText(raw)
+    : normalizePlainLawText(fixTaxOcrPlain(raw));
   const leakTitles = collectChapterLeakTitles(chapterHints);
-  const parts = normalized.split(
-    /(?=^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\b)/im
-  );
-  const chunks = parts.filter((p) =>
-    /^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\b/im.test(p.trim())
-  );
+  const chapterHdr =
+    /^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.\s*$/im;
+  const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.\s*$)/im);
+  const chunks = parts.filter((p) => chapterHdr.test(p.trim().split("\n")[0] || ""));
   return chunks.map((chunk, i) => {
     const arabic = chunk.match(/^(?:CHƯƠNG|Chương)\s+(\d+)\.?\b/im)?.[1];
     const roman =
@@ -553,6 +561,7 @@ export function isThuêLeaseContext(text, index) {
   if (/thuê\s+(nhà|đất|mặt|xe|tài|quyền|mặt bằng|tài sản)/i.test(ctx)) return true;
   if (/nhà\s+thuê|hợp\s+đồng\s+thuê|bán\s+thuê/i.test(ctx)) return true;
   if (/bên\s+thuê|đi\s+thuê|người\s+thuê|hình\s+thức\s+thuê|cho\s+người\s+khác\s+thuê/i.test(ctx)) return true;
+  if (/tuyển dụng,\s*thuê|,\s*thuê,|bổ nhiệm hoặc thuê|kiêm nhiệm hoặc thuê|bổ nhiệm,\s*thuê/i.test(ctx)) return true;
   return false;
 }
 
@@ -768,7 +777,10 @@ function findAppendixStartOffset(normalized) {
 
 /** Main body + trailing phụ lục sections from plain text. */
 export function splitPhuLucPlain(text, opts = {}) {
-  const prepped = fixTaxOcrPlain(text).replace(/([^\n])\s+(PHỤ LỤC)\b/gi, "$1\n$2");
+  const prepped = (opts.skipOcrFix ? text : fixTaxOcrPlain(text)).replace(
+    /([^\n])\s+(PHỤ LỤC)\b/gi,
+    "$1\n$2"
+  );
   const normalized = normalizePlainLawText(prepped);
   if (opts.ignoreAppendices) return { body: normalized, phuLuc: [] };
   const idx = findAppendixStartOffset(normalized);

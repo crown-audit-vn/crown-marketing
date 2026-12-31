@@ -52,6 +52,12 @@ const ROUTE_DESC = {
   "/thue/thue-xnk/": "Luật và văn bản về thuế xuất khẩu, nhập khẩu (XNK).",
   "/thue/thue-ttdb/": "Luật và văn bản về thuế tiêu thụ đặc biệt (TTĐB).",
   "/thue/thue-tai-nguyen/": "Văn bản hợp nhất và Thông tư về thuế tài nguyên, bảo vệ môi trường.",
+  "/doanh-nghiep-dau-tu/":
+    "Luật Doanh nghiệp (văn bản hợp nhất 67/VBHN-VPQH), Luật Đầu tư 143/2025/QH15 và các văn bản thay thế trên Thư viện Crown.",
+  "/doanh-nghiep-dau-tu/doanh-nghiep/":
+    "Văn bản hợp nhất Luật Doanh nghiệp hiện hành và Luật Doanh nghiệp 68/2014/QH13 đã hết hiệu lực.",
+  "/doanh-nghiep-dau-tu/dau-tu/":
+    "Luật Đầu tư 143/2025/QH15 và các luật tiền nhiệm 67/2014, 61/2020 đã thay thế.",
   "/dieu-khoan-su-dung/":
     "Điều khoản sử dụng Thư viện Crown: mục đích tra cứu, nguồn nguyên văn pháp luật, giới hạn trách nhiệm và quyền sở hữu trí tuệ.",
   "/chinh-sach-quyen-rieng-tu/":
@@ -223,10 +229,37 @@ function regimeSeoFull(page) {
   return `${short}/TT-BTC`;
 }
 
+function crownLawDocMeta(page) {
+  const path = page.path || "";
+  if (!path.startsWith("/thue/") && !path.startsWith("/doanh-nghiep-dau-tu/")) return null;
+  const iss = verifiedIssuing(page);
+  if (iss) return iss;
+  return null;
+}
+
 function titleLegal(page) {
   const path = page.path || "";
   const raw = fullName(page);
+  const lawDoc = crownLawDocMeta(page);
   const gdlkDoc = gdlkDocMeta(path);
+  if (lawDoc) {
+    const ch = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+)$/i) || raw.match(/^(Chương\s+[IVXLC]+)\s*[-–—]\s*(.+)$/i);
+    if (ch) {
+      const roman = ch[1];
+      const topic = toSentenceCasePhrase(ch[2].split(/\s+—\s+/)[0].trim()) || "Nội dung chương";
+      if (String(ch[0]).includes(".")) return `${roman}. ${topic} — ${lawDoc}`;
+      return `${roman} ${lawDoc}: ${topic}`;
+    }
+    const pl = raw.match(/^(Phụ lục\s+[IVXLC\d]+)(?:\.\s*(.+))?$/i);
+    if (pl) {
+      const tail = pl[2] ? `: ${toSentenceCasePhrase(pl[2].slice(0, 120))}` : "";
+      return `${pl[1]} — ${lawDoc}${tail}`;
+    }
+    if (/\/[^/]+\/?$/.test(path.replace(/\/$/, "")) && !path.includes("/chuong-") && !path.includes("/phu-luc-")) {
+      return raw.includes(lawDoc) ? raw : `${lawDoc}: ${raw}`;
+    }
+    return raw.includes(lawDoc) ? raw : `${lawDoc} — ${raw}`;
+  }
   if (gdlkDoc) {
     const ch = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+)$/i);
     if (ch) return `${ch[1]} ${gdlkDoc}: ${toSentenceCasePhrase(ch[2])}`;
@@ -390,6 +423,10 @@ function describeAccount(page) {
 function describeLegal(page) {
   const path = page.path || "";
   const display = titleLegal(page);
+  const lawDoc = crownLawDocMeta(page);
+  if (lawDoc) {
+    return metaDescription(`${display}. Toàn văn thuộc ${lawDoc}.`);
+  }
   const regime = regimeSeoFull(page);
   if (path.match(/\/tt99-2025\/?$/)) {
     return metaDescription(`${display}. Toàn văn theo ${TT99}.`);

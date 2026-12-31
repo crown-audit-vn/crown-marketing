@@ -16,6 +16,7 @@ import {
   splitLawByChapterSpec,
   normalizePlainLawText,
   fixTaxOcrPlain,
+  fixBrokenChapterHeaders,
   splitPhuLucPlain,
   phuLucDisplayLabel,
   countArticlesInHtml,
@@ -283,14 +284,16 @@ export function importTaxPlainPages({
     ...(maxStructuralDieu ? { maxStructuralDieu } : {}),
     ...(maxDieuNumber != null ? { maxDieuNumber } : {}),
   };
-  const fixed = skipOcrFix ? normalizePlainLawText(text) : fixTaxOcrPlain(text);
+  const pre = skipOcrFix ? fixBrokenChapterHeaders(text) : text;
+  const fixed = skipOcrFix ? normalizePlainLawText(pre) : fixTaxOcrPlain(pre);
   let { body, phuLuc } = splitPhuLucPlain(fixed, {
     singlePhuLuc: expectedPhuLuc === 1,
     ignoreAppendices: expectedPhuLuc == null || expectedPhuLuc === 0,
+    skipOcrFix,
   });
   const chapters = chapterDieuRanges?.length
     ? splitLawByChapterSpec(body, chapterDieuRanges)
-    : splitChaptersPlainNormalized(body);
+    : splitChaptersPlainNormalized(body, [], { skipOcrFix });
   const meta = metadata;
 
   const first =
@@ -343,7 +346,7 @@ export function importTaxPlainPages({
       section,
       docType: "legal_full",
       title: ch.pageTitle,
-      metadata: superseded ? { status: "Hết hiệu lực" } : null,
+      metadata: superseded ? { ...meta, status: "Hết hiệu lực" } : meta,
       contentHtml: bodyHtml,
       wordCount: wc(bodyHtml),
     });
@@ -351,7 +354,7 @@ export function importTaxPlainPages({
   }
 
   for (const pl of phuLuc) {
-    if ((pl.text || "").replace(/\s/g, "").length < 80) continue;
+    if ((pl.text || "").replace(/\s/g, "").length < 30) continue;
     const plPath = `${prefix}phu-luc-${pl.n}/`;
     const html = banner + plainLawTextToHtml(pl.text);
     writePage(PAGES, {
@@ -360,7 +363,7 @@ export function importTaxPlainPages({
       section,
       docType: "legal_full",
       title: pl.title,
-      metadata: superseded ? { status: "Hết hiệu lực" } : null,
+      metadata: superseded ? { ...meta, status: "Hết hiệu lực" } : meta,
       contentHtml: html,
       wordCount: wc(html),
     });

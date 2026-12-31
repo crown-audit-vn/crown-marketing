@@ -53,6 +53,12 @@ export function findAttachmentUrls(html) {
   )) {
     urls.push(m[1].replace(/&amp;/g, "&"));
   }
+  for (const m of String(html).matchAll(/href="(https?:\/\/congbaocdn\.chinhphu\.vn\/[^"]+)"/gi)) {
+    const u = m[1].replace(/&amp;/g, "&");
+    if (/pdf|\.docx?/i.test(u) || /qh13pdf|qh14pdf|qh15/i.test(u)) {
+      urls.push(u.includes("download=") ? u : `${u}${u.includes("?") ? "&" : "?"}download=1`);
+    }
+  }
   const seen = new Set();
   const out = [];
   for (const u of urls) {
@@ -167,4 +173,39 @@ export function plainTextFromPortalPage(html, sourceUrl, workDir, section) {
     }
   }
   throw lastErr || new Error(`${section}: no usable attachment`);
+}
+
+function htmlBlocksToPlain(html) {
+  return String(html || "")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/(p|div|li|h\d)>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/\r/g, "")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+/** vbpl.vn detail page — digital HTML body (no third-party mirrors). */
+export function plainTextFromVbplDetailPage(html) {
+  const stripped = String(html || "")
+    .replace(/<script[\s\S]*?<\/script>/gi, "")
+    .replace(/<style[\s\S]*?<\/style>/gi, "");
+  let inner = null;
+  const content = stripped.match(/<div[^>]*class="[^"]*content1[^"]*"[^>]*>([\s\S]*?)<\/div>\s*<\/div>/i);
+  if (content?.[1]) inner = content[1];
+  if (!inner) {
+    const m = stripped.match(/Căn cứ Hiến pháp[\s\S]*$/i);
+    if (m) inner = m[0];
+  }
+  const plain = htmlBlocksToPlain(inner || stripped);
+  const compact = plain.replace(/\s/g, "");
+  if (compact.length < 400) {
+    throw new Error("vbpl plain too short");
+  }
+  return { text: plain, attachmentUrl: null, officialDigital: true };
 }

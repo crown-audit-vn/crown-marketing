@@ -13,7 +13,15 @@ import {
   consolidationNotice,
 } from "./legal-import-common.mjs";
 import { countArticlesInHtml } from "./legal-plain-text.mjs";
-import { drivePath, resolveTaxSource, readTaxText } from "./drive-batch2-path.mjs";
+import {
+  drivePath,
+  resolveTaxSource,
+  readTaxText,
+  readEnterpriseText,
+  resolveEnterpriseSource,
+  ENTERPRISE_DN,
+  ENTERPRISE_DT,
+} from "./drive-batch2-path.mjs";
 import { importTaxFromDocx, importTaxPlainPages } from "./tax-legal-import.mjs";
 import { fixTaxOcrPlain, normalizePlainLawText } from "./legal-plain-text.mjs";
 
@@ -25,6 +33,8 @@ import { fixTaxOcrPlain, normalizePlainLawText } from "./legal-plain-text.mjs";
  * @property {string} source rel path under drive-batch2 (file or tax subpath)
  * @property {'docx'|'plain'|'auto'} [format]
  * @property {string} [taxRel] if set, source is under tax folder
+ * @property {string} [enterpriseRel] filename under drive-batch2 DN or DT folder
+ * @property {'dn'|'dt'} [enterpriseFolder] with enterpriseRel
  * @property {object} [metadata]
  * @property {boolean} [superseded]
  * @property {string} [replacedBy]
@@ -44,10 +54,15 @@ import { fixTaxOcrPlain, normalizePlainLawText } from "./legal-plain-text.mjs";
  */
 /** Strip portal signature blocks only — never inject Điều text. */
 function stripPortalBoilerplate(text) {
-  return String(text || "")
-    .replace(/^Ký bởi:[\s\S]*?(?=\nĐiều\s+\d)/m, "")
-    .replace(/^Người ký:[\s\S]*?(?=\nĐiều\s+\d|\nChương\s)/m, "")
-    .trim();
+  let t = String(text || "");
+  for (const re of [
+    /^Ký bởi:[\s\S]*?(?=\nĐiều\s+1\.)/m,
+    /^Người ký:[\s\S]*?(?=\n(?:Điều\s+1\.|Chương\s+[IVX\d]))/m,
+  ]) {
+    const next = t.replace(re, "").trim();
+    if (next.length >= t.length * 0.45) t = next;
+  }
+  return t;
 }
 
 export async function importLegalDocument(PAGES, manifestSnippet, spec) {
@@ -67,16 +82,37 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     chapterDieuRanges,
   } = spec;
 
+  const rootDir = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+  const enterprisePlainPathGuess = join(
+    rootDir,
+    "data/library/sources/enterprise-batch-e",
+    `${section}.plain.txt`
+  );
+  const officialBatchDir =
+    spec.enterpriseRel ||
+    spec.sourcesBatch === "enterprise" ||
+    existsSync(enterprisePlainPathGuess)
+      ? join(rootDir, "data/library/sources/enterprise-batch-e")
+      : join(rootDir, "data/library/sources/tax-batch-d");
+
   let filePath;
   let format = spec.format || "auto";
   if (spec.taxRel) {
     filePath = resolveTaxSource(spec.taxRel);
     const ext = extname(filePath).toLowerCase();
     if (format === "auto") format = ext === ".docx" ? "docx" : "plain";
-  } else {
+  } else if (spec.enterpriseRel) {
+    const folder = spec.enterpriseFolder === "dt" ? ENTERPRISE_DT : ENTERPRISE_DN;
+    filePath = resolveEnterpriseSource(spec.enterpriseRel, folder);
+    format = "plain";
+  } else if (spec.source) {
     filePath = drivePath(spec.source);
     const ext = extname(filePath).toLowerCase();
     if (format === "auto") format = ext === ".docx" ? "docx" : "plain";
+  } else if (!spec.taxRel && !spec.enterpriseRel) {
+    format = "plain";
+  } else {
+    throw new Error(`No source for ${spec.prefix}`);
   }
 
   const banner = superseded
@@ -108,13 +144,7 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
   }
 
   let text;
-  const officialMetaPath = join(
-    dirname(fileURLToPath(import.meta.url)),
-    "..",
-    "..",
-    "data/library/sources/tax-batch-d",
-    `${section}.meta.json`
-  );
+  const officialMetaPath = join(officialBatchDir, `${section}.meta.json`);
   let officialDigital = false;
   if (existsSync(officialMetaPath)) {
     try {
@@ -124,21 +154,36 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     }
   }
   const loadPlain = (raw) => stripPortalBoilerplate(raw);
-  const polishPlain = (raw) => normalizePlainLawText(fixTaxOcrPlain(loadPlain(raw)));
+  let enterprisePlain = !!spec.enterpriseRel;
+  const polishPlain = (raw) => {
+    const loaded = loadPlain(raw);
+    return enterprisePlain
+      ? normalizePlainLawText(loaded)
+      : normalizePlainLawText(fixTaxOcrPlain(loaded));
+  };
+  const officialPlainPath = join(officialBatchDir, `${section}.plain.txt`);
   if (spec.taxRel) {
     text = polishPlain(readTaxText(spec.taxRel, section).text);
-  } else if (existsSync(filePath + ".txt")) {
-    text = polishPlain(readFileSync(filePath + ".txt", "utf8"));
-  } else if (existsSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt")) {
-    text = polishPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8"));
-  } else if (extname(filePath).toLowerCase() === ".txt") {
+  } else if (spec.enterpriseRel) {
+    const folder = spec.enterpriseFolder === "dt" ? ENTERPRISE_DT : ENTERPRISE_DN;
+    text = polishPlain(readEnterpriseText(spec.enterpriseRel, folder, section).text);
+  } else if (!spec.source && existsSync(officialPlainPath)) {
+    enterprisePlain = true;
+    text = polishPlain(readFileSync(officialPlainPath, "utf8"));
+  } else if (filePath?.endsWith?.(".txt") && existsSync(filePath)) {
     text = polishPlain(readFileSync(filePath, "utf8"));
+  } else if (filePath && existsSync(filePath + ".txt")) {
+    text = polishPlain(readFileSync(filePath + ".txt", "utf8"));
+  } else if (filePath && existsSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt")) {
+    text = polishPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8"));
   } else {
-    const tryTxt = spec.taxRel ? readTaxText(spec.taxRel, section) : null;
-    if (tryTxt) text = polishPlain(tryTxt.text);
-    else throw new Error(`No plain text for ${spec.prefix}`);
+    throw new Error(`No plain text for ${spec.prefix}`);
   }
 
+  const maxStructuralDieu =
+    expectedDieu != null && expectedDieu <= 6 && !chapterDieuRanges?.length
+      ? expectedDieu
+      : undefined;
   const r = importTaxPlainPages({
     text,
     prefix,
@@ -154,12 +199,9 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     notice,
     introHtml,
     superseded,
-    skipOcrFix: false,
+    skipOcrFix: !!enterprisePlain,
     chapterDieuRanges,
-    maxStructuralDieu:
-      expectedDieu != null && expectedDieu <= 6 && !chapterDieuRanges?.length
-        ? expectedDieu
-        : undefined,
+    maxStructuralDieu,
     expectedPhuLuc,
   });
   registerVerify(section, prefix, r.dieu, manifestSnippet, r.chapters, r.phuLuc);

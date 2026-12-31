@@ -181,6 +181,60 @@ if (existsSync(TAX_VERIFY)) {
   }
 }
 
+const ENTERPRISE_VERIFY = join(__dirname, "..", "..", "data", "library", ".enterprise-verify-counts.json");
+if (existsSync(ENTERPRISE_VERIFY)) {
+  const entCounts = JSON.parse(readFileSync(ENTERPRISE_VERIFY, "utf8"));
+  const officialEntPath = join(__dirname, "..", "..", "data", "library", "enterprise-official-counts.json");
+  const officialEntAll = existsSync(officialEntPath)
+    ? JSON.parse(readFileSync(officialEntPath, "utf8"))
+    : {};
+  for (const [section, spec] of Object.entries(entCounts)) {
+    const filePrefix = spec.prefix?.replace(/^\//, "").replace(/\/$/, "").replace(/\//g, "__");
+    if (!filePrefix) continue;
+    const pages = loadPages(filePrefix);
+    if (!pages.length) {
+      fail(`enterprise ${section}: no pages for prefix ${spec.prefix}`);
+      continue;
+    }
+    const chapterPages = pages.filter((p) => /chuong-[ivx0-9]+\/?$/i.test(p.path));
+    const noiDung = pages.find((p) => p.path === `${spec.prefix}noi-dung/`);
+    const bodyHtml = chapterPages.length
+      ? chapterPages.map((p) => p.contentHtml || "").join("\n")
+      : noiDung?.contentHtml ||
+        pages.find((p) => p.path === spec.prefix && (p.contentHtml || "").includes('id="dieu-'))?.contentHtml ||
+        (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
+    const dieu = new Set(countArticlesInHtml(bodyHtml));
+    const plainBody = (bodyHtml + pages.map((p) => p.title).join(" "))
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ");
+    const ocrHits = scanTaxBodyOcrTokens(plainBody).filter((h) => h !== "thuê");
+    if (ocrHits.length) fail(`enterprise ${section}: OCR tokens: ${ocrHits.join(", ")}`);
+    if (!officialEntAll[section]?.sourceUrl) {
+      fail(`enterprise ${section}: missing sourceUrl in enterprise-official-counts.json`);
+    }
+    if (!spec.expectedDieu) fail(`enterprise ${section}: missing expectedDieu in .enterprise-verify-counts.json`);
+    else if (dieu.size !== spec.expectedDieu) {
+      fail(`enterprise ${section}: ${dieu.size} điều, expected ${spec.expectedDieu}`);
+    }
+    if (spec.chapters != null && chapterPages.length !== spec.chapters) {
+      fail(`enterprise ${section}: ${chapterPages.length} chapters, expected ${spec.chapters}`);
+    }
+    if (spec.phuLuc != null) {
+      const plPages = pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path));
+      if (plPages.length !== spec.phuLuc) fail(`enterprise ${section}: ${plPages.length} phụ lục, expected ${spec.phuLuc}`);
+    }
+    for (const cp of chapterPages) {
+      if (/ — Luật | — Nghị định | — Thông tư /i.test(cp.title || "")) {
+        fail(`enterprise ${section}: chapter title has doc suffix: ${cp.title}`);
+      }
+      if (/Chương\s+—\s+chuong/i.test(cp.title || "")) fail(`enterprise ${section}: placeholder chapter ${cp.path}`);
+    }
+    console.log(
+      `OK enterprise ${section}: ${chapterPages.length || "—"} chapters, ${pages.length} pages, ${dieu.size} điều`
+    );
+  }
+}
+
 for (const prefix of REGIME_SCAN) {
   const pages = loadPages(prefix);
   const chPages = pages.filter((p) => /chuong-\d+\/?$/.test(p.path));
