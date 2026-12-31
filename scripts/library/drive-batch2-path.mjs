@@ -7,7 +7,11 @@ export const DRIVE_BATCH2 =
   process.env.DRIVE_BATCH2 || "/cursor/stores/bot/drive-batch2";
 
 export const TAX = "6. Tài liệu các sắc thuế";
+export const ENTERPRISE_DN = "4. Luật doanh nghiệp";
+export const ENTERPRISE_DT = "5. Luật đầu tư";
 const TEXT_TAX = `text/${TAX}`;
+const TEXT_DN = `text/${ENTERPRISE_DN}`;
+const TEXT_DT = `text/${ENTERPRISE_DT}`;
 
 /** @param {string} rel path under drive-batch2 */
 export function drivePath(rel) {
@@ -83,6 +87,8 @@ function antiwordText(absDocPath) {
 
 const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OFFICIAL_TAX_DIR = process.env.TAX_OFFICIAL_SOURCES || join(REPO_ROOT, "data/library/sources/tax-batch-d");
+const OFFICIAL_ENTERPRISE_DIR =
+  process.env.ENTERPRISE_OFFICIAL_SOURCES || join(REPO_ROOT, "data/library/sources/enterprise-batch-e");
 
 function officialPlainPath(section) {
   if (!section) return null;
@@ -128,6 +134,69 @@ export function readTaxText(relUnderTax, section) {
     if (text) ranked.push({ path: p, text });
   }
   if (!ranked.length) throw new Error(`No text extract: ${relUnderTax}`);
+  ranked.sort((a, b) => plainQualityScore(b.text) - plainQualityScore(a.text));
+  return ranked[0];
+}
+
+export function resolveEnterpriseSource(relUnderFolder, folder) {
+  const base = drivePath(join(folder, relUnderFolder));
+  const dir = base.substring(0, base.lastIndexOf("/"));
+  const name = base.substring(base.lastIndexOf("/") + 1);
+  if (existsSync(base)) return base;
+  for (const ext of [".docx", ".doc", ".pdf"]) {
+    const cand = join(dir, name.replace(/\.[^.]+$/, "") + ext);
+    if (existsSync(cand)) return cand;
+  }
+  return base;
+}
+
+function htmlExportToPlain(absPath) {
+  if (!existsSync(absPath) || !/\.doc$/i.test(absPath)) return null;
+  const head = readFileSync(absPath, { encoding: "utf8", flag: "r" }).slice(0, 200);
+  if (!/^<\s*html|^<\s*!DOCTYPE/i.test(head) && !/^</.test(head.trim())) return null;
+  const html = readFileSync(absPath, "utf8");
+  return html
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/p>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/\r/g, "");
+}
+
+function officialEnterprisePlainPath(section) {
+  if (!section) return null;
+  const p = join(OFFICIAL_ENTERPRISE_DIR, `${section}.plain.txt`);
+  return existsSync(p) ? p : null;
+}
+
+/** @param {string} relUnderFolder filename under DN or DT folder @param {string} folder ENTERPRISE_DN|ENTERPRISE_DT @param {string} [section] */
+export function readEnterpriseText(relUnderFolder, folder, section) {
+  const official = officialEnterprisePlainPath(section);
+  if (official) {
+    const officialText = plainFromFile(official);
+    if (officialText) return { path: official, text: officialText };
+  }
+  const src = resolveEnterpriseSource(relUnderFolder, folder);
+  const textRoot = folder === ENTERPRISE_DN ? TEXT_DN : TEXT_DT;
+  const parts = relUnderFolder.split("/");
+  const leaf = parts[parts.length - 1];
+  const dirParts = parts.slice(0, -1);
+  const paths = [
+    drivePath(join(textRoot, ...dirParts, `${leaf}.doc.txt`)),
+    drivePath(join(textRoot, ...dirParts, `${leaf}.txt`)),
+    drivePath(join(textRoot, `${relUnderFolder.replace(/\.(docx?|pdf)$/i, "")}.txt`)),
+  ].filter(Boolean);
+  const ranked = [];
+  const htmlPlain = htmlExportToPlain(src);
+  if (htmlPlain?.trim()) ranked.push({ path: `${src} (html)`, text: htmlPlain });
+  const aw = antiwordText(src);
+  if (aw?.trim() && isUsefulAntiword(aw)) ranked.push({ path: `${src} (antiword)`, text: aw });
+  for (const p of paths) {
+    const text = plainFromFile(p);
+    if (text) ranked.push({ path: p, text });
+  }
+  if (!ranked.length) throw new Error(`No enterprise text: ${folder}/${relUnderFolder}`);
   ranked.sort((a, b) => plainQualityScore(b.text) - plainQualityScore(a.text));
   return ranked[0];
 }

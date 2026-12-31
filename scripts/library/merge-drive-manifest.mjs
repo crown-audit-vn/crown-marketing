@@ -83,6 +83,13 @@ if (batch === "d") {
     (s) => !["thue", "quan-ly-thue", "thue-gtgt", "thue-tncn", "thue-tndn", "thue-xnk", "thue-ttdb", "thue-tai-nguyen"].includes(s.id)
   );
 }
+if (batch === "e") {
+  manifest.pages = manifest.pages.filter((p) => !p.path.startsWith("/doanh-nghiep-dau-tu/"));
+  manifest.tree.children = manifest.tree.children.filter((c) => c.path !== "/doanh-nghiep-dau-tu/");
+  manifest.sections = manifest.sections.filter(
+    (s) => !["doanh-nghiep-dau-tu", "doanh-nghiep", "dau-tu"].includes(s.id)
+  );
+}
 const pathList = mergeSnippet(manifest, snippetPath) || [];
 
 if (batch === "d" && pathList.length) {
@@ -140,6 +147,53 @@ if (batch === "d" && pathList.length) {
     { id: "thue-tai-nguyen", title: "Thuế tài nguyên", root: "/thue/thue-tai-nguyen/" },
   ];
   for (const s of sections) {
+    if (!manifest.sections.some((x) => x.id === s.id)) manifest.sections.push(s);
+  }
+}
+
+if (batch === "e" && pathList.length) {
+  const hubRoot = "/doanh-nghiep-dau-tu/";
+  const subHubSlugs = ["doanh-nghiep", "dau-tu"];
+  const dnDtHub = {
+    path: hubRoot,
+    title: "Doanh nghiệp & Đầu tư",
+    docType: "crown_original",
+    children: subHubSlugs.map((slug) => {
+      const hub = `${hubRoot}${slug}/`;
+      const subDocs = pathList.filter((p) => p.startsWith(hub) && p.length > hub.length);
+      const docRoots = [
+        ...new Set(
+          subDocs
+            .map((p) => p.replace(/(chuong|phu-luc|noi-dung).*/, "").replace(/\/?$/, "/"))
+            .filter((p) => p.startsWith(hub) && p !== hub)
+        ),
+      ];
+      const children = docRoots
+        .sort()
+        .map((docRoot) => ({
+          path: docRoot,
+          title: loadPage(docRoot).title,
+          docType: loadPage(docRoot).docType,
+          children: buildDocTree(docRoot, pathList),
+        }));
+      return {
+        path: hub,
+        title: loadPage(hub).title,
+        docType: "crown_original",
+        children,
+      };
+    }),
+  };
+
+  manifest.tree.children = manifest.tree.children.filter((c) => c.path !== hubRoot);
+  manifest.tree.children.push(dnDtHub);
+
+  const sectionsE = [
+    { id: "doanh-nghiep-dau-tu", title: "Doanh nghiệp & Đầu tư", root: hubRoot },
+    { id: "doanh-nghiep", title: "Luật Doanh nghiệp", root: "/doanh-nghiep-dau-tu/doanh-nghiep/" },
+    { id: "dau-tu", title: "Luật Đầu tư", root: "/doanh-nghiep-dau-tu/dau-tu/" },
+  ];
+  for (const s of sectionsE) {
     if (!manifest.sections.some((x) => x.id === s.id)) manifest.sections.push(s);
   }
 }

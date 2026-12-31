@@ -181,6 +181,95 @@ if (existsSync(TAX_VERIFY)) {
   }
 }
 
+const ENTERPRISE_VERIFY = join(__dirname, "..", "..", "data", "library", ".enterprise-verify-counts.json");
+if (existsSync(ENTERPRISE_VERIFY)) {
+  const entCounts = JSON.parse(readFileSync(ENTERPRISE_VERIFY, "utf8"));
+  const officialEntPath = join(__dirname, "..", "..", "data", "library", "enterprise-official-counts.json");
+  const officialEntAll = existsSync(officialEntPath)
+    ? JSON.parse(readFileSync(officialEntPath, "utf8"))
+    : {};
+  for (const [section, spec] of Object.entries(entCounts)) {
+    const filePrefix = spec.prefix?.replace(/^\//, "").replace(/\/$/, "").replace(/\//g, "__");
+    if (!filePrefix) continue;
+    const pages = loadPages(filePrefix);
+    if (!pages.length) {
+      fail(`enterprise ${section}: no pages for prefix ${spec.prefix}`);
+      continue;
+    }
+    const chapterPages = pages.filter((p) => /chuong-[ivx0-9]+\/?$/i.test(p.path));
+    const noiDung = pages.find((p) => p.path === `${spec.prefix}noi-dung/`);
+    const bodyHtml = chapterPages.length
+      ? chapterPages.map((p) => p.contentHtml || "").join("\n")
+      : noiDung?.contentHtml ||
+        pages.find((p) => p.path === spec.prefix && (p.contentHtml || "").includes('id="dieu-'))?.contentHtml ||
+        (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
+    const dieu = new Set(countArticlesInHtml(bodyHtml));
+    const plainBody = (bodyHtml + pages.map((p) => p.title).join(" "))
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ");
+    const ocrHits = scanTaxBodyOcrTokens(plainBody).filter((h) => h !== "thuê");
+    if (ocrHits.length) fail(`enterprise ${section}: OCR tokens: ${ocrHits.join(", ")}`);
+    if (!officialEntAll[section]?.sourceUrl) {
+      fail(`enterprise ${section}: missing sourceUrl in enterprise-official-counts.json`);
+    }
+    if (!spec.expectedDieu) fail(`enterprise ${section}: missing expectedDieu in .enterprise-verify-counts.json`);
+    else if (dieu.size !== spec.expectedDieu) {
+      fail(`enterprise ${section}: ${dieu.size} điều, expected ${spec.expectedDieu}`);
+    }
+    if (spec.chapters != null && chapterPages.length !== spec.chapters) {
+      fail(`enterprise ${section}: ${chapterPages.length} chapters, expected ${spec.chapters}`);
+    }
+    if (spec.phuLuc != null) {
+      const plPages = pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path));
+      if (plPages.length !== spec.phuLuc) fail(`enterprise ${section}: ${plPages.length} phụ lục, expected ${spec.phuLuc}`);
+      for (const pl of plPages) {
+        const title = pl.title || "";
+        if (title.length > 160) fail(`enterprise ${section}: phụ lục title too long ${pl.path}`);
+        if (/\/\d{2,4}\/qh\d+/i.test(title)) fail(`enterprise ${section}: lowercased số hiệu in phụ lục title ${pl.path}`);
+        if (/ban hành kèm/i.test(title)) fail(`enterprise ${section}: phụ lục title has ban hành kèm ${pl.path}`);
+        if (/acetorphine|propionanilide|mã thông tin cas/i.test(title)) {
+          fail(`enterprise ${section}: phụ lục title swallowed table body ${pl.path}`);
+        }
+        if (section.startsWith("luat-dau-tu-")) {
+          if (!/^Phụ lục [IVXLCDM]+\. /.test(title)) {
+            fail(`enterprise ${section}: phụ lục title format ${pl.path}: ${title.slice(0, 80)}`);
+          }
+          if (!(pl.contentHtml || "").includes("<table")) {
+            fail(`enterprise ${section}: phụ lục body missing table ${pl.path}`);
+          }
+        }
+      }
+    }
+    for (const cp of chapterPages) {
+      if (/\[\d+\]/.test(cp.title || "")) {
+        fail(`enterprise ${section}: footnote marker in chapter title ${cp.path}`);
+      }
+      if (/tại việt nam\b/.test(cp.title || "")) {
+        fail(`enterprise ${section}: chapter title missing Việt Nam caps ${cp.path}`);
+      }
+      if (/ — Luật | — Nghị định | — Thông tư | — VBHN/i.test(cp.title || "")) {
+        fail(`enterprise ${section}: chapter title has doc suffix: ${cp.title}`);
+      }
+      if (/Chương\s+—\s+chuong/i.test(cp.title || "")) fail(`enterprise ${section}: placeholder chapter ${cp.path}`);
+      if (duplicateChapterHeading(cp.contentHtml || "")) {
+        fail(`enterprise ${section}: duplicated chapter heading ${cp.path}`);
+      }
+      if (/\bChương\s+[IVXLC]+\s+-\s+[A-ZÀ-Ỵ]/.test(cp.title || "")) {
+        fail(`enterprise ${section}: title uses Title Case dash form ${cp.path}`);
+      }
+      if (!/^Chương\s+[IVXLC]+\./.test(cp.title || "")) {
+        fail(`enterprise ${section}: title should use Chương Roman. sentence case ${cp.path}`);
+      }
+      if (/\bChương\s+[IVXLC]+\.\s*\.\s*$/.test(cp.title || "")) {
+        fail(`enterprise ${section}: empty chapter subtitle ${cp.path}`);
+      }
+    }
+    console.log(
+      `OK enterprise ${section}: ${chapterPages.length || "—"} chapters, ${pages.length} pages, ${dieu.size} điều`
+    );
+  }
+}
+
 for (const prefix of REGIME_SCAN) {
   const pages = loadPages(prefix);
   const chPages = pages.filter((p) => /chuong-\d+\/?$/.test(p.path));

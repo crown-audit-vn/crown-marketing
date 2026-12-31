@@ -1,0 +1,44 @@
+{
+  "luat-dn-vbhn-67": {
+    "expectedDieu": 218,
+    "chapters": 10,
+    "phuLuc": 0,
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-45865.htm",
+    "prefix": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
+  },
+  "luat-dn-76-2025": {
+    "expectedDieu": 3,
+    "chapters": 0,
+    "phuLuc": 0,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-so-76-2025-qh15--659899",
+    "prefix": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/"
+  },
+  "luat-dn-68-2014": {
+    "expectedDieu": 213,
+    "chapters": 10,
+    "phuLuc": 0,
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-68-2014-qh13-15631.htm",
+    "prefix": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/"
+  },
+  "luat-dau-tu-143": {
+    "expectedDieu": 52,
+    "chapters": 7,
+    "phuLuc": 4,
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-143-2025-qh15-468703.htm",
+    "prefix": "/doanh-nghiep-dau-tu/dau-tu/luat-143-2025/"
+  },
+  "luat-dau-tu-67-2014": {
+    "expectedDieu": 76,
+    "chapters": 7,
+    "phuLuc": 4,
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-67-2014-qh13-6861.htm",
+    "prefix": "/doanh-nghiep-dau-tu/dau-tu/luat-67-2014/"
+  },
+  "luat-dau-tu-61-2020": {
+    "expectedDieu": 77,
+    "chapters": 7,
+    "phuLuc": 4,
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-61-2020-qh14-31682.htm",
+    "prefix": "/doanh-nghiep-dau-tu/dau-tu/luat-61-2020/"
+  }
+}

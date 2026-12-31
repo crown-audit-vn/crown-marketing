@@ -712,7 +712,7 @@ async function main() {
   if (idleRows < 4) assertions.push(`search dialog idle: expected suggestion rows (got ${idleRows})`);
   if (mIdle && mIdle.h > 420) assertions.push(`search dialog idle: excessive empty height (${mIdle.h}px)`);
 
-  await page.fill("#searchInput", "ab");
+  await page.fill("#searchInput", "qxznomatch");
   await page.waitForTimeout(400);
   const mEmpty = await searchDlgMetrics();
   const emptyBox = await page.locator(".search-empty").count();

@@ -15,8 +15,9 @@ const LUAT_KTDL = "/kiem-toan/luat-kiem-toan-doc-lap/";
 const ND17 = "/kiem-toan/nd-17-2012/";
 const ND90 = "/kiem-toan/nd-90-2025/";
 const THUE = "/thue/";
+const DN_DT = "/doanh-nghiep-dau-tu/";
 
-const LEGAL_DOC_PREFIXES = [THUE];
+const LEGAL_DOC_PREFIXES = [THUE, DN_DT];
 
 function isGdlkDocPath(path) {
   return path.startsWith(ND255) || path.startsWith(TT95_GDLK);
@@ -279,6 +280,9 @@ export function shellNoRail(path) {
     `${THUE}thue-xnk/`,
     `${THUE}thue-ttdb/`,
     `${THUE}thue-tai-nguyen/`,
+    DN_DT,
+    `${DN_DT}doanh-nghiep/`,
+    `${DN_DT}dau-tu/`,
   ];
   if (lawHubs.includes(path)) return true;
   return false;
@@ -310,6 +314,7 @@ export function buildLibraryTree(currentPath) {
   const ktOpen = currentPath.startsWith("/kiem-toan");
   const gdlkOpen = currentPath.startsWith("/giao-dich-lien-ket");
   const thueOpen = currentPath.startsWith(THUE);
+  const dnDtOpen = currentPath.startsWith(DN_DT);
   const ltOpen = currentPath.startsWith(LUAT_KT);
   const ktdlOpen = [LUAT_KTDL, ND17, ND90].some((p) => currentPath.startsWith(p));
   return `<input class="flt" type="search" placeholder="Lọc thư viện… (vd: 99, kiểm toán)" aria-label="Lọc cây thư viện" autocomplete="off" id="treeFilter">
@@ -346,6 +351,11 @@ export function buildLibraryTree(currentPath) {
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-kiem-toan/", "Chuẩn mực kiểm toán (VSA)", { cur: currentPath === "/kiem-toan/chuan-muc-kiem-toan/", title: "Chuẩn mực kiểm toán (VSA)" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-khac/", "Chuẩn mực khác", { cur: currentPath === "/kiem-toan/chuan-muc-khac/", title: "Chuẩn mực khác" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kiểm toán", { cur: currentPath === "/kiem-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kiểm toán" })}</div></li>
+    </ul></li>
+  <li class="l0 acc${dnDtOpen ? " open" : ""}" data-branch-id="dn-dt"><div class="row">${tw(true, dnDtOpen)}${treeA(DN_DT, "Doanh nghiệp & Đầu tư", { cur: currentPath === DN_DT, title: "Doanh nghiệp & Đầu tư" })}</div>
+    <ul>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${DN_DT}doanh-nghiep/`, "Luật Doanh nghiệp", { cur: currentPath.startsWith(`${DN_DT}doanh-nghiep/`), title: "Luật Doanh nghiệp" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${DN_DT}dau-tu/`, "Luật Đầu tư", { cur: currentPath.startsWith(`${DN_DT}dau-tu/`), title: "Luật Đầu tư" })}</div></li>
     </ul></li>
   <li class="l0 acc${thueOpen ? " open" : ""}" data-branch-id="thue"><div class="row">${tw(true, thueOpen)}${treeA(THUE, "Thuế", { cur: currentPath === THUE, title: "Thuế" })}</div>
     <ul>
