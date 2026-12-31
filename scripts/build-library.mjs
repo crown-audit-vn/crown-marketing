@@ -257,7 +257,7 @@ function renderPage(page) {
   }
 
   if (crossLinkMaps && bodyContent) {
-    bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps);
+    bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps, pagesByPath);
   }
   bodyContent = enhanceReadingBody(bodyContent, page);
 
@@ -307,7 +307,7 @@ function renderPage(page) {
     accountQuick = buildAccountQuickBar(accCode, coa, bctcRefs, pagesByPath, badge);
     bodyContent = wrapAccountPageTabs(bodyContent, accCode, bctcRefs);
     const counterparts = extractCounterpartAccounts(page.contentHtml || "", accCode);
-    relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath);
+    relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath, page.path);
     accountNavExtra = accountPrevNext(accCode, accountIndexes.level1);
   }
 

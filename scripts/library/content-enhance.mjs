@@ -175,19 +175,24 @@ export function buildAccountQuickBar(code, coaRow, bctcRefs, pagesByPath, tt200B
 </div>`;
 }
 
-export function buildRelatedRail(code, coaRow, counterparts, pagesByPath) {
+export function buildRelatedRail(code, coaRow, counterparts, pagesByPath, pagePath = "") {
+  const regime =
+    pagePath.match(/^(\/ke-toan\/che-do-ke-toan\/[^/]+\/)/)?.[1] || "/ke-toan/che-do-ke-toan/tt99-2025/";
   const nt = nguyenTacForAccount(code);
   let html = `<section class="related-block" aria-labelledby="related-heading">
 <h2 id="related-heading">Liên quan</h2><ul>`;
   if (nt && pagesByPath.has(nt)) {
     html += `<li><a href="${escAttr(nt)}">Nguyên tắc kế toán (nhóm)</a></li>`;
   }
-  html += `<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/chuong-3/#dieu-11">Điều 11 — Hệ thống tài khoản</a></li>`;
-  html += `<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/">Phụ lục II</a></li>`;
+  html += `<li><a href="${escAttr(regime)}chuong-3/#dieu-11">Điều 11 — Hệ thống tài khoản</a></li>`;
+  html += `<li><a href="${escAttr(regime)}phu-luc-2/">Phụ lục II</a></li>`;
   if (counterparts?.length) {
     html += `<li class="related-sub">TK đối ứng (trích từ trang): `;
     html += counterparts
-      .map((c) => `<a href="${escAttr(accountHref(c))}">${esc(c)}</a>`)
+      .map((c) => {
+        const href = accountHref(c, pagePath, pagesByPath);
+        return pagesByPath.has(href) ? `<a href="${escAttr(href)}">${esc(c)}</a>` : esc(c);
+      })
       .join(", ");
     html += `</li>`;
   }

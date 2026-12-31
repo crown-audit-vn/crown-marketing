@@ -15,10 +15,8 @@ function loadPage(path) {
 const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const paths = JSON.parse(readFileSync(join(root, "data/library/.laws-manifest-snippet.json"), "utf8"));
 
-const pathSet = new Set(manifest.pages.map((p) => p.path));
-for (const row of paths) {
-  const page = loadPage(row.path);
-  const ent = {
+function pageEnt(page) {
+  return {
     id: page.id,
     path: page.path,
     section: page.section,
@@ -28,10 +26,48 @@ for (const row of paths) {
     wordCount: page.wordCount,
     file: `pages/${page.id}.json`,
   };
-  if (!pathSet.has(page.path)) {
+}
+
+const pathSet = new Set(manifest.pages.map((p) => p.path));
+for (const row of paths) {
+  const page = loadPage(row.path);
+  const ent = pageEnt(page);
+  const idx = manifest.pages.findIndex((p) => p.path === page.path);
+  if (idx >= 0) manifest.pages[idx] = ent;
+  else {
     manifest.pages.push(ent);
     pathSet.add(page.path);
   }
+}
+
+function buildRegimeTree(prefix, rows) {
+  const all = rows.map((r) => r.path).filter((p) => p.startsWith(prefix) && p !== prefix);
+  const treeNode = (path) => ({
+    path,
+    title: loadPage(path).title,
+    docType: loadPage(path).docType,
+  });
+  const chuong = all.filter((p) => /\/chuong-\d+\/$/.test(p)).sort((a, b) => {
+    const na = Number(a.match(/chuong-(\d+)/)?.[1] || 0);
+    const nb = Number(b.match(/chuong-(\d+)/)?.[1] || 0);
+    return na - nb;
+  });
+  const extras = all.filter((p) => /sua-doi-/.test(p));
+  const plNode = (n, sub, docType) => {
+    const pl = `${prefix}phu-luc-${n}/`;
+    if (!all.includes(pl)) return null;
+    const kids = all.filter((p) => p.startsWith(`${prefix}${sub}/`)).map(treeNode);
+    const base = { path: pl, title: loadPage(pl).title, docType: "legal_full" };
+    return kids.length ? { ...base, children: kids } : base;
+  };
+  return [
+    ...chuong.map(treeNode),
+    ...extras.map(treeNode),
+    plNode(1, "chung-tu", "voucher"),
+    plNode(2, "tai-khoan", "account"),
+    plNode(3, "so-ke-toan", "book"),
+    plNode(4, "bctc", "bctc"),
+  ].filter(Boolean);
 }
 
 const keToan = manifest.tree.children.find((c) => c.path === "/ke-toan/");
@@ -39,13 +75,35 @@ const ktBranch = keToan.children.find((c) => c.path === "/ke-toan/che-do-ke-toan
 const cdDn = ktBranch.children.find((c) => c.title?.includes("doanh nghiệp") || c.children?.some((x) => x.path?.includes("tt99")));
 if (cdDn) {
   cdDn.children = cdDn.children || [];
-  const add = (path, title, docType, expired = false) => {
-    if (!cdDn.children.some((c) => c.path === path))
-      cdDn.children.push({ path, title, docType, ...(expired ? { expired: true } : {}) });
-  };
-  add("/ke-toan/che-do-ke-toan/tt133-2016/", "Thông tư 133/2016/TT-BTC", "legal_full");
-  add("/ke-toan/che-do-ke-toan/tt200-2014/", "Thông tư 200/2014/TT-BTC", "legal_full", true);
-  add("/ke-toan/che-do-ke-toan/tt202-2014/", "Thông tư 202/2014/TT-BTC", "legal_full");
+  const regimes = [
+    {
+      path: "/ke-toan/che-do-ke-toan/tt133-2016/",
+      title: "Thông tư 133/2016/TT-BTC",
+      expired: false,
+    },
+    {
+      path: "/ke-toan/che-do-ke-toan/tt200-2014/",
+      title: "Thông tư 200/2014/TT-BTC",
+      expired: true,
+    },
+    {
+      path: "/ke-toan/che-do-ke-toan/tt202-2014/",
+      title: "Thông tư 202/2014/TT-BTC",
+      expired: false,
+    },
+  ];
+  for (const r of regimes) {
+    const ent = {
+      path: r.path,
+      title: r.title,
+      docType: "legal_full",
+      children: buildRegimeTree(r.path, paths),
+      ...(r.expired ? { expired: true } : {}),
+    };
+    const idx = cdDn.children.findIndex((c) => c.path === r.path);
+    if (idx >= 0) cdDn.children[idx] = ent;
+    else cdDn.children.push(ent);
+  }
 }
 keToan.children = keToan.children.filter((c) => c.path !== "/ke-toan/luat-ke-toan/");
 keToan.children.unshift({
@@ -77,6 +135,16 @@ kiemToan.children.splice(1, 0, {
     .filter((p) => p.path.startsWith("/kiem-toan/nd-17-2012/chuong"))
     .map((p) => ({ path: p.path, title: loadPage(p.path).title, docType: "legal_full" })),
 });
+if (paths.some((p) => p.path === "/kiem-toan/nd-90-2025/")) {
+  const nd90 = loadPage("/kiem-toan/nd-90-2025/");
+  if (!kiemToan.children.some((c) => c.path === nd90.path)) {
+    kiemToan.children.splice(2, 0, {
+      path: nd90.path,
+      title: nd90.title,
+      docType: nd90.docType,
+    });
+  }
+}
 
 for (const s of [
   { id: "luat-ke-toan", title: "Luật Kế toán", root: "/ke-toan/luat-ke-toan/" },

@@ -651,7 +651,25 @@
       const prev = byUrl.get(key);
       if (!prev || h.score > prev.score) byUrl.set(key, h);
     }
-    return [...byUrl.values()];
+    const deduped = [...byUrl.values()];
+    const accountBest = new Map();
+    const rest = [];
+    const preferAccount = (a, b) => {
+      if (!b) return a;
+      const a99 = (a.u || "").includes("/tt99-2025/");
+      const b99 = (b.u || "").includes("/tt99-2025/");
+      if (a99 !== b99) return a99 ? a : b;
+      return (a.score || 0) >= (b.score || 0) ? a : b;
+    };
+    for (const h of deduped) {
+      const code = h.u?.match(/\/tai-khoan\/(\d{3})\//)?.[1];
+      if (!code) {
+        rest.push(h);
+        continue;
+      }
+      accountBest.set(code, preferAccount(h, accountBest.get(code)));
+    }
+    return [...rest, ...accountBest.values()];
   }
 
   function renderSearchHits(hits, q) {

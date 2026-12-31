@@ -2,14 +2,14 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 344,
+ "pageCount": 597,
  "countsByDocType": {
   "crown_original": 14,
-  "legal_full": 62,
-  "bctc": 15,
-  "voucher": 35,
-  "account": 80,
-  "book": 62,
+  "legal_full": 83,
+  "bctc": 17,
+  "voucher": 101,
+  "account": 205,
+  "book": 101,
   "standard": 74,
   "glossary": 2
  },
@@ -105,7 +105,28 @@
       "path": "/ke-toan/luat-ke-toan/",
       "title": "Luật Kế toán 88/2015 (hợp nhất)",
       "docType": "legal_full",
-      "children": []
+      "children": [
+       {
+        "path": "/ke-toan/luat-ke-toan/chuong-1/",
+        "title": "Chương 1 — Luật Kế toán 88/2015/QH13",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/ke-toan/luat-ke-toan/chuong-2/",
+        "title": "Chương 2 — Luật Kế toán 88/2015/QH13",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/ke-toan/luat-ke-toan/chuong-3/",
+        "title": "Chương 3 — Luật Kế toán 88/2015/QH13",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/ke-toan/luat-ke-toan/chuong-4/",
+        "title": "Chương 4 — Luật Kế toán 88/2015/QH13",
+        "docType": "legal_full"
+       }
+      ]
      },
      {
       "path": "/ke-toan/che-do-ke-toan/",
@@ -1165,18 +1186,698 @@
          {
           "path": "/ke-toan/che-do-ke-toan/tt133-2016/",
           "title": "Thông tư 133/2016/TT-BTC",
-          "docType": "legal_full"
+          "docType": "legal_full",
+          "children": [
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-1/",
+            "title": "Chương I",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-2/",
+            "title": "Chương II",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-3/",
+            "title": "Chương III",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-4/",
+            "title": "Chương IV",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-6/",
+            "title": "Chương VI",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-2/",
+            "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-3/",
+            "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-4/",
+            "title": "Phụ lục IV — Hướng dẫn lập và trình bày BCTC",
+            "docType": "legal_full"
+           }
+          ]
          },
          {
           "path": "/ke-toan/che-do-ke-toan/tt200-2014/",
           "title": "Thông tư 200/2014/TT-BTC",
           "docType": "legal_full",
+          "children": [
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-1/",
+            "title": "Chương I (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-2/",
+            "title": "Chương II (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-3/",
+            "title": "Chương III (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-4/",
+            "title": "Chương IV (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-5/",
+            "title": "Chương V (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-6/",
+            "title": "Chương VI (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-1/",
+            "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán (hết hiệu lực)",
+            "docType": "legal_full",
+            "children": [
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---ldtl/",
+              "title": "Mẫu 03 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---ldtl/",
+              "title": "Mẫu 06 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07---ldtl/",
+              "title": "Mẫu 07 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09---ldtl/",
+              "title": "Mẫu 09 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/10---ldtl/",
+              "title": "Mẫu 10 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/11---ldtl/",
+              "title": "Mẫu 11 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---vt/",
+              "title": "Mẫu 01 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---vt/",
+              "title": "Mẫu 02 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---vt/",
+              "title": "Mẫu 03 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---vt/",
+              "title": "Mẫu 04 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---vt/",
+              "title": "Mẫu 05 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---vt/",
+              "title": "Mẫu 06 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07---vt/",
+              "title": "Mẫu 07 - VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---bh/",
+              "title": "Mẫu 01 - BH",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---bh/",
+              "title": "Mẫu 02 - BH",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---tt/",
+              "title": "Mẫu 01 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---tt/",
+              "title": "Mẫu 02 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---tt/",
+              "title": "Mẫu 03 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04-–-tt/",
+              "title": "Mẫu 04 – TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05-–-tt/",
+              "title": "Mẫu 05 – TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---tt/",
+              "title": "Mẫu 06 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07---tt/",
+              "title": "Mẫu 07 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09---tt/",
+              "title": "Mẫu 09 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01--tscd/",
+              "title": "Mẫu 01- TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02-tscd/",
+              "title": "Mẫu 02-TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---tscd/",
+              "title": "Mẫu 03 - TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04--tscd/",
+              "title": "Mẫu 04- TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---tscd/",
+              "title": "Mẫu 05 - TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06-tscd/",
+              "title": "Mẫu 06-TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02--ldtl/",
+              "title": "Mẫu 02- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03--ldtl/",
+              "title": "Mẫu 03- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04--ldtl/",
+              "title": "Mẫu 04- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05--ldtl/",
+              "title": "Mẫu 05- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06--ldtl/",
+              "title": "Mẫu 06- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07--ldtl/",
+              "title": "Mẫu 07- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/08--ldtl/",
+              "title": "Mẫu 08- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09--ldtl/",
+              "title": "Mẫu 09- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/10--ldtl/",
+              "title": "Mẫu 10- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/11--ldtl/",
+              "title": "Mẫu 11- LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---ldtl/",
+              "title": "Mẫu 02 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---ldtl/",
+              "title": "Mẫu 04 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---ldtl/",
+              "title": "Mẫu 05 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/08---ldtl/",
+              "title": "Mẫu 08 - LĐTL",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01-vt/",
+              "title": "Mẫu 01-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02-vt/",
+              "title": "Mẫu 02-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03-vt/",
+              "title": "Mẫu 03-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04-vt/",
+              "title": "Mẫu 04-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05-vt/",
+              "title": "Mẫu 05-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06-vt/",
+              "title": "Mẫu 06-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07-vt/",
+              "title": "Mẫu 07-VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01--vt/",
+              "title": "Mẫu 01- VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06--vt/",
+              "title": "Mẫu 06 -VT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01-tt/",
+              "title": "Mẫu 01-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02-tt/",
+              "title": "Mẫu 02-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03-tt/",
+              "title": "Mẫu 03-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04-tt/",
+              "title": "Mẫu 04-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05-tt/",
+              "title": "Mẫu 05-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06-tt/",
+              "title": "Mẫu 06-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07-tt/",
+              "title": "Mẫu 07-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09-tt/",
+              "title": "Mẫu 09-TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---tt/",
+              "title": "Mẫu 04 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---tt/",
+              "title": "Mẫu 05 - TT",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---tscd/",
+              "title": "Mẫu 01 - TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---tscd/",
+              "title": "Mẫu 02 - TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---tscd/",
+              "title": "Mẫu 04 - TSCĐ",
+              "docType": "voucher"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---tscd/",
+              "title": "Mẫu 06 - TSCĐ",
+              "docType": "voucher"
+             }
+            ]
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-2/",
+            "title": "Phụ lục II — Hệ thống tài khoản kế toán (hết hiệu lực)",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-3/",
+            "title": "Phụ lục III — Danh mục và mẫu sổ kế toán (hết hiệu lực)",
+            "docType": "legal_full",
+            "children": [
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s01-dn/",
+              "title": "Sổ S01-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s02a-dn/",
+              "title": "Sổ S02a-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s02b-dn/",
+              "title": "Sổ S02b-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s03a-dn/",
+              "title": "Sổ S03a-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s03b-dn/",
+              "title": "Sổ S03b-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s04-dn/",
+              "title": "Sổ S04-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s04a-dn/",
+              "title": "Sổ S04a-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s04b-dn/",
+              "title": "Sổ S04b-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s05-dn/",
+              "title": "Sổ S05-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s06-dn/",
+              "title": "Sổ S06-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s07-dn/",
+              "title": "Sổ S07-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s07a-dn/",
+              "title": "Sổ S07a-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s08-dn/",
+              "title": "Sổ S08-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s10-dn/",
+              "title": "Sổ S10-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s11-dn/",
+              "title": "Sổ S11-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s12-dn/",
+              "title": "Sổ S12-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s21-dn/",
+              "title": "Sổ S21-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s22-dn/",
+              "title": "Sổ S22-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s23-dn/",
+              "title": "Sổ S23-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s31-dn/",
+              "title": "Sổ S31-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s32-dn/",
+              "title": "Sổ S32-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s33-dn/",
+              "title": "Sổ S33-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s34-dn/",
+              "title": "Sổ S34-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s35-dn/",
+              "title": "Sổ S35-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s36-dn/",
+              "title": "Sổ S36-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s37-dn/",
+              "title": "Sổ S37-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s38-dn/",
+              "title": "Sổ S38-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s41a-dn/",
+              "title": "Sổ S41a-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s41b-dn/",
+              "title": "Sổ S41b-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s42a-dn/",
+              "title": "Sổ S42a-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s42b-dn/",
+              "title": "Sổ S42b-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s43-dn/",
+              "title": "Sổ S43-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s44-dn/",
+              "title": "Sổ S44-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s45-dn/",
+              "title": "Sổ S45-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s51-dn/",
+              "title": "Sổ S51-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s52-dn/",
+              "title": "Sổ S52-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s61-dn/",
+              "title": "Sổ S61-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s62-dn/",
+              "title": "Sổ S62-DN",
+              "docType": "book"
+             },
+             {
+              "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s63-dn/",
+              "title": "Sổ S63-DN",
+              "docType": "book"
+             }
+            ]
+           }
+          ],
           "expired": true
          },
          {
           "path": "/ke-toan/che-do-ke-toan/tt202-2014/",
           "title": "Thông tư 202/2014/TT-BTC",
-          "docType": "legal_full"
+          "docType": "legal_full",
+          "children": [
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-1/",
+            "title": "Chương I",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-2/",
+            "title": "Chương II",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-3/",
+            "title": "Chương III",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-4/",
+            "title": "Chương IV",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-5/",
+            "title": "Chương V",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-6/",
+            "title": "Chương VI",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-7/",
+            "title": "Chương — chuong-7",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-8/",
+            "title": "Chương — chuong-8",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-9/",
+            "title": "Chương IX",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/sua-doi-tt43-2026/",
+            "title": "Thông tư 43/2026/TT-BTC — sửa đổi TT 202/2014",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/phu-luc-1/",
+            "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+            "docType": "legal_full"
+           },
+           {
+            "path": "/ke-toan/che-do-ke-toan/tt202-2014/phu-luc-2/",
+            "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+            "docType": "legal_full"
+           }
+          ]
          }
         ]
        }
@@ -1404,6 +2105,11 @@
         "docType": "legal_full"
        }
       ]
+     },
+     {
+      "path": "/kiem-toan/nd-90-2025/",
+      "title": "Nghị định 90/2025/NĐ-CP (toàn văn)",
+      "docType": "legal_full"
      },
      {
       "path": "/kiem-toan/chuan-muc-kiem-toan/",
@@ -16377,7 +17083,7 @@
      "56/2024/QH15"
     ]
    },
-   "wordCount": 0,
+   "wordCount": 972,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap.json"
   },
   {
@@ -16539,7 +17245,7 @@
     "status": "Hết hiệu lực",
     "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
    },
-   "wordCount": 1516,
+   "wordCount": 311936,
    "file": "pages/ke-toan__che-do-ke-toan__tt200-2014.json"
   },
   {
@@ -16547,12 +17253,12 @@
    "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-1/",
    "section": "tt200-2014",
    "docType": "legal_full",
-   "title": "Thông tư 200/2014 — chuong-1 (hết hiệu lực)",
+   "title": "Chương I (hết hiệu lực)",
    "metadata": {
     "status": "Hết hiệu lực",
     "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
    },
-   "wordCount": 311936,
+   "wordCount": 2165,
    "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-1.json"
   },
   {
@@ -16577,9 +17283,9 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-1/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-1",
+   "title": "Chương I",
    "metadata": null,
-   "wordCount": 65223,
+   "wordCount": 7638,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-1.json"
   },
   {
@@ -16616,9 +17322,9 @@
    "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-1/",
    "section": "tt133-2016",
    "docType": "legal_full",
-   "title": "TT 133/2016 — chuong-1",
+   "title": "Chương I",
    "metadata": null,
-   "wordCount": 102523,
+   "wordCount": 2082,
    "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-1.json"
   },
   {
@@ -16626,7 +17332,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-2/",
    "section": "tt200-2014",
    "docType": "legal_full",
-   "title": "Thông tư 200/2014 — chuong-2 (hết hiệu lực)",
+   "title": "Chương II (hết hiệu lực)",
    "metadata": {
     "status": "Hết hiệu lực",
     "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
@@ -16639,7 +17345,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-3/",
    "section": "tt200-2014",
    "docType": "legal_full",
-   "title": "Thông tư 200/2014 — chuong-3 (hết hiệu lực)",
+   "title": "Chương III (hết hiệu lực)",
    "metadata": {
     "status": "Hết hiệu lực",
     "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
@@ -16652,7 +17358,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-2/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-2",
+   "title": "Chương II",
    "metadata": null,
    "wordCount": 17751,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-2.json"
@@ -16662,7 +17368,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-3/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-3",
+   "title": "Chương III",
    "metadata": null,
    "wordCount": 3873,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-3.json"
@@ -16672,7 +17378,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-4/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-4",
+   "title": "Chương IV",
    "metadata": null,
    "wordCount": 3284,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-4.json"
@@ -16682,7 +17388,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-5/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-5",
+   "title": "Chương V",
    "metadata": null,
    "wordCount": 6498,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-5.json"
@@ -16692,9 +17398,9 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-6/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-6",
+   "title": "Chương VI",
    "metadata": null,
-   "wordCount": 25683,
+   "wordCount": 1357,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-6.json"
   },
   {
@@ -16702,7 +17408,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-9/",
    "section": "tt202-2014",
    "docType": "legal_full",
-   "title": "TT 202/2014 — chuong-9",
+   "title": "Chương IX",
    "metadata": null,
    "wordCount": 344,
    "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-9.json"
@@ -16712,7 +17418,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-2/",
    "section": "tt133-2016",
    "docType": "legal_full",
-   "title": "TT 133/2016 — chuong-2",
+   "title": "Chương II",
    "metadata": null,
    "wordCount": 61668,
    "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-2.json"
@@ -16722,7 +17428,7 @@
    "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-3/",
    "section": "tt133-2016",
    "docType": "legal_full",
-   "title": "TT 133/2016 — chuong-3",
+   "title": "Chương III",
    "metadata": null,
    "wordCount": 35427,
    "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-3.json"
@@ -16732,10 +17438,4138 @@
    "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-4/",
    "section": "tt133-2016",
    "docType": "legal_full",
-   "title": "TT 133/2016 — chuong-4",
+   "title": "Chương IV",
    "metadata": null,
    "wordCount": 2357,
    "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-4.json"
+  },
+  {
+   "id": "kiem-toan__nd-90-2025",
+   "path": "/kiem-toan/nd-90-2025/",
+   "section": "nd-17-2012",
+   "docType": "legal_full",
+   "title": "Nghị định 90/2025/NĐ-CP (toàn văn)",
+   "metadata": {
+    "documentNumber": "90/2025/NĐ-CP",
+    "documentType": "Nghị định",
+    "issuingAuthority": "Chính phủ",
+    "status": "Còn hiệu lực",
+    "amends": "17/2012/NĐ-CP"
+   },
+   "wordCount": 639,
+   "file": "pages/kiem-toan__nd-90-2025.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan__chuong-1",
+   "path": "/ke-toan/luat-ke-toan/chuong-1/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Chương 1 — Luật Kế toán 88/2015/QH13",
+   "metadata": null,
+   "wordCount": 3862,
+   "file": "pages/ke-toan__luat-ke-toan__chuong-1.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan__chuong-2",
+   "path": "/ke-toan/luat-ke-toan/chuong-2/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Chương 2 — Luật Kế toán 88/2015/QH13",
+   "metadata": null,
+   "wordCount": 8542,
+   "file": "pages/ke-toan__luat-ke-toan__chuong-2.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan__chuong-3",
+   "path": "/ke-toan/luat-ke-toan/chuong-3/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Chương 3 — Luật Kế toán 88/2015/QH13",
+   "metadata": null,
+   "wordCount": 4115,
+   "file": "pages/ke-toan__luat-ke-toan__chuong-3.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan__chuong-4",
+   "path": "/ke-toan/luat-ke-toan/chuong-4/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Chương 4 — Luật Kế toán 88/2015/QH13",
+   "metadata": null,
+   "wordCount": 319,
+   "file": "pages/ke-toan__luat-ke-toan__chuong-4.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chuong-4",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-4/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Chương IV (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1524,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-4.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chuong-5",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-5/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Chương V (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 970,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-5.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chuong-6",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-6/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Chương VI (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 76183,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-6.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__phu-luc-1",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-1/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 1710,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__phu-luc-1.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__phu-luc-2",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-2/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Phụ lục II — Hệ thống tài khoản kế toán (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 20439,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__phu-luc-2.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__phu-luc-3",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-3/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Phụ lục III — Danh mục và mẫu sổ kế toán (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 52624,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__phu-luc-3.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__phu-luc-4",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/phu-luc-4/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Phụ lục IV — Hướng dẫn lập và trình bày BCTC (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 32532,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__phu-luc-4.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__111",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/111/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 111 - Tiền mặt",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 413,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__111.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__413",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/413/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 413 - Chênh lệch tỷ giá hối đoái và các tài khoản có liên quan.",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 263,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__413.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__112",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/112/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 112 - Tiền gửi ngân hàng",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 49,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__112.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__171",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/171/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 171 - Giao dịch mua bán lại trái phiếu Chính phủ.",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 52,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__171.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__113",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/113/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 113 - Tiền đang chuyển",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 167,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__113.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__121",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/121/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 121 - Chứng khoán kinh doanh",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 804,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__121.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__128",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/128/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 128 - Đầu tư nắm giữ đến ngày đáo hạn",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 152,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__128.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__131",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/131/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 131 - Phải thu của khách hàng",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 429,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__131.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__133",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/133/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 133 - Thuế giá trị gia tăng được khấu trừ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 85,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__133.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__136",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/136/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 136 - Phải thu nội bộ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 164,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__136.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__138",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/138/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 138 - Phải thu khác",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 307,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__138.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__338",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/338/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 338 - Phải trả khác; Kế toán các khoản thuế GTGT hàng nhập khẩu, thuế TTĐB, thuế nhập khẩu tại bên giao và nhận ủy thác thực h",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 64,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__338.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__333",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/333/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 333 - Thuế và các khoản phải nộp Nhà nước.",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 617,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__333.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__141",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/141/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 141 - Tạm ứng",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 373,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__141.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__151",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/151/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 151 - Hàng mua đang đi đường",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 167,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__151.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__152",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/152/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 152 - Nguyên liệu, vật liệu",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 436,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__152.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__153",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/153/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 153 - Công cụ, dụng cụ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 222,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__153.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__154",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/154/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 154 - Chi phí sản xuất, kinh doanh dở dang",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 79,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__154.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__155",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/155/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 155 - Thành phẩm",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 698,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__155.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__156",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/156/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 156 - Hàng hóa",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 113,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__156.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__331",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/331/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 331 - Phải trả cho người bán.",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2636,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__331.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__157",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/157/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 157 - Hàng gửi đi bán",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 21,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__157.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__158",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/158/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 158 - Hàng hóa kho bảo thuế",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 196,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__158.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__161",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/161/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 161 - Chi sự nghiệp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 316,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__161.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__211",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/211/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 211 - Tài sản cố định hữu hình",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2074,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__211.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__212",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/212/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 212 - Tài sản cố định thuê tài chính",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 824,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__212.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__213",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/213/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 213 - Tài sản cố định vô hình",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 653,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__213.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__214",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/214/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 214 - Hao mòn tài sản cố định",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 855,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__214.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__217",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/217/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 217 - Bất động sản đầu tư",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1524,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__217.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__221",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/221/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 221 - Đầu tư vào công ty con",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 880,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__221.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__222",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/222/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 222 - Đầu tư vào công ty liên doanh, liên kết",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 473,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__222.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__228",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/228/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 228 - Đầu tư khác",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 239,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__228.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__229",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/229/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 229 - Dự phòng tổn thất tài sản",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1416,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__229.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__241",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/241/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 241 - Xây dựng cơ bản dở dang",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 353,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__241.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__242",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/242/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 242 - Chi phí trả trước",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 618,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__242.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__243",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/243/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 243 - Tài sản thuế thu nhập hoãn lại",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1208,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__243.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__244",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/244/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 244 - Cầm cố, thế chấp, ký quỹ, ký cược",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 384,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__244.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__334",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/334/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 334 - Phải trả người lao động",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 75,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__334.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__335",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/335/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 335 - Chi phí phải trả",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 262,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__335.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__336",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/336/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 336 - Phải trả nội bộ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 158,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__336.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__337",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/337/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 337 - Thanh toán theo tiến độ hợp đồng xây dựng",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 68,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__337.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__341",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/341/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 341 - Vay và nợ thuê tài chính",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 268,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__341.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__343",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/343/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 343 - Trái phiếu phát hành",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 14,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__343.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__344",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/344/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 344 - Nhận ký quỹ, ký cược",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 360,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__344.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__347",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/347/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 347 - Thuế thu nhập hoãn lại phải trả",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1125,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__347.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__352",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/352/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 352 - Dự phòng phải trả",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1015,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__352.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__353",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/353/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 353 - Quỹ khen thưởng, phúc lợi",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 299,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__353.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__356",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/356/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 356 - Quỹ phát triển khoa học và công nghệ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 242,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__356.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__357",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/357/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 357 - Quỹ bình ổn giá",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 197,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__357.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__411",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/411/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 411 - Vốn đầu tư của chủ sở hữu",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 126,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__411.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__412",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/412/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 412 - Chênh lệch đánh giá lại tài sản",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 274,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__412.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__414",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/414/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 414 - Quỹ đầu tư phát triển",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 155,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__414.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__417",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/417/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 417 - Quỹ hỗ trợ sắp xếp doanh nghiệp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 291,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__417.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__418",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/418/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 418 - Các quỹ khác thuộc vốn chủ sở hữu",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 102,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__418.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__419",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/419/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 419 - Cổ phiếu quỹ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 325,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__419.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__421",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/421/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 421 - Lợi nhuận sau thuế chưa phân phối",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 818,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__421.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__441",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/441/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 441 - Nguồn vốn đầu tư xây dựng cơ bản",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 211,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__441.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__461",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/461/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 461 - Nguồn kinh phí sự nghiệp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 641,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__461.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__466",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/466/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 466 - Nguồn kinh phí hình thành tài sản cố định",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 164,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__466.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__511",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/511/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 511 - Doanh thu bán hàng và cung cấp dịch vụ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1140,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__511.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__515",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/515/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 515 - Doanh thu hoạt động tài chính",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1011,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__515.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__911",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/911/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 911 - “Xác định kết quả kinh doanh”.",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 24,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__911.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__521",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/521/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 521 - Các khoản giảm trừ doanh thu",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 891,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__521.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__611",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/611/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 611 - Mua hàng",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 42,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__611.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__621",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/621/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 621 - Chi phí nguyên liệu, vật liệu trực tiếp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 79,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__621.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__622",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/622/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 622 - Chi phí nhân công trực tiếp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 278,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__622.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__623",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/623/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 623 - Chi phí sử dụng máy thi công",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 94,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__623.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__627",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/627/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 627 - Chi phí sản xuất chung",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 251,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__627.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__631",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/631/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 631 - Giá thành sản xuất",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 106,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__631.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__632",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/632/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 632 - Giá vốn hàng bán",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 812,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__632.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__635",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/635/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 635 - Chi phí tài chính",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 109,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__635.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__641",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/641/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 641 - Chi phí bán hàng",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 147,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__641.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__642",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/642/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 642 - Chi phí quản lý doanh nghiệp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 206,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__642.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__711",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/711/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 711 - Thu nhập khác",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 631,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__711.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__811",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/811/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 811 - Chi phí khác",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 277,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__811.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__821",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/tai-khoan/821/",
+   "section": "tt200-2014",
+   "docType": "account",
+   "title": "Tài khoản 821 - Chi phí thuế thu nhập doanh nghiệp",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 520,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__tai-khoan__821.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__chuong-6",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-6/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "Chương VI",
+   "metadata": null,
+   "wordCount": 866,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-6.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__phu-luc-1",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-1/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+   "metadata": null,
+   "wordCount": 60,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__phu-luc-1.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__phu-luc-2",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-2/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+   "metadata": null,
+   "wordCount": 3950,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__phu-luc-2.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__phu-luc-3",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-3/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+   "metadata": null,
+   "wordCount": 1494,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__phu-luc-3.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__phu-luc-4",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/phu-luc-4/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục IV — Hướng dẫn lập và trình bày BCTC",
+   "metadata": null,
+   "wordCount": 1544,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__phu-luc-4.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__111",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/111/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 111 - Tiền mặt",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 240,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__111.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__112",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/112/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 112 - Tiền gửi ngân hàng",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 50,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__112.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__121",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/121/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 121 - Chứng khoán kinh doanh",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1011,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__121.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__128",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/128/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 128 - Đầu tư nắm giữ đến ngày đáo hạn",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 126,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__128.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__131",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/131/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 131 - Phải thu của khách hàng",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 433,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__131.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__133",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/133/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 133 - Thuế GTGT được khấu trừ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 83,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__133.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__136",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/136/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 136 - Phải thu nội bộ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 104,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__136.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__138",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/138/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 138 - Phải thu khác",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 32,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__138.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__141",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/141/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 141 - Tạm ứng",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 376,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__141.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__151",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/151/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 151 - Hàng mua đang đi đường",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 169,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__151.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__152",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/152/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 152 - Nguyên liệu, vật liệu",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 436,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__152.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__153",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/153/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 153 - Công cụ, dụng cụ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 222,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__153.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__154",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/154/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 154 - Chi phí sản xuất, kinh doanh dở dang",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 75,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__154.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__155",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/155/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 155 - Thành phẩm",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 490,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__155.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__156",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/156/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 156 - Hàng hóa",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 113,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__156.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__157",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/157/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 157 - Hàng gửi đi bán",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 21,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__157.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__211",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/211/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 211 - Tài sản cố định",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 2688,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__211.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__214",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/214/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 214 - Hao mòn tài sản cố định",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 790,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__214.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__217",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/217/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 217 - Bất động sản đầu tư",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1443,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__217.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__228",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/228/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 228 - Đầu tư góp vốn vào đơn vị khác",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1536,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__228.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__229",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/229/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 229 - Dự phòng tổn thất tài sản",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1368,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__229.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__241",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/241/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 241 - Xây dựng cơ bản dở dang",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 267,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__241.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__242",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/242/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 242 - Chi phí trả trước",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 568,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__242.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__331",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/331/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 331 - Phải trả người bán",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 328,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__331.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__333",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/333/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 333 - Thuế và các khoản phải nộp nhà nước",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1059,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__333.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__334",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/334/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 334 - Phải trả người lao động",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 75,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__334.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__335",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/335/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 335 - Chi phí phải trả",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 229,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__335.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__336",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/336/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 336 - Phải trả nội bộ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 151,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__336.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__338",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/338/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 338 - Phải trả, phải nộp khác",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 497,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__338.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__341",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/341/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 341 - Vay và nợ thuê tài chính",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 778,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__341.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__352",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/352/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 352 - Dự phòng phải trả",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 741,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__352.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__353",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/353/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 353 - Quỹ khen thưởng, phúc lợi",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 305,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__353.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__356",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/356/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 356 - Quỹ phát triển khoa học và công nghệ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 242,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__356.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__411",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/411/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 411 - Vốn đầu tư của chủ sở hữu",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 418,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__411.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__413",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/413/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 413 - Chênh lệch tỷ giá hối đoái",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 745,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__413.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__418",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/418/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 418 - Các quỹ thuộc vốn chủ sở hữu",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 94,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__418.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__419",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/419/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 419 - Cổ phiếu quỹ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 332,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__419.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__421",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/421/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 421 - Lợi nhuận sau thuế chưa phân phối",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 637,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__421.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__511",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/511/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 511 - Doanh thu bán hàng và cung cấp dịch vụ",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1079,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__511.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__515",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/515/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 515 - Doanh thu hoạt động tài chính",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 832,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__515.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__911",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/911/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 911 - “Xác định kết quả kinh doanh”.",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 24,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__911.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__611",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/611/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 611 - Mua hàng",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 42,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__611.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__631",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/631/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 631 - Giá thành sản xuất",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 106,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__631.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__632",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/632/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 632 - Giá vốn hàng bán",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 428,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__632.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__635",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/635/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 635 - Chi phí tài chính",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 153,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__635.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__642",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/642/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 642 - Chi phí quản lý kinh doanh",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 377,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__642.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__711",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/711/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 711 - Thu nhập khác",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 622,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__711.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__811",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/811/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 811 - Chi phí khác",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 269,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__811.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__821",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/tai-khoan/821/",
+   "section": "tt133-2016",
+   "docType": "account",
+   "title": "Tài khoản 821 - Chi phí thuế thu nhập doanh nghiệp",
+   "metadata": {
+    "documentNumber": "133/2016/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2016-08-26",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 352,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__tai-khoan__821.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-7",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-7/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "Chương — chuong-7",
+   "metadata": null,
+   "wordCount": 5767,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-7.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-8",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-8/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "Chương — chuong-8",
+   "metadata": null,
+   "wordCount": 18559,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-8.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__phu-luc-1",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/phu-luc-1/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+   "metadata": null,
+   "wordCount": 14546,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__phu-luc-1.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__phu-luc-2",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/phu-luc-2/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+   "metadata": null,
+   "wordCount": 2576,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__phu-luc-2.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 4160,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 3746,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 07 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 3554,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 09 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 3223,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__10---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/10---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 10 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 3057,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__10---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__11---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/11---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 11 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2924,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__11---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2678,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2526,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2368,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2219,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2136,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1941,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07---vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07---vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 07 - VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1825,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07---vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---bh",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---bh/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01 - BH",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1661,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---bh.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---bh",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---bh/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02 - BH",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1317,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---bh.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1207,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1091,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 971,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04-–-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04-–-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04 – TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 883,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04-–-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05-–-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05-–-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05 – TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 704,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05-–-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 627,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 07 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 562,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 09 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 90,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01--tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01--tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01- TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 226,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01--tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02-tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02-tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02-TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 422,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02-tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03---tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03 - TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 203,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03---tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04--tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04--tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04- TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 375,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04--tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05 - TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 165,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06-tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06-tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06-TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 360,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06-tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 9,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 7,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 14,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 11,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 10,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 07- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 8,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__08--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/08--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 08- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 14,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__08--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 09- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 12,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__10--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/10--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 10- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 14,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__10--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__11--ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/11--ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 11- LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 4001,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__11--ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2978,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2433,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2105,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__08---ldtl",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/08---ldtl/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 08 - LĐTL",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1033,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__08---ldtl.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 7,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 16,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 12,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 16,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 8,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 15,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07-vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07-vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 07-VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 7,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07-vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01--vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01--vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01- VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 3695,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01--vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06--vt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06--vt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06 -VT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1736,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06--vt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 6,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 9,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/03-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 03-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 10,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__03-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 9,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 8,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 9,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/07-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 07-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 34,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__07-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09-tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/09-tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 09-TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2363,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__09-tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2370,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---tt",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/05---tt/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 05 - TT",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2378,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__05---tt.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/01---tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 01 - TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2283,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__01---tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/02---tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 02 - TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2274,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__02---tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/04---tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 04 - TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2253,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__04---tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---tscd",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chung-tu/06---tscd/",
+   "section": "tt200-2014",
+   "docType": "voucher",
+   "title": "Mẫu 06 - TSCĐ",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 2235,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chung-tu__06---tscd.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s01-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s01-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S01-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 524,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s01-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s02a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s02a-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S02a-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 531,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s02a-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s02b-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s02b-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S02b-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 532,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s02b-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s03a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s03a-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S03a-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 528,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s03a-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s03b-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s03b-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S03b-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 537,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s03b-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s04-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s04-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S04-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 532,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s04-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s04a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s04a-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S04a-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 533,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s04a-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s04b-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s04b-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S04b-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 534,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s04b-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s05-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s05-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S05-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 511,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s05-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s06-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s06-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S06-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 508,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s06-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s07-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s07-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S07-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 512,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s07-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s07a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s07a-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S07a-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 504,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s07a-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s08-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s08-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S08-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 501,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s08-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s10-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s10-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S10-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 494,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s10-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s11-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s11-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S11-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 487,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s11-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s12-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s12-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S12-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 483,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s12-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s21-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s21-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S21-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 481,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s21-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s22-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s22-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S22-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 469,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s22-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s23-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s23-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S23-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 475,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s23-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s31-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s31-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S31-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 476,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s31-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s32-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s32-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S32-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 472,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s32-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s33-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s33-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S33-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 468,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s33-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s34-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s34-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S34-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 465,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s34-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s35-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s35-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S35-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 467,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s35-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s36-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s36-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S36-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 463,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s36-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s37-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s37-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S37-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 459,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s37-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s38-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s38-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S38-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 451,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s38-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s41a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s41a-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S41a-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 433,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s41a-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s41b-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s41b-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S41b-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 412,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s41b-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s42a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s42a-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S42a-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 397,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s42a-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s42b-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s42b-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S42b-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 386,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s42b-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s43-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s43-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S43-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 376,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s43-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s44-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s44-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S44-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 377,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s44-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s45-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s45-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S45-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 376,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s45-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s51-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s51-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S51-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 373,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s51-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s52-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s52-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S52-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 372,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s52-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s61-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s61-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S61-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 365,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s61-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s62-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s62-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S62-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 350,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s62-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s63-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/so-ke-toan/s63-dn/",
+   "section": "tt200-2014",
+   "docType": "book",
+   "title": "Sổ S63-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 335,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__so-ke-toan__s63-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__bctc__b01-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/bctc/b01-dn/",
+   "section": "tt200-2014",
+   "docType": "bctc",
+   "title": "B01-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 1833,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__bctc__b01-dn.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__bctc__b09a-dn",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/bctc/b09a-dn/",
+   "section": "tt200-2014",
+   "docType": "bctc",
+   "title": "B09A-DN",
+   "metadata": {
+    "documentNumber": "200/2014/TT-BTC",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2014-12-22",
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 16,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__bctc__b09a-dn.json"
   }
  ]
 }
