@@ -124,10 +124,7 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     }
   }
   const loadPlain = (raw) => stripPortalBoilerplate(raw);
-  const polishPlain = (raw) => {
-    const t = loadPlain(raw);
-    return officialDigital ? normalizePlainLawText(t) : fixTaxOcrPlain(t);
-  };
+  const polishPlain = (raw) => normalizePlainLawText(fixTaxOcrPlain(loadPlain(raw)));
   if (spec.taxRel) {
     text = polishPlain(readTaxText(spec.taxRel, section).text);
   } else if (existsSync(filePath + ".txt")) {
@@ -157,7 +154,7 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     notice,
     introHtml,
     superseded,
-    skipOcrFix: officialDigital,
+    skipOcrFix: false,
     chapterDieuRanges,
     maxStructuralDieu:
       expectedDieu != null && expectedDieu <= 6 && !chapterDieuRanges?.length

@@ -486,23 +486,76 @@ export function countArticlesInHtml(html) {
 /** Legacy patterns (prefer scanTaxBodyOcrTokens). */
 export const TAX_OCR_FAIL_PATTERNS = [];
 
+/** ASCII `\b` misses Vietnamese letters; wrap patterns for `u` flag. */
+const VN_LB = String.raw`(?<![\p{L}\p{M}])`;
+const VN_RB = String.raw`(?![\p{L}\p{M}])`;
+
+function vnRe(source, flags = "gi") {
+  const f = flags.includes("u") ? flags : `${flags}u`;
+  return new RegExp(`${VN_LB}${source}${VN_RB}`, f);
+}
+
+function vnFromAscii(re) {
+  const source = re.source.replace(/\\b/g, "");
+  return vnRe(source, re.flags);
+}
+
 const TAX_OCR_SCAN_RULES = [
-  { re: /\bthué\b/gi, label: "thué" },
-  { re: /\bkháu\s*trừ\b/gi, label: "kháu trừ" },
-  { re: /\bcung\s*cáp\b/gi, label: "cung cáp" },
-  { re: /\bvẻ\s+chứng\b/gi, label: "vẻ chứng" },
-  { re: /\bđói\s+với\b/gi, label: "đói với" },
-  { re: /\bđiện\s+từ\b/gi, label: "điện từ" },
-  { re: /\bthị\s+hành\b/gi, label: "thị hành" },
-  { re: /\bviphạm\b/gi, label: "viphạm" },
-  { re: /\bPhạm\s+vỉ\b/gi, label: "Phạm vỉ" },
-  { re: /\btô\s+chức\b/gi, label: "tô chức" },
-  { re: /\bquyêt\s+định\b/gi, label: "quyêt định" },
-  { re: /\bủ\s+ủy\s+quyền\b/gi, label: "ủ ủy quyền" },
-  { re: /\bbiểu\s+mẫu\s+chứng\s+từ\s+kế\s+toán\b/gi, label: "TT99 phụ lục title" },
+  { re: vnFromAscii(/\bthué\b/gi), label: "thué" },
+  { re: vnFromAscii(/\bkháu\s*trừ\b/gi), label: "kháu trừ" },
+  { re: vnFromAscii(/\bcung\s*cáp\b/gi), label: "cung cáp" },
+  { re: vnFromAscii(/\bvẻ\s+chứng\b/gi), label: "vẻ chứng" },
+  { re: vnFromAscii(/\bđói\s+với\b/gi), label: "đói với" },
+  { re: vnFromAscii(/\bthị\s+hành\b/gi), label: "thị hành" },
+  { re: vnFromAscii(/\bviphạm\b/gi), label: "viphạm" },
+  { re: vnFromAscii(/\bPhạm\s+vỉ\b/gi), label: "Phạm vỉ" },
+  { re: vnFromAscii(/\btô\s+chức\b/gi), label: "tô chức" },
+  { re: vnFromAscii(/\bquyêt\s+định\b/gi), label: "quyêt định" },
+  { re: vnFromAscii(/\bủ\s+ủy\s+quyền\b/gi), label: "ủ ủy quyền" },
+  { re: vnFromAscii(/\bbiểu\s+mẫu\s+chứng\s+từ\s+kế\s+toán\b/gi), label: "TT99 phụ lục title" },
+  { re: vnFromAscii(/\bchỉ\s+tiết\b/gi), label: "chỉ tiết" },
 ];
 
+function scanMisreadCap(text) {
+  const hits = [];
+  for (const m of String(text || "").matchAll(vnFromAscii(/\bcáp\b/gi))) {
+    const i = m.index ?? 0;
+  const before = text.slice(Math.max(0, i - 48), i).toLowerCase();
+    const after = text.slice(i, i + 24).toLowerCase();
+    if (/dây|cuốn|tao,|bện|băn/.test(before)) continue;
+    if (/cáp\s+(quang|điện|mạng|đồng|biển)/.test(after)) continue;
+    if (/^\t.*\tcáp\b/.test(text.slice(text.lastIndexOf("\n", i) + 1, i + 8))) continue;
+    hits.push("cáp");
+    break;
+  }
+  return hits;
+}
+
+function scanDienTu(text) {
+  for (const m of String(text || "").matchAll(vnFromAscii(/\bđiện\s+từ\b/gi))) {
+    const after = text.slice(m.index + m[0].length, m.index + m[0].length + 12).toLowerCase();
+    if (/^\s*trường\b/.test(after)) continue;
+    return ["điện từ"];
+  }
+  return [];
+}
+
+function scanVe(text) {
+  if (vnFromAscii(/\bvẻ\b/gi).test(text)) return ["vẻ"];
+  return [];
+}
+
 /** Context-aware OCR token scan on visible body text (cho thuê / nhà thuê allowed). */
+export function isThuêLeaseContext(text, index) {
+  const start = Math.max(0, index - 32);
+  const ctx = text.slice(start, index + 48);
+  if (/cho\s+thuê/i.test(ctx)) return true;
+  if (/thuê\s+(nhà|đất|mặt|xe|tài|quyền|mặt bằng|tài sản)/i.test(ctx)) return true;
+  if (/nhà\s+thuê|hợp\s+đồng\s+thuê|bán\s+thuê/i.test(ctx)) return true;
+  if (/bên\s+thuê|đi\s+thuê|người\s+thuê|hình\s+thức\s+thuê|cho\s+người\s+khác\s+thuê/i.test(ctx)) return true;
+  return false;
+}
+
 export function scanTaxBodyOcrTokens(plainText) {
   const hits = [];
   const text = String(plainText || "");
@@ -510,13 +563,14 @@ export function scanTaxBodyOcrTokens(plainText) {
     re.lastIndex = 0;
     if (re.test(text)) hits.push(label);
   }
-  for (const m of text.matchAll(/\bthuê\b/gi)) {
-    const start = Math.max(0, m.index - 28);
-    const ctx = text.slice(start, m.index + 40);
-    if (/cho\s+thuê/i.test(ctx)) continue;
-    if (/thuê\s+(nhà|đất|mặt|xe|tài|quyền|mặt bằng)/i.test(ctx)) continue;
-    if (/nhà\s+thuê|hợp\s+đồng\s+thuê/i.test(ctx)) continue;
+  if (/thué/i.test(text)) hits.push("thué");
+  hits.push(...scanDienTu(text));
+  hits.push(...scanVe(text));
+  hits.push(...scanMisreadCap(text));
+  for (const m of text.matchAll(vnFromAscii(/\bthuê\b/gi))) {
+    if (isThuêLeaseContext(text, m.index ?? 0)) continue;
     hits.push("thuê");
+    break;
   }
   return [...new Set(hits)];
 }
@@ -547,17 +601,42 @@ export function phuLucDisplayLabel(romanOrN, titleRaw) {
   return topic ? `Phụ lục ${r} — ${topic}` : `Phụ lục ${r}`;
 }
 
+function fixMisreadCapPlain(t) {
+  return t.replace(vnFromAscii(/\bcáp\b/gi), (m, offset) => {
+    const before = t.slice(Math.max(0, offset - 48), offset).toLowerCase();
+    const after = t.slice(offset, offset + 28).toLowerCase();
+    if (/dây|cuốn|tao,|bện|băn/.test(before)) return m;
+    if (/cáp\s+(quang|điện|mạng|đồng|biển)/.test(after)) return m;
+    const lineStart = t.lastIndexOf("\n", offset) + 1;
+    if (/^\d+\t/.test(t.slice(lineStart, offset + 4))) return m;
+    return "cấp";
+  });
+}
+
+function fixDienTuPlain(t) {
+  return t.replace(vnFromAscii(/\bđiện\s+từ\b/gi), (m, offset) => {
+    const after = t.slice(offset + m.length, offset + m.length + 12).toLowerCase();
+    if (/^\s*trường\b/.test(after)) return m;
+    return "điện tử";
+  });
+}
+
+function fixThuêTaxPlain(t) {
+  return t.replace(vnFromAscii(/\bthuê\b/gi), (m, offset) =>
+    isThuêLeaseContext(t, offset) ? m : "thuế"
+  );
+}
+
 export function fixTaxOcrPlain(text) {
   let t = String(text || "");
   const reps = [
-    [/\bthuê\b/gi, "thuế"],
     [/\bthué\b/gi, "thuế"],
     [/\bkháu\b/gi, "khấu"],
     [/\bcung\s+cáp\b/gi, "cung cấp"],
     [/\btra\s+cứu\b/gi, "tra cứu"],
     [/\bvẻ\s+chứng\b/gi, "về chứng"],
     [/\bđói\s+với\b/gi, "đối với"],
-    [/\bđiện\s+từ\b/gi, "điện tử"],
+    [/\bđôi\s+với\b/gi, "đối với"],
     [/\bthị\s+hành\b/gi, "thi hành"],
     [/\bviphạm\b/gi, "vi phạm"],
     [/\bPhạm\s+vỉ\b/gi, "Phạm vi"],
@@ -566,8 +645,28 @@ export function fixTaxOcrPlain(text) {
     [/\b\.\.\s*hành\s+vi\b/gi, ".. hành vi"],
     [/\bLuậ\s*t\b/g, "Luật"],
     [/\bquyêt\s+định\b/gi, "quyết định"],
+    [/\bủ\s+ủy\s+quyền\b/gi, "ủy quyền"],
+    [/\bchỉ\s+tiết\b/gi, "chi tiết"],
+    [/\bsửa\s+đôi\b/gi, "sửa đổi"],
+    [/\bbô\s+sung\b/gi, "bổ sung"],
+    [/\bmột\s+sô\s+điêu\b/gi, "một số điều"],
+    [/\bLuật\s+Tì\s*Huế\b/gi, "Luật Thuế"],
+    [/\bLuật\s+Thuê\b/gi, "Luật Thuế"],
+    [/\bnghị\s+quyêt\b/gi, "nghị quyết"],
+    [/\bưu\s+đãi\s+thuê\b/gi, "ưu đãi thuế"],
+    [/\bsô\s+thuê\b/gi, "số thuế"],
+    [/\bkỳ\s+tính\s+thuê\b/gi, "kỳ tính thuế"],
+    [/\bQuôc\s+hội\b/gi, "Quốc hội"],
+    [/\bhăng\s+năm\b/gi, "hằng năm"],
+    [/\btỷ\s+đông\b/gi, "tỷ đồng"],
+    [/\btông\s+doanh\b/gi, "tổng doanh"],
   ];
-  for (const [re, sub] of reps) t = t.replace(re, sub);
+  for (const [re, sub] of reps) t = t.replace(vnFromAscii(re), sub);
+  t = t.replace(/thué/gi, "thuế");
+  t = fixDienTuPlain(t);
+  t = t.replace(vnFromAscii(/\bvẻ\b/gi), "về");
+  t = fixMisreadCapPlain(t);
+  t = fixThuêTaxPlain(t);
   t = t.replace(/^\s*Chương\s*H\s*$/gim, "Chương II");
   t = t.replace(/^\s*ChươngH\s*$/gim, "Chương II");
   t = t.replace(/[\s.`_]+Chương\s+([IVXLCDM]+)\s*[-–—„`"']+/gi, "\nChương $1\n");
