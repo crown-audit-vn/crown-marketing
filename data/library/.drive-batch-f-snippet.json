@@ -1,0 +1,379 @@
+[
+  {
+    "path": "/ifrs/",
+    "docType": "crown_original",
+    "section": "ifrs"
+  },
+  {
+    "path": "/ifrs/ifrs-01/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 1"
+  },
+  {
+    "path": "/ifrs/ifrs-02/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 2"
+  },
+  {
+    "path": "/ifrs/ifrs-03/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 3"
+  },
+  {
+    "path": "/ifrs/ifrs-05/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 5"
+  },
+  {
+    "path": "/ifrs/ifrs-06/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 6"
+  },
+  {
+    "path": "/ifrs/ifrs-07/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 7"
+  },
+  {
+    "path": "/ifrs/ifrs-08/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 8"
+  },
+  {
+    "path": "/ifrs/ifrs-09/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 9"
+  },
+  {
+    "path": "/ifrs/ifrs-10/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 10"
+  },
+  {
+    "path": "/ifrs/ifrs-11/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 11"
+  },
+  {
+    "path": "/ifrs/ifrs-12/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 12"
+  },
+  {
+    "path": "/ifrs/ifrs-13/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 13"
+  },
+  {
+    "path": "/ifrs/ifrs-15/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 15"
+  },
+  {
+    "path": "/ifrs/ifrs-16/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 16"
+  },
+  {
+    "path": "/ifrs/ifrs-17/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 17"
+  },
+  {
+    "path": "/ifrs/ifrs-18/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRS 18"
+  },
+  {
+    "path": "/ifrs/ias-01/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 1"
+  },
+  {
+    "path": "/ifrs/ias-02/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 2"
+  },
+  {
+    "path": "/ifrs/ias-07/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 7"
+  },
+  {
+    "path": "/ifrs/ias-08-basis/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 8"
+  },
+  {
+    "path": "/ifrs/ias-08/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 8"
+  },
+  {
+    "path": "/ifrs/ias-10/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 10"
+  },
+  {
+    "path": "/ifrs/ias-12/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 12"
+  },
+  {
+    "path": "/ifrs/ias-16/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 16"
+  },
+  {
+    "path": "/ifrs/ias-19/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 19"
+  },
+  {
+    "path": "/ifrs/ias-20/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 20"
+  },
+  {
+    "path": "/ifrs/ias-21/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 21"
+  },
+  {
+    "path": "/ifrs/ias-23/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 23"
+  },
+  {
+    "path": "/ifrs/ias-24/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 24"
+  },
+  {
+    "path": "/ifrs/ias-26/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 26"
+  },
+  {
+    "path": "/ifrs/ias-27/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 27"
+  },
+  {
+    "path": "/ifrs/ias-28/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 28"
+  },
+  {
+    "path": "/ifrs/ias-29/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 29"
+  },
+  {
+    "path": "/ifrs/ias-32/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 32"
+  },
+  {
+    "path": "/ifrs/ias-33/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 33"
+  },
+  {
+    "path": "/ifrs/ias-34/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 34"
+  },
+  {
+    "path": "/ifrs/ias-36/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 36"
+  },
+  {
+    "path": "/ifrs/ias-37/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 37"
+  },
+  {
+    "path": "/ifrs/ias-38/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 38"
+  },
+  {
+    "path": "/ifrs/ias-39/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 39"
+  },
+  {
+    "path": "/ifrs/ias-40/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 40"
+  },
+  {
+    "path": "/ifrs/ias-41/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IAS 41"
+  },
+  {
+    "path": "/ifrs/ifric-01/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 1"
+  },
+  {
+    "path": "/ifrs/ifric-02/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 2"
+  },
+  {
+    "path": "/ifrs/ifric-05/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 5"
+  },
+  {
+    "path": "/ifrs/ifric-06/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 6"
+  },
+  {
+    "path": "/ifrs/ifric-07/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 7"
+  },
+  {
+    "path": "/ifrs/ifric-10/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 10"
+  },
+  {
+    "path": "/ifrs/ifric-12/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 12"
+  },
+  {
+    "path": "/ifrs/ifric-14/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 14"
+  },
+  {
+    "path": "/ifrs/ifric-16/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 16"
+  },
+  {
+    "path": "/ifrs/ifric-17/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 17"
+  },
+  {
+    "path": "/ifrs/ifric-19/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 19"
+  },
+  {
+    "path": "/ifrs/ifric-20/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 20"
+  },
+  {
+    "path": "/ifrs/ifric-21/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 21"
+  },
+  {
+    "path": "/ifrs/ifric-22/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 22"
+  },
+  {
+    "path": "/ifrs/ifric-23/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "IFRIC 23"
+  },
+  {
+    "path": "/ifrs/sic-07/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "SIC 7"
+  },
+  {
+    "path": "/ifrs/sic-10/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "SIC 10"
+  },
+  {
+    "path": "/ifrs/sic-25/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "SIC 25"
+  },
+  {
+    "path": "/ifrs/sic-29/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "SIC 29"
+  },
+  {
+    "path": "/ifrs/sic-32/",
+    "docType": "crown_original",
+    "section": "ifrs",
+    "standardCode": "SIC 32"
+  }
+]

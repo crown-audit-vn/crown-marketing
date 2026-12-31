@@ -203,5 +203,31 @@ const counts = {};
 for (const p of manifest.pages) counts[p.docType] = (counts[p.docType] || 0) + 1;
 manifest.countsByDocType = counts;
 
+if (batch === "f" && pathList.length) {
+  manifest.pages = manifest.pages.filter((p) => !p.path.startsWith("/ifrs/"));
+  manifest.tree.children = manifest.tree.children.filter((c) => c.path !== "/ifrs/");
+  manifest.sections = manifest.sections.filter((s) => s.id !== "ifrs");
+
+  const ifrsChildren = pathList
+    .filter((p) => p.startsWith("/ifrs/") && p !== "/ifrs/")
+    .sort()
+    .map((p) => ({
+      path: p,
+      title: loadPage(p).title,
+      docType: loadPage(p).docType,
+    }));
+
+  manifest.tree.children.push({
+    path: "/ifrs/",
+    title: "IFRS & IAS",
+    docType: "crown_original",
+    children: ifrsChildren,
+  });
+
+  if (!manifest.sections.some((s) => s.id === "ifrs")) {
+    manifest.sections.push({ id: "ifrs", title: "IFRS & IAS", root: "/ifrs/" });
+  }
+}
+
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 1) + "\n");
 console.log("merge-drive-manifest", batch, "pages", manifest.pageCount);

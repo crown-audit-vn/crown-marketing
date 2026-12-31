@@ -1,0 +1,391 @@
+{
+  "wordCounts": [
+    {
+      "path": "/ifrs/ifrs-01/",
+      "title": "IFRS 1: Lần đầu áp dụng IFRS (First-time Adoption of International Financial Reporting Standards)",
+      "words": 973,
+      "slug": "ifrs-01"
+    },
+    {
+      "path": "/ifrs/ifrs-02/",
+      "title": "IFRS 2: Thanh toán bằng cổ phiếu (Share-based Payment)",
+      "words": 954,
+      "slug": "ifrs-02"
+    },
+    {
+      "path": "/ifrs/ifrs-03/",
+      "title": "IFRS 3: Hợp nhất kinh doanh (Business Combinations)",
+      "words": 949,
+      "slug": "ifrs-03"
+    },
+    {
+      "path": "/ifrs/ifrs-05/",
+      "title": "IFRS 5: Tài sản không lưu chuyển giữ để bán và hoạt động ngừng kinh doanh (Non-current Assets Held for Sale and Discontinued Operations)",
+      "words": 971,
+      "slug": "ifrs-05"
+    },
+    {
+      "path": "/ifrs/ifrs-06/",
+      "title": "IFRS 6: Thăm dò và đánh giá khoáng sản (Exploration for and Evaluation of Mineral Resources)",
+      "words": 962,
+      "slug": "ifrs-06"
+    },
+    {
+      "path": "/ifrs/ifrs-07/",
+      "title": "IFRS 7: Công cụ tài chính: Công bố thông tin (Financial Instruments: Disclosures)",
+      "words": 954,
+      "slug": "ifrs-07"
+    },
+    {
+      "path": "/ifrs/ifrs-08/",
+      "title": "IFRS 8: Bộ phận hoạt động (Operating Segments)",
+      "words": 941,
+      "slug": "ifrs-08"
+    },
+    {
+      "path": "/ifrs/ifrs-09/",
+      "title": "IFRS 9: Công cụ tài chính (Financial Instruments)",
+      "words": 951,
+      "slug": "ifrs-09"
+    },
+    {
+      "path": "/ifrs/ifrs-10/",
+      "title": "IFRS 10: Báo cáo tài chính hợp nhất (Consolidated Financial Statements)",
+      "words": 945,
+      "slug": "ifrs-10"
+    },
+    {
+      "path": "/ifrs/ifrs-11/",
+      "title": "IFRS 11: Các thỏa thuận liên doanh (Joint Arrangements)",
+      "words": 942,
+      "slug": "ifrs-11"
+    },
+    {
+      "path": "/ifrs/ifrs-12/",
+      "title": "IFRS 12: Công bố lợi ích tại các đơn vị khác (Disclosure of Interests in Other Entities)",
+      "words": 960,
+      "slug": "ifrs-12"
+    },
+    {
+      "path": "/ifrs/ifrs-13/",
+      "title": "IFRS 13: Đo lường giá trị hợp lý (Fair Value Measurement)",
+      "words": 953,
+      "slug": "ifrs-13"
+    },
+    {
+      "path": "/ifrs/ifrs-15/",
+      "title": "IFRS 15: Doanh thu từ hợp đồng với khách hàng (Revenue from Contracts with Customers)",
+      "words": 964,
+      "slug": "ifrs-15"
+    },
+    {
+      "path": "/ifrs/ifrs-16/",
+      "title": "IFRS 16: Thuê tài sản (Leases)",
+      "words": 942,
+      "slug": "ifrs-16"
+    },
+    {
+      "path": "/ifrs/ifrs-17/",
+      "title": "IFRS 17: Hợp đồng bảo hiểm (Insurance Contracts)",
+      "words": 945,
+      "slug": "ifrs-17"
+    },
+    {
+      "path": "/ifrs/ifrs-18/",
+      "title": "IFRS 18: Trình bày và công bố trong báo cáo tài chính (Presentation and Disclosure in Financial Statements)",
+      "words": 984,
+      "slug": "ifrs-18"
+    },
+    {
+      "path": "/ifrs/ias-01/",
+      "title": "IAS 1: Trình bày báo cáo tài chính (Presentation of Financial Statements)",
+      "words": 985,
+      "slug": "ias-01"
+    },
+    {
+      "path": "/ifrs/ias-02/",
+      "title": "IAS 2: Hàng tồn kho (Inventories)",
+      "words": 938,
+      "slug": "ias-02"
+    },
+    {
+      "path": "/ifrs/ias-07/",
+      "title": "IAS 7: Báo cáo lưu chuyển tiền tệ (Statement of Cash Flows)",
+      "words": 947,
+      "slug": "ias-07"
+    },
+    {
+      "path": "/ifrs/ias-08-basis/",
+      "title": "IAS 8: Cơ sở lập báo cáo tài chính (Basis of Preparation of Financial Statements)",
+      "words": 1015,
+      "slug": "ias-08-basis"
+    },
+    {
+      "path": "/ifrs/ias-08/",
+      "title": "IAS 8: Chính sách kế toán, thay đổi ước tính và sai sót (Accounting Policies, Changes in Accounting Estimates and Errors)",
+      "words": 979,
+      "slug": "ias-08"
+    },
+    {
+      "path": "/ifrs/ias-10/",
+      "title": "IAS 10: Sự kiện phát sinh sau ngày kết thúc kỳ báo cáo (Events after the Reporting Period)",
+      "words": 954,
+      "slug": "ias-10"
+    },
+    {
+      "path": "/ifrs/ias-12/",
+      "title": "IAS 12: Thuế thu nhập (Income Taxes)",
+      "words": 940,
+      "slug": "ias-12"
+    },
+    {
+      "path": "/ifrs/ias-16/",
+      "title": "IAS 16: Tài sản cố định hữu hình (Property, Plant and Equipment)",
+      "words": 947,
+      "slug": "ias-16"
+    },
+    {
+      "path": "/ifrs/ias-19/",
+      "title": "IAS 19: Phúc lợi nhân viên (Employee Benefits)",
+      "words": 949,
+      "slug": "ias-19"
+    },
+    {
+      "path": "/ifrs/ias-20/",
+      "title": "IAS 20: Trợ cấp của Nhà nước (Government Grants and Disclosure of Government Assistance)",
+      "words": 960,
+      "slug": "ias-20"
+    },
+    {
+      "path": "/ifrs/ias-21/",
+      "title": "IAS 21: Ảnh hưởng của thay đổi tỷ giá hối đoái (The Effects of Changes in Foreign Exchange Rates)",
+      "words": 958,
+      "slug": "ias-21"
+    },
+    {
+      "path": "/ifrs/ias-23/",
+      "title": "IAS 23: Chi phí đi vay (Borrowing Costs)",
+      "words": 941,
+      "slug": "ias-23"
+    },
+    {
+      "path": "/ifrs/ias-24/",
+      "title": "IAS 24: Công bố các bên liên quan (Related Party Disclosures)",
+      "words": 945,
+      "slug": "ias-24"
+    },
+    {
+      "path": "/ifrs/ias-26/",
+      "title": "IAS 26: Báo cáo của quỹ phúc lợi định cưỡng (Accounting and Reporting by Retirement Benefit Plans)",
+      "words": 963,
+      "slug": "ias-26"
+    },
+    {
+      "path": "/ifrs/ias-27/",
+      "title": "IAS 27: Báo cáo tài chính riêng (Separate Financial Statements)",
+      "words": 950,
+      "slug": "ias-27"
+    },
+    {
+      "path": "/ifrs/ias-28/",
+      "title": "IAS 28: Đầu tư vào công ty liên kết và liên doanh (Investments in Associates and Joint Ventures)",
+      "words": 955,
+      "slug": "ias-28"
+    },
+    {
+      "path": "/ifrs/ias-29/",
+      "title": "IAS 29: Báo cáo tài chính trong nền kinh tế siêu lạm phát (Financial Reporting in Hyperinflationary Economies)",
+      "words": 962,
+      "slug": "ias-29"
+    },
+    {
+      "path": "/ifrs/ias-32/",
+      "title": "IAS 32: Công cụ tài chính: Trình bày (Financial Instruments: Presentation)",
+      "words": 946,
+      "slug": "ias-32"
+    },
+    {
+      "path": "/ifrs/ias-33/",
+      "title": "IAS 33: Lãi cơ bản trên cổ phiếu (Earnings per Share)",
+      "words": 945,
+      "slug": "ias-33"
+    },
+    {
+      "path": "/ifrs/ias-34/",
+      "title": "IAS 34: Báo cáo tài chính giữa niên độ (Interim Financial Reporting)",
+      "words": 946,
+      "slug": "ias-34"
+    },
+    {
+      "path": "/ifrs/ias-36/",
+      "title": "IAS 36: Suy giảm giá trị tài sản (Impairment of Assets)",
+      "words": 953,
+      "slug": "ias-36"
+    },
+    {
+      "path": "/ifrs/ias-37/",
+      "title": "IAS 37: Dự phòng, nợ và tài sản tiềm tàng (Provisions, Contingent Liabilities and Contingent Assets)",
+      "words": 953,
+      "slug": "ias-37"
+    },
+    {
+      "path": "/ifrs/ias-38/",
+      "title": "IAS 38: Tài sản cố định vô hình (Intangible Assets)",
+      "words": 943,
+      "slug": "ias-38"
+    },
+    {
+      "path": "/ifrs/ias-39/",
+      "title": "IAS 39: Công cụ tài chính: Ghi nhận và đo lường (Financial Instruments: Recognition and Measurement)",
+      "words": 996,
+      "slug": "ias-39"
+    },
+    {
+      "path": "/ifrs/ias-40/",
+      "title": "IAS 40: Bất động sản đầu tư (Investment Property)",
+      "words": 942,
+      "slug": "ias-40"
+    },
+    {
+      "path": "/ifrs/ias-41/",
+      "title": "IAS 41: Nông nghiệp (Agriculture)",
+      "words": 945,
+      "slug": "ias-41"
+    },
+    {
+      "path": "/ifrs/ifric-01/",
+      "title": "IFRIC 1: Changes in Decommissioning, Restoration and Similar Liabilities (Changes in Decommissioning, Restoration and Similar Liabilities)",
+      "words": 976,
+      "slug": "ifric-01"
+    },
+    {
+      "path": "/ifrs/ifric-02/",
+      "title": "IFRIC 2: Members' Shares in Cooperative Entities (Members' Shares in Cooperative Entities)",
+      "words": 970,
+      "slug": "ifric-02"
+    },
+    {
+      "path": "/ifrs/ifric-05/",
+      "title": "IFRIC 5: Rights to Interests arising from Decommissioning, Restoration and Environmental Rehabilitation Funds (Rights to Interests arising from Decommissioning, Restoration and Environmental Rehabilitation Funds)",
+      "words": 982,
+      "slug": "ifric-05"
+    },
+    {
+      "path": "/ifrs/ifric-06/",
+      "title": "IFRIC 6: Liabilities arising from Participating in a Specific Market (Liabilities arising from Participating in a Specific Market)",
+      "words": 978,
+      "slug": "ifric-06"
+    },
+    {
+      "path": "/ifrs/ifric-07/",
+      "title": "IFRIC 7: Applying the Restatement Approach under IAS 29 (Applying the Restatement Approach under IAS 29)",
+      "words": 974,
+      "slug": "ifric-07"
+    },
+    {
+      "path": "/ifrs/ifric-10/",
+      "title": "IFRIC 10: Interim Financial Reporting and Impairment (Interim Financial Reporting and Impairment)",
+      "words": 970,
+      "slug": "ifric-10"
+    },
+    {
+      "path": "/ifrs/ifric-12/",
+      "title": "IFRIC 12: Service Concession Arrangements (Service Concession Arrangements)",
+      "words": 964,
+      "slug": "ifric-12"
+    },
+    {
+      "path": "/ifrs/ifric-14/",
+      "title": "IFRIC 14: IAS 19 — The Limit on a Defined Benefit Asset (IAS 19 — The Limit on a Defined Benefit Asset)",
+      "words": 983,
+      "slug": "ifric-14"
+    },
+    {
+      "path": "/ifrs/ifric-16/",
+      "title": "IFRIC 16: Hedges of a Net Investment in a Foreign Operation (Hedges of a Net Investment in a Foreign Operation)",
+      "words": 982,
+      "slug": "ifric-16"
+    },
+    {
+      "path": "/ifrs/ifric-17/",
+      "title": "IFRIC 17: Distributions of Non-cash Assets to Owners (Distributions of Non-cash Assets to Owners)",
+      "words": 973,
+      "slug": "ifric-17"
+    },
+    {
+      "path": "/ifrs/ifric-19/",
+      "title": "IFRIC 19: Extinguishing Financial Liabilities with Equity Instruments (Extinguishing Financial Liabilities with Equity Instruments)",
+      "words": 973,
+      "slug": "ifric-19"
+    },
+    {
+      "path": "/ifrs/ifric-20/",
+      "title": "IFRIC 20: Stripping Costs in the Production Phase of a Surface Mine (Stripping Costs in the Production Phase of a Surface Mine)",
+      "words": 985,
+      "slug": "ifric-20"
+    },
+    {
+      "path": "/ifrs/ifric-21/",
+      "title": "IFRIC 21: Levies (Levies)",
+      "words": 958,
+      "slug": "ifric-21"
+    },
+    {
+      "path": "/ifrs/ifric-22/",
+      "title": "IFRIC 22: Foreign Currency Transactions and Advance Consideration (Foreign Currency Transactions and Advance Consideration)",
+      "words": 973,
+      "slug": "ifric-22"
+    },
+    {
+      "path": "/ifrs/ifric-23/",
+      "title": "IFRIC 23: Uncertainty over Income Tax Treatments (Uncertainty over Income Tax Treatments)",
+      "words": 970,
+      "slug": "ifric-23"
+    },
+    {
+      "path": "/ifrs/sic-07/",
+      "title": "SIC 7: Introduction of the Euro (Introduction of the Euro)",
+      "words": 961,
+      "slug": "sic-07"
+    },
+    {
+      "path": "/ifrs/sic-10/",
+      "title": "SIC 10: Government Assistance (Government Assistance)",
+      "words": 955,
+      "slug": "sic-10"
+    },
+    {
+      "path": "/ifrs/sic-25/",
+      "title": "SIC 25: Income Taxes — Changes in the Tax Status of an Entity (Income Taxes — Changes in the Tax Status of an Entity)",
+      "words": 982,
+      "slug": "sic-25"
+    },
+    {
+      "path": "/ifrs/sic-29/",
+      "title": "SIC 29: Service Concession Arrangements: Disclosures (Service Concession Arrangements: Disclosures)",
+      "words": 962,
+      "slug": "sic-29"
+    },
+    {
+      "path": "/ifrs/sic-32/",
+      "title": "SIC 32: Intangible Assets — Web Site Costs (Intangible Assets — Web Site Costs)",
+      "words": 967,
+      "slug": "sic-32"
+    }
+  ],
+  "missing": [],
+  "skipped": [
+    {
+      "file": "1. Áp dụng năm 2026/Trọn bộ IFRS IAS IFRIC SIC - bản EU 30.07.2025.pdf",
+      "reason": "Bản hợp nhất toàn bộ — chỉ đối chiếu, không đăng"
+    },
+    {
+      "file": "2. Áp dụng từ 2027 (có IFRS 18)/Trọn bộ IFRS IAS IFRIC SIC - bản EU 08.03.2026.pdf",
+      "reason": "Bản hợp nhất toàn bộ — chỉ đối chiếu, không đăng"
+    },
+    {
+      "file": "2. Áp dụng từ 2027 (có IFRS 18)/Sửa đổi IAS 21 IFRS 19 IAS 29 - EU 2026-2706.pdf",
+      "reason": "Quy định EU sửa đổi (2026/2706) — không phải chuẩn mực đơn lẻ; ghi nhận trong mục sửa đổi từng chuẩn mực"
+    }
+  ]
+}

@@ -60,10 +60,11 @@ ${wrapHubList({
     { href: "/ke-toan/", title: "Kế toán", subtitle: "Chế độ TT99, VAS, hệ thống tài khoản, thuật ngữ", standardCode: "KT" },
     { href: "/kiem-toan/", title: "Kiểm toán", subtitle: "VSA, VSQC 1 và chuẩn mực liên quan", standardCode: "KTO" },
     { href: "/giao-dich-lien-ket/", title: "Giao dịch liên kết", subtitle: "Nghị định 255/2026, Thông tư 95/2026", standardCode: "GLK" },
+    { href: "/ifrs/", title: "IFRS & IAS", subtitle: "Tóm tắt Crown · đối chiếu VAS", standardCode: "IFRS" },
   ]
     .map((it) => hubListRow({ ...it, omitMeta: false, variant: "compact" }))
     .join(""),
-  count: 3,
+  count: 4,
   countLabel: "lĩnh vực",
   variant: "compact",
 })}`;

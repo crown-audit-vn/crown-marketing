@@ -16,6 +16,7 @@ const ND17 = "/kiem-toan/nd-17-2012/";
 const ND90 = "/kiem-toan/nd-90-2025/";
 const THUE = "/thue/";
 const DN_DT = "/doanh-nghiep-dau-tu/";
+const IFRS_HUB = "/ifrs/";
 
 const LEGAL_DOC_PREFIXES = [THUE, DN_DT];
 
@@ -247,6 +248,7 @@ export function treeKind(path) {
   }
   if (path.startsWith(TT99)) return "doc";
   if (isGdlkDocPath(path)) return "gdlk-doc";
+  if (path.startsWith(IFRS_HUB)) return "ifrs";
   return "lib";
 }
 
@@ -285,6 +287,7 @@ export function shellNoRail(path) {
     `${DN_DT}dau-tu/`,
   ];
   if (lawHubs.includes(path)) return true;
+  if (path === IFRS_HUB) return true;
   return false;
 }
 
@@ -315,6 +318,7 @@ export function buildLibraryTree(currentPath) {
   const gdlkOpen = currentPath.startsWith("/giao-dich-lien-ket");
   const thueOpen = currentPath.startsWith(THUE);
   const dnDtOpen = currentPath.startsWith(DN_DT);
+  const ifrsOpen = currentPath.startsWith(IFRS_HUB);
   const ltOpen = currentPath.startsWith(LUAT_KT);
   const ktdlOpen = [LUAT_KTDL, ND17, ND90].some((p) => currentPath.startsWith(p));
   return `<input class="flt" type="search" placeholder="Lọc thư viện… (vd: 99, kiểm toán)" aria-label="Lọc cây thư viện" autocomplete="off" id="treeFilter">
@@ -368,6 +372,7 @@ export function buildLibraryTree(currentPath) {
   <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-ttdb/`, "Thuế TTĐB", { cur: currentPath.startsWith(`${THUE}thue-ttdb/`), title: "Thuế tiêu thụ đặc biệt" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-tai-nguyen/`, "Thuế tài nguyên", { cur: currentPath.startsWith(`${THUE}thue-tai-nguyen/`), title: "Thuế tài nguyên" })}</div></li>
     </ul></li>
+  <li class="l0 acc${ifrsOpen ? " open" : ""}" data-branch-id="ifrs"><div class="row">${tw(false)}${treeA(IFRS_HUB, "IFRS & IAS", { cur: currentPath === IFRS_HUB || (ifrsOpen && currentPath !== IFRS_HUB), title: "IFRS & IAS (tóm tắt Crown)" })}</div></li>
   <li class="l0 acc${gdlkOpen ? " open" : ""}" data-branch-id="giao-dich-lien-ket"><div class="row">${tw(true, gdlkOpen)}${treeA("/giao-dich-lien-ket/", "Giao dịch liên kết", { cur: currentPath === "/giao-dich-lien-ket/", title: "Giao dịch liên kết" })}</div>
     <ul>
   <li class="l1${currentPath.startsWith(GDLK_HUB) ? " open" : ""}" data-branch-id="gdlk-nd-tt"><div class="row">${tw(true, currentPath.startsWith(GDLK_HUB))}${treeA(GDLK_HUB, "Nghị định & Thông tư", { cur: currentPath === GDLK_HUB, title: "Nghị định và Thông tư giao dịch liên kết" })}</div>
@@ -709,7 +714,7 @@ export function buildStandardTree(currentPath, mode) {
 export function buildKrestonSidebar(path, pagesByPath, level1 = []) {
   const kind = treeKind(path);
   const classes = ["tree"];
-  if (kind === "doc" || kind === "gdlk-doc" || kind === "legal-doc") classes.push("doc");
+  if (kind === "doc" || kind === "gdlk-doc" || kind === "legal-doc" || kind === "ifrs") classes.push("doc");
   if (kind === "tk") classes.push("doc", "tk");
   if (kind === "standard") classes.push("doc", "standard-tree");
   let inner = "";
@@ -717,6 +722,7 @@ export function buildKrestonSidebar(path, pagesByPath, level1 = []) {
   else if (kind === "doc") inner = buildTt99DocTree(path, pagesByPath);
   else if (kind === "gdlk-doc") inner = buildGdlkDocTree(path, pagesByPath);
   else if (kind === "legal-doc") inner = buildLegalDocTree(path, pagesByPath);
+  else if (kind === "ifrs") inner = buildIfrsDocTree(path, pagesByPath);
   else if (kind === "tk") inner = buildAccountTree(path, level1);
   else inner = buildStandardTree(path, kind);
   const labels = {
@@ -724,6 +730,7 @@ export function buildKrestonSidebar(path, pagesByPath, level1 = []) {
     doc: "Cây văn bản Thông tư 99/2025/TT-BTC",
     "gdlk-doc": "Cây văn bản giao dịch liên kết",
     "legal-doc": "Cây văn bản pháp luật",
+    ifrs: "Danh mục IFRS / IAS",
     tk: "Danh sách tài khoản Phụ lục II",
     standard: "Danh sách chuẩn mực",
   };
