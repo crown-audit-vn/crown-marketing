@@ -146,12 +146,37 @@
   },
   {
     "path": "/thue/quan-ly-thue/tt-89-2026/chuong-3/",
-    "title": "Chương III. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; phân bổ thuế, khoản thu khác",
+    "title": "Chương III. Khai và nộp thuế, khoản thu khác",
     "docType": "legal_full"
   },
   {
-    "path": "/thue/quan-ly-thue/tt-89-2026/phu-luc-1/",
-    "title": "Phụ lục I — Ban hành kèm theo thông tư này;",
+    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-4/",
+    "title": "Chương IV. Nộp thuế, khoản thu khác; gia hạn nộp; xử lý tiền thuế nộp thừa",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-5/",
+    "title": "Chương V. Thủ tục hoàn thuế",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-6/",
+    "title": "Chương VI. Miễn thuế, giảm thuế; nộp dần, khoanh, xóa nợ",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-7/",
+    "title": "Chương VII. Kiểm tra thuế; kiểm tra, giám sát pháp luật thuế, phí, lệ phí",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-8/",
+    "title": "Chương VIII. Kết nối trao đổi thông tin, dữ liệu trong tthc thuế điện tử",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-9/",
+    "title": "Chương IX. Một số vấn đề khác; điều khoản thi hành",
     "docType": "legal_full"
   },
   {
@@ -186,11 +211,6 @@
   },
   {
     "path": "/thue/hoa-don-dien-tu/nd-125-2020/phu-luc-1/",
-    "title": "Phụ lục M — Ẫu biên bản và mẫu quyết",
-    "docType": "legal_full"
-  },
-  {
-    "path": "/thue/hoa-don-dien-tu/nd-125-2020/phu-luc-1/",
     "title": "Phụ lục I — A2 hụ lụ : (sen) wầu sử dụng trong xử phạt vi phạm hành chính về thué, hóa đơn \\\\kobi theo ghi định số f£8/2020/nđ-cp. ñe»gy tỷ thốïg 10 năm 2020 của chính phủ) [mã | tênmẫubun |",
     "docType": "legal_full"
   },
@@ -201,11 +221,6 @@
   },
   {
     "path": "/thue/hoa-don-dien-tu/nd-310-2025/noi-dung/",
-    "docType": "legal_full"
-  },
-  {
-    "path": "/thue/hoa-don-dien-tu/nd-310-2025/phu-luc-1/",
-    "title": "Phụ lục C — Ủa nghị định số 125/2020/nđ- cp ngày 19 tháng 10 năm 2020",
     "docType": "legal_full"
   },
   {
@@ -255,7 +270,17 @@
   },
   {
     "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-3/",
-    "title": "Phụ lục III — Kèm theo thông tư này và truy cập vào hệ",
+    "title": "Phụ lục III — Kèm theo thông tư này. hệ thống thông tin quản lý thuế gửi thông báo điện tử theo mẫu số ˆ 01/tb-tnđt",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-1/",
+    "title": "Phụ lục I — Thí kèm theo thông tư này; ï) trường hợp hộ kinh doanh, cá nhân kinh doanh đã được cấp mã số thuế trước ngày 01 tháng 7 năm 2025 nhưng thông tỉn đăng ký thuế của hộ kinh doanh, cá nhân kinh doanh không khớp đúng với thông tin của cá nhân được lưu trữ trong cơ sở dữ liệu quốc gia về dân cư hoặc không đẩy đủ thì cơ quan thuế yêu cầu hộ kinh doanh, cá nhân kinh doanh bỗổ sung thông tin trong. thời hạn 10 ngày làm việc. sau thời hạn này, trường hợp hộ kinh doanh, cá nhân kinh doanh chưa thực hiện, cơ quan thuế thực hiện tạm ngừng sử dụng hóa đơn điện tử của hộ kinh doanh, cá nhân kinh doanh;",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-4/",
+    "title": "Phụ lục IV — Kèm theo thông tư này đến người nộp thuế thuộc trường hợp quy định tại điểm e khoản ] điều này kể từ ngày cơ quan thuế nhận được thông báo của cơ quan có thẩm quyền; người nộp thuế thuộc trường hợp quy định tại điểm k khoản 1 điều này. 4) thủ trưởng cơ quan thuế quản lý trực tiếp gửi thông báo điện tử đến người nộp thuế thuộc trường hợp: quy định tại điểm đ, điểm g khoản 1 điều này trong thời gian 01 ngày làm việc sau khi nhận được thông báo của cơ quan có thẩm quyền gửi cơ quan thuế hoặc ngay sau khi xác định người nộp thuế thuộc điện rủi ro cao theo quy định tại điểm i khoản 1 điều này hoặc các trường hợp giải trình, bổ sung thông tin, tài liệu theo quy định tại điểm c khoản 2 điều 6 thông tư này để yêu cầu người nộp thuế giải trình hoặc bổ sung thông tin, tài liệu liên quan đến việc sử dụng hóa đơn điện tử. trong thời gian giải trình, bổ sung thông tin tài liệu, người nộp thuế thực biện sử dụng hóa đơn theo từng lần phát sinh theo quy định tại khoản 2 điều 6 nghị định số 254/2026/nđ-cp: đ.1) người nộp thuế giải trình hoặc bổ sung thông tỉn, tài liệu trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử, : sn trà l8 ¬\".~ km) 14) ' người nộp thuế có thể đến cơ quan thuế giải trình trực tiếp hoặc giải trình, bề sung thông tin, tài liệu bằng văn bản hoặc bằng phương thức điện tử. 4.2) người nộp thuế tiếp tục sử dụng hóa đơn điện tử hoặc giải trình bổ sung, cụ thể: 4.2.1) trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin, tài liệu đầy đủ và chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì người nộp thuế tiếp tục sử dụng hóa đơn điện tử; 4.2.2) trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tỉn, tài liệu mà không chứng minh được việc sử dụng hóa đơn điện tử theo đúng quy định pháp luật thì ngay trong ngày làm việc, cơ quan thuế tiếp tục gửi thông báo lần 2 yêu cầu người nộp thuế giải trình, bổ sung thông tỉn, tài liệu. người nộp thuế thực hiện giải trình hoặc giải trình, bổ sung thông tin, tài liệu trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử lần 2; 4.2.3) trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin tài liệu theo thông báo lần 2 mà không chứng minh được việc sử dụng hóa đơn điện từ theo đúng quy định pháp luật thì cơ quan thuế ban hành thông báo về việc ngừng sử dụng hóa đơn theo mẫu số 01/tb-nsd",
     "docType": "legal_full"
   },
   {
@@ -266,11 +291,6 @@
   {
     "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-2/",
     "title": "Phụ lục II — Ký hiệu mẫu, ký hiệu chứng từ điện tử (kèm theo thông t số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính)",
-    "docType": "legal_full"
-  },
-  {
-    "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-4/",
-    "title": "Phụ lục IV — Các màu thông báo của cơ quan thuế (kèm theo thông tr số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính) thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng 01/tb-tnđt | ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử> thông báo về việc tiếp nhận và kết quả xử lý về việc hóa đơn 01/tb-ssđt í gien từ/chứng từ điện từ đã lập sai 01/tb-nsd. | thông báo về việc ngừng sử dụng hóa đơn 01/tb-sd _ | thông báo về việc tiếp tục sử dụng hóa đơn điện tử thông báo về việc sử dụng hóa đơn điện tử có mã của cơ 01/tb-sdp§ quan thuế theo từng lần phát sinh 01/tb-rsđt | thông báo về hóa đơn điện tử cần rà soát thông báo về việc hết thời gian sử dụng hóa đơn điện tử có mã của cơ quan thuế miễn phí dịch vụ thông qua hệ thống thông tin quản lý thuế/hoặc tổ chức cung cắp dịch vụ về hóa 01/tb-ktt. | đơn điện từ được cục thuế ủy thác; không thuộc trường hợp sử dụng bóa đơn điện tử không có mã của cơ quan thuế/ không đáp ứng điều kiện sử dụng hóa đơn điện tử có mã của cơ quan thuế khởi tạo từ máy tính tiền : thông báo về việc chấp nhận/không chấp nhận đăng ký/thay 01/tb-đkđt | đồi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử 01/t9-bstt- | thông báo về việe giả trình, bổ sung thông tỉ, ài liệu 01/tb-ktdl | thông báo về việc kết quả kiểm tra dữ liệu hóa đơn điện tử 01/cctt-te | thông báo về việc tiếp nhận và kết quả xử lý về việc đăng, ký mới hoặc bổ sung nội dung cung cấp thông tin/tài khoản truy cập hệ thống thông tỉn quản lý thuế __ (kèm theo thông tư số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính | tên cơ quan thuê cộng hòa xã hội chủ nghĩa việt nam f cáp trên. độc lập - tự đo - hạnh phúc tên cơ quan ban hành _—_—_ văn bản số:...../tb-hđctđt ...-„ ñgầy ... thắng ... năm ...... thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng ký/thay đổi thông tin sử: dụng hóa đơn điện tử/chứng từ điện tử> kính gửi: l tên người nộp thuế: ...> <mã số thuế của nnt:....> : <trường hợp 1: trường hợp tiếp nhận tờ khai đăng ký sử dụng hóa đơn điện tửbiên lai điện tử/chứng từ điện tử >",
     "docType": "legal_full"
   },
   {
@@ -328,8 +348,8 @@
     "docType": "legal_full"
   },
   {
-    "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-3/",
-    "title": "Phụ lục III — Ban hành kèm theo nghị định này.",
+    "path": "/thue/thue-gtgt/nd-181-2025/chuong-4/",
+    "title": "Chương IV",
     "docType": "legal_full"
   },
   {
@@ -340,6 +360,11 @@
   {
     "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-2/",
     "title": "Phụ lục II — Tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) mã hàng mô tả hàng hoá",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-3/",
+    "title": "Phụ lục III — Bảng kê hàng hóa bán cho khách xuất cảnh tại khu vực cách ly, cửa hàng miễn thuế (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) (01) tên doanh nghiệp: (02) mã số thuế: (03) cửa hàng/kho chứa hàng: (04) quốc gia/vùng lãnh thổ giao hàng: stt thông tin người mua hàng thông tin hàng hóa số hóa đơn ngày hóa đơn họ tên quốc tịch số hộ chiếu/số giấy thông hành/số giấy tờ có giá trị đi lại quốc tế ngày cấp tên hàng đơn vị tính số lượng trị giá (05) (06) (07) (08) (09) (10) (11) (12) (13) (14) (15) đại diện theo pháp luật của doanh nghiệp (ký tên và đóng dấu)",
     "docType": "legal_full"
   },
   {
@@ -368,6 +393,11 @@
   },
   {
     "path": "/thue/thue-gtgt/nd-144-2026/noi-dung/",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/thue/thue-gtgt/nd-144-2026/phu-luc-1/",
+    "title": "Phụ lục I — ` đá ca phám xuất khẩu là tài nguyên, khoáng sản (eu * svb hai thác chưa chế biến thành sản phảm khác. bà 2 j§) (kèm theo nghị định số 144/2026/nđ-cp v2. soàc 432 ngày 05 tháng 5 năm 2026 của chính phủ) vé s49 nên + s2 | mahang —-| mô tả hàng hoá —————__—__—___——— |chương25 — |muỗi; lưu huỳnh; đất và đá; thạch cao, vôi và xi măng _———k-__—__—_—— |2502.00.00 — |pirtsdtchwu nang — ——— ———tl__—————_—__ | |2s03.0aøø wu iruỳnh: các loại, trừ lưu huỳnh thăng hoa, lieu huỳnh kết tủa và tư) liubnh: dạng keo. s0 — [graphitynhin, _——_— —_— |2504.10.00. 25049090 ƒhoạihá, tt — | |các loại cát tự nhiên, đã hoặc chưa nhuộm màu, (rừ cát chứa kìm loại thuộc) |chương 26. l |3s05 00.00 10 |_ - đó! 0xit silic min và siêu mịn có kích thước hạt rừ 9ồum (micrô mép) trở uống, hàm lượng sio2 > 97,734, fe2o3 < 0,0304, độ âm < 0,3% [- - bột oxir silic mịn có kích thước hạt từ 500 _m (micromel) trở xuống, hàm 2205.000820 _ lương sịq2 > 99,354: fy2o3 <0,0134 đổ ẳm < 5% 2505.10.00.90. } - loại bác 250⁄2090 loamác tt — — — _——_k-_______———————— (thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đềo thô hoặc mới chỉ [được cắt, bằng cưa hoặc cách khác, thành khối hoặc tắm hình chữ nhật (kể| |cä hình vuông). 5061000 | thạcham —_—_——— ——__— —_—— —] |e506.2000_— | quanmg ——— ———— ———_—_———— l_——_———_— |2307.00.00 _—_—} iđắt sét khác (không kế đất sét trương nở thuộc nhóm 68.06), andalusite,j |kyanite và sillimanite, đã hoặc chưa nung; mullite; đất chịu lửa (chamotte)| |hoặc đất dinas. h |2508. 10.00. |2508.30.00. 2508.40 - đất sét khác: |2508 40.10. 25084090 |-lkoaimáe tt] j2508.50.00. (2508.60.00 — —e muilire |2508.70.00_—— “ˆ đắt chịu lửa hoặc đất đinas l——_l_—— |] mã hàng mô tả hàng hoá zan) : 23090000 |páphẩm —— —_—- __———— —@ tt] c———k—_—_——_——®* — psio — [mm phosphat tự nhiên, canxi phosphat nhôm tự nhiên và đá phấn cói ° chứa phosnhl 251010 — ˆì chưanghiền: ———_—__— _| [2510.10.10 —_ƒ - apatit (aparie —2310.1090 — ƒ- loại thác 51020 — — -đamghiếm — ——— tt | |2510.20.10.10 _ |-- - loại hạt mịn có kích thước nhỏ hơn hoặc bằng 0,23 mm 2510.20.10.20 _ |-- - loại hạt có kích thước trên 0,25 mm đến 1š mơ",
     "docType": "legal_full"
   },
   {
@@ -581,8 +611,8 @@
     "docType": "legal_full"
   },
   {
-    "path": "/thue/thue-tndn/nd-320-2025/phu-luc-3/",
-    "title": "Phụ lục III — Danh mục địa bàn ưu đãi đầu tư ban hành kèm theo nghị định số 31/2021/nđ-cp ngày 26 tháng 3 năm 2021 của chính phủ (được sửa đổi, bổ sung tại khoản 37 điều 1 nghị định số 239/2025/nđ-cp ngày 03 tháng 9 năm 2025 của chính phủ);",
+    "path": "/thue/thue-tndn/nd-320-2025/chuong-6/",
+    "title": "Chương VI. Điều khoản thi hành",
     "docType": "legal_full"
   },
   {
@@ -592,11 +622,6 @@
   },
   {
     "path": "/thue/thue-tndn/tt-20-2026/noi-dung/",
-    "docType": "legal_full"
-  },
-  {
-    "path": "/thue/thue-tndn/tt-20-2026/phu-luc-2/",
-    "title": "Phụ lục II — Ban hành kèm theo thông tư số 80/2021/tt-btc ngày 29 tháng 9 năm 2021 của bộ trưởng bộ tài chính hướng dẫn thi hành một số điều của luật quản lý thuế và nghị định số 126/2020/nđ-cp ngày 19 tháng 10 năm 2020 của chính phủ quy định chi tiết một số điều của luật quản lý thuế và các văn bản sửa đổi, bổ sung (nếu có).",
     "docType": "legal_full"
   },
   {
@@ -713,7 +738,7 @@
   },
   {
     "path": "/thue/thue-xnk/nd-18-2021/phu-luc-7/",
-    "title": "Phụ lục VII — A hoặc công văn yêu cầu không thu thuế xuất khẩu, nhập khẩu theo mẫu số 09a",
+    "title": "Phụ lục VII — Biểu mẫu miễn thuế, giảm thuế, hoàn thuế, không thu thuế (kèm theo nghị định số 18/2021/nđ-cp ngày 11 tháng 3 năm 2021 của chính phủ) mẫu số 01 công văn đề nghị cấp sổ định mức miễn thuế hoặc bổ sung định lượng hàng hóa miễn thuế của cơ quan đại diện ngoại giao, cơ quan lãnh sự/cơ quan đại diện tổ chức quốc tế thuộc hệ thống liên hợp quốc mẫu số 01 a công văn đề nghị cấp sổ định mức miễn thuế hoặc bổ sung định lượng hàng hóa miễn thuế của cơ quan đại diện tổ chức quốc tế ngoài hệ thống liên hợp quốc/cơ quan đại diện của tổ chức phi chính phủ mẫu số 02 công văn đề nghị cấp sổ định mức miễn thuế hoặc bổ sung định lượng hàng hóa miễn thuế của cá nhân thuộc cơ quan đại diện ngoại giao, cơ quan lãnh sự/cơ quan đại diện tổ chức quốc tế thuộc hệ thống liên hợp quốc mẫu số 02a văn bản đề nghị bộ ngoại giao xác nhận miễn thuế rượu, bia, thuốc lá nhập khẩu vượt định lượng mẫu số 02b văn bản xác nhận của bộ ngoại giao về danh mục rượu, bia, thuốc lá nhập khẩu vượt định lượng được miễn thuế mẫu số 02c văn bản đề nghị bộ ngoại giao xác nhận chủng loại và định lượng hàng hóa nhập khẩu phục vụ nhu cầu công tác được miễn thuế mẫu số 02d văn bản xác nhận của bộ ngoại giao về chủng loại và định lượng hàng hóa cần thiết nhập khẩu để phục vụ nhu cầu công tác được miễn thuế mẫu số 02e văn bản đề nghị bộ tài chính xác nhận chủng loại và định lượng hàng hóa miễn thuế nhập khẩu theo điều ước quốc tế/thỏa thuận giữa chính phủ việt nam với tổ chức phi chính phủ nước ngoài mẫu số 02g quyết định của thủ tướng chính phủ phê duyệt chủng loại và định lượng hàng hóa nhập khẩu miễn thuế theo điều ước quốc tế/thỏa thuận giữa chính phủ việt nam với tổ chức phi chính phủ nước ngoài mẫu số 02h1 sổ định mức miễn thuế của tổ chức ngoại giao (do bộ ngoại giao cấp) mẫu số 02h2 sổ định mức miễn thuế của viên chức ngoại giao (do bộ ngoại giao cấp) mẫu số 02h3 sổ định mức miễn thuế của nhân viên ngoại giao (do bộ ngoại giao cấp) mẫu số 02h4 sổ định mức miễn thuế của cơ quan đại diện tổ chức quốc tế ngoài hệ thống liên hợp quốc/cơ quan đại diện của tổ chức phi chính phủ (do cơ quan hải quan cấp) mẫu số 02h5 sổ định mức miễn thuế của cá nhân thuộc cơ quan đại diện tổ chức quốc tế ngoài hệ thống liên hợp quốc/cơ quan đại diện của tổ chức phi chính phủ (do cơ quan hải quan cấp) mẫu số 02i công văn đề nghị cấp sổ định mức miễn thuế hoặc bổ sung định lượng hàng hóa miễn thuế của thành viên cơ quan đại diện tổ chức quốc tế ngoài hệ thống liên hợp quốc/cơ quan đại diện của tổ chức phi chính phủ mẫu số 03a công văn đề nghị miễn thuế hàng hóa nhập khẩu phục vụ trực tiếp cho an ninh, quốc phòng mẫu số 04 danh mục hàng hóa xuất khẩu, nhập khẩu đề nghị miễn thuế để phục vụ đảm bảo an sinh xã hội, khắc phục hậu quả thiên tai, thảm họa, dịch bệnh và các trường hợp đặc biệt khác mẫu số 05 thông báo danh mục hàng hóa miễn thuế dự kiến xuất khẩu, nhập khẩu mẫu số 06 danh mục hàng hóa miễn thuế dự kiến xuất khẩu, nhập khẩu mẫu số 07 phiếu theo dõi trừ lùi hàng hóa miễn thuế xuất khẩu, nhập khẩu mẫu số 08 công văn đề nghị giảm thuế xuất khẩu, nhập khẩu mẫu số 09 công văn đề nghị hoàn thuế mẫu số 09a công văn đề nghị không thu thuế mẫu số 10 báo cáo tính thuế nguyên liệu, vật tư đề nghị hoàn thuế nhập khẩu . mẫu số 11 danh sách cá nhân/hộ gia đình/hộ kinh doanh đầu tư, trồng nông sản tại tỉnh của campuchia giáp tỉnh.... của việt nam năm.... mẫu số 12 quyết định của cục trưởng cục hải quan về việc giảm thuế đối với hàng hóa xuất khẩu/nhập khẩu mẫu số 13 công văn đề nghị xác nhận chủng loại, định lượng hàng hóa miễn thuế theo điều ước quốc tế mẫu số 14 văn bản xác nhận chủng loại, định lượng hàng hóa miễn thuế theo điều ước quốc tế đối với trường hợp điều ước quốc tế không quy định cụ thể chủng loại, định lượng miễn thuế mẫu số 15 bảng kê chi tiết hàng hóa dự kiến nhập khẩu miễn thuế theo tổ hợp, dây chuyền mẫu số 16 thông báo kết thúc nhập khẩu hàng hóa theo tổ hợp dây chuyền mẫu số 17 văn bản thông báo chuyển nhượng dự án đầu tư mẫu số 18 thông báo tình hình sử dụng hàng hóa nhập khẩu miễn thuế mẫu số 19 thông báo về việc hoàn thành chế tạo máy móc, thiết bị mẫu số 20 thông báo về việc hoàn thiện lắp đặt tổ hợp, dây chuyền mẫu số 21 thông báo ngày dự án chính thức hoạt động của dự án đầu tư tại vùng nông thôn sử dụng từ 500 lao động trở lên mẫu số 22 thông báo hoàn thành thủ tục hải quan hàng hóa nhập khẩu tại chỗ mẫu số 23 quyết định của thủ tướng chính phủ về việc miễn thuế hàng hóa xuất khẩu, nhập khẩu để phục vụ đảm bảo an sinh xã hội, khắc phục hậu quả thiên tai, thảm họa, dịch bệnh và các trường hợp đặc biệt khác mẫu số 24 văn bản cam kết về khả năng đáp ứng điều kiện kiểm tra, giám sát hải quan đối với doanh nghiệp chế xuất mẫu số 25 thông báo về việc đã hoàn thành xây dựng, lắp đặt thiết bị đáp ứng điều kiện kiểm tra, giám sát hải quan đối với khu phi thuế quan mẫu số 26 giấy xác nhận về việc đáp ứng/không đáp ứng điều kiện kiểm tra, giám sát của cơ quan hải quan đối với khu phi thuế quan mẫu số 01 tên cơ quan/tổ chức… ------số: …/… v/v cấp sổ định mức miễn thuế hoặc bổ sung định lượng hàng hóa miễn thuế …, ngày ... tháng ... năm ... kính gửi: bộ ngoại giao.",
     "docType": "legal_full"
   },
   {
@@ -740,11 +765,6 @@
     "docType": "legal_full"
   },
   {
-    "path": "/thue/thue-xnk/nd-26-2023/phu-luc-2/",
-    "title": "Phụ lục II — Ban hành kèm theo nghị định này: 01 bản chính;",
-    "docType": "legal_full"
-  },
-  {
     "path": "/thue/thue-xnk/nd-108-2025/",
     "docType": "legal_full",
     "section": "nd-108-2025"
@@ -768,8 +788,8 @@
     "docType": "legal_full"
   },
   {
-    "path": "/thue/thue-xnk/nd-73-2025/phu-luc-2/",
-    "title": "Phụ lục II — Ban hành kèm theo nghị định số 26/2023/nđ-cp",
+    "path": "/thue/thue-xnk/nd-73-2025/phu-luc-1/",
+    "title": "Phụ lục I — Sửa đổi, bổ sung mức thuế suất thuế nhập khẩu ưu đãi của một số mặt hàng tại",
     "docType": "legal_full"
   },
   {

@@ -21,8 +21,8 @@
     "title": "Thông tư 89/2026/TT-BTC",
     "prefix": "/thue/quan-ly-thue/tt-89-2026/",
     "format": "plain",
-    "chapters": 3,
-    "phuLuc": 1,
+    "chapters": 9,
+    "phuLuc": 0,
     "dieu": 101,
     "expectedDieu": 101
   },
@@ -31,18 +31,18 @@
     "prefix": "/thue/hoa-don-dien-tu/nd-125-2020/",
     "format": "plain",
     "chapters": 5,
-    "phuLuc": 2,
-    "dieu": 48,
-    "expectedDieu": 48
+    "phuLuc": 1,
+    "dieu": 47,
+    "expectedDieu": 47
   },
   {
     "title": "Nghị định 310/2025/NĐ-CP (sửa NĐ 125/2020)",
     "prefix": "/thue/hoa-don-dien-tu/nd-310-2025/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 1,
-    "dieu": 11,
-    "expectedDieu": 11
+    "phuLuc": 0,
+    "dieu": 12,
+    "expectedDieu": 12
   },
   {
     "title": "Nghị định 254/2026/NĐ-CP (hóa đơn, chứng từ điện tử)",
@@ -58,8 +58,8 @@
     "prefix": "/thue/hoa-don-dien-tu/tt-91-2026/",
     "format": "plain",
     "chapters": 5,
-    "phuLuc": 4,
-    "dieu": 16,
+    "phuLuc": 5,
+    "dieu": 8,
     "expectedDieu": 25
   },
   {
@@ -84,7 +84,7 @@
     "title": "Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
     "prefix": "/thue/thue-gtgt/nd-181-2025/",
     "format": "plain",
-    "chapters": 3,
+    "chapters": 4,
     "phuLuc": 5,
     "dieu": 40,
     "expectedDieu": 40
@@ -103,7 +103,7 @@
     "prefix": "/thue/thue-gtgt/nd-144-2026/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 0,
+    "phuLuc": 1,
     "dieu": 5,
     "expectedDieu": 6
   },
@@ -113,7 +113,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 2,
-    "dieu": 9,
+    "dieu": 8,
     "expectedDieu": 10
   },
   {
@@ -152,7 +152,7 @@
     "format": "plain",
     "chapters": 7,
     "phuLuc": 1,
-    "dieu": 72,
+    "dieu": 71,
     "expectedDieu": 72
   },
   {
@@ -197,8 +197,8 @@
     "title": "Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
     "prefix": "/thue/thue-tndn/nd-320-2025/",
     "format": "plain",
-    "chapters": 4,
-    "phuLuc": 1,
+    "chapters": 5,
+    "phuLuc": 0,
     "dieu": 26,
     "expectedDieu": 26
   },
@@ -207,7 +207,7 @@
     "prefix": "/thue/thue-tndn/tt-20-2026/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 1,
+    "phuLuc": 0,
     "dieu": 10,
     "expectedDieu": 10
   },
@@ -272,7 +272,7 @@
     "prefix": "/thue/thue-xnk/nd-26-2023/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 1,
+    "phuLuc": 0,
     "dieu": 12,
     "expectedDieu": 12
   },
@@ -339,7 +339,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 0,
-    "dieu": 2,
-    "expectedDieu": 3
+    "dieu": 3,
+    "expectedDieu": 5
   }
 ]

@@ -188,7 +188,7 @@ function splitArticles(text, options = {}) {
   };
   for (const line of lines) {
     const m = line.match(/^Điều\s+(\d+[a-zA-Z]?)\.\s*(.*)$/);
-    if (m && !/\bLuật\b|\bNghị định\b|\bThông tư\b/i.test(line)) {
+    if (m && isStructuralDieuLine(line)) {
       flush();
       curNum = parseInt(m[1], 10);
       buf = [line];
@@ -543,7 +543,11 @@ export function fixTaxOcrPlain(text) {
   t = t.replace(/^Phụ lục\s+1V\b/gim, "Phụ lục IV");
   t = t.replace(/^PHỤ LỤC\s+H\s*$/gim, "PHỤ LỤC II");
   t = t.replace(/Điều\s+(\d+[a-zA-Z]?),\s+/g, "Điều $1. ");
-  t = t.replace(/^Điều\s+(\d+[a-zA-Z]?)\s+([A-ZÀ-ỴĐ])/gm, "Điều $1. $2");
+  t = t.replace(/^Điều\s+(\d+[a-zA-Z]?)\s+(\S+)/gm, (full, num, word) => {
+    if (/^(?:Thông|Điều|Nghị|Luật|Quyết|Khoản|Điểm)\b/i.test(word)) return full;
+    if (full.includes(".")) return full;
+    return full.replace(/^Điều\s+(\d+[a-zA-Z]?)\s+/, `Điều ${num}. `);
+  });
   t = t.replace(/([^\n])(Điều\s+\d+[a-zA-Z]?\.\s)/g, (full, before, dieuPart, offset, str) => {
     const pre = str.slice(Math.max(0, offset - 40), offset + before.length);
     if (/khoản\s+\d+\s*$/i.test(pre) || /điểm\s+[a-zđ]\s*$/i.test(pre) || /tại\s+$/i.test(pre)) return full;
@@ -559,25 +563,62 @@ export function isStructuralDieuLine(line) {
     .match(/^Điều\s+(\d+[a-zA-Z]?)\.\s*(.*)$/);
   if (!dmMatch) return false;
   const rest = dmMatch[2].trim();
-  if (!rest) return false;
+  if (!rest) return true;
+  if (/^(?:Thông tư|Nghị định|Luật)\s*(?:số|\d)/i.test(rest)) return false;
+  if (/^Điều\s+\d/i.test(rest)) return false;
   if (/^(khoản|điểm)\s+\d/i.test(rest)) return false;
   return true;
+}
+
+/** True when a line starts a trailing phụ lục block (not an in-body cross-reference). */
+export function isStructuralPhuLucLine(line) {
+  const t = String(line || "").trim();
+  if (!t) return false;
+  if (/^PHỤ LỤC\s*$/i.test(t)) return true;
+  if (/^Phụ lục\s+một\s+số\b/i.test(t)) return true;
+  const m = t.match(/^(?:PHỤ LỤC|Phụ lục)\s+([IVXLCDM\d]+)\s*(.*)$/i);
+  if (!m) return false;
+  const rest = (m[2] || "").trim();
+  if (!rest) return true;
+  if (/^[-–—:.]/u.test(rest)) return true;
+  if (/^(BIỂU|MẪU|DANH MỤC|QUY ĐỊNH|BẢNG|MỤC LỤC)/i.test(rest)) return true;
+  return false;
+}
+
+function lastStructuralDieuIndex(normalized) {
+  let maxN = 0;
+  let lastIdx = -1;
+  for (const m of normalized.matchAll(/^Điều\s+(\d+)\./gm)) {
+    const n = parseInt(m[1], 10);
+    if (n >= maxN) {
+      maxN = n;
+      lastIdx = m.index ?? -1;
+    }
+  }
+  return lastIdx;
+}
+
+function findAppendixStartOffset(normalized) {
+  const afterLastDieu = lastStructuralDieuIndex(normalized);
+  const minFrom = afterLastDieu >= 0 ? afterLastDieu : Math.floor(normalized.length * 0.55);
+  const lines = normalized.split("\n");
+  let pos = 0;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (pos >= minFrom && isStructuralPhuLucLine(line)) {
+      return pos;
+    }
+    pos += line.length + 1;
+  }
+  return -1;
 }
 
 /** Main body + trailing phụ lục sections from plain text. */
 export function splitPhuLucPlain(text) {
   const prepped = fixTaxOcrPlain(text).replace(/([^\n])\s+(PHỤ LỤC)\b/gi, "$1\n$2");
   const normalized = normalizePlainLawText(prepped);
-  let plStart = -1;
-  const pl1 = normalized.search(/\n(?:PHỤ LỤC|Phụ lục)\s+I\b[^\n]*/im);
-  if (pl1 >= 0) plStart = pl1 + 1;
-  const cut = Math.floor(normalized.length * 0.35);
-  const tail = normalized.slice(plStart >= cut ? plStart : cut);
-  let rel = tail.search(/^(?:PHỤ LỤC|Phụ lục)\s+[IVXLCDM\d]+/im);
-  if (rel < 0) rel = tail.search(/^PHỤ LỤC\s*$/im);
-  if (rel < 0) rel = tail.search(/^Phụ lục\s+một\s+số\b/im);
-  if (rel < 0) return { body: normalized, phuLuc: [] };
-  const idx = (plStart >= cut ? plStart : cut) + rel;
+  const idx = findAppendixStartOffset(normalized);
+  if (idx < 0) return { body: normalized, phuLuc: [] };
   const body = normalized.slice(0, idx).trim();
   const appendixTail = normalized.slice(idx);
   const parts = appendixTail.split(
@@ -587,10 +628,8 @@ export function splitPhuLucPlain(text) {
   const seenPl = new Set();
   for (const chunk of parts) {
     const lines = chunk.trim().split("\n").map((l) => l.trim()).filter(Boolean);
+    if (!lines.length || !isStructuralPhuLucLine(lines[0])) continue;
     const m = chunk.trim().match(/^(?:PHỤ LỤC|Phụ lục)\s*([IVXLCDM\d]+)?\s*[-–—:.]?\s*(.*)$/im);
-    if (!m && !/^PHỤ LỤC/i.test(lines[0] || "")) {
-      if (!/^Phụ lục\s+một\s+số\b/i.test(lines[0] || "")) continue;
-    }
     const roman = (m?.[1] || (lines[0] === "PHỤ LỤC" ? "I" : "")).toUpperCase() || "I";
     const n = ROMAN[roman.toLowerCase()] || parseInt(roman, 10) || phuLuc.length + 1;
     const key = m ? roman : "I";

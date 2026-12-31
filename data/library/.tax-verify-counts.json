@@ -18,14 +18,14 @@
     "chapters": 9,
     "sourceUrl": "https://vanban.chinhphu.vn/?docid=220894&pageid=27160",
     "prefix": "/thue/quan-ly-thue/tt-89-2026/",
-    "phuLuc": 1
+    "phuLuc": 0
   },
   "nd-125-2020": {
     "expectedDieu": 47,
     "chapters": 5,
     "sourceUrl": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm",
     "prefix": "/thue/hoa-don-dien-tu/nd-125-2020/",
-    "phuLuc": 2
+    "phuLuc": 1
   },
   "nd-310-2025": {
     "expectedDieu": 4,
@@ -81,7 +81,7 @@
     "chapters": 0,
     "sourceUrl": "https://vanban.chinhphu.vn/?docid=219418&pageid=27160",
     "prefix": "/thue/thue-gtgt/nd-144-2026/",
-    "phuLuc": 0
+    "phuLuc": 1
   },
   "tt-69-2025": {
     "expectedDieu": 9,
@@ -151,14 +151,14 @@
     "chapters": 6,
     "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-320-2025-nd-cp-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-de-to-chuc-huong-dan-thi-hanh-luat-thue-thu-nhap-doanh-nghiep--186493",
     "prefix": "/thue/thue-tndn/nd-320-2025/",
-    "phuLuc": 1
+    "phuLuc": 0
   },
   "tt-20-2026": {
     "expectedDieu": 11,
     "chapters": 0,
     "sourceUrl": "https://vanban.chinhphu.vn/?docid=220112&pageid=27160",
     "prefix": "/thue/thue-tndn/tt-20-2026/",
-    "phuLuc": 1
+    "phuLuc": 0
   },
   "nd-141-2026": {
     "expectedDieu": 5,
@@ -207,7 +207,7 @@
     "chapters": 0,
     "sourceUrl": "https://vanban.chinhphu.vn/?docid=548616&pageid=27160",
     "prefix": "/thue/thue-xnk/nd-26-2023/",
-    "phuLuc": 1
+    "phuLuc": 0
   },
   "nd-108-2025": {
     "expectedDieu": 2,

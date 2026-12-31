@@ -1,4 +1,29 @@
 {
+  "tt-89-2026": {
+    "expectedDieu": 101,
+    "chapters": 9,
+    "ranges": [
+      { "roman": "I", "title": "Những quy định chung", "from": 1, "to": 6 },
+      { "roman": "II", "title": "Giao dịch điện tử trong quản lý thuế", "from": 7, "to": 16 },
+      { "roman": "III", "title": "Khai và nộp thuế, khoản thu khác", "from": 17, "to": 34 },
+      { "roman": "IV", "title": "Nộp thuế, khoản thu khác; gia hạn nộp; xử lý tiền thuế nộp thừa", "from": 35, "to": 44 },
+      { "roman": "V", "title": "Thủ tục hoàn thuế", "from": 45, "to": 64 },
+      { "roman": "VI", "title": "Miễn thuế, giảm thuế; nộp dần, khoanh, xóa nợ", "from": 65, "to": 86 },
+      { "roman": "VII", "title": "Kiểm tra thuế; kiểm tra, giám sát pháp luật thuế, phí, lệ phí", "from": 87, "to": 90 },
+      {
+        "roman": "VIII",
+        "title": "Kết nối trao đổi thông tin, dữ liệu trong TTHC thuế điện tử",
+        "from": 91,
+        "to": 94
+      },
+      {
+        "roman": "IX",
+        "title": "Một số vấn đề khác; điều khoản thi hành",
+        "from": 95,
+        "to": 101
+      }
+    ]
+  },
   "nd-252-2026": {
     "expectedDieu": 76,
     "chapters": 7,
