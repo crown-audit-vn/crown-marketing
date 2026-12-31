@@ -17,6 +17,7 @@ import {
   wc,
   supersededBanner,
 } from "./legal-import-common.mjs";
+import { regimeChapterTitleFromHtml } from "./legal-plain-text.mjs";
 
 /**
  * @param {object} opts
@@ -62,7 +63,7 @@ export async function importRegimeFromDocx(opts) {
 
   for (const ch of splitDocxChapters(html, prefix)) {
     const title =
-      ch.html.match(/<strong>\s*Chương\s+[^<]+<\/strong>/i)?.[0]?.replace(/<[^>]+>/g, "").trim() ||
+      regimeChapterTitleFromHtml(ch.html, ch.path) ||
       `Chương — ${ch.path.split("/").slice(-2, -1)[0]}`;
     const p = writePage(PAGES, {
       id: pathToId(ch.path),

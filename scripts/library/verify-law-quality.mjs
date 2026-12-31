@@ -11,6 +11,10 @@ import {
   countArticlesInHtml,
   LUAT_88_CHAPTERS,
   LUAT_67_CHAPTERS,
+  ND_17_CHAPTERS,
+  chapterBleedAtEnd,
+  duplicateChapterHeading,
+  chapterDisplayLabel,
 } from "./legal-plain-text.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -27,6 +31,12 @@ const REGIME_SCAN = [
   "ke-toan__che-do-ke-toan__tt133-2016",
   "ke-toan__che-do-ke-toan__tt200-2014",
   "ke-toan__che-do-ke-toan__tt202-2014",
+];
+
+const BLEED_SPECS = [
+  { prefix: "ke-toan__luat-ke-toan", specs: LUAT_88_CHAPTERS },
+  { prefix: "kiem-toan__luat-kiem-toan-doc-lap", specs: LUAT_67_CHAPTERS },
+  { prefix: "kiem-toan__nd-17-2012", specs: ND_17_CHAPTERS },
 ];
 
 let failures = 0;
@@ -72,8 +82,48 @@ for (const spec of LAW_PREFIXES) {
   );
 }
 
+for (const { prefix, specs } of BLEED_SPECS) {
+  const chapterPages = loadPages(prefix)
+    .filter((p) => /chuong-\d+\/?$/.test(p.path))
+    .sort((a, b) => {
+      const na = Number(a.path.match(/chuong-(\d+)/)?.[1] || 0);
+      const nb = Number(b.path.match(/chuong-(\d+)/)?.[1] || 0);
+      return na - nb;
+    });
+  for (let i = 0; i < chapterPages.length; i++) {
+    const p = chapterPages[i];
+    const html = p.contentHtml || "";
+    if (duplicateChapterHeading(html)) {
+      fail(`${p.path}: duplicated chapter / muc heading`);
+    }
+    const expectedLabel = chapterDisplayLabel(specs[i].roman, specs[i].title);
+    if (!p.title.startsWith(expectedLabel)) {
+      fail(`${p.path}: title should start with "${expectedLabel}"`);
+    }
+  }
+  for (let i = 0; i < chapterPages.length - 1; i++) {
+    const nextTitle = specs[i + 1]?.title;
+    if (chapterBleedAtEnd(chapterPages[i].contentHtml, nextTitle)) {
+      fail(`${chapterPages[i].path}: leaks next chapter title "${nextTitle}"`);
+    }
+  }
+}
+
 for (const prefix of REGIME_SCAN) {
   const pages = loadPages(prefix);
+  const chPages = pages.filter((p) => /chuong-\d+\/?$/.test(p.path));
+  for (const p of chPages) {
+    if (duplicateChapterHeading(p.contentHtml || "")) fail(`${p.path}: duplicated chapter heading`);
+    if (/\bChương\s+[IVXLC]+\s+-\s+[A-ZÀ-Ỵ]/.test(p.title || "")) {
+      fail(`${p.path}: title uses Title Case dash form`);
+    }
+    if (!/^Chương\s+[IVXLC]+\./.test(p.title || "")) {
+      fail(`${p.path}: title should use Chương Roman. sentence case`);
+    }
+    if (/\s(?:Và|Kế Toán|Kiểm Toán|Tổ Chức)\b/.test(p.title || "")) {
+      fail(`${p.path}: title uses odd Title Case`);
+    }
+  }
   const allHtml = pages.map((p) => p.contentHtml || "").join("\n");
   const ocr = findOcrGarbage(allHtml);
   if (ocr.length) fail(`regime ${prefix}: OCR patterns ${ocr.join(", ")}`);

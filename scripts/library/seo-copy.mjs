@@ -235,10 +235,20 @@ function titleLegal(page) {
     const topic = toSentenceCasePhrase(raw.replace(/^Mục\s+\d+\s*[-–—]\s*/i, ""));
     return `Mục ${mucNum} Phụ lục IV ${regime}: ${topic}`;
   }
-  const ch = raw.match(/^(Chương\s+[IVXLC]+)\s*[-–—]\s*(.+)$/i);
+  const lawChuong =
+    /\/(luat-ke-toan|luat-kiem-toan-doc-lap|nd-17-2012)\/chuong-\d+\//.test(path);
+  const chDot = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+?)(?:\s+—\s+|$)/i);
+  if (chDot && lawChuong) {
+    const doc = raw.split(/\s+—\s+/)[1]?.trim();
+    const head = `${chDot[1]}. ${toSentenceCasePhrase(chDot[2].trim())}`;
+    return doc ? `${head} — ${doc}` : head;
+  }
+  const ch = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+)$/i) || raw.match(/^(Chương\s+[IVXLC]+)\s*[-–—]\s*(.+)$/i);
   if (ch || path.includes("/chuong-")) {
-    const roman = ch ? ch[1] : raw.split(/\s*[-–—]\s*/)[0];
-    const topic = toSentenceCasePhrase(ch ? ch[2] : raw.replace(/^Chương\s+[IVXLC]+\s*[-–—]?\s*/i, ""));
+    const roman = ch ? ch[1] : raw.split(/\s*[.—–—]\s*/)[0];
+    const topicSource = ch ? ch[2].split(/\s+—\s+/)[0] : raw.replace(/^Chương\s+[IVXLC]+\s*[-–—.]?\s*/i, "");
+    const topic = toSentenceCasePhrase(topicSource);
+    if (ch && String(ch[0]).includes(".")) return `${roman}. ${topic}`;
     return `${roman} ${regime}: ${topic}`;
   }
   const pl = raw.match(/^(Phụ lục\s+[IVXLC\d]+)\s*[-–—]\s*(.+)$/i) || raw.match(/^(Phụ lục\s+\d+)\s*[-–—]\s*(.+)$/i);

@@ -36,6 +36,72 @@ export const OFFICIAL_DIEU_COUNTS = {
   "nd-90": 5,
 };
 
+export const ND_17_CHAPTERS = [
+  { roman: "I", title: "QUY ĐỊNH CHUNG" },
+  { roman: "II", title: "QUY ĐỊNH CỤ THỂ" },
+  { roman: "III", title: "TỔ CHỨC THỰC HIỆN" },
+];
+
+/** Vietnamese sentence case (GDLK-style topic labels). */
+export function vietnameseSentenceCase(s) {
+  const t = String(s || "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!t) return "";
+  const lower = t.toLowerCase();
+  return lower.charAt(0).toUpperCase() + lower.slice(1);
+}
+
+export function chapterDisplayLabel(roman, titleRaw) {
+  const r = String(roman).toUpperCase();
+  const topic = vietnameseSentenceCase(titleRaw);
+  return topic ? `Chương ${r}. ${topic}` : `Chương ${r}`;
+}
+
+export function normalizeRegimeChapterTitle(raw) {
+  const t = String(raw || "")
+    .replace(/<[^>]+>/g, "")
+    .trim();
+  const m = t.match(/^Chương\s+([IVXLCDM\d]+)\s*[-–—.:]\s*(.+)$/i);
+  if (m) return chapterDisplayLabel(m[1], m[2]);
+  const bare = t.match(/^Chương\s+([IVXLCDM\d]+)\s*$/i);
+  if (bare) return `Chương ${bare[1].toUpperCase()}`;
+  return t;
+}
+
+/** Mammoth TT133/200/202: `chuong_N` + `chuong_N_name` anchor pair. */
+export function regimeChapterTitleFromHtml(html, path) {
+  const n = path.match(/chuong-(\d+)/)?.[1];
+  if (n) {
+    const nameBlock = html.match(
+      new RegExp(`id="chuong_${n}_name"[^>]*>([\\s\\S]*?)(?=<p>|<a id=|id="dieu_|id="muc_)`, "i")
+    )?.[1];
+    const subtitle = nameBlock?.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    const headBlock = html.match(
+      new RegExp(`id="chuong_${n}"(?!_name)[^>]*>([\\s\\S]*?)(?=id="chuong_${n}_name"|id="dieu_|id="muc_|<p>)`, "i")
+    )?.[1];
+    const roman =
+      headBlock?.match(/Chương\s+([IVXLCDM]+)/i)?.[1] ||
+      html.match(/Chương\s+([IVXLCDM]+)/i)?.[1];
+    if (subtitle && roman) return chapterDisplayLabel(roman, subtitle);
+  }
+  const inline =
+    html.match(/<(?:strong|h1)>\s*(Chương\s+[IVXLCDM\d]+[^<]*)<\/(?:strong|h1)>/i)?.[1] ||
+    html.match(/Chương\s+[IVXLCDM\d]+\s*<\/h1>/i)?.[0]?.replace(/<[^>]+>/g, "").trim();
+  return normalizeRegimeChapterTitle(inline || "");
+}
+
+function titleKey(s) {
+  return String(s || "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toUpperCase();
+}
+
+function collectChapterLeakTitles(specs) {
+  return new Set((specs || []).map((c) => titleKey(c.title)));
+}
+
 function isStructuralLine(line) {
   const t = line.trim();
   if (!t) return true;
@@ -87,19 +153,34 @@ export function normalizePlainLawText(text) {
   return out.join("\n").replace(/\bLuậ t\b/g, "Luật");
 }
 
-function chapterHeading(roman, title) {
-  const t = title ? `. ${title}` : "";
-  return `Chương ${roman}${t}`;
+function stripTrailingChapterLeaks(text, leakTitles) {
+  if (!text || !leakTitles?.size) return text;
+  const lines = text.split("\n");
+  while (lines.length) {
+    const last = lines[lines.length - 1].trim();
+    if (!last) {
+      lines.pop();
+      continue;
+    }
+    if (leakTitles.has(titleKey(last))) {
+      lines.pop();
+      continue;
+    }
+    break;
+  }
+  return lines.join("\n").trim();
 }
 
-function splitArticles(text) {
+function splitArticles(text, options = {}) {
+  const leakTitles = collectChapterLeakTitles(options.knownChapterSpecs);
   const lines = text.split("\n");
   const articles = new Map();
   let curNum = null;
   let buf = [];
   const flush = () => {
     if (curNum != null && buf.length) {
-      articles.set(curNum, buf.join("\n").trim());
+      const joined = stripTrailingChapterLeaks(buf.join("\n").trim(), leakTitles);
+      articles.set(curNum, joined);
     }
     buf = [];
   };
@@ -111,6 +192,11 @@ function splitArticles(text) {
       buf = [line];
     } else if (curNum != null) {
       if (/^CHƯƠNG|^Chương\s+[IVX]/i.test(line)) continue;
+      if (leakTitles.has(titleKey(line))) {
+        flush();
+        curNum = null;
+        continue;
+      }
       buf.push(line);
     }
   }
@@ -121,19 +207,21 @@ function splitArticles(text) {
 /** Split law text into chapter bodies using canonical điều ranges. */
 export function splitLawByChapterSpec(text, specs) {
   const normalized = normalizePlainLawText(text);
-  const articles = splitArticles(normalized);
+  const leakTitles = collectChapterLeakTitles(specs);
+  const articles = splitArticles(normalized, { knownChapterSpecs: specs });
   const out = [];
   for (const spec of specs) {
-    const lines = [chapterHeading(spec.roman, spec.title)];
+    const label = chapterDisplayLabel(spec.roman, spec.title);
+    const lines = [label];
     for (let n = spec.from; n <= spec.to; n++) {
       const body = articles.get(n);
-      if (body) lines.push(body);
+      if (body) lines.push(stripTrailingChapterLeaks(body, leakTitles));
     }
     out.push({
       roman: spec.roman,
       num: ROMAN[spec.roman.toLowerCase()] || parseInt(spec.roman, 10),
-      title: chapterHeading(spec.roman, spec.title),
-      pageTitle: `Chương ${spec.roman} - ${titleCase(spec.title)}`,
+      title: label,
+      pageTitle: label,
       slug: `chuong-${chapterPathSlug(spec.roman)}`,
       text: lines.join("\n"),
     });
@@ -141,32 +229,60 @@ export function splitLawByChapterSpec(text, specs) {
   return out;
 }
 
-function titleCase(s) {
-  return s
-    .toLowerCase()
-    .replace(/(^|\s)\S/g, (c) => c.toUpperCase())
-    .replace(/\bKế Toán\b/g, "Kế toán")
-    .replace(/\bKiểm Toán\b/g, "Kiểm toán");
+function extractPlainChapterSubtitle(chunk) {
+  const lines = chunk
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean);
+  if (!lines.length) return "";
+  let i = 0;
+  if (/^(CHƯƠNG|Chương)\s+/i.test(lines[0])) i = 1;
+  const sub = [];
+  for (; i < lines.length; i++) {
+    const l = lines[i];
+    if (/^Mục\s+\d+/i.test(l)) break;
+    if (/^Điều\s+\d+/i.test(l)) break;
+    if (/^(CHƯƠNG|Chương)\s+/i.test(l)) break;
+    sub.push(l);
+  }
+  return sub.join(" ").trim();
+}
+
+function stripLeadingChapterHeader(chunk, subtitle) {
+  let rest = chunk.replace(/^(?:CHƯƠNG|Chương)\s+[IVXLCDM\d]+\s*/im, "").trim();
+  if (subtitle) {
+    const subRe = new RegExp(
+      `^${subtitle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+")}\\s*`,
+      "im"
+    );
+    rest = rest.replace(subRe, "").trim();
+  }
+  return rest;
 }
 
 /** Split doc.txt with inline CHƯƠNG markers (NĐ 17). */
-export function splitChaptersPlainNormalized(text) {
+export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS) {
   const normalized = normalizePlainLawText(text);
+  const leakTitles = collectChapterLeakTitles(chapterHints);
   const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+[IVXLCDM\d]+)/im);
   const chunks = parts.filter((p) => /^(?:CHƯƠNG|Chương)/im.test(p.trim()));
   return chunks.map((chunk, i) => {
-    const head = chunk.match(/^(?:CHƯƠNG|Chương)\s+([IVXLCDM\d]+)\s*([\s\S]*?)(?=\nĐiều|\n\d+\.|\n*$)/i);
-    const roman = head?.[1] || INT_TO_ROMAN[i + 1] || String(i + 1);
-    let subtitle = (head?.[2] || "").replace(/\n/g, " ").trim();
-    if (!subtitle) subtitle = chunk.split("\n").slice(1, 3).join(" ").trim();
-    const title = chapterHeading(roman, subtitle.toUpperCase());
-    const body = chunk.replace(/^(?:CHƯƠNG|Chương)\s+[IVXLCDM\d]+\s*/i, "").trim();
-    const full = `${title}\n${body}`;
+    const roman =
+      chunk.match(/^(?:CHƯƠNG|Chương)\s+([IVXLCDM\d]+)/im)?.[1] ||
+      chapterHints[i]?.roman ||
+      INT_TO_ROMAN[i + 1] ||
+      String(i + 1);
+    const hintTitle = chapterHints.find((c) => c.roman === roman)?.title;
+    const subtitleRaw = extractPlainChapterSubtitle(chunk) || hintTitle || "";
+    const label = chapterDisplayLabel(roman, subtitleRaw);
+    let body = stripLeadingChapterHeader(chunk, subtitleRaw);
+    body = stripTrailingChapterLeaks(body, leakTitles);
+    const full = `${label}\n${body}`;
     return {
       roman,
       num: ROMAN[roman.toLowerCase()] || i + 1,
-      title,
-      pageTitle: `Chương ${roman} - ${titleCase(subtitle || "")}`,
+      title: label,
+      pageTitle: label,
       slug: `chuong-${chapterPathSlug(roman)}`,
       text: full,
     };
@@ -183,9 +299,22 @@ export function plainLawTextToHtml(text, opts = {}) {
     html += `<p>${esc(paraBuf.join(" ").replace(/\s+/g, " "))}</p>`;
     paraBuf = [];
   };
-  for (const raw of lines) {
+  for (let li = 0; li < lines.length; li++) {
+    const raw = lines[li];
     const line = raw.trim();
     if (!line) continue;
+    const mucOnly = line.match(/^Mục\s+(\d+)\s*$/i);
+    if (mucOnly) {
+      const next = lines[li + 1]?.trim() || "";
+      if (next && !/^Điều\s+|^Mục\s+|^Chương\s+|^CHƯƠNG\s+/i.test(next)) {
+        flushPara();
+        const n = mucOnly[1];
+        const label = `Mục ${n}. ${vietnameseSentenceCase(next)}`;
+        html += `<h3 id="muc-${n}">${esc(label)}</h3>`;
+        li += 1;
+        continue;
+      }
+    }
     const ch =
       line.match(/^Chương\s+([IVXLCDM]+)\.\s*(.+)$/i) ||
       line.match(/^CHƯƠNG\s+([IVXLCDM]+)\s*(.*)$/i);
@@ -193,7 +322,7 @@ export function plainLawTextToHtml(text, opts = {}) {
       flushPara();
       const roman = ch[1].toUpperCase();
       const rest = ch[2]?.trim();
-      const label = rest ? `Chương ${roman}. ${rest}` : `Chương ${roman}`;
+      const label = chapterDisplayLabel(roman, rest || "");
       html += `<h2 id="chuong-${chapterPathSlug(roman)}">${esc(label)}</h2>`;
       continue;
     }
@@ -336,4 +465,29 @@ export function findOcrGarbage(html) {
     if (re.test(html)) hits.push(re.source);
   }
   return hits;
+}
+
+/** Plain text tail must not contain the next chapter's canonical title (uppercase line). */
+export function chapterBleedAtEnd(contentHtml, nextChapterTitle) {
+  if (!nextChapterTitle) return false;
+  const plain = (contentHtml || "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const key = titleKey(nextChapterTitle);
+  return titleKey(plain).endsWith(key);
+}
+
+/** After chuong h2, duplicate subtitle block (e.g. ALL CAPS line repeated before Mục). */
+export function duplicateChapterHeading(html) {
+  const h2 = html.match(/<h2 id="chuong-[^"]+">([^<]+)<\/h2>/i);
+  if (!h2) return false;
+  const topic = h2[1].replace(/^Chương\s+[IVXLCDM]+\.\s*/i, "").trim();
+  if (!topic) return false;
+  const rest = html.slice(html.indexOf(h2[0]) + h2[0].length, html.indexOf("<h2", html.indexOf(h2[0]) + 1));
+  const topicUpper = titleKey(topic);
+  if (new RegExp(`<p>\\s*${topicUpper.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i").test(rest)) return true;
+  const dupMuc = rest.match(/<h3[^>]*>Mục\s+\d+[^<]*<\/h3>\s*<p>\s*([^<]{12,})/i);
+  if (dupMuc && titleKey(dupMuc[1]) === topicUpper) return true;
+  return false;
 }
