@@ -4,23 +4,43 @@
   "ignoreCommand": "bash ../../scripts/should-build.sh",
   "redirects": [
     {
-      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-2/:path*",
-      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/:path*",
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-2",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/",
       "permanent": true
     },
     {
-      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-3/:path*",
-      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/:path*",
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-2/",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/",
       "permanent": true
     },
     {
-      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-4/:path*",
-      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/:path*",
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-3",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/",
       "permanent": true
     },
     {
-      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-5/:path*",
-      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/:path*",
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-3/",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-4",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-4/",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-5",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-5/",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/",
       "permanent": true
     }
   ],

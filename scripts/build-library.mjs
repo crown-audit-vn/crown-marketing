@@ -650,11 +650,25 @@ function main() {
   cpSync(join(DATA, "images"), join(OUT, "images"), { recursive: true });
 
   const nd255Base = "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026";
-  const gdlkToKhaiRedirects = [2, 3, 4, 5].map((n) => ({
-    source: `${nd255Base}/to-khai/phu-luc-${n}/:path*`,
-    destination: `${nd255Base}/phu-luc-${n}/:path*`,
-    permanent: true,
-  }));
+  // Old Kreston-style URLs for the tờ khai appendices 2–5 point to the main phụ lục pages.
+  // Literal sources (with and without trailing slash) so Vercel matches them with trailingSlash: true.
+  const gdlkToKhaiRedirects = [2, 3, 4, 5].flatMap((n) => {
+    const from = `${nd255Base}/to-khai/phu-luc-${n}`;
+    const to = `${nd255Base}/phu-luc-${n}/`;
+    return [
+      { source: from, destination: to, permanent: true },
+      { source: `${from}/`, destination: to, permanent: true },
+    ];
+  });
+  // Static fallback pages at the old URLs, in case the platform redirect is not applied.
+  const roman = ["", "I", "II", "III", "IV", "V"];
+  for (const n of [2, 3, 4, 5]) {
+    const to = `${nd255Base}/phu-luc-${n}/`;
+    const label = `Phụ lục ${roman[n]} Nghị định 255/2026/NĐ-CP`;
+    const dir = join(OUT, ...`${nd255Base}/to-khai/phu-luc-${n}`.split("/").filter(Boolean));
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "index.html"), `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${label} | Crown</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://library.crown.com.vn${to}"><meta http-equiv="refresh" content="0;url=${to}"><script>location.replace(${JSON.stringify(to)})</script></head><body><h1>${label}</h1><p>Trang đã chuyển tới <a href="${to}">${label}</a>.</p></body></html>`);
+  }
 
   writeFileSync(join(OUT, "vercel.json"), JSON.stringify({
     cleanUrls: true,
