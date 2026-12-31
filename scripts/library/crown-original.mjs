@@ -59,7 +59,7 @@ ${wrapHubList({
   rowsHtml: [
     { href: "/ke-toan/", title: "Kế toán", subtitle: "Chế độ TT99, VAS, hệ thống tài khoản, thuật ngữ", standardCode: "KT" },
     { href: "/kiem-toan/", title: "Kiểm toán", subtitle: "VSA, VSQC 1 và chuẩn mực liên quan", standardCode: "KTO" },
-    { href: "/giao-dich-lien-ket/", title: "Giao dịch liên kết", subtitle: "Quy định giá chuyển nhượng — nội dung sắp có", standardCode: "GLK" },
+    { href: "/giao-dich-lien-ket/", title: "Giao dịch liên kết", subtitle: "Nghị định 255/2026, Thông tư 95/2026", standardCode: "GLK" },
   ]
     .map((it) => hubListRow({ ...it, omitMeta: false, variant: "compact" }))
     .join(""),
@@ -193,11 +193,32 @@ ${buildGroupedHubList([
 
     case "giao-dich-lien-ket":
       bodyHtml = `<section class="crown-block hub-outline"><h1>Giao dịch liên kết &amp; giá chuyển nhượng</h1>
+<p class="muted">Tra cứu toàn văn Nghị định 255/2026/NĐ-CP và Thông tư 95/2026/TT-BTC về giao dịch liên kết, hồ sơ xác định giá và tờ khai kèm theo.</p>
 <nav class="outline-tree"><ul>
-  <li><span class="badge-soon">Sắp có</span> Nghị định, thông tư hướng dẫn</li>
-  <li><span class="badge-soon">Sắp có</span> Hồ sơ xác định giá</li>
-</ul></nav>
-<p class="muted">Dịch vụ tư vấn: <a href="https://tax.crown.com.vn/" rel="noopener noreferrer">Crown Tax</a> · <a href="https://audit.crown.com.vn/" rel="noopener noreferrer">Crown Audit</a></p></section>`;
+  <li><a href="/giao-dich-lien-ket/nghi-dinh-thong-tu/">Nghị định &amp; Thông tư hướng dẫn</a> — NĐ 255/2026, TT 95/2026</li>
+</ul></nav></section>`;
+      break;
+
+    case "giao-dich-lien-ket__nghi-dinh-thong-tu":
+      bodyHtml = `<section class="crown-block"><h1>Nghị định &amp; Thông tư giao dịch liên kết</h1>
+<p>Văn bản hiện hành về khai báo, hồ sơ và xác định giá giao dịch liên kết:</p>
+${buildGroupedHubList([
+        {
+          title: "Văn bản quy phạm",
+          items: [
+            {
+              code: "NĐ 255",
+              title: "Nghị định 255/2026/NĐ-CP",
+              href: "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/",
+            },
+            {
+              code: "TT 95",
+              title: "Thông tư 95/2026/TT-BTC",
+              href: "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/",
+            },
+          ],
+        },
+      ])}</section>`;
       break;
 
     case "ke-toan__che-do-ke-toan__tt99-2025__so-sanh-tt200":

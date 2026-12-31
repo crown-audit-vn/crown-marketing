@@ -100,7 +100,7 @@ html.js:not(.tree-restored) .tree .nodes,html.js:not(.tree-restored) .tree > .ac
   white-space:normal;line-height:1.35;
 }
 .acc-list .it.tree-nav .n{flex-shrink:0;margin-top:1px}
-.tree .row a.tree-nav.cur,.tree .row a.tree-nav.on{border-radius:0 8px 8px 0}
+.tree .row a.tree-nav.cur,.tree .row a.tree-nav.on{border-radius:8px}
 .tree .row a.tree-nav .lbl,.tree .row .lbl{
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;line-height:1.35;
 }

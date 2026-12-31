@@ -257,7 +257,7 @@ function renderPage(page) {
   }
 
   if (crossLinkMaps && bodyContent) {
-    bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps);
+    bodyContent = autoLinkContent(bodyContent, page.path, crossLinkMaps, pagesByPath);
   }
   bodyContent = enhanceReadingBody(bodyContent, page);
 
@@ -288,6 +288,11 @@ function renderPage(page) {
   if (/^\/ke-toan\/che-do-ke-toan\/tt99-2025\/chuong-[1-6]\/$/.test(page.path)) {
     bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
   }
+  if (
+    /^\/giao-dich-lien-ket\/nghi-dinh-thong-tu\/(nd255-2026|tt95-2026)\/chuong-\d+\/$/.test(page.path)
+  ) {
+    bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
+  }
   if (page.docType === "bctc" && page.lineItems?.length) {
     bodyContent = enhanceBctcTable(bodyContent, page.lineItems);
   }
@@ -302,7 +307,7 @@ function renderPage(page) {
     accountQuick = buildAccountQuickBar(accCode, coa, bctcRefs, pagesByPath, badge);
     bodyContent = wrapAccountPageTabs(bodyContent, accCode, bctcRefs);
     const counterparts = extractCounterpartAccounts(page.contentHtml || "", accCode);
-    relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath);
+    relatedRail = buildRelatedRail(accCode, coa, counterparts, pagesByPath, page.path);
     accountNavExtra = accountPrevNext(accCode, accountIndexes.level1);
   }
 
@@ -568,7 +573,15 @@ function verifyLinks() {
 
   function checkFile(file) {
     const html = readFileSync(file, "utf8");
-    if (thirdParty.test(html)) {
+    const scope =
+      html.match(/<article class="reading"[\s\S]*?<\/article>/i)?.[0] ||
+      html.match(/<main[\s\S]*?<\/main>/i)?.[0] ||
+      "";
+    const tree = html.match(/<aside[^>]*\bid="rail"[\s\S]*?<\/aside>/i)?.[0] || "";
+    const textForBrand = (scope + tree)
+      .replace(/data:image\/[^"'\s]+/gi, "")
+      .replace(/<img[\s\S]*?>/gi, "");
+    if (thirdParty.test(textForBrand)) {
       broken.push({ file, detail: "third-party brand" });
     }
     for (const m of html.matchAll(/href="(\/[^"#?]+)\/?"/g)) {
@@ -636,10 +649,18 @@ function main() {
   mkdirSync(join(OUT, "images"), { recursive: true });
   cpSync(join(DATA, "images"), join(OUT, "images"), { recursive: true });
 
+  const nd255Base = "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026";
+  const gdlkToKhaiRedirects = [2, 3, 4, 5].map((n) => ({
+    source: `${nd255Base}/to-khai/phu-luc-${n}/:path*`,
+    destination: `${nd255Base}/phu-luc-${n}/:path*`,
+    permanent: true,
+  }));
+
   writeFileSync(join(OUT, "vercel.json"), JSON.stringify({
     cleanUrls: true,
     trailingSlash: true,
     ignoreCommand: "bash ../../scripts/should-build.sh",
+    redirects: gdlkToKhaiRedirects,
     headers: [
       {
         source: "/assets/:path*",

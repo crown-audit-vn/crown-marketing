@@ -138,7 +138,12 @@ function promoteLegalH1(html, page) {
     return out;
   }
   if (page.docType === "legal_full") {
-    return setUiH1(html, page);
+    let out = setUiH1(html, page);
+    out = out.replace(/<h1([^>]*)>([\s\S]*?)<\/h1>/gi, (full, attrs, inner) => {
+      if (/doc-page-title/.test(attrs)) return full;
+      return `<h2${attrs}>${inner}</h2>`;
+    });
+    return out;
   }
   if (page.docType === "voucher" || page.docType === "book") {
     let out = setUiH1(html, page);

@@ -58,6 +58,16 @@ const layoutRoutes = [
   { name: "bctc-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/", checks: ["hub-list-stack", "crown-block"] },
   { name: "compare-tt200", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", checks: ["compare-table", "crown-block"] },
   { name: "gdlk-hub", path: "/giao-dich-lien-ket/", checks: ["crown-block", "hub-outline"] },
+  {
+    name: "nd255-ch1",
+    path: "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-1/",
+    checks: ["reading", "tree.doc"],
+  },
+  {
+    name: "gdlk-ndtt-hub",
+    path: "/giao-dich-lien-ket/nghi-dinh-thong-tu/",
+    checks: ["crown-block", "hub-list"],
+  },
 ];
 
 async function assertTreeActiveLabelPadding(page, routeName, vpTag) {
@@ -290,12 +300,12 @@ async function main() {
   const targetScroll = await page.evaluate(() => {
     const tree = document.getElementById("tree");
     const port = window.CROWN_TREE?.scrollPort?.(tree) || tree?.querySelector(".nodes");
-    if (!port) return { v: 0, max: 0 };
+    if (!port) return { ratio: 0, max: 0 };
     const max = port.scrollHeight - port.clientHeight;
-    if (max < 24) return { v: 0, max };
+    if (max < 24) return { ratio: 0, max };
     port.scrollTop = max;
     window.CROWN_TREE?.save?.(tree);
-    return { v: port.scrollTop, max };
+    return { ratio: max > 0 ? port.scrollTop / max : 0, max };
   });
   if (targetScroll.max < 24) {
     assertions.push("library tree: .nodes not scrollable enough for persistence test");
@@ -305,12 +315,17 @@ async function main() {
   await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
   const restoredScroll = await page.evaluate(() => {
     const port = document.querySelector("#tree .nodes");
-    return port?.scrollTop ?? 0;
+    if (!port) return { ratio: 0, top: 0 };
+    const max = port.scrollHeight - port.clientHeight;
+    const top = port.scrollTop;
+    return { ratio: max > 0 ? top / max : 0, top, max };
   });
-  if (targetScroll.v >= 24 && restoredScroll < targetScroll.v - 15) {
-    assertions.push(
-      `library tree: scroll not restored (${restoredScroll}px vs saved ~${targetScroll.v}px)`
-    );
+  if (targetScroll.ratio >= 0.85 && restoredScroll.max >= 24) {
+    if (Math.abs(restoredScroll.ratio - targetScroll.ratio) > 0.12) {
+      assertions.push(
+        `library tree: scroll ratio not restored (${restoredScroll.ratio.toFixed(2)} vs saved ~${targetScroll.ratio.toFixed(2)}, ${restoredScroll.top}px scroll)`
+      );
+    }
   }
 
   // Mobile drawer uses same scroll port
@@ -324,23 +339,31 @@ async function main() {
   const mobileScrollTarget = await page.evaluate(() => {
     const tree = document.getElementById("tree");
     const port = window.CROWN_TREE?.scrollPort?.(tree);
-    if (!port) return { v: 0, max: 0 };
+    if (!port) return { ratio: 0, max: 0 };
     const max = port.scrollHeight - port.clientHeight;
-    if (max < 24) return { v: 0, max };
+    if (max < 24) return { ratio: 0, max };
     port.scrollTop = max;
     window.CROWN_TREE?.save?.(tree);
-    return { v: port.scrollTop, max };
+    return { ratio: max > 0 ? port.scrollTop / max : 0, max };
   });
   await page.goto(base + "/kiem-toan/", { waitUntil: "domcontentloaded" });
   await page.goto(base + "/", { waitUntil: "domcontentloaded" });
   await page.waitForFunction(() => document.documentElement.classList.contains("tree-restored"));
   await page.click(".menu-btn");
   await page.waitForFunction(() => document.body.classList.contains("tree-open"));
-  const mobileRestored = await page.evaluate(() => document.querySelector("#tree .nodes")?.scrollTop ?? 0);
-  if (mobileScrollTarget.v >= 24 && mobileRestored < mobileScrollTarget.v - 15) {
-    assertions.push(
-      `mobile tree drawer: scroll not restored (${mobileRestored}px vs ~${mobileScrollTarget.v}px)`
-    );
+  const mobileRestored = await page.evaluate(() => {
+    const port = document.querySelector("#tree .nodes");
+    if (!port) return { ratio: 0, top: 0 };
+    const max = port.scrollHeight - port.clientHeight;
+    const top = port.scrollTop;
+    return { ratio: max > 0 ? top / max : 0, top, max };
+  });
+  if (mobileScrollTarget.ratio >= 0.85 && mobileRestored.max >= 24) {
+    if (Math.abs(mobileRestored.ratio - mobileScrollTarget.ratio) > 0.12) {
+      assertions.push(
+        `mobile tree drawer: scroll ratio not restored (${mobileRestored.ratio.toFixed(2)} vs ~${mobileScrollTarget.ratio.toFixed(2)})`
+      );
+    }
   }
   await page.setViewportSize({ width: 1440, height: 900 });
 

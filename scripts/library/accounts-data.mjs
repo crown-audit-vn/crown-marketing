@@ -130,6 +130,15 @@ export function extractCounterpartAccounts(html, selfCode) {
   return [...found].sort().slice(0, 12);
 }
 
-export function accountHref(code) {
-  return `${TK_BASE}${code}/`;
+/** @param {string} code @param {string} [pagePath] @param {Map<string, unknown>} [pagesByPath] */
+export function accountHref(code, pagePath = "", pagesByPath = null) {
+  const regime = pagePath.match(/^(\/ke-toan\/che-do-ke-toan\/[^/]+\/)/)?.[1];
+  const candidates = regime ? [`${regime}tai-khoan/${code}/`, `${TK_BASE}${code}/`] : [`${TK_BASE}${code}/`];
+  if (pagesByPath) {
+    for (const h of candidates) {
+      if (pagesByPath.has(h)) return h;
+    }
+    return `${candidates[0]}`;
+  }
+  return candidates[0];
 }
