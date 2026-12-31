@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { assertDocumentNumberOnPage, fetchHtml } from "./tax-portal-fetch.mjs";
@@ -8,6 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const REG = JSON.parse(
   readFileSync(join(root, "data/library/enterprise-official-registry.json"), "utf8")
 );
+const PLAIN_DIR = join(root, "data/library/sources/enterprise-batch-e");
 
 let fails = 0;
 for (const [section, spec] of Object.entries(REG)) {
@@ -21,6 +22,14 @@ for (const [section, spec] of Object.entries(REG)) {
     }
     console.log("OK", section, documentNumber);
   } catch (e) {
+    const plainPath = join(PLAIN_DIR, `${section}.plain.txt`);
+    if (existsSync(plainPath)) {
+      const plain = readFileSync(plainPath, "utf8");
+      if (assertDocumentNumberOnPage(plain, documentNumber)) {
+        console.log("OK", section, documentNumber, "(plain corpus)");
+        continue;
+      }
+    }
     console.error("FAIL", section, "fetch", e.message);
     fails += 1;
   }

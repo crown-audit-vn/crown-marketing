@@ -1,6 +1,6 @@
 {
   "luat-dn-vbhn-67": {
-    "expectedDieu": 136,
+    "expectedDieu": 218,
     "ranges": [
       {
         "roman": "I",
@@ -30,7 +30,37 @@
         "roman": "V",
         "title": ".",
         "from": 111,
-        "to": 136
+        "to": 176
+      },
+      {
+        "roman": "VI",
+        "title": ".",
+        "from": 177,
+        "to": 187
+      },
+      {
+        "roman": "VII",
+        "title": ".",
+        "from": 188,
+        "to": 193
+      },
+      {
+        "roman": "VIII",
+        "title": ".",
+        "from": 194,
+        "to": 197
+      },
+      {
+        "roman": "IX",
+        "title": ".",
+        "from": 198,
+        "to": 214
+      },
+      {
+        "roman": "X",
+        "title": ".",
+        "from": 3,
+        "to": 218
       }
     ]
   },
@@ -83,7 +113,7 @@
     "phuLuc": 4
   },
   "luat-dn-68-2014": {
-    "expectedDieu": 153,
+    "expectedDieu": 213,
     "ranges": [
       {
         "roman": "I",
@@ -113,7 +143,37 @@
         "roman": "V",
         "title": ".",
         "from": 110,
-        "to": 153
+        "to": 171
+      },
+      {
+        "roman": "VI",
+        "title": ".",
+        "from": 172,
+        "to": 182
+      },
+      {
+        "roman": "VII",
+        "title": ".",
+        "from": 183,
+        "to": 187
+      },
+      {
+        "roman": "VIII",
+        "title": ".",
+        "from": 188,
+        "to": 191
+      },
+      {
+        "roman": "IX",
+        "title": ".",
+        "from": 192,
+        "to": 207
+      },
+      {
+        "roman": "X",
+        "title": ".",
+        "from": 208,
+        "to": 213
       }
     ]
   },

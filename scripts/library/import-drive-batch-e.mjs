@@ -22,7 +22,7 @@ const PAGES = join(root, "data", "library", "pages");
 const SNIPPET = join(root, "data", "library", ".drive-batch-e-snippet.json");
 const VERIFY_EXTRA = join(root, "data", "library", ".enterprise-verify-counts.json");
 
-const VBHN_INTRO = `<p class="legal-source-note">Văn bản hợp nhất chính thức (67/VBHN-VPQH) hợp nhất Luật Doanh nghiệp 59/2020/QH14 với các luật sửa đổi 03/2022/QH15 và 76/2025/QH15. Văn bản gốc: <a href="https://vbpl.vn/van-ban/chi-tiet/luat-doanh-nghiep-so-59-2020-qh14--427301" rel="noopener">59/2020/QH14</a>, <a href="https://vbpl.vn/van-ban/chi-tiet/luat-so-03-2022-qh15--142866" rel="noopener">03/2022/QH15</a>, <a href="https://vbpl.vn/van-ban/chi-tiet/luat-so-76-2025-qh15--659899" rel="noopener">76/2025/QH15</a>.</p>`;
+const VBHN_INTRO = `<p class="legal-source-note">Văn bản hợp nhất chính thức (67/VBHN-VPQH) hợp nhất Luật Doanh nghiệp 59/2020/QH14 với các luật sửa đổi 03/2022/QH15 và 76/2025/QH15 (căn cứ và chú thích trong bản hợp nhất). Văn bản gốc: <a href="/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/">76/2025/QH15</a>.</p>`;
 
 const DT143_INTRO = `<p class="legal-source-note">Luật Đầu tư 143/2025/QH15 thay thế Luật Đầu tư 61/2020/QH14. Văn bản gốc: <a href="https://congbao.chinhphu.vn/van-ban/luat-so-143-2025-qh15-468703.htm" rel="noopener">Công báo điện tử</a>.</p>`;
 
@@ -39,6 +39,20 @@ const DOCS = [
       documentType: "Văn bản hợp nhất",
       status: "Còn hiệu lực",
       issuedDate: "15/08/2025",
+    },
+  },
+  {
+    prefix: "/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/",
+    section: "luat-dn-76-2025",
+    title: "Luật sửa đổi 76/2025/QH15 (Luật Doanh nghiệp)",
+    format: "plain",
+    enterpriseRel: "76_2025_QH15_659899.doc",
+    enterpriseFolder: "dn",
+    metadata: {
+      documentNumber: "76/2025/QH15",
+      documentType: "Luật",
+      status: "Còn hiệu lực",
+      issuedDate: "17/06/2025",
     },
   },
   {

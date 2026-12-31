@@ -50,7 +50,11 @@ for (const [section, reg] of Object.entries(REG)) {
       text = fixBrokenChapterHeaders(vbpl.text);
       officialDigital = vbpl.officialDigital;
     } else {
-      const portal = plainTextFromPortalPage(html, sourceUrl, join(WORK, section), section);
+      const portal = plainTextFromPortalPage(html, sourceUrl, join(WORK, section), section, {
+        mergeAllAttachments: !!reg.mergeAllAttachments,
+        preferDoc: !!reg.preferDoc,
+        preferPdf: !!reg.preferPdf,
+      });
       text = fixBrokenChapterHeaders(portal.text);
       attachmentUrl = portal.attachmentUrl;
       officialDigital = portal.officialDigital;

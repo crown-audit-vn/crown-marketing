@@ -254,7 +254,11 @@ export function extractPlainChapterSubtitle(chunk) {
 export function fixBrokenChapterHeaders(text) {
   return String(text || "")
     .replace(/Chương\s*\r?\n\s*([IVXLCDM]+)/gi, "Chương $1")
-    .replace(/^[ \t]+((?:CHƯƠNG|Chương)\s+[IVXLCDM]+)\s*$/gim, "$1.");
+    .replace(/^[ \t]+((?:CHƯƠNG|Chương)\s+[IVXLCDM]+)\s*$/gim, "$1.")
+    .replace(
+      /^(CHƯƠNG|Chương)\s+([IVXLCDM]+)\s*$/gim,
+      (_, lead, roman) => `${lead} ${roman}.`
+    );
 }
 
 function stripLeadingChapterHeader(chunk, subtitle) {
@@ -276,10 +280,14 @@ export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS
     ? normalizePlainLawText(raw)
     : normalizePlainLawText(fixTaxOcrPlain(raw));
   const leakTitles = collectChapterLeakTitles(chapterHints);
-  const chapterHdr =
-    /^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.\s*$/im;
-  const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.\s*$)/im);
-  const chunks = parts.filter((p) => chapterHdr.test(p.trim().split("\n")[0] || ""));
+  const chapterHdr = /^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\s*$/im;
+  const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\s*$)/im);
+  const chunks = parts.filter((p) => {
+    const first = (p.trim().split("\n")[0] || "").trim();
+    if (!chapterHdr.test(first)) return false;
+    if (/^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\s+\S/.test(first)) return false;
+    return true;
+  });
   return chunks.map((chunk, i) => {
     const arabic = chunk.match(/^(?:CHƯƠNG|Chương)\s+(\d+)\.?\b/im)?.[1];
     const roman =

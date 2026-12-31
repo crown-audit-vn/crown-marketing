@@ -2,10 +2,10 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 835,
+ "pageCount": 847,
  "countsByDocType": {
   "crown_original": 26,
-  "legal_full": 309,
+  "legal_full": 321,
   "bctc": 17,
   "voucher": 101,
   "account": 205,
@@ -3604,6 +3604,11 @@
           "docType": "legal_full"
          },
          {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-10/",
+          "title": "Chương X. Tổ chức thực hiện",
+          "docType": "legal_full"
+         },
+         {
           "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-2/",
           "title": "Chương II. Thành lập doanh nghiệp",
           "docType": "legal_full"
@@ -3622,8 +3627,34 @@
           "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-5/",
           "title": "Chương V. Công ty cổ phần",
           "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-6/",
+          "title": "Chương VI. Công ty hợp danh",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-7/",
+          "title": "Chương VII. Doanh nghiệp tư nhân",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-8/",
+          "title": "Chương VIII. Nhóm công ty",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-9/",
+          "title": "Chương IX. Tổ chức lại, giải thể và phá sản doanh nghiệp",
+          "docType": "legal_full"
          }
         ]
+       },
+       {
+        "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/",
+        "title": "Luật sửa đổi 76/2025/QH15 (Luật Doanh nghiệp)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/",
@@ -3633,6 +3664,11 @@
          {
           "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-1/",
           "title": "Chương I. Những quy định chung",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-10/",
+          "title": "Chương X. Điều khoản thi hành[9]",
           "docType": "legal_full"
          },
          {
@@ -3653,6 +3689,26 @@
          {
           "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-5/",
           "title": "Chương V. Công ty cổ phần",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-6/",
+          "title": "Chương VI. Công ty hợp danh",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-7/",
+          "title": "Chương VII. Doanh nghiệp tư nhân",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-8/",
+          "title": "Chương VIII. Nhóm công ty",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-9/",
+          "title": "Chương IX. Tổ chức lại, giải thể và phá sản doanh nghiệp",
           "docType": "legal_full"
          }
         ]
@@ -25008,7 +25064,7 @@
    "docType": "crown_original",
    "title": "Luật Doanh nghiệp",
    "metadata": null,
-   "wordCount": 48,
+   "wordCount": 57,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep.json"
   },
   {
@@ -25033,7 +25089,7 @@
     "status": "Còn hiệu lực",
     "issuedDate": "15/08/2025"
    },
-   "wordCount": 40,
+   "wordCount": 45,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67.json"
   },
   {
@@ -25048,7 +25104,7 @@
     "status": "Còn hiệu lực",
     "issuedDate": "15/08/2025"
    },
-   "wordCount": 6314,
+   "wordCount": 5763,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-1.json"
   },
   {
@@ -25063,7 +25119,7 @@
     "status": "Còn hiệu lực",
     "issuedDate": "15/08/2025"
    },
-   "wordCount": 8178,
+   "wordCount": 7546,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-2.json"
   },
   {
@@ -25078,7 +25134,7 @@
     "status": "Còn hiệu lực",
     "issuedDate": "15/08/2025"
    },
-   "wordCount": 14282,
+   "wordCount": 13794,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-3.json"
   },
   {
@@ -25093,7 +25149,7 @@
     "status": "Còn hiệu lực",
     "issuedDate": "15/08/2025"
    },
-   "wordCount": 7382,
+   "wordCount": 7302,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-4.json"
   },
   {
@@ -25108,8 +25164,113 @@
     "status": "Còn hiệu lực",
     "issuedDate": "15/08/2025"
    },
-   "wordCount": 8800,
+   "wordCount": 26998,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-5.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-6",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-6/",
+   "section": "luat-dn-vbhn-67",
+   "docType": "legal_full",
+   "title": "Chương VI. Công ty hợp danh",
+   "metadata": {
+    "documentNumber": "67/VBHN-VPQH",
+    "documentType": "Văn bản hợp nhất",
+    "status": "Còn hiệu lực",
+    "issuedDate": "15/08/2025"
+   },
+   "wordCount": 3508,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-6.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-7",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-7/",
+   "section": "luat-dn-vbhn-67",
+   "docType": "legal_full",
+   "title": "Chương VII. Doanh nghiệp tư nhân",
+   "metadata": {
+    "documentNumber": "67/VBHN-VPQH",
+    "documentType": "Văn bản hợp nhất",
+    "status": "Còn hiệu lực",
+    "issuedDate": "15/08/2025"
+   },
+   "wordCount": 1115,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-7.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-8",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-8/",
+   "section": "luat-dn-vbhn-67",
+   "docType": "legal_full",
+   "title": "Chương VIII. Nhóm công ty",
+   "metadata": {
+    "documentNumber": "67/VBHN-VPQH",
+    "documentType": "Văn bản hợp nhất",
+    "status": "Còn hiệu lực",
+    "issuedDate": "15/08/2025"
+   },
+   "wordCount": 1200,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-8.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-9",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-9/",
+   "section": "luat-dn-vbhn-67",
+   "docType": "legal_full",
+   "title": "Chương IX. Tổ chức lại, giải thể và phá sản doanh nghiệp",
+   "metadata": {
+    "documentNumber": "67/VBHN-VPQH",
+    "documentType": "Văn bản hợp nhất",
+    "status": "Còn hiệu lực",
+    "issuedDate": "15/08/2025"
+   },
+   "wordCount": 6085,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-9.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-10",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/chuong-10/",
+   "section": "luat-dn-vbhn-67",
+   "docType": "legal_full",
+   "title": "Chương X. Điều khoản thi hành[9]",
+   "metadata": {
+    "documentNumber": "67/VBHN-VPQH",
+    "documentType": "Văn bản hợp nhất",
+    "status": "Còn hiệu lực",
+    "issuedDate": "15/08/2025"
+   },
+   "wordCount": 2866,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-dn-vbhn-67__chuong-10.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-76-2025",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/",
+   "section": "luat-dn-76-2025",
+   "docType": "legal_full",
+   "title": "Luật sửa đổi 76/2025/QH15 (Luật Doanh nghiệp)",
+   "metadata": {
+    "documentNumber": "76/2025/QH15",
+    "documentType": "Luật",
+    "status": "Còn hiệu lực",
+    "issuedDate": "17/06/2025"
+   },
+   "wordCount": 3242,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-76-2025.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-76-2025__noi-dung",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-76-2025/noi-dung/",
+   "section": "luat-dn-76-2025",
+   "docType": "legal_full",
+   "title": "Luật sửa đổi 76/2025/QH15 (Luật Doanh nghiệp)",
+   "metadata": {
+    "documentNumber": "76/2025/QH15",
+    "documentType": "Luật",
+    "status": "Còn hiệu lực",
+    "issuedDate": "17/06/2025"
+   },
+   "wordCount": 3242,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-76-2025__noi-dung.json"
   },
   {
    "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014",
@@ -25204,8 +25365,88 @@
     "issuedDate": "26/11/2014",
     "replacedBy": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
    },
-   "wordCount": 16757,
+   "wordCount": 22359,
    "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-5.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-6",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-6/",
+   "section": "luat-dn-68-2014",
+   "docType": "legal_full",
+   "title": "Chương VI. Công ty hợp danh",
+   "metadata": {
+    "documentNumber": "68/2014/QH13",
+    "documentType": "Luật",
+    "status": "Hết hiệu lực",
+    "issuedDate": "26/11/2014",
+    "replacedBy": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
+   },
+   "wordCount": 3465,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-6.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-7",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-7/",
+   "section": "luat-dn-68-2014",
+   "docType": "legal_full",
+   "title": "Chương VII. Doanh nghiệp tư nhân",
+   "metadata": {
+    "documentNumber": "68/2014/QH13",
+    "documentType": "Luật",
+    "status": "Hết hiệu lực",
+    "issuedDate": "26/11/2014",
+    "replacedBy": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
+   },
+   "wordCount": 772,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-7.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-8",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-8/",
+   "section": "luat-dn-68-2014",
+   "docType": "legal_full",
+   "title": "Chương VIII. Nhóm công ty",
+   "metadata": {
+    "documentNumber": "68/2014/QH13",
+    "documentType": "Luật",
+    "status": "Hết hiệu lực",
+    "issuedDate": "26/11/2014",
+    "replacedBy": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
+   },
+   "wordCount": 1224,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-8.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-9",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-9/",
+   "section": "luat-dn-68-2014",
+   "docType": "legal_full",
+   "title": "Chương IX. Tổ chức lại, giải thể và phá sản doanh nghiệp",
+   "metadata": {
+    "documentNumber": "68/2014/QH13",
+    "documentType": "Luật",
+    "status": "Hết hiệu lực",
+    "issuedDate": "26/11/2014",
+    "replacedBy": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
+   },
+   "wordCount": 6516,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-9.json"
+  },
+  {
+   "id": "doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-10",
+   "path": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-68-2014/chuong-10/",
+   "section": "luat-dn-68-2014",
+   "docType": "legal_full",
+   "title": "Chương X. Tổ chức thực hiện",
+   "metadata": {
+    "documentNumber": "68/2014/QH13",
+    "documentType": "Luật",
+    "status": "Hết hiệu lực",
+    "issuedDate": "26/11/2014",
+    "replacedBy": "/doanh-nghiep-dau-tu/doanh-nghiep/luat-dn-vbhn-67/"
+   },
+   "wordCount": 1214,
+   "file": "pages/doanh-nghiep-dau-tu__doanh-nghiep__luat-68-2014__chuong-10.json"
   },
   {
    "id": "doanh-nghiep-dau-tu__dau-tu__luat-143-2025",

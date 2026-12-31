@@ -1,8 +1,13 @@
 {
   "luat-dn-vbhn-67": {
-    "expectedDieu": 136,
-    "chapters": 5,
+    "expectedDieu": 218,
+    "chapters": 10,
     "sourceUrl": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-45865.htm"
+  },
+  "luat-dn-76-2025": {
+    "expectedDieu": 3,
+    "chapters": 0,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-so-76-2025-qh15--659899"
   },
   "luat-dau-tu-143": {
     "expectedDieu": 52,
@@ -11,8 +16,8 @@
     "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-143-2025-qh15-468703.htm"
   },
   "luat-dn-68-2014": {
-    "expectedDieu": 153,
-    "chapters": 5,
+    "expectedDieu": 213,
+    "chapters": 10,
     "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-68-2014-qh13-15631.htm"
   },
   "luat-dau-tu-67-2014": {

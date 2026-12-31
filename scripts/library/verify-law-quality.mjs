@@ -224,10 +224,22 @@ if (existsSync(ENTERPRISE_VERIFY)) {
       if (plPages.length !== spec.phuLuc) fail(`enterprise ${section}: ${plPages.length} phụ lục, expected ${spec.phuLuc}`);
     }
     for (const cp of chapterPages) {
-      if (/ — Luật | — Nghị định | — Thông tư /i.test(cp.title || "")) {
+      if (/ — Luật | — Nghị định | — Thông tư | — VBHN/i.test(cp.title || "")) {
         fail(`enterprise ${section}: chapter title has doc suffix: ${cp.title}`);
       }
       if (/Chương\s+—\s+chuong/i.test(cp.title || "")) fail(`enterprise ${section}: placeholder chapter ${cp.path}`);
+      if (duplicateChapterHeading(cp.contentHtml || "")) {
+        fail(`enterprise ${section}: duplicated chapter heading ${cp.path}`);
+      }
+      if (/\bChương\s+[IVXLC]+\s+-\s+[A-ZÀ-Ỵ]/.test(cp.title || "")) {
+        fail(`enterprise ${section}: title uses Title Case dash form ${cp.path}`);
+      }
+      if (!/^Chương\s+[IVXLC]+\./.test(cp.title || "")) {
+        fail(`enterprise ${section}: title should use Chương Roman. sentence case ${cp.path}`);
+      }
+      if (/\bChương\s+[IVXLC]+\.\s*\.\s*$/.test(cp.title || "")) {
+        fail(`enterprise ${section}: empty chapter subtitle ${cp.path}`);
+      }
     }
     console.log(
       `OK enterprise ${section}: ${chapterPages.length || "—"} chapters, ${pages.length} pages, ${dieu.size} điều`

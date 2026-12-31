@@ -114,6 +114,17 @@ function extractPdfPlain(pdfPath) {
   const embedded = pdfEmbeddedText(pdfPath);
   const compact = embedded.replace(/\s/g, "");
   if (compact.length >= 800) return embedded;
+  const r = spawnSync(
+    "python3",
+    [
+      "-c",
+      "import pymupdf,sys; d=pymupdf.open(sys.argv[1]); print('\\n'.join(p.get_text() for p in d))",
+      pdfPath,
+    ],
+    { encoding: "utf8", maxBuffer: 48 * 1024 * 1024 }
+  );
+  const pymu = (r.stdout || "").replace(/\r/g, "");
+  if (pymu.replace(/\s/g, "").length >= 800) return pymu;
   throw new Error(`PDF has no embedded text (${compact.length} chars): ${pdfPath}`);
 }
 
@@ -139,16 +150,63 @@ function extractDocPlain(binPath) {
   throw new Error(`unsupported ${ext}`);
 }
 
-/** @returns {{ text: string, attachmentUrl: string | null, officialDigital: boolean }} */
-export function plainTextFromPortalPage(html, sourceUrl, workDir, section) {
+function dedupeAttachmentUrls(urls) {
+  const seen = new Set();
+  const out = [];
+  for (const u of urls) {
+    const key = u.split("?")[0].toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(u);
+  }
+  return out;
+}
+
+/**
+ * @param {string} html
+ * @param {string} sourceUrl
+ * @param {string} workDir
+ * @param {string} section
+ * @param {{ mergeAllAttachments?: boolean, preferDoc?: boolean, preferPdf?: boolean }} [opts]
+ */
+export function plainTextFromPortalPage(html, sourceUrl, workDir, section, opts = {}) {
   mkdirSync(workDir, { recursive: true });
-  const attachments = findAttachmentUrls(html);
+  let attachments = findAttachmentUrls(html);
   if (!attachments.length && /congbao\.chinhphu\.vn/i.test(sourceUrl)) {
     const m = html.match(/href="([^"]+\.(?:pdf|docx))"/i);
     if (m?.[1]) attachments.push(m[1]);
   }
   if (!attachments.length) {
     throw new Error(`${section}: no attachment on ${sourceUrl}`);
+  }
+  if (opts.mergeAllAttachments) {
+    attachments = dedupeAttachmentUrls(attachments);
+    if (opts.preferDoc) {
+      attachments = attachments.filter((u) => /\.docx?(\?|$)/i.test(u));
+    } else if (opts.preferPdf) {
+      attachments = attachments.filter((u) => /\.pdf(\?|$)/i.test(u) || /qh\d+pdf/i.test(u));
+    }
+    const parts = [];
+    const used = [];
+    for (let i = 0; i < attachments.length; i++) {
+      const attachmentUrl = attachments[i];
+      const ext = extname(attachmentUrl.split("?")[0]).toLowerCase() || ".pdf";
+      const bin = join(workDir, `${section}-part${i}${ext}`);
+      downloadBinary(attachmentUrl, bin);
+      const text = extractDocPlain(bin);
+      if (text.replace(/\s/g, "").length < 200) continue;
+      parts.push(text);
+      used.push(attachmentUrl);
+    }
+    if (!parts.length) {
+      throw new Error(`${section}: merge attachments produced no text`);
+    }
+    const merged = parts.join("\n\n");
+    return {
+      text: merged,
+      attachmentUrl: used.join(";"),
+      officialDigital: true,
+    };
   }
   let lastErr = null;
   for (const attachmentUrl of attachments) {

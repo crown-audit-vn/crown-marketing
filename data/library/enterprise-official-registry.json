@@ -1,7 +1,13 @@
 {
   "luat-dn-vbhn-67": {
     "documentNumber": "67/VBHN-VPQH",
-    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-45865.htm"
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-45865.htm",
+    "mergeAllAttachments": true,
+    "preferDoc": true
+  },
+  "luat-dn-76-2025": {
+    "documentNumber": "76/2025/QH15",
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-so-76-2025-qh15--659899"
   },
   "luat-dau-tu-143": {
     "documentNumber": "143/2025/QH15",
@@ -9,7 +15,9 @@
   },
   "luat-dn-68-2014": {
     "documentNumber": "68/2014/QH13",
-    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-68-2014-qh13-15631.htm"
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-68-2014-qh13-15631.htm",
+    "mergeAllAttachments": true,
+    "preferPdf": true
   },
   "luat-dau-tu-67-2014": {
     "documentNumber": "67/2014/QH13",
