@@ -5,7 +5,7 @@
     "format": "plain",
     "chapters": 8,
     "phuLuc": 0,
-    "dieu": 54,
+    "dieu": 53,
     "expectedDieu": 54
   },
   {
@@ -40,8 +40,8 @@
     "prefix": "/thue/hoa-don-dien-tu/nd-310-2025/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 0,
-    "dieu": 12,
+    "phuLuc": 1,
+    "dieu": 11,
     "expectedDieu": 12
   },
   {
@@ -50,7 +50,7 @@
     "format": "plain",
     "chapters": 2,
     "phuLuc": 0,
-    "dieu": 40,
+    "dieu": 39,
     "expectedDieu": 45
   },
   {
@@ -59,7 +59,7 @@
     "format": "plain",
     "chapters": 5,
     "phuLuc": 5,
-    "dieu": 8,
+    "dieu": 25,
     "expectedDieu": 25
   },
   {
@@ -68,7 +68,7 @@
     "format": "plain",
     "chapters": 4,
     "phuLuc": 0,
-    "dieu": 17,
+    "dieu": 18,
     "expectedDieu": 18
   },
   {
@@ -85,7 +85,7 @@
     "prefix": "/thue/thue-gtgt/nd-181-2025/",
     "format": "plain",
     "chapters": 4,
-    "phuLuc": 5,
+    "phuLuc": 1,
     "dieu": 40,
     "expectedDieu": 40
   },
@@ -104,7 +104,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 1,
-    "dieu": 5,
+    "dieu": 6,
     "expectedDieu": 6
   },
   {
@@ -113,7 +113,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 2,
-    "dieu": 8,
+    "dieu": 10,
     "expectedDieu": 10
   },
   {
@@ -197,7 +197,7 @@
     "title": "Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
     "prefix": "/thue/thue-tndn/nd-320-2025/",
     "format": "plain",
-    "chapters": 5,
+    "chapters": 6,
     "phuLuc": 0,
     "dieu": 26,
     "expectedDieu": 26
@@ -208,7 +208,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 0,
-    "dieu": 10,
+    "dieu": 11,
     "expectedDieu": 10
   },
   {
@@ -234,7 +234,7 @@
     "prefix": "/thue/thue-xnk/luat-vbhn-96-2026/",
     "format": "plain",
     "chapters": 5,
-    "phuLuc": 0,
+    "phuLuc": 1,
     "dieu": 23,
     "expectedDieu": 26
   },
@@ -253,8 +253,8 @@
     "prefix": "/thue/thue-xnk/nd-18-2021/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 2,
-    "dieu": 20,
+    "phuLuc": 1,
+    "dieu": 19,
     "expectedDieu": 20
   },
   {
@@ -326,11 +326,10 @@
   {
     "title": "Văn bản hợp nhất 33/2026/VBHN-TT-BTC — TT thuế tài nguyên",
     "prefix": "/thue/thue-tai-nguyen/vbhn-33-2026/",
-    "format": "docx",
-    "filePath": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế TTN/Văn-bản-hợp-nhất-33-2026-VBHN-TT-BTC.docx",
+    "format": "plain",
     "chapters": 5,
     "phuLuc": 0,
-    "dieu": 12,
+    "dieu": 13,
     "expectedDieu": 13
   },
   {

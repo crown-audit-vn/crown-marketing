@@ -334,7 +334,7 @@ const DOCS = [
     section: "vbhn-tt-33-2026",
     title: "Văn bản hợp nhất 33/2026/VBHN-TT-BTC — TT thuế tài nguyên",
     taxRel: "Thuế XNK, TTĐB, TTN/Thuế TTN/Văn-bản-hợp-nhất-33-2026-VBHN-TT-BTC.docx",
-    format: "docx",
+    format: "plain",
     metadata: { documentNumber: "33/2026/VBHN-TT-BTC", status: "Còn hiệu lực" },
   },
   {

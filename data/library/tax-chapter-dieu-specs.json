@@ -87,5 +87,48 @@
       { "roman": "VI", "title": "Kỳ tính thuế, khấu trừ, quyết toán, hoàn thuế", "from": 66, "to": 70 },
       { "roman": "VII", "title": "Điều khoản thi hành", "from": 71, "to": 71 }
     ]
+  },
+  "nd-254-2026": {
+    "expectedDieu": 39,
+    "chapters": 2,
+    "ranges": [
+      { "roman": "I", "title": "Quy định chung", "from": 1, "to": 5 },
+      { "roman": "II", "title": "Quy định về hóa đơn điện tử, chứng từ điện tử", "from": 6, "to": 39 }
+    ]
+  },
+  "nd-320-2025": {
+    "expectedDieu": 26,
+    "chapters": 6,
+    "ranges": [
+      { "roman": "I", "title": "Quy định chung", "from": 1, "to": 4 },
+      { "roman": "II", "title": "Căn cứ tính thuế", "from": 5, "to": 12 },
+      { "roman": "III", "title": "Thu nhập từ chuyển nhượng vốn, đầu tư chứng khoán", "from": 13, "to": 14 },
+      { "roman": "IV", "title": "Thu nhập từ chuyển nhượng bất động sản", "from": 15, "to": 17 },
+      { "roman": "V", "title": "Ưu đãi thuế thu nhập doanh nghiệp", "from": 18, "to": 23 },
+      { "roman": "VI", "title": "Điều khoản thi hành", "from": 24, "to": 26 }
+    ]
+  },
+  "luat-xnk-vbhn": {
+    "expectedDieu": 22,
+    "chapters": 5,
+    "phuLuc": 1,
+    "ranges": [
+      { "roman": "I", "title": "Những quy định chung", "from": 1, "to": 4 },
+      { "roman": "II", "title": "Căn cứ tính thuế, thời điểm tính thuế và biểu thuế", "from": 5, "to": 11 },
+      { "roman": "III", "title": "Thuế chống bán phá giá, thuế chống trợ cấp và thuế tự vệ", "from": 12, "to": 15 },
+      { "roman": "IV", "title": "Miễn thuế, giảm thuế, hoàn thuế", "from": 16, "to": 19 },
+      { "roman": "V", "title": "Điều khoản thi hành", "from": 20, "to": 22 }
+    ]
+  },
+  "vbhn-tt-33-2026": {
+    "expectedDieu": 13,
+    "chapters": 5,
+    "ranges": [
+      { "roman": "I", "title": "Những quy định chung", "from": 1, "to": 3 },
+      { "roman": "II", "title": "Căn cứ tính thuế", "from": 4, "to": 7 },
+      { "roman": "III", "title": "Khai thuế, nộp thuế", "from": 8, "to": 11 },
+      { "roman": "IV", "title": "Miễn, giảm thuế", "from": 12, "to": 12 },
+      { "roman": "V", "title": "Tổ chức thực hiện", "from": 13, "to": 13 }
+    ]
   }
 }
