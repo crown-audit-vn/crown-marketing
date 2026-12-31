@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế TNCN/109_2025_QH15_665870.docx.txt",
-  "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-thue-thu-nhap-ca-nhan-so-109-2025-qh15--187045"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=216495&pageid=27160",
+  "documentNumber": "109/2025/QH15",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế TNCN/109_2025_QH15_665870.docx",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế TNCN/109_2025_QH15_665870.docx.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:31:49.373Z"
 }

@@ -277,45 +277,17 @@ export function importTaxPlainPages({
   maxStructuralDieu = null,
   maxDieuNumber = null,
   expectedPhuLuc = null,
+  skipOcrFix = false,
 }) {
   const dieuHtmlOpts = {
     ...(maxStructuralDieu ? { maxStructuralDieu } : {}),
     ...(maxDieuNumber != null ? { maxDieuNumber } : {}),
   };
-  const fixed = fixTaxOcrPlain(text);
+  const fixed = skipOcrFix ? normalizePlainLawText(text) : fixTaxOcrPlain(text);
   let { body, phuLuc } = splitPhuLucPlain(fixed, {
     singlePhuLuc: expectedPhuLuc === 1,
+    ignoreAppendices: expectedPhuLuc == null || expectedPhuLuc === 0,
   });
-  if (expectedPhuLuc === 1 && !phuLuc.length && /Phụ lục\s+một\s+số/i.test(fixed)) {
-    const m = fixed.match(/Phụ lục\s+một\s+số[\s\S]{500,12000}/i);
-    if (m) {
-      phuLuc = [
-        {
-          n: 1,
-          roman: "I",
-          title: "Phụ lục I. Một số biểu mẫu",
-          text: m[0].trim(),
-        },
-      ];
-    }
-  }
-  if (section === "luat-xnk-vbhn" && expectedPhuLuc === 1 && !phuLuc.length) {
-    const bm = fixed.match(/(\n|^)(BIỂU THUẾ XUẤT KHẨU)\b/i);
-    if (bm) {
-      const idx = fixed.indexOf(bm[0]);
-      if (idx > 0) {
-        body = fixed.slice(0, idx).trim();
-        phuLuc = [
-          {
-            n: 1,
-            roman: "I",
-            title: "Phụ lục I — Biểu thuế xuất khẩu",
-            text: `Phụ lục I\n${fixed.slice(idx).trim()}`,
-          },
-        ];
-      }
-    }
-  }
   const chapters = chapterDieuRanges?.length
     ? splitLawByChapterSpec(body, chapterDieuRanges)
     : splitChaptersPlainNormalized(body);

@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import {
   OFFICIAL_DIEU_COUNTS,
   findOcrGarbage,
-  TAX_OCR_FAIL_PATTERNS,
+  scanTaxBodyOcrTokens,
   countArticlesInHtml,
   LUAT_88_CHAPTERS,
   LUAT_67_CHAPTERS,
@@ -129,10 +129,11 @@ if (existsSync(TAX_VERIFY)) {
         pages.find((p) => p.path === spec.prefix && (p.contentHtml || "").includes('id="dieu-'))?.contentHtml ||
         (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
     const dieu = new Set(countArticlesInHtml(bodyHtml));
-    for (const re of TAX_OCR_FAIL_PATTERNS) {
-      const plain = (bodyHtml + pages.map((p) => p.title).join(" ")).replace(/<[^>]+>/g, " ");
-      if (re.test(plain)) fail(`tax ${section}: OCR token ${re.source}`);
-    }
+    const plainBody = (bodyHtml + pages.map((p) => p.title).join(" "))
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ");
+    const ocrHits = scanTaxBodyOcrTokens(plainBody);
+    if (ocrHits.length) fail(`tax ${section}: OCR tokens: ${ocrHits.join(", ")}`);
     for (const pl of pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path))) {
       if (/Danh mục và biểu mẫu chứng từ kế toán/i.test(pl.title || "")) {
         fail(`tax ${section}: wrong TT99-style phụ lục title: ${pl.title}`);

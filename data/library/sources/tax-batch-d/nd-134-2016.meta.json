@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế XNK/134_2016_ND-CP_323602.docx.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=323602&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=186707&pageid=27160",
+  "documentNumber": "134/2016/NĐ-CP",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế XNK/134_2016_ND-CP_323602.docx",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế XNK/134_2016_ND-CP_323602.docx.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:32:36.860Z"
 }

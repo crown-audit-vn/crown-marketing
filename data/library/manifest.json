@@ -2,10 +2,10 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 777,
+ "pageCount": 784,
  "countsByDocType": {
   "crown_original": 23,
-  "legal_full": 254,
+  "legal_full": 261,
   "bctc": 17,
   "voucher": 101,
   "account": 205,
@@ -2732,11 +2732,6 @@
           "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-5/",
           "title": "Chương V. Điều khoản thi hành",
           "docType": "legal_full"
-         },
-         {
-          "path": "/thue/hoa-don-dien-tu/nd-125-2020/phu-luc-1/",
-          "title": "Phụ lục I — A2 hụ lụ : (sen) wầu sử dụng trong xử phạt vi phạm hành chính về thué, hóa đơn \\\\kobi theo ghi định số f£8/2020/nđ-cp. ñe»gy tỷ thốïg 10 năm 2020 của chính phủ) [mã | tênmẫubun |",
-          "docType": "legal_full"
          }
         ]
        },
@@ -2761,13 +2756,7 @@
         "path": "/thue/hoa-don-dien-tu/nd-310-2025/",
         "title": "Nghị định 310/2025/NĐ-CP (sửa NĐ 125/2020)",
         "docType": "legal_full",
-        "children": [
-         {
-          "path": "/thue/hoa-don-dien-tu/nd-310-2025/phu-luc-1/",
-          "title": "Phụ lục I. Một số biểu mẫu",
-          "docType": "legal_full"
-         }
-        ]
+        "children": []
        },
        {
         "path": "/thue/hoa-don-dien-tu/nd-310-2025/noi-dung/",
@@ -2912,7 +2901,7 @@
         "children": [
          {
           "path": "/thue/thue-gtgt/nd-144-2026/phu-luc-1/",
-          "title": "Phụ lục I — ` đá ca phám xuất khẩu là tài nguyên, khoáng sản (eu * svb hai thác chưa chế biến thành sản phảm khác. bà 2 j§) (kèm theo nghị định số 144/2026/nđ-cp v2. soàc 432 ngày 05 tháng 5 năm 2026 của chính phủ) vé s49 nên + s2 | mahang —-| mô tả hàng hoá —————__—__—___——— |chương25 — |muỗi; lưu huỳnh; đất và đá; thạch cao, vôi và xi măng _———k-__—__—_—— |2502.00.00 — |pirtsdtchwu nang — ——— ———tl__—————_—__ | |2s03.0aøø wu iruỳnh: các loại, trừ lưu huỳnh thăng hoa, lieu huỳnh kết tủa và tư) liubnh: dạng keo. s0 — [graphitynhin, _——_— —_— |2504.10.00. 25049090 ƒhoạihá, tt — | |các loại cát tự nhiên, đã hoặc chưa nhuộm màu, (rừ cát chứa kìm loại thuộc) |chương 26. l |3s05 00.00 10 |_ - đó! 0xit silic min và siêu mịn có kích thước hạt rừ 9ồum (micrô mép) trở uống, hàm lượng sio2 > 97,734, fe2o3 < 0,0304, độ âm < 0,3% [- - bột oxir silic mịn có kích thước hạt từ 500 _m (micromel) trở xuống, hàm 2205.000820 _ lương sịq2 > 99,354: fy2o3 <0,0134 đổ ẳm < 5% 2505.10.00.90. } - loại bác 250⁄2090 loamác tt — — — _——_k-_______———————— (thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đềo thô hoặc mới chỉ [được cắt, bằng cưa hoặc cách khác, thành khối hoặc tắm hình chữ nhật (kể| |cä hình vuông). 5061000 | thạcham —_—_——— ——__— —_—— —] |e506.2000_— | quanmg ——— ———— ———_—_———— l_——_———_— |2307.00.00 _—_—} iđắt sét khác (không kế đất sét trương nở thuộc nhóm 68.06), andalusite,j |kyanite và sillimanite, đã hoặc chưa nung; mullite; đất chịu lửa (chamotte)| |hoặc đất dinas. h |2508. 10.00. |2508.30.00. 2508.40 - đất sét khác: |2508 40.10. 25084090 |-lkoaimáe tt] j2508.50.00. (2508.60.00 — —e muilire |2508.70.00_—— “ˆ đắt chịu lửa hoặc đất đinas l——_l_—— |] mã hàng mô tả hàng hoá zan) : 23090000 |páphẩm —— —_—- __———— —@ tt] c———k—_—_——_——®* — psio — [mm phosphat tự nhiên, canxi phosphat nhôm tự nhiên và đá phấn cói ° chứa phosnhl 251010 — ˆì chưanghiền: ———_—__— _| [2510.10.10 —_ƒ - apatit (aparie —2310.1090 — ƒ- loại thác 51020 — — -đamghiếm — ——— tt | |2510.20.10.10 _ |-- - loại hạt mịn có kích thước nhỏ hơn hoặc bằng 0,23 mm 2510.20.10.20 _ |-- - loại hạt có kích thước trên 0,25 mm đến 1š mơ",
+          "title": "Phụ lục I",
           "docType": "legal_full"
          }
         ]
@@ -2973,7 +2962,27 @@
          },
          {
           "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-1/",
-          "title": "Phụ lục I",
+          "title": "Phụ lục I — Tài nguyên, khoáng sản khai thác chưa chế biến thành sản phẩm khác (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) mã hàng mô tả hàng hoá",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-2/",
+          "title": "Phụ lục II — Tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) mã hàng mô tả hàng hoá",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-3/",
+          "title": "Phụ lục III — Bảng kê hàng hóa bán cho khách xuất cảnh tại khu vực cách ly, cửa hàng miễn thuế (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) (01) tên doanh nghiệp: (02) mã số thuế: (03) cửa hàng/kho chứa hàng: (04) quốc gia/vùng lãnh thổ giao hàng: stt thông tin người mua hàng thông tin hàng hóa số hóa đơn ngày hóa đơn họ tên quốc tịch số hộ chiếu/số giấy thông hành/số giấy tờ có giá trị đi lại quốc tế ngày cấp tên hàng đơn vị tính số lượng trị giá (05) (06) (07) (08) (09) (10) (11) (12) (13) (14) (15) đại diện theo pháp luật của doanh nghiệp (ký tên và đóng dấu)",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-4/",
+          "title": "Phụ lục IV — Hoàn thuế đối với hàng hóa mua tại việt nam mang theo khi xuất cảnh của người nước ngoài, người việt nam định cư ở nước ngoài mang hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) việc hoàn thuế đối với trường hợp người nước ngoài, người việt nam định cư ở nước ngoài mang hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế mua hàng hóa tại việt nam và mang theo khi xuất cảnh quy định tại điều 33 nghị định này được thực hiện như sau:",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-5/",
+          "title": "Phụ lục V — Xác định tỷ trọng trị giá tài nguyên, khoáng sản và chi phí năng lượng trên giá thành sản phẩm (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) sản phẩm xuất khẩu là hàng hóa được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng trị giá tài nguyên, khoáng sản cộng với chi phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên.",
           "docType": "legal_full"
          }
         ]
@@ -3024,13 +3033,28 @@
         "path": "/thue/thue-tncn/luat-04-2007/",
         "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
         "docType": "legal_full",
-        "children": []
-       },
-       {
-        "path": "/thue/thue-tncn/luat-04-2007/noi-dung/",
-        "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
-        "docType": "legal_full",
-        "children": []
+        "children": [
+         {
+          "path": "/thue/thue-tncn/luat-04-2007/chuong-1/",
+          "title": "Chương I. Những quy định chung",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-tncn/luat-04-2007/chuong-2/",
+          "title": "Chương II. Căn cứ tính thuế đối với cá nhân cư trú",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-tncn/luat-04-2007/chuong-3/",
+          "title": "Chương III. Căn cứ tính thuế đối với cá nhân không cư trú",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-tncn/luat-04-2007/chuong-4/",
+          "title": "Chương IV. Điều khoản thi hành",
+          "docType": "legal_full"
+         }
+        ]
        },
        {
         "path": "/thue/thue-tncn/luat-109-2025/",
@@ -3110,13 +3134,28 @@
         "path": "/thue/thue-tncn/nd-65-2013/",
         "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
         "docType": "legal_full",
-        "children": []
-       },
-       {
-        "path": "/thue/thue-tncn/nd-65-2013/noi-dung/",
-        "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
-        "docType": "legal_full",
-        "children": []
+        "children": [
+         {
+          "path": "/thue/thue-tncn/nd-65-2013/chuong-1/",
+          "title": "Chương I. Những quy định chung",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-tncn/nd-65-2013/chuong-2/",
+          "title": "Chương II. Căn cứ tính thuế đối với cá nhân cư trú",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-tncn/nd-65-2013/chuong-3/",
+          "title": "Chương III. Căn cứ tính thuế đối với cá nhân không cư trú",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-tncn/nd-65-2013/chuong-4/",
+          "title": "Chương IV. Điều khoản thi hành",
+          "docType": "legal_full"
+         }
+        ]
        },
        {
         "path": "/thue/thue-tncn/tt-87-2026/",
@@ -3273,11 +3312,6 @@
           "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-5/",
           "title": "Chương V. Điều khoản thi hành",
           "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/luat-vbhn-96-2026/phu-luc-1/",
-          "title": "Phụ lục I — Biểu thuế xuất khẩu",
-          "docType": "legal_full"
          }
         ]
        },
@@ -3362,8 +3396,13 @@
         "docType": "legal_full",
         "children": [
          {
-          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-1/",
-          "title": "Phụ lục I — A và",
+          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-7/",
+          "title": "Phụ lục VII — A và",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-8/",
+          "title": "Phụ lục VIII — Danh mục sản phẩm nông sản chưa qua chế biến (kèm theo nghị định số 18/2021/nđ-cp ngày 11 tháng 3 năm 2021 của chính phủ) mã hàng mô tả hàng hóa ghi chú",
           "docType": "legal_full"
          }
         ]
@@ -3405,7 +3444,7 @@
         "children": [
          {
           "path": "/thue/thue-xnk/nd-73-2025/phu-luc-1/",
-          "title": "Phụ lục I — Sửa đổi, bổ sung mức thuế suất thuế nhập khẩu ưu đãi của một số mặt hàng tại",
+          "title": "Phụ lục I — Phụ lục",
           "docType": "legal_full"
          }
         ]
@@ -3454,13 +3493,7 @@
         "path": "/thue/thue-ttdb/nd-360-2025/",
         "title": "Nghị định 360/2025/NĐ-CP (chi tiết Luật Thuế TTĐB)",
         "docType": "legal_full",
-        "children": [
-         {
-          "path": "/thue/thue-ttdb/nd-360-2025/phu-luc-1/",
-          "title": "Phụ lục I",
-          "docType": "legal_full"
-         }
-        ]
+        "children": []
        },
        {
         "path": "/thue/thue-ttdb/nd-360-2025/noi-dung/",
@@ -23028,7 +23061,7 @@
    "docType": "legal_full",
    "title": "Chương I. Quy định chung",
    "metadata": null,
-   "wordCount": 5087,
+   "wordCount": 4493,
    "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__chuong-1.json"
   },
   {
@@ -23068,18 +23101,8 @@
    "docType": "legal_full",
    "title": "Chương V. Điều khoản thi hành",
    "metadata": null,
-   "wordCount": 1265,
+   "wordCount": 5230,
    "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__chuong-5.json"
-  },
-  {
-   "id": "thue__hoa-don-dien-tu__nd-125-2020__phu-luc-1",
-   "path": "/thue/hoa-don-dien-tu/nd-125-2020/phu-luc-1/",
-   "section": "nd-125-2020",
-   "docType": "legal_full",
-   "title": "Phụ lục I — A2 hụ lụ : (sen) wầu sử dụng trong xử phạt vi phạm hành chính về thué, hóa đơn \\\\kobi theo ghi định số f£8/2020/nđ-cp. ñe»gy tỷ thốïg 10 năm 2020 của chính phủ) [mã | tênmẫubun |",
-   "metadata": null,
-   "wordCount": 14319,
-   "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__phu-luc-1.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__nd-310-2025",
@@ -23091,7 +23114,7 @@
     "documentNumber": "310/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 11,
+   "wordCount": 6432,
    "file": "pages/thue__hoa-don-dien-tu__nd-310-2025.json"
   },
   {
@@ -23104,18 +23127,8 @@
     "documentNumber": "310/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 7372,
+   "wordCount": 6432,
    "file": "pages/thue__hoa-don-dien-tu__nd-310-2025__noi-dung.json"
-  },
-  {
-   "id": "thue__hoa-don-dien-tu__nd-310-2025__phu-luc-1",
-   "path": "/thue/hoa-don-dien-tu/nd-310-2025/phu-luc-1/",
-   "section": "nd-310-2025",
-   "docType": "legal_full",
-   "title": "Phụ lục I. Một số biểu mẫu",
-   "metadata": null,
-   "wordCount": 556,
-   "file": "pages/thue__hoa-don-dien-tu__nd-310-2025__phu-luc-1.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__nd-254-2026",
@@ -23137,7 +23150,7 @@
    "docType": "legal_full",
    "title": "Chương I. Quy định chung",
    "metadata": null,
-   "wordCount": 2549,
+   "wordCount": 2224,
    "file": "pages/thue__hoa-don-dien-tu__nd-254-2026__chuong-1.json"
   },
   {
@@ -23147,7 +23160,7 @@
    "docType": "legal_full",
    "title": "Chương II. Quy định về hóa đơn điện tử, chứng từ điện tử",
    "metadata": null,
-   "wordCount": 16880,
+   "wordCount": 23151,
    "file": "pages/thue__hoa-don-dien-tu__nd-254-2026__chuong-2.json"
   },
   {
@@ -23170,7 +23183,7 @@
    "docType": "legal_full",
    "title": "Chương I. Quy định chung",
    "metadata": null,
-   "wordCount": 338,
+   "wordCount": 46,
    "file": "pages/thue__hoa-don-dien-tu__tt-91-2026__chuong-1.json"
   },
   {
@@ -23283,7 +23296,7 @@
    "docType": "legal_full",
    "title": "Chương I. Những quy định chung",
    "metadata": null,
-   "wordCount": 2631,
+   "wordCount": 2644,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-1.json"
   },
   {
@@ -23293,7 +23306,7 @@
    "docType": "legal_full",
    "title": "Chương II. Căn cứ và phương pháp tính thuế",
    "metadata": null,
-   "wordCount": 3208,
+   "wordCount": 3221,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-2.json"
   },
   {
@@ -23303,7 +23316,7 @@
    "docType": "legal_full",
    "title": "Chương III. Khấu trừ, hoàn thuế",
    "metadata": null,
-   "wordCount": 3460,
+   "wordCount": 3487,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-3.json"
   },
   {
@@ -23313,7 +23326,7 @@
    "docType": "legal_full",
    "title": "Chương IV",
    "metadata": null,
-   "wordCount": 287,
+   "wordCount": 288,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-4.json"
   },
   {
@@ -23400,10 +23413,50 @@
    "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-1/",
    "section": "nd-181-2025",
    "docType": "legal_full",
-   "title": "Phụ lục I",
+   "title": "Phụ lục I — Tài nguyên, khoáng sản khai thác chưa chế biến thành sản phẩm khác (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) mã hàng mô tả hàng hoá",
    "metadata": null,
-   "wordCount": 9381,
+   "wordCount": 3200,
    "file": "pages/thue__thue-gtgt__nd-181-2025__phu-luc-1.json"
+  },
+  {
+   "id": "thue__thue-gtgt__nd-181-2025__phu-luc-2",
+   "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-2/",
+   "section": "nd-181-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục II — Tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) mã hàng mô tả hàng hoá",
+   "metadata": null,
+   "wordCount": 3345,
+   "file": "pages/thue__thue-gtgt__nd-181-2025__phu-luc-2.json"
+  },
+  {
+   "id": "thue__thue-gtgt__nd-181-2025__phu-luc-3",
+   "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-3/",
+   "section": "nd-181-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục III — Bảng kê hàng hóa bán cho khách xuất cảnh tại khu vực cách ly, cửa hàng miễn thuế (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) (01) tên doanh nghiệp: (02) mã số thuế: (03) cửa hàng/kho chứa hàng: (04) quốc gia/vùng lãnh thổ giao hàng: stt thông tin người mua hàng thông tin hàng hóa số hóa đơn ngày hóa đơn họ tên quốc tịch số hộ chiếu/số giấy thông hành/số giấy tờ có giá trị đi lại quốc tế ngày cấp tên hàng đơn vị tính số lượng trị giá (05) (06) (07) (08) (09) (10) (11) (12) (13) (14) (15) đại diện theo pháp luật của doanh nghiệp (ký tên và đóng dấu)",
+   "metadata": null,
+   "wordCount": 126,
+   "file": "pages/thue__thue-gtgt__nd-181-2025__phu-luc-3.json"
+  },
+  {
+   "id": "thue__thue-gtgt__nd-181-2025__phu-luc-4",
+   "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-4/",
+   "section": "nd-181-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục IV — Hoàn thuế đối với hàng hóa mua tại việt nam mang theo khi xuất cảnh của người nước ngoài, người việt nam định cư ở nước ngoài mang hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) việc hoàn thuế đối với trường hợp người nước ngoài, người việt nam định cư ở nước ngoài mang hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế mua hàng hóa tại việt nam và mang theo khi xuất cảnh quy định tại điều 33 nghị định này được thực hiện như sau:",
+   "metadata": null,
+   "wordCount": 2146,
+   "file": "pages/thue__thue-gtgt__nd-181-2025__phu-luc-4.json"
+  },
+  {
+   "id": "thue__thue-gtgt__nd-181-2025__phu-luc-5",
+   "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-5/",
+   "section": "nd-181-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục V — Xác định tỷ trọng trị giá tài nguyên, khoáng sản và chi phí năng lượng trên giá thành sản phẩm (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) sản phẩm xuất khẩu là hàng hóa được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng trị giá tài nguyên, khoáng sản cộng với chi phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên.",
+   "metadata": null,
+   "wordCount": 564,
+   "file": "pages/thue__thue-gtgt__nd-181-2025__phu-luc-5.json"
   },
   {
    "id": "thue__thue-gtgt__nd-359-2025",
@@ -23441,7 +23494,7 @@
     "documentNumber": "144/2026/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 166,
+   "wordCount": 7,
    "file": "pages/thue__thue-gtgt__nd-144-2026.json"
   },
   {
@@ -23454,7 +23507,7 @@
     "documentNumber": "144/2026/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 1166,
+   "wordCount": 891,
    "file": "pages/thue__thue-gtgt__nd-144-2026__noi-dung.json"
   },
   {
@@ -23462,7 +23515,7 @@
    "path": "/thue/thue-gtgt/nd-144-2026/phu-luc-1/",
    "section": "nd-144-2026",
    "docType": "legal_full",
-   "title": "Phụ lục I — ` đá ca phám xuất khẩu là tài nguyên, khoáng sản (eu * svb hai thác chưa chế biến thành sản phảm khác. bà 2 j§) (kèm theo nghị định số 144/2026/nđ-cp v2. soàc 432 ngày 05 tháng 5 năm 2026 của chính phủ) vé s49 nên + s2 | mahang —-| mô tả hàng hoá —————__—__—___——— |chương25 — |muỗi; lưu huỳnh; đất và đá; thạch cao, vôi và xi măng _———k-__—__—_—— |2502.00.00 — |pirtsdtchwu nang — ——— ———tl__—————_—__ | |2s03.0aøø wu iruỳnh: các loại, trừ lưu huỳnh thăng hoa, lieu huỳnh kết tủa và tư) liubnh: dạng keo. s0 — [graphitynhin, _——_— —_— |2504.10.00. 25049090 ƒhoạihá, tt — | |các loại cát tự nhiên, đã hoặc chưa nhuộm màu, (rừ cát chứa kìm loại thuộc) |chương 26. l |3s05 00.00 10 |_ - đó! 0xit silic min và siêu mịn có kích thước hạt rừ 9ồum (micrô mép) trở uống, hàm lượng sio2 > 97,734, fe2o3 < 0,0304, độ âm < 0,3% [- - bột oxir silic mịn có kích thước hạt từ 500 _m (micromel) trở xuống, hàm 2205.000820 _ lương sịq2 > 99,354: fy2o3 <0,0134 đổ ẳm < 5% 2505.10.00.90. } - loại bác 250⁄2090 loamác tt — — — _——_k-_______———————— (thạch anh (trừ cát tự nhiên); quartzite, đã hoặc chưa đềo thô hoặc mới chỉ [được cắt, bằng cưa hoặc cách khác, thành khối hoặc tắm hình chữ nhật (kể| |cä hình vuông). 5061000 | thạcham —_—_——— ——__— —_—— —] |e506.2000_— | quanmg ——— ———— ———_—_———— l_——_———_— |2307.00.00 _—_—} iđắt sét khác (không kế đất sét trương nở thuộc nhóm 68.06), andalusite,j |kyanite và sillimanite, đã hoặc chưa nung; mullite; đất chịu lửa (chamotte)| |hoặc đất dinas. h |2508. 10.00. |2508.30.00. 2508.40 - đất sét khác: |2508 40.10. 25084090 |-lkoaimáe tt] j2508.50.00. (2508.60.00 — —e muilire |2508.70.00_—— “ˆ đắt chịu lửa hoặc đất đinas l——_l_—— |] mã hàng mô tả hàng hoá zan) : 23090000 |páphẩm —— —_—- __———— —@ tt] c———k—_—_——_——®* — psio — [mm phosphat tự nhiên, canxi phosphat nhôm tự nhiên và đá phấn cói ° chứa phosnhl 251010 — ˆì chưanghiền: ———_—__— _| [2510.10.10 —_ƒ - apatit (aparie —2310.1090 — ƒ- loại thác 51020 — — -đamghiếm — ——— tt | |2510.20.10.10 _ |-- - loại hạt mịn có kích thước nhỏ hơn hoặc bằng 0,23 mm 2510.20.10.20 _ |-- - loại hạt có kích thước trên 0,25 mm đến 1š mơ",
+   "title": "Phụ lục I",
    "metadata": null,
    "wordCount": 5714,
    "file": "pages/thue__thue-gtgt__nd-144-2026__phu-luc-1.json"
@@ -23490,7 +23543,7 @@
     "documentNumber": "69/2025/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 6892,
+   "wordCount": 6703,
    "file": "pages/thue__thue-gtgt__tt-69-2025__noi-dung.json"
   },
   {
@@ -23795,22 +23848,56 @@
     "status": "Hết hiệu lực",
     "replacedBy": "/thue/thue-tncn/luat-109-2025/"
    },
-   "wordCount": 24,
+   "wordCount": 26,
    "file": "pages/thue__thue-tncn__luat-04-2007.json"
   },
   {
-   "id": "thue__thue-tncn__luat-04-2007__noi-dung",
-   "path": "/thue/thue-tncn/luat-04-2007/noi-dung/",
+   "id": "thue__thue-tncn__luat-04-2007__chuong-1",
+   "path": "/thue/thue-tncn/luat-04-2007/chuong-1/",
    "section": "luat-tncn-04-2007",
    "docType": "legal_full",
-   "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
+   "title": "Chương I. Những quy định chung",
    "metadata": {
-    "documentNumber": "04/2007/QH12",
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/luat-109-2025/"
+    "status": "Hết hiệu lực"
    },
-   "wordCount": 5708,
-   "file": "pages/thue__thue-tncn__luat-04-2007__noi-dung.json"
+   "wordCount": 1932,
+   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-1.json"
+  },
+  {
+   "id": "thue__thue-tncn__luat-04-2007__chuong-2",
+   "path": "/thue/thue-tncn/luat-04-2007/chuong-2/",
+   "section": "luat-tncn-04-2007",
+   "docType": "legal_full",
+   "title": "Chương II. Căn cứ tính thuế đối với cá nhân cư trú",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 2481,
+   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-2.json"
+  },
+  {
+   "id": "thue__thue-tncn__luat-04-2007__chuong-3",
+   "path": "/thue/thue-tncn/luat-04-2007/chuong-3/",
+   "section": "luat-tncn-04-2007",
+   "docType": "legal_full",
+   "title": "Chương III. Căn cứ tính thuế đối với cá nhân không cư trú",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 1038,
+   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-3.json"
+  },
+  {
+   "id": "thue__thue-tncn__luat-04-2007__chuong-4",
+   "path": "/thue/thue-tncn/luat-04-2007/chuong-4/",
+   "section": "luat-tncn-04-2007",
+   "docType": "legal_full",
+   "title": "Chương IV. Điều khoản thi hành",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 262,
+   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-4.json"
   },
   {
    "id": "thue__thue-tncn__nd-65-2013",
@@ -23823,22 +23910,56 @@
     "status": "Hết hiệu lực",
     "replacedBy": "/thue/thue-tncn/nd-253-2026/"
    },
-   "wordCount": 23,
+   "wordCount": 25,
    "file": "pages/thue__thue-tncn__nd-65-2013.json"
   },
   {
-   "id": "thue__thue-tncn__nd-65-2013__noi-dung",
-   "path": "/thue/thue-tncn/nd-65-2013/noi-dung/",
+   "id": "thue__thue-tncn__nd-65-2013__chuong-1",
+   "path": "/thue/thue-tncn/nd-65-2013/chuong-1/",
    "section": "nd-65-2013",
    "docType": "legal_full",
-   "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
+   "title": "Chương I. Những quy định chung",
    "metadata": {
-    "documentNumber": "65/2013/NĐ-CP",
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/nd-253-2026/"
+    "status": "Hết hiệu lực"
    },
-   "wordCount": 10498,
-   "file": "pages/thue__thue-tncn__nd-65-2013__noi-dung.json"
+   "wordCount": 3155,
+   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-1.json"
+  },
+  {
+   "id": "thue__thue-tncn__nd-65-2013__chuong-2",
+   "path": "/thue/thue-tncn/nd-65-2013/chuong-2/",
+   "section": "nd-65-2013",
+   "docType": "legal_full",
+   "title": "Chương II. Căn cứ tính thuế đối với cá nhân cư trú",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 4976,
+   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-2.json"
+  },
+  {
+   "id": "thue__thue-tncn__nd-65-2013__chuong-3",
+   "path": "/thue/thue-tncn/nd-65-2013/chuong-3/",
+   "section": "nd-65-2013",
+   "docType": "legal_full",
+   "title": "Chương III. Căn cứ tính thuế đối với cá nhân không cư trú",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 1924,
+   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-3.json"
+  },
+  {
+   "id": "thue__thue-tncn__nd-65-2013__chuong-4",
+   "path": "/thue/thue-tncn/nd-65-2013/chuong-4/",
+   "section": "nd-65-2013",
+   "docType": "legal_full",
+   "title": "Chương IV. Điều khoản thi hành",
+   "metadata": {
+    "status": "Hết hiệu lực"
+   },
+   "wordCount": 367,
+   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-4.json"
   },
   {
    "id": "thue__thue-tndn__luat-67-2025",
@@ -23976,7 +24097,7 @@
     "documentNumber": "20/2026/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 11743,
+   "wordCount": 11705,
    "file": "pages/thue__thue-tndn__tt-20-2026.json"
   },
   {
@@ -23989,7 +24110,7 @@
     "documentNumber": "20/2026/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 11743,
+   "wordCount": 11705,
    "file": "pages/thue__thue-tndn__tt-20-2026__noi-dung.json"
   },
   {
@@ -24028,7 +24149,7 @@
     "documentNumber": "43/2026/QH16",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 170,
+   "wordCount": 499,
    "file": "pages/thue__thue-tndn__nq-43-2026.json"
   },
   {
@@ -24041,7 +24162,7 @@
     "documentNumber": "43/2026/QH16",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 170,
+   "wordCount": 499,
    "file": "pages/thue__thue-tndn__nq-43-2026__noi-dung.json"
   },
   {
@@ -24074,7 +24195,7 @@
    "docType": "legal_full",
    "title": "Chương II. Căn cứ tính thuế, thời điểm tính thuế và biểu thuế",
    "metadata": null,
-   "wordCount": 1462,
+   "wordCount": 1266,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-2.json"
   },
   {
@@ -24104,18 +24225,8 @@
    "docType": "legal_full",
    "title": "Chương V. Điều khoản thi hành",
    "metadata": null,
-   "wordCount": 329,
+   "wordCount": 6787,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-5.json"
-  },
-  {
-   "id": "thue__thue-xnk__luat-vbhn-96-2026__phu-luc-1",
-   "path": "/thue/thue-xnk/luat-vbhn-96-2026/phu-luc-1/",
-   "section": "luat-xnk-vbhn",
-   "docType": "legal_full",
-   "title": "Phụ lục I — Biểu thuế xuất khẩu",
-   "metadata": null,
-   "wordCount": 6608,
-   "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__phu-luc-1.json"
   },
   {
    "id": "thue__thue-xnk__nd-134-2016",
@@ -24257,14 +24368,24 @@
    "file": "pages/thue__thue-xnk__nd-18-2021__noi-dung.json"
   },
   {
-   "id": "thue__thue-xnk__nd-18-2021__phu-luc-1",
-   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-1/",
+   "id": "thue__thue-xnk__nd-18-2021__phu-luc-7",
+   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-7/",
    "section": "nd-18-2021",
    "docType": "legal_full",
-   "title": "Phụ lục I — A và",
+   "title": "Phụ lục VII — A và",
    "metadata": null,
-   "wordCount": 30297,
-   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-1.json"
+   "wordCount": 681,
+   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-7.json"
+  },
+  {
+   "id": "thue__thue-xnk__nd-18-2021__phu-luc-8",
+   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-8/",
+   "section": "nd-18-2021",
+   "docType": "legal_full",
+   "title": "Phụ lục VIII — Danh mục sản phẩm nông sản chưa qua chế biến (kèm theo nghị định số 18/2021/nđ-cp ngày 11 tháng 3 năm 2021 của chính phủ) mã hàng mô tả hàng hóa ghi chú",
+   "metadata": null,
+   "wordCount": 1752,
+   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-8.json"
   },
   {
    "id": "thue__thue-xnk__nd-182-2025",
@@ -24364,7 +24485,7 @@
     "documentNumber": "73/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 26,
+   "wordCount": 10,
    "file": "pages/thue__thue-xnk__nd-73-2025.json"
   },
   {
@@ -24385,7 +24506,7 @@
    "path": "/thue/thue-xnk/nd-73-2025/phu-luc-1/",
    "section": "nd-73-2025",
    "docType": "legal_full",
-   "title": "Phụ lục I — Sửa đổi, bổ sung mức thuế suất thuế nhập khẩu ưu đãi của một số mặt hàng tại",
+   "title": "Phụ lục I — Phụ lục",
    "metadata": null,
    "wordCount": 12529,
    "file": "pages/thue__thue-xnk__nd-73-2025__phu-luc-1.json"
@@ -24453,7 +24574,7 @@
     "documentNumber": "360/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 8,
+   "wordCount": 7628,
    "file": "pages/thue__thue-ttdb__nd-360-2025.json"
   },
   {
@@ -24466,18 +24587,8 @@
     "documentNumber": "360/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 1568,
+   "wordCount": 7628,
    "file": "pages/thue__thue-ttdb__nd-360-2025__noi-dung.json"
-  },
-  {
-   "id": "thue__thue-ttdb__nd-360-2025__phu-luc-1",
-   "path": "/thue/thue-ttdb/nd-360-2025/phu-luc-1/",
-   "section": "nd-360-2025",
-   "docType": "legal_full",
-   "title": "Phụ lục I",
-   "metadata": null,
-   "wordCount": 6074,
-   "file": "pages/thue__thue-ttdb__nd-360-2025__phu-luc-1.json"
   },
   {
    "id": "thue__thue-ttdb__nq-45-2026",
@@ -24578,7 +24689,7 @@
     "documentNumber": "135/2026/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 1028,
+   "wordCount": 719,
    "file": "pages/thue__thue-tai-nguyen__tt-135-2026.json"
   },
   {
@@ -24591,7 +24702,7 @@
     "documentNumber": "135/2026/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 1028,
+   "wordCount": 719,
    "file": "pages/thue__thue-tai-nguyen__tt-135-2026__noi-dung.json"
   }
  ]

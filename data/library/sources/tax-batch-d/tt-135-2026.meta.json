@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/extracted/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế TTN/135-2026-TT-BTC.pdf.plain.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=220678&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=219437&pageid=27160",
+  "documentNumber": "135/2026/TT-BTC",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế TTN/135-2026-TT-BTC.pdf",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/extracted/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế TTN/135-2026-TT-BTC.pdf.plain.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:33:23.427Z"
 }

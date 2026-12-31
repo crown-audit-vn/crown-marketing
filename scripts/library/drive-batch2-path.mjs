@@ -102,6 +102,11 @@ function plainQualityScore(text) {
 
 /** @param {string} relUnderTax @param {string} [section] batch-D section id */
 export function readTaxText(relUnderTax, section) {
+  const official = officialPlainPath(section);
+  if (official) {
+    const officialText = plainFromFile(official);
+    if (officialText) return { path: official, text: officialText };
+  }
   const src = resolveTaxSource(relUnderTax);
   const base = relUnderTax.replace(/\.(docx?|pdf)$/i, "");
   const parts = relUnderTax.split("/");

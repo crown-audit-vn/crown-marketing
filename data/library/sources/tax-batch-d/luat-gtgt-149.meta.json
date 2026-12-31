@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế GTGT/Luật thuế GTGT 149sửa đổi luật 48.docx.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=210845&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=216588&pageid=27160",
+  "documentNumber": "149/2025/QH15",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế GTGT/Luật thuế GTGT 149sửa đổi luật 48.docx",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế GTGT/Luật thuế GTGT 149sửa đổi luật 48.docx.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:30:51.869Z"
 }

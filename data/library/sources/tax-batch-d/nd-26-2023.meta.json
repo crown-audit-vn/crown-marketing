@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế XNK/26_2023_ND-CP_548616.doc.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=548616&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=208020&pageid=27160",
+  "documentNumber": "26/2023/NĐ-CP",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế XNK/26_2023_ND-CP_548616.doc",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế XNK/26_2023_ND-CP_548616.doc.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:32:58.218Z"
 }

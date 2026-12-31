@@ -231,7 +231,7 @@ export function splitLawByChapterSpec(text, specs) {
   return out;
 }
 
-function extractPlainChapterSubtitle(chunk) {
+export function extractPlainChapterSubtitle(chunk) {
   const lines = chunk
     .split("\n")
     .map((l) => l.trim())
@@ -266,11 +266,17 @@ function stripLeadingChapterHeader(chunk, subtitle) {
 export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS) {
   const normalized = normalizePlainLawText(fixTaxOcrPlain(text));
   const leakTitles = collectChapterLeakTitles(chapterHints);
-  const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\b)/im);
-  const chunks = parts.filter((p) => /^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\b/im.test(p.trim()));
+  const parts = normalized.split(
+    /(?=^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\b)/im
+  );
+  const chunks = parts.filter((p) =>
+    /^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\b/im.test(p.trim())
+  );
   return chunks.map((chunk, i) => {
+    const arabic = chunk.match(/^(?:CHƯƠNG|Chương)\s+(\d+)\.?\b/im)?.[1];
     const roman =
       chunk.match(/^(?:CHƯƠNG|Chương)\s+([IVXLCDM]+)\b/im)?.[1] ||
+      (arabic ? INT_TO_ROMAN[parseInt(arabic, 10)] || arabic : null) ||
       chapterHints[i]?.roman ||
       INT_TO_ROMAN[i + 1] ||
       String(i + 1);
@@ -477,21 +483,43 @@ export function countArticlesInHtml(html) {
   return [...ids];
 }
 
-/** Common OCR mis-reads on /thue/ content — verify fails if present in HTML. */
-export const TAX_OCR_FAIL_PATTERNS = [
-  /\bthuê\b/i,
-  /\bthué\b/i,
-  /\bkháu\s*trừ\s*thuê/i,
-  /\bcung\s*cáp\b/i,
-  /\bvẻ\s+chứng/i,
-  /\bđói\s+với/i,
-  /\bđiện\s+từ\b/i,
-  /\bthị\s+hành\b/i,
-  /\bviphạm\b/i,
-  /\bPhạm\s+vỉ\b/i,
-  /\btô\s+chức\b/i,
-  /\bbiểu\s+mẫu\s+chứng\s+từ\s+kế\s+toán/i,
+/** Legacy patterns (prefer scanTaxBodyOcrTokens). */
+export const TAX_OCR_FAIL_PATTERNS = [];
+
+const TAX_OCR_SCAN_RULES = [
+  { re: /\bthué\b/gi, label: "thué" },
+  { re: /\bkháu\s*trừ\b/gi, label: "kháu trừ" },
+  { re: /\bcung\s*cáp\b/gi, label: "cung cáp" },
+  { re: /\bvẻ\s+chứng\b/gi, label: "vẻ chứng" },
+  { re: /\bđói\s+với\b/gi, label: "đói với" },
+  { re: /\bđiện\s+từ\b/gi, label: "điện từ" },
+  { re: /\bthị\s+hành\b/gi, label: "thị hành" },
+  { re: /\bviphạm\b/gi, label: "viphạm" },
+  { re: /\bPhạm\s+vỉ\b/gi, label: "Phạm vỉ" },
+  { re: /\btô\s+chức\b/gi, label: "tô chức" },
+  { re: /\bquyêt\s+định\b/gi, label: "quyêt định" },
+  { re: /\bủ\s+ủy\s+quyền\b/gi, label: "ủ ủy quyền" },
+  { re: /\bbiểu\s+mẫu\s+chứng\s+từ\s+kế\s+toán\b/gi, label: "TT99 phụ lục title" },
 ];
+
+/** Context-aware OCR token scan on visible body text (cho thuê / nhà thuê allowed). */
+export function scanTaxBodyOcrTokens(plainText) {
+  const hits = [];
+  const text = String(plainText || "");
+  for (const { re, label } of TAX_OCR_SCAN_RULES) {
+    re.lastIndex = 0;
+    if (re.test(text)) hits.push(label);
+  }
+  for (const m of text.matchAll(/\bthuê\b/gi)) {
+    const start = Math.max(0, m.index - 28);
+    const ctx = text.slice(start, m.index + 40);
+    if (/cho\s+thuê/i.test(ctx)) continue;
+    if (/thuê\s+(nhà|đất|mặt|xe|tài|quyền|mặt bằng)/i.test(ctx)) continue;
+    if (/nhà\s+thuê|hợp\s+đồng\s+thuê/i.test(ctx)) continue;
+    hits.push("thuê");
+  }
+  return [...new Set(hits)];
+}
 
 export const OCR_GARBAGE_PATTERNS = [
   /CHƯƠNG\s+VỊ/i,
@@ -537,6 +565,7 @@ export function fixTaxOcrPlain(text) {
     [/\bchứng\s+từ\s+điện\s+tử\b/gi, "chứng từ điện tử"],
     [/\b\.\.\s*hành\s+vi\b/gi, ".. hành vi"],
     [/\bLuậ\s*t\b/g, "Luật"],
+    [/\bquyêt\s+định\b/gi, "quyết định"],
   ];
   for (const [re, sub] of reps) t = t.replace(re, sub);
   t = t.replace(/^\s*Chương\s*H\s*$/gim, "Chương II");
@@ -642,6 +671,7 @@ function findAppendixStartOffset(normalized) {
 export function splitPhuLucPlain(text, opts = {}) {
   const prepped = fixTaxOcrPlain(text).replace(/([^\n])\s+(PHỤ LỤC)\b/gi, "$1\n$2");
   const normalized = normalizePlainLawText(prepped);
+  if (opts.ignoreAppendices) return { body: normalized, phuLuc: [] };
   const idx = findAppendixStartOffset(normalized);
   if (idx < 0) return { body: normalized, phuLuc: [] };
   const body = normalized.slice(0, idx).trim();

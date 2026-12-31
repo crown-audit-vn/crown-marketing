@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế GTGT/117_2025_ND-CP_641913.docx.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=203456&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=213883&pageid=27160",
+  "documentNumber": "117/2025/NĐ-CP",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế GTGT/117_2025_ND-CP_641913.docx",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế GTGT/117_2025_ND-CP_641913.docx.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:31:43.671Z"
 }

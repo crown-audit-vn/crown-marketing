@@ -1,74 +1,121 @@
 #!/usr/bin/env node
 /**
- * Materialize official plain-text sources for batch D into data/library/sources/tax-batch-d/.
- * Prefers remote downloadUrl (PDF/DOC) when set; otherwise copies the richest Drive extract.
+ * Materialize official plain-text sources for batch D from portal attachments.
  */
-import { mkdirSync, readFileSync, writeFileSync, copyFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { spawnSync } from "node:child_process";
-import { readTaxText } from "./drive-batch2-path.mjs";
+import {
+  fetchHtml,
+  plainTextFromPortalPage,
+  assertDocumentNumberOnPage,
+} from "./tax-portal-fetch.mjs";
+import { readTaxText, resolveTaxSource } from "./drive-batch2-path.mjs";
+import { extname } from "node:path";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..", "..");
-const SOURCES = JSON.parse(readFileSync(join(root, "data/library/tax-official-sources.json"), "utf8"));
+const REG = JSON.parse(
+  readFileSync(join(root, "data/library/tax-official-registry.json"), "utf8")
+);
+const SOURCES = JSON.parse(
+  readFileSync(join(root, "data/library/tax-official-sources.json"), "utf8")
+);
 const OUT = join(root, "data/library/sources/tax-batch-d");
+const WORK = join(OUT, ".downloads");
 
 mkdirSync(OUT, { recursive: true });
-
-function extractPdfToPlain(pdfPath, plainPath) {
-  const py = join(__dirname, "extract-drive-pdf-text.py");
-  const r = spawnSync("python3", [py, dirname(plainPath), pdfPath], { encoding: "utf8", timeout: 600_000 });
-  if (r.status !== 0) console.warn("PDF extract:", r.stderr?.slice(-400) || r.status);
-  const sidecar = `${pdfPath}.plain.txt`;
-  const ocr = join(dirname(plainPath), `${pdfPath.split("/").pop()}.plain.txt`);
-  for (const p of [ocr, sidecar]) {
-    if (existsSync(p)) {
-      writeFileSync(plainPath, readFileSync(p, "utf8"));
-      return true;
-    }
-  }
-  return false;
-}
+mkdirSync(WORK, { recursive: true });
 
 let ok = 0;
-let skip = 0;
-for (const [section, spec] of Object.entries(SOURCES)) {
+let fail = 0;
+for (const [section, reg] of Object.entries(REG)) {
   const plainOut = join(OUT, `${section}.plain.txt`);
   const metaOut = join(OUT, `${section}.meta.json`);
-  if (spec.downloadUrl) {
-    const ext = spec.downloadUrl.match(/\.(pdf|docx?)(\?|$)/i)?.[1]?.toLowerCase() || "pdf";
-    const bin = join(OUT, `${section}.${ext}`);
-    const r = spawnSync("curl", ["-sfL", spec.downloadUrl, "-o", bin], { encoding: "utf8" });
-    if (r.status === 0 && existsSync(bin)) {
-      if (ext === "pdf") extractPdfToPlain(bin, plainOut);
-      else if (ext === "doc" || ext === "docx") {
-        const aw = ext === "doc" ? spawnSync("antiword", [bin], { encoding: "utf8", maxBuffer: 48 * 1024 * 1024 }) : null;
-        if (aw?.stdout?.trim()) writeFileSync(plainOut, aw.stdout);
-      }
+  const sourceUrl = reg.sourceUrl;
+  try {
+    const html = fetchHtml(sourceUrl);
+    if (!assertDocumentNumberOnPage(html, reg.documentNumber)) {
+      throw new Error(`số hiệu ${reg.documentNumber} not on page`);
     }
-  }
-  if (!existsSync(plainOut) || readFileSync(plainOut, "utf8").length < 500) {
-    if (spec.taxRel) {
+    const { text, attachmentUrl, officialDigital } = plainTextFromPortalPage(
+      html,
+      sourceUrl,
+      join(WORK, section),
+      section
+    );
+    if (!text || text.replace(/\s/g, "").length < 400) {
+      throw new Error("plain too short");
+    }
+    writeFileSync(plainOut, text);
+    writeFileSync(
+      metaOut,
+      JSON.stringify(
+        {
+          sourceUrl,
+          documentNumber: reg.documentNumber,
+          attachmentUrl,
+          officialDigital,
+          fetchedAt: new Date().toISOString(),
+        },
+        null,
+        2
+      ) + "\n"
+    );
+    SOURCES[section] = { ...SOURCES[section], sourceUrl, documentNumber: reg.documentNumber };
+    ok += 1;
+    console.log("OK", section, officialDigital ? "digital" : "pdf-ocr");
+  } catch (e) {
+    const taxRel = SOURCES[section]?.taxRel;
+    if (taxRel) {
       try {
-        const { path, text } = readTaxText(spec.taxRel, section);
-        writeFileSync(plainOut, text);
-        writeFileSync(metaOut, JSON.stringify({ copiedFrom: path, sourceUrl: spec.sourceUrl }, null, 2) + "\n");
-        ok += 1;
-        console.log("copy", section, "from", path.split("/").slice(-1)[0]);
-        continue;
-      } catch (e) {
-        console.warn("FAIL copy", section, e.message);
-        skip += 1;
-        continue;
+        const driveOnly = readTaxText(taxRel, `__skip_official__${section}`);
+        const fromDrive = resolveTaxSource(taxRel);
+        const ext = extname(fromDrive).toLowerCase();
+        const plain = driveOnly.text;
+        const compact = plain.replace(/\s/g, "").length;
+        if (compact >= 400) {
+          const fromExtract =
+            String(driveOnly.path).includes("/extracted/") ||
+            String(driveOnly.path).includes("/text/");
+          const officialDigital =
+            (ext === ".doc" || ext === ".docx") && !fromExtract;
+          writeFileSync(plainOut, plain);
+          writeFileSync(
+            metaOut,
+            JSON.stringify(
+              {
+                sourceUrl,
+                documentNumber: reg.documentNumber,
+                driveFallback: fromDrive,
+                driveTextPath: driveOnly.path,
+                officialDigital,
+                fetchedAt: new Date().toISOString(),
+              },
+              null,
+              2
+            ) + "\n"
+          );
+          SOURCES[section] = {
+            ...SOURCES[section],
+            sourceUrl,
+            documentNumber: reg.documentNumber,
+          };
+          ok += 1;
+          console.log("OK", section, "drive-fallback", ext);
+          continue;
+        }
+      } catch {
+        /* */
       }
     }
-    skip += 1;
-    console.warn("SKIP", section, "no text");
-    continue;
+    fail += 1;
+    console.error("FAIL", section, e.message);
   }
-  writeFileSync(metaOut, JSON.stringify({ sourceUrl: spec.sourceUrl, downloadUrl: spec.downloadUrl || null }, null, 2) + "\n");
-  ok += 1;
-  console.log("OK", section, plainOut.split("/").pop());
 }
-console.log(`fetch-tax-official-sources: ${ok} ready, ${skip} missing`);
+writeFileSync(
+  join(root, "data/library/tax-official-sources.json"),
+  JSON.stringify(SOURCES, null, 2) + "\n"
+);
+console.log(`fetch-tax-official-sources: ${ok} ready, ${fail} failed`);
+if (fail) process.exit(1);

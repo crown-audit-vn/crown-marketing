@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế TNCN/65_2013_ND-CP_196609_hd cho luật cũ.docx.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=196609&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=168310&pageid=27160",
+  "documentNumber": "65/2013/NĐ-CP",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế TNCN/65_2013_ND-CP_196609_hd cho luật cũ.docx",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/text/6. Tài liệu các sắc thuế/Thuế TNCN/65_2013_ND-CP_196609_hd cho luật cũ.docx.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:32:05.789Z"
 }

@@ -188,7 +188,7 @@ const DOCS = [
     section: "luat-tncn-04-2007",
     title: "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
     taxRel: "Thuế TNCN/04_2007_QH12_59652_Luật cũ.docx",
-    format: "docx",
+    format: "plain",
     superseded: true,
     replacedBy: "/thue/thue-tncn/luat-109-2025/",
     replacedByLabel: "Luật Thuế TNCN 109/2025/QH15",
@@ -199,7 +199,7 @@ const DOCS = [
     section: "nd-65-2013",
     title: "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
     taxRel: "Thuế TNCN/65_2013_ND-CP_196609_hd cho luật cũ.docx",
-    format: "docx",
+    format: "plain",
     superseded: true,
     replacedBy: "/thue/thue-tncn/nd-253-2026/",
     replacedByLabel: "Nghị định 253/2026/NĐ-CP",
@@ -317,7 +317,7 @@ const DOCS = [
     section: "nd-360-2025",
     title: "Nghị định 360/2025/NĐ-CP (chi tiết Luật Thuế TTĐB)",
     taxRel: "Thuế XNK, TTĐB, TTN/Thuế TTĐB/360_2025_ND-CP_318217.docx",
-    format: "docx",
+    format: "plain",
     metadata: { documentNumber: "360/2025/NĐ-CP", status: "Còn hiệu lực" },
   },
   {
@@ -464,7 +464,7 @@ async function main() {
       const specWithCounts = {
         ...spec,
         expectedDieu: spec.expectedDieu ?? ranged.expectedDieu ?? official.expectedDieu,
-        expectedChapters: ranged.chapters ?? official.chapters,
+        expectedChapters: ranged.ranges?.length ?? ranged.chapters ?? official.chapters,
         expectedPhuLuc: official.phuLuc ?? ranged.phuLuc,
         chapterDieuRanges: ranged.ranges,
       };
@@ -496,8 +496,16 @@ async function main() {
   }
 
   const verifyCounts = {};
+  const prefixBySection = Object.fromEntries(DOCS.map((d) => [d.section, d.prefix]));
   for (const [section, v] of VERIFY_REGISTRY) {
-    verifyCounts[section] = { ...OFFICIAL[section], ...v };
+    const o = OFFICIAL[section] || {};
+    verifyCounts[section] = {
+      expectedDieu: v.expectedDieu,
+      chapters: v.chapters ?? 0,
+      ...(v.phuLuc != null ? { phuLuc: v.phuLuc } : {}),
+      sourceUrl: o.sourceUrl,
+      prefix: prefixBySection[section] || v.prefix,
+    };
   }
   writeFileSync(VERIFY_EXTRA, JSON.stringify(verifyCounts, null, 2) + "\n");
   writeFileSync(SNIPPET, JSON.stringify(manifestSnippet, null, 2) + "\n");

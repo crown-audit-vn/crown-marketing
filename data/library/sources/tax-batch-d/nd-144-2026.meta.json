@@ -1,4 +1,8 @@
 {
-  "copiedFrom": "/cursor/stores/bot/drive-batch2/extracted/6. Tài liệu các sắc thuế/Thuế GTGT/144-ndcp.signed.pdf.plain.txt",
-  "sourceUrl": "https://vanban.chinhphu.vn/?docid=219418&pageid=27160"
+  "sourceUrl": "https://vanban.chinhphu.vn/?docid=218020&pageid=27160",
+  "documentNumber": "144/2026/NĐ-CP",
+  "driveFallback": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế GTGT/144-ndcp.signed.pdf",
+  "driveTextPath": "/cursor/stores/bot/drive-batch2/extracted/6. Tài liệu các sắc thuế/Thuế GTGT/144-ndcp.signed.pdf.plain.txt",
+  "officialDigital": false,
+  "fetchedAt": "2026-12-31T16:31:04.646Z"
 }

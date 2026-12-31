@@ -31,7 +31,7 @@
     "prefix": "/thue/hoa-don-dien-tu/nd-125-2020/",
     "format": "plain",
     "chapters": 5,
-    "phuLuc": 1,
+    "phuLuc": 0,
     "dieu": 47,
     "expectedDieu": 47
   },
@@ -40,8 +40,8 @@
     "prefix": "/thue/hoa-don-dien-tu/nd-310-2025/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 1,
-    "dieu": 11,
+    "phuLuc": 0,
+    "dieu": 10,
     "expectedDieu": 12
   },
   {
@@ -50,7 +50,7 @@
     "format": "plain",
     "chapters": 2,
     "phuLuc": 0,
-    "dieu": 39,
+    "dieu": 44,
     "expectedDieu": 45
   },
   {
@@ -59,7 +59,7 @@
     "format": "plain",
     "chapters": 5,
     "phuLuc": 5,
-    "dieu": 25,
+    "dieu": 24,
     "expectedDieu": 25
   },
   {
@@ -85,7 +85,7 @@
     "prefix": "/thue/thue-gtgt/nd-181-2025/",
     "format": "plain",
     "chapters": 4,
-    "phuLuc": 1,
+    "phuLuc": 5,
     "dieu": 40,
     "expectedDieu": 40
   },
@@ -104,7 +104,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 1,
-    "dieu": 6,
+    "dieu": 5,
     "expectedDieu": 6
   },
   {
@@ -113,7 +113,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 2,
-    "dieu": 10,
+    "dieu": 8,
     "expectedDieu": 10
   },
   {
@@ -167,9 +167,8 @@
   {
     "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
     "prefix": "/thue/thue-tncn/luat-04-2007/",
-    "format": "docx",
-    "filePath": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế TNCN/04_2007_QH12_59652_Luật cũ.docx",
-    "chapters": 0,
+    "format": "plain",
+    "chapters": 4,
     "phuLuc": 0,
     "dieu": 35,
     "expectedDieu": 35
@@ -177,9 +176,8 @@
   {
     "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
     "prefix": "/thue/thue-tncn/nd-65-2013/",
-    "format": "docx",
-    "filePath": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế TNCN/65_2013_ND-CP_196609_hd cho luật cũ.docx",
-    "chapters": 0,
+    "format": "plain",
+    "chapters": 4,
     "phuLuc": 0,
     "dieu": 34,
     "expectedDieu": 34
@@ -208,7 +206,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 0,
-    "dieu": 11,
+    "dieu": 10,
     "expectedDieu": 10
   },
   {
@@ -226,7 +224,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 0,
-    "dieu": 1,
+    "dieu": 2,
     "expectedDieu": 2
   },
   {
@@ -234,8 +232,8 @@
     "prefix": "/thue/thue-xnk/luat-vbhn-96-2026/",
     "format": "plain",
     "chapters": 5,
-    "phuLuc": 1,
-    "dieu": 23,
+    "phuLuc": 0,
+    "dieu": 22,
     "expectedDieu": 26
   },
   {
@@ -253,7 +251,7 @@
     "prefix": "/thue/thue-xnk/nd-18-2021/",
     "format": "plain",
     "chapters": 0,
-    "phuLuc": 1,
+    "phuLuc": 2,
     "dieu": 19,
     "expectedDieu": 20
   },
@@ -307,11 +305,10 @@
   {
     "title": "Nghị định 360/2025/NĐ-CP (chi tiết Luật Thuế TTĐB)",
     "prefix": "/thue/thue-ttdb/nd-360-2025/",
-    "format": "docx",
-    "filePath": "/cursor/stores/bot/drive-batch2/6. Tài liệu các sắc thuế/Thuế XNK, TTĐB, TTN/Thuế TTĐB/360_2025_ND-CP_318217.docx",
+    "format": "plain",
     "chapters": 0,
-    "phuLuc": 1,
-    "dieu": 4,
+    "phuLuc": 0,
+    "dieu": 11,
     "expectedDieu": 11
   },
   {
@@ -338,7 +335,7 @@
     "format": "plain",
     "chapters": 0,
     "phuLuc": 0,
-    "dieu": 3,
+    "dieu": 2,
     "expectedDieu": 5
   }
 ]
