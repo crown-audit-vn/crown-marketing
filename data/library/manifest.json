@@ -2,10 +2,10 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 597,
+ "pageCount": 599,
  "countsByDocType": {
   "crown_original": 14,
-  "legal_full": 83,
+  "legal_full": 85,
   "bctc": 17,
   "voucher": 101,
   "account": 205,
@@ -108,22 +108,32 @@
       "children": [
        {
         "path": "/ke-toan/luat-ke-toan/chuong-1/",
-        "title": "Chương 1 — Luật Kế toán 88/2015/QH13",
+        "title": "Chương I - Những Quy Định Chung — Luật Kế toán 88/2015/QH13",
         "docType": "legal_full"
        },
        {
         "path": "/ke-toan/luat-ke-toan/chuong-2/",
-        "title": "Chương 2 — Luật Kế toán 88/2015/QH13",
+        "title": "Chương II - Nội Dung Công Tác Kế toán — Luật Kế toán 88/2015/QH13",
         "docType": "legal_full"
        },
        {
         "path": "/ke-toan/luat-ke-toan/chuong-3/",
-        "title": "Chương 3 — Luật Kế toán 88/2015/QH13",
+        "title": "Chương III - Tổ Chức Bộ Máy Kế toán Và Người Làm Kế toán — Luật Kế toán 88/2015/QH13",
         "docType": "legal_full"
        },
        {
         "path": "/ke-toan/luat-ke-toan/chuong-4/",
-        "title": "Chương 4 — Luật Kế toán 88/2015/QH13",
+        "title": "Chương IV - Hoạt Động Kinh Doanh Dịch Vụ Kế toán — Luật Kế toán 88/2015/QH13",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/ke-toan/luat-ke-toan/chuong-5/",
+        "title": "Chương V - Quản Lý Nhà Nước Về Kế toán — Luật Kế toán 88/2015/QH13",
+        "docType": "legal_full"
+       },
+       {
+        "path": "/ke-toan/luat-ke-toan/chuong-6/",
+        "title": "Chương VI - Điều Khoản Thi Hành — Luật Kế toán 88/2015/QH13",
         "docType": "legal_full"
        }
       ]
@@ -2044,42 +2054,42 @@
       "children": [
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-1/",
-        "title": "Chương 1 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương I - Những Quy Định Chung — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-2/",
-        "title": "Chương 2 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương II - Kiểm toán Viên Và Kiểm toán Viên Hành Nghề — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-3/",
-        "title": "Chương 3 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương III - Doanh Nghiệp Kiểm toán — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-4/",
-        "title": "Chương 4 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương IV - Hợp Đồng Kiểm toán — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-5/",
-        "title": "Chương 5 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương V - Kiểm toán Báo Cáo Tài Chính Và Báo Cáo Kiểm toán — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-6/",
-        "title": "Chương 6 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương VI - Tổ Chức Nghề Nghiệp Kiểm toán — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-7/",
-        "title": "Chương 7 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương VII - Quản Lý Nhà Nước Về Kiểm toán Độc Lập — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-8/",
-        "title": "Chương 8 — Luật Kiểm toán độc lập 67/2011",
+        "title": "Chương VIII - Điều Khoản Thi Hành — Luật Kiểm toán độc lập 67/2011",
         "docType": "legal_full"
        }
       ]
@@ -2091,17 +2101,17 @@
       "children": [
        {
         "path": "/kiem-toan/nd-17-2012/chuong-1/",
-        "title": "Chương 1 — NĐ 17/2012/NĐ-CP",
+        "title": "Chương I - Quy Định Chung — NĐ 17/2012/NĐ-CP",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/nd-17-2012/chuong-2/",
-        "title": "Chương 2 — NĐ 17/2012/NĐ-CP",
+        "title": "Chương II - Quy Định Cụ Thể Mục 1 Tổ Chức Nghề Nghiệp Về Kiểm toán — NĐ 17/2012/NĐ-CP",
         "docType": "legal_full"
        },
        {
         "path": "/kiem-toan/nd-17-2012/chuong-3/",
-        "title": "Chương 3 — NĐ 17/2012/NĐ-CP",
+        "title": "Chương III - Tổ Chức Thực Hiện — NĐ 17/2012/NĐ-CP",
         "docType": "legal_full"
        }
       ]
@@ -17083,7 +17093,7 @@
      "56/2024/QH15"
     ]
    },
-   "wordCount": 972,
+   "wordCount": 958,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap.json"
   },
   {
@@ -17091,9 +17101,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-1/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 1 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương I - Những Quy Định Chung — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 3018,
+   "wordCount": 3057,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-1.json"
   },
   {
@@ -17101,9 +17111,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-2/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 2 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương II - Kiểm toán Viên Và Kiểm toán Viên Hành Nghề — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 1339,
+   "wordCount": 1184,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-2.json"
   },
   {
@@ -17111,9 +17121,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-3/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 3 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương III - Doanh Nghiệp Kiểm toán — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 4487,
+   "wordCount": 4492,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-3.json"
   },
   {
@@ -17121,9 +17131,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-4/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 4 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương IV - Hợp Đồng Kiểm toán — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 1064,
+   "wordCount": 1076,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-4.json"
   },
   {
@@ -17131,9 +17141,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-5/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 5 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương V - Kiểm toán Báo Cáo Tài Chính Và Báo Cáo Kiểm toán — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 2292,
+   "wordCount": 2302,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-5.json"
   },
   {
@@ -17141,9 +17151,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-6/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 6 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương VI - Tổ Chức Nghề Nghiệp Kiểm toán — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 722,
+   "wordCount": 751,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-6.json"
   },
   {
@@ -17151,9 +17161,9 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-7/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 7 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương VII - Quản Lý Nhà Nước Về Kiểm toán Độc Lập — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
-   "wordCount": 843,
+   "wordCount": 635,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-7.json"
   },
   {
@@ -17161,7 +17171,7 @@
    "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-8/",
    "section": "luat-kiem-toan-doc-lap",
    "docType": "legal_full",
-   "title": "Chương 8 — Luật Kiểm toán độc lập 67/2011",
+   "title": "Chương VIII - Điều Khoản Thi Hành — Luật Kiểm toán độc lập 67/2011",
    "metadata": null,
    "wordCount": 311,
    "file": "pages/kiem-toan__luat-kiem-toan-doc-lap__chuong-8.json"
@@ -17189,9 +17199,9 @@
    "path": "/kiem-toan/nd-17-2012/chuong-1/",
    "section": "nd-17-2012",
    "docType": "legal_full",
-   "title": "Chương 1 — NĐ 17/2012/NĐ-CP",
+   "title": "Chương I - Quy Định Chung — NĐ 17/2012/NĐ-CP",
    "metadata": null,
-   "wordCount": 374,
+   "wordCount": 377,
    "file": "pages/kiem-toan__nd-17-2012__chuong-1.json"
   },
   {
@@ -17199,9 +17209,9 @@
    "path": "/kiem-toan/nd-17-2012/chuong-2/",
    "section": "nd-17-2012",
    "docType": "legal_full",
-   "title": "Chương 2 — NĐ 17/2012/NĐ-CP",
+   "title": "Chương II - Quy Định Cụ Thể Mục 1 Tổ Chức Nghề Nghiệp Về Kiểm toán — NĐ 17/2012/NĐ-CP",
    "metadata": null,
-   "wordCount": 5127,
+   "wordCount": 5139,
    "file": "pages/kiem-toan__nd-17-2012__chuong-2.json"
   },
   {
@@ -17209,9 +17219,9 @@
    "path": "/kiem-toan/nd-17-2012/chuong-3/",
    "section": "nd-17-2012",
    "docType": "legal_full",
-   "title": "Chương 3 — NĐ 17/2012/NĐ-CP",
+   "title": "Chương III - Tổ Chức Thực Hiện — NĐ 17/2012/NĐ-CP",
    "metadata": null,
-   "wordCount": 394,
+   "wordCount": 398,
    "file": "pages/kiem-toan__nd-17-2012__chuong-3.json"
   },
   {
@@ -17228,7 +17238,7 @@
      "56/2024/QH15"
     ]
    },
-   "wordCount": 766,
+   "wordCount": 752,
    "file": "pages/ke-toan__luat-ke-toan.json"
   },
   {
@@ -17456,7 +17466,7 @@
     "status": "Còn hiệu lực",
     "amends": "17/2012/NĐ-CP"
    },
-   "wordCount": 639,
+   "wordCount": 827,
    "file": "pages/kiem-toan__nd-90-2025.json"
   },
   {
@@ -17464,9 +17474,9 @@
    "path": "/ke-toan/luat-ke-toan/chuong-1/",
    "section": "luat-ke-toan",
    "docType": "legal_full",
-   "title": "Chương 1 — Luật Kế toán 88/2015/QH13",
+   "title": "Chương I - Những Quy Định Chung — Luật Kế toán 88/2015/QH13",
    "metadata": null,
-   "wordCount": 3862,
+   "wordCount": 3962,
    "file": "pages/ke-toan__luat-ke-toan__chuong-1.json"
   },
   {
@@ -17474,9 +17484,9 @@
    "path": "/ke-toan/luat-ke-toan/chuong-2/",
    "section": "luat-ke-toan",
    "docType": "legal_full",
-   "title": "Chương 2 — Luật Kế toán 88/2015/QH13",
+   "title": "Chương II - Nội Dung Công Tác Kế toán — Luật Kế toán 88/2015/QH13",
    "metadata": null,
-   "wordCount": 8542,
+   "wordCount": 6891,
    "file": "pages/ke-toan__luat-ke-toan__chuong-2.json"
   },
   {
@@ -17484,9 +17494,9 @@
    "path": "/ke-toan/luat-ke-toan/chuong-3/",
    "section": "luat-ke-toan",
    "docType": "legal_full",
-   "title": "Chương 3 — Luật Kế toán 88/2015/QH13",
+   "title": "Chương III - Tổ Chức Bộ Máy Kế toán Và Người Làm Kế toán — Luật Kế toán 88/2015/QH13",
    "metadata": null,
-   "wordCount": 4115,
+   "wordCount": 1739,
    "file": "pages/ke-toan__luat-ke-toan__chuong-3.json"
   },
   {
@@ -17494,9 +17504,9 @@
    "path": "/ke-toan/luat-ke-toan/chuong-4/",
    "section": "luat-ke-toan",
    "docType": "legal_full",
-   "title": "Chương 4 — Luật Kế toán 88/2015/QH13",
+   "title": "Chương IV - Hoạt Động Kinh Doanh Dịch Vụ Kế toán — Luật Kế toán 88/2015/QH13",
    "metadata": null,
-   "wordCount": 319,
+   "wordCount": 3675,
    "file": "pages/ke-toan__luat-ke-toan__chuong-4.json"
   },
   {
@@ -21570,6 +21580,26 @@
    },
    "wordCount": 16,
    "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__bctc__b09a-dn.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan__chuong-5",
+   "path": "/ke-toan/luat-ke-toan/chuong-5/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Chương V - Quản Lý Nhà Nước Về Kế toán — Luật Kế toán 88/2015/QH13",
+   "metadata": null,
+   "wordCount": 417,
+   "file": "pages/ke-toan__luat-ke-toan__chuong-5.json"
+  },
+  {
+   "id": "ke-toan__luat-ke-toan__chuong-6",
+   "path": "/ke-toan/luat-ke-toan/chuong-6/",
+   "section": "luat-ke-toan",
+   "docType": "legal_full",
+   "title": "Chương VI - Điều Khoản Thi Hành — Luật Kế toán 88/2015/QH13",
+   "metadata": null,
+   "wordCount": 322,
+   "file": "pages/ke-toan__luat-ke-toan__chuong-6.json"
   }
  ]
 }

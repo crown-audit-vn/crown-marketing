@@ -6,42 +6,42 @@
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-1/",
-    "title": "Chương 1 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương I - Những Quy Định Chung — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-2/",
-    "title": "Chương 2 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương II - Kiểm toán Viên Và Kiểm toán Viên Hành Nghề — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-3/",
-    "title": "Chương 3 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương III - Doanh Nghiệp Kiểm toán — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-4/",
-    "title": "Chương 4 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương IV - Hợp Đồng Kiểm toán — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-5/",
-    "title": "Chương 5 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương V - Kiểm toán Báo Cáo Tài Chính Và Báo Cáo Kiểm toán — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-6/",
-    "title": "Chương 6 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương VI - Tổ Chức Nghề Nghiệp Kiểm toán — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-7/",
-    "title": "Chương 7 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương VII - Quản Lý Nhà Nước Về Kiểm toán Độc Lập — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/luat-kiem-toan-doc-lap/chuong-8/",
-    "title": "Chương 8 — Luật Kiểm toán độc lập 67/2011",
+    "title": "Chương VIII - Điều Khoản Thi Hành — Luật Kiểm toán độc lập 67/2011",
     "docType": "legal_full"
   },
   {
@@ -56,17 +56,17 @@
   },
   {
     "path": "/kiem-toan/nd-17-2012/chuong-1/",
-    "title": "Chương 1 — NĐ 17/2012/NĐ-CP",
+    "title": "Chương I - Quy Định Chung — NĐ 17/2012/NĐ-CP",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/nd-17-2012/chuong-2/",
-    "title": "Chương 2 — NĐ 17/2012/NĐ-CP",
+    "title": "Chương II - Quy Định Cụ Thể Mục 1 Tổ Chức Nghề Nghiệp Về Kiểm toán — NĐ 17/2012/NĐ-CP",
     "docType": "legal_full"
   },
   {
     "path": "/kiem-toan/nd-17-2012/chuong-3/",
-    "title": "Chương 3 — NĐ 17/2012/NĐ-CP",
+    "title": "Chương III - Tổ Chức Thực Hiện — NĐ 17/2012/NĐ-CP",
     "docType": "legal_full"
   },
   {
@@ -76,22 +76,32 @@
   },
   {
     "path": "/ke-toan/luat-ke-toan/chuong-1/",
-    "title": "Chương 1 — Luật Kế toán 88/2015/QH13",
+    "title": "Chương I - Những Quy Định Chung — Luật Kế toán 88/2015/QH13",
     "docType": "legal_full"
   },
   {
     "path": "/ke-toan/luat-ke-toan/chuong-2/",
-    "title": "Chương 2 — Luật Kế toán 88/2015/QH13",
+    "title": "Chương II - Nội Dung Công Tác Kế toán — Luật Kế toán 88/2015/QH13",
     "docType": "legal_full"
   },
   {
     "path": "/ke-toan/luat-ke-toan/chuong-3/",
-    "title": "Chương 3 — Luật Kế toán 88/2015/QH13",
+    "title": "Chương III - Tổ Chức Bộ Máy Kế toán Và Người Làm Kế toán — Luật Kế toán 88/2015/QH13",
     "docType": "legal_full"
   },
   {
     "path": "/ke-toan/luat-ke-toan/chuong-4/",
-    "title": "Chương 4 — Luật Kế toán 88/2015/QH13",
+    "title": "Chương IV - Hoạt Động Kinh Doanh Dịch Vụ Kế toán — Luật Kế toán 88/2015/QH13",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/ke-toan/luat-ke-toan/chuong-5/",
+    "title": "Chương V - Quản Lý Nhà Nước Về Kế toán — Luật Kế toán 88/2015/QH13",
+    "docType": "legal_full"
+  },
+  {
+    "path": "/ke-toan/luat-ke-toan/chuong-6/",
+    "title": "Chương VI - Điều Khoản Thi Hành — Luật Kế toán 88/2015/QH13",
     "docType": "legal_full"
   },
   {

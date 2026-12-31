@@ -12,12 +12,19 @@ import {
   wc,
   plainToHtml,
   consolidationNotice,
-  supersededBanner,
-  splitChaptersPlain,
-  splitOcrLawChapters,
   writePage,
   extractSection,
 } from "./legal-import-common.mjs";
+import {
+  LUAT_88_CHAPTERS,
+  LUAT_67_CHAPTERS,
+  normalizePlainLawText,
+  splitLawByChapterSpec,
+  splitChaptersPlainNormalized,
+  plainLawTextToHtml,
+  parseLuat56Amendments,
+  applyAmendmentIndex,
+} from "./legal-plain-text.mjs";
 import { importRegimeFromDocx } from "./import-regime-docx.mjs";
 import { mammothHtml, splitPhuLucHtml } from "./legal-import-common.mjs";
 
@@ -27,17 +34,23 @@ const PAGES = join(root, "data", "library", "pages");
 const REGIME_DIR = join(DRIVE, "2. Chế độ kế toán");
 const KT_TEXT = join(DRIVE, "text/9. Kiểm toán độc lập");
 
+function escHtml(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
 async function main() {
   mkdirSync(PAGES, { recursive: true });
   const manifestSnippet = [];
 
   const l67 = readFileSync(join(KT_TEXT, "67-2011-QH12 Kiểm toán độc lập.doc.txt"), "utf8");
-  const l56 = readFileSync(join(KT_TEXT, "56-2024-QH15 Kiểm toán độc lập.pdf.txt"), "utf8");
+  const l56Raw = readFileSync(join(KT_TEXT, "56-2024-QH15 Kiểm toán độc lập.pdf.txt"), "utf8");
+  const l56 = normalizePlainLawText(l56Raw);
   const l67Amend = extractSection(
     l56,
     /Điều 3\.\s*Sửa đổi, bổ sung một số điều của Luật Kiểm toán độc lập/i,
     /Điều 4\.\s*Sửa đổi, bổ sung một số điều của Luật Ngân sách/i
   );
+  const amendKtdl56 = parseLuat56Amendments(l67Amend);
 
   const ktRoot = "/kiem-toan/luat-kiem-toan-doc-lap/";
   const noticeKtdl = consolidationNotice({
@@ -63,23 +76,22 @@ async function main() {
     },
     contentHtml:
       noticeKtdl +
-      `<div class="legal-amendment" id="amend-56-2024" data-amending="56/2024/QH15"><h2>Các quy định sửa đổi, bổ sung (Luật 56/2024/QH15)</h2>${plainToHtml(l67Amend)}</div>` +
+      `<div class="legal-amendment" id="amend-56-2024" data-amending="56/2024/QH15"><h2>Các quy định sửa đổi, bổ sung (Luật 56/2024/QH15)</h2>${plainLawTextToHtml(l67Amend, { skipNormalize: true })}</div>` +
       `<p><a href="${ktRoot}chuong-1/">Bắt đầu tại Chương I →</a></p>`,
     wordCount: wc(l67Amend),
   });
   manifestSnippet.push({ path: ktRoot, docType: "legal_full", section: "luat-kiem-toan-doc-lap" });
 
-  let chNum = 0;
-  for (const ch of splitChaptersPlain(l67)) {
-    chNum += 1;
-    const chPath = `${ktRoot}chuong-${chNum}/`;
-    const body = plainToHtml(ch);
+  for (const ch of splitLawByChapterSpec(l67, LUAT_67_CHAPTERS)) {
+    const chPath = `${ktRoot}${ch.slug}/`;
+    let body = plainLawTextToHtml(ch.text);
+    body = applyAmendmentIndex(body, amendKtdl56, "56/2024/QH15");
     const p = writePage(PAGES, {
       id: pathToId(chPath),
       path: chPath,
       section: "luat-kiem-toan-doc-lap",
       docType: "legal_full",
-      title: `Chương ${chNum} — Luật Kiểm toán độc lập 67/2011`,
+      title: `${ch.pageTitle} — Luật Kiểm toán độc lập 67/2011`,
       metadata: null,
       contentHtml: body,
       wordCount: wc(body),
@@ -119,7 +131,7 @@ async function main() {
     },
     contentHtml:
       ndNotice +
-      `<div class="legal-amendment" id="amend-nd90" data-amending="90/2025/NĐ-CP"><h2>Sửa đổi, bổ sung (NĐ 90/2025/NĐ-CP)</h2>${plainToHtml(nd90)}</div>`,
+      `<div class="legal-amendment" id="amend-nd90" data-amending="90/2025/NĐ-CP"><h2>Sửa đổi, bổ sung (NĐ 90/2025/NĐ-CP)</h2>${plainLawTextToHtml(nd90)}</div>`,
     wordCount: wc(nd17),
   });
   manifestSnippet.push({ path: ndRoot, docType: "legal_full", section: "nd-17-2012" });
@@ -137,22 +149,34 @@ async function main() {
       status: "Còn hiệu lực",
       amends: "17/2012/NĐ-CP",
     },
-    contentHtml: plainToHtml(nd90),
+    contentHtml: plainLawTextToHtml(nd90),
     wordCount: wc(nd90),
   });
   manifestSnippet.push({ path: nd90Root, docType: "legal_full", section: "nd-17-2012" });
 
-  chNum = 0;
-  for (const ch of splitChaptersPlain(nd17)) {
-    chNum += 1;
-    const chPath = `${ndRoot}chuong-${chNum}/`;
-    const body = plainToHtml(ch);
+  const nd90Clause2 =
+    nd90.match(/[""]2\.\s*Kiểm toán viên hành nghề[\s\S]*?[""]/)?.[0]?.replace(/^[""]|[""]$/g, "").trim() ||
+    "2. Kiểm toán viên hành nghề không được ký báo cáo kiểm toán cho một đơn vị được kiểm toán quá 05 năm liên tục.";
+
+  for (const ch of splitChaptersPlainNormalized(nd17)) {
+    const chPath = `${ndRoot}${ch.slug}/`;
+    let body = plainLawTextToHtml(ch.text);
+  if (ch.num === 2) {
+      body = body.replace(
+        /(<h2 id="dieu-16"[^>]*>[\s\S]*?<p>)2\.[^<]*/i,
+        `$1<span class="legal-amended" data-amending="90/2025/NĐ-CP">${escHtml(nd90Clause2)}</span>`
+      );
+    }
+    if (ch.num === 1) {
+      const addBlock = `<p class="legal-amended" data-amending="90/2025/NĐ-CP"><strong>Bổ sung theo NĐ 90/2025 (Điều 15):</strong> điểm đ khoản 1; khoản 7; khoản 8 — xem <a href="/kiem-toan/nd-90-2025/">NĐ 90/2025</a>.</p>`;
+      body = body.replace(/(<h2 id="dieu-15"[^>]*>[^<]+<\/h2>)/i, `$1${addBlock}`);
+    }
     const p = writePage(PAGES, {
       id: pathToId(chPath),
       path: chPath,
       section: "nd-17-2012",
       docType: "legal_full",
-      title: `Chương ${chNum} — NĐ 17/2012/NĐ-CP`,
+      title: `${ch.pageTitle} — NĐ 17/2012/NĐ-CP`,
       metadata: null,
       contentHtml: body,
       wordCount: wc(body),
@@ -160,13 +184,16 @@ async function main() {
     manifestSnippet.push({ path: chPath, title: p.title, docType: "legal_full" });
   }
 
-  const l88ocr = readFileSync(join(DRIVE, "ocrfull/88-2015-QH13 Kế toán.txt"), "utf8");
+  const l88Path =
+    join(DRIVE, "text/luat-ke-toan/88-2015-QH13-vbpl.txt");
+  const l88 = readFileSync(l88Path, "utf8");
   const ktRootPath = "/ke-toan/luat-ke-toan/";
   const l56kt = extractSection(
     l56,
     /Điều 2\.\s*Sửa đổi, bổ sung một số điều của Luật Kế toán/i,
     /Điều 3\.\s*Sửa đổi, bổ sung một số điều của Luật Kiểm toán/i
   );
+  const amendKt56 = parseLuat56Amendments(l56kt);
   writePage(PAGES, {
     id: pathToId(ktRootPath),
     path: ktRootPath,
@@ -186,23 +213,21 @@ async function main() {
         amending: "Luật 56/2024/QH15",
         amendingHref: "#amend-luat-kt-56",
       }) +
-      `<p class="muted">Toàn văn Luật 88/2015/QH13: OCR từ bản Công báo (có thể có lỗi nhận dạng ký tự). Các điều sửa đổi theo Luật 56/2024 được ghép bên dưới.</p>` +
-      `<div class="legal-amendment" id="amend-luat-kt-56" data-amending="56/2024/QH15"><h2>Các quy định sửa đổi, bổ sung Luật Kế toán (Luật 56/2024/QH15)</h2>${plainToHtml(l56kt)}</div>`,
+      `<div class="legal-amendment" id="amend-luat-kt-56" data-amending="56/2024/QH15"><h2>Các quy định sửa đổi, bổ sung Luật Kế toán (Luật 56/2024/QH15)</h2>${plainLawTextToHtml(l56kt, { skipNormalize: true })}</div>`,
     wordCount: wc(l56kt),
   });
   manifestSnippet.push({ path: ktRootPath, section: "luat-ke-toan", docType: "legal_full" });
 
-  chNum = 0;
-  for (const ch of splitOcrLawChapters(l88ocr)) {
-    chNum += 1;
-    const chPath = `${ktRootPath}chuong-${chNum}/`;
-    const body = plainToHtml(ch);
+  for (const ch of splitLawByChapterSpec(l88, LUAT_88_CHAPTERS)) {
+    const chPath = `${ktRootPath}${ch.slug}/`;
+    let body = plainLawTextToHtml(ch.text);
+    body = applyAmendmentIndex(body, amendKt56, "56/2024/QH15");
     const p = writePage(PAGES, {
       id: pathToId(chPath),
       path: chPath,
       section: "luat-ke-toan",
       docType: "legal_full",
-      title: `Chương ${chNum} — Luật Kế toán 88/2015/QH13`,
+      title: `${ch.pageTitle} — Luật Kế toán 88/2015/QH13`,
       metadata: null,
       contentHtml: body,
       wordCount: wc(body),
