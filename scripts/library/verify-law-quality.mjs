@@ -2,12 +2,13 @@
 /**
  * OCR heuristics + điều/chapter counts for batch C laws.
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   OFFICIAL_DIEU_COUNTS,
   findOcrGarbage,
+  scanTaxBodyOcrTokens,
   countArticlesInHtml,
   LUAT_88_CHAPTERS,
   LUAT_67_CHAPTERS,
@@ -106,6 +107,77 @@ for (const { prefix, specs } of BLEED_SPECS) {
     if (chapterBleedAtEnd(chapterPages[i].contentHtml, nextTitle)) {
       fail(`${chapterPages[i].path}: leaks next chapter title "${nextTitle}"`);
     }
+  }
+}
+
+const TAX_VERIFY = join(__dirname, "..", "..", "data", "library", ".tax-verify-counts.json");
+if (existsSync(TAX_VERIFY)) {
+  const taxCounts = JSON.parse(readFileSync(TAX_VERIFY, "utf8"));
+  for (const [section, spec] of Object.entries(taxCounts)) {
+    const filePrefix = spec.prefix?.replace(/^\//, "").replace(/\/$/, "").replace(/\//g, "__");
+    if (!filePrefix) continue;
+    const pages = loadPages(filePrefix);
+    if (!pages.length) {
+      fail(`tax ${section}: no pages for prefix ${spec.prefix}`);
+      continue;
+    }
+    const chapterPages = pages.filter((p) => /chuong-[ivx0-9]+\/?$/i.test(p.path));
+    const noiDung = pages.find((p) => p.path === `${spec.prefix}noi-dung/`);
+    const bodyHtml = chapterPages.length
+      ? chapterPages.map((p) => p.contentHtml || "").join("\n")
+      : noiDung?.contentHtml ||
+        pages.find((p) => p.path === spec.prefix && (p.contentHtml || "").includes('id="dieu-'))?.contentHtml ||
+        (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
+    const dieu = new Set(countArticlesInHtml(bodyHtml));
+    const plainBody = (bodyHtml + pages.map((p) => p.title).join(" "))
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ");
+    const ocrHits = scanTaxBodyOcrTokens(plainBody);
+    if (ocrHits.length) fail(`tax ${section}: OCR tokens: ${ocrHits.join(", ")}`);
+    for (const pl of pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path))) {
+      if (/Danh mục và biểu mẫu chứng từ kế toán/i.test(pl.title || "")) {
+        fail(`tax ${section}: wrong TT99-style phụ lục title: ${pl.title}`);
+      }
+    }
+    const officialPath = join(__dirname, "..", "..", "data", "library", "tax-official-counts.json");
+    const officialAll = existsSync(officialPath)
+      ? JSON.parse(readFileSync(officialPath, "utf8"))
+      : {};
+    if (!officialAll[section]?.sourceUrl) {
+      fail(`tax ${section}: missing sourceUrl in tax-official-counts.json`);
+    }
+    if (!spec.expectedDieu) fail(`tax ${section}: missing expectedDieu in .tax-verify-counts.json`);
+    else if (dieu.size !== spec.expectedDieu) {
+      fail(`tax ${section}: ${dieu.size} điều, expected ${spec.expectedDieu}`);
+    }
+    if (spec.chapters != null && chapterPages.length !== spec.chapters) {
+      fail(`tax ${section}: ${chapterPages.length} chapters, expected ${spec.chapters}`);
+    }
+    if (spec.phuLuc != null) {
+      const plPages = pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path));
+      if (plPages.length !== spec.phuLuc) fail(`tax ${section}: ${plPages.length} phụ lục, expected ${spec.phuLuc}`);
+      for (const pl of plPages) {
+        if ((pl.wordCount || 0) < 80) fail(`tax ${section}: empty phụ lục ${pl.path}`);
+        if (/biểu mẫu chứng từ kế toán/i.test(pl.title || "")) fail(`tax ${section}: wrong phụ lục title ${pl.title}`);
+      }
+    }
+    for (const cp of chapterPages) {
+      if (/ — Luật | — Nghị định | — Thông tư /i.test(cp.title || "")) {
+        fail(`tax ${section}: chapter title has doc suffix: ${cp.title}`);
+      }
+      if (/Chương\s+—\s+chuong/i.test(cp.title || "")) fail(`tax ${section}: placeholder chapter ${cp.path}`);
+      if (/\(hết hiệu lực\)/i.test(cp.title || "")) fail(`tax ${section}: hết hiệu lực in chapter title ${cp.path}`);
+    }
+    const minWords = chapterPages.length ? 40 : 120;
+    const thinCandidates = pages.filter(
+      (p) => p.path !== spec.prefix && !/\/phu-luc-\d+\/?$/.test(p.path)
+    );
+    for (const p of thinCandidates) {
+      if ((p.wordCount || 0) < minWords) fail(`tax ${section}: thin page ${p.path} (${p.wordCount || 0} words)`);
+    }
+    console.log(
+      `OK tax ${section}: ${chapterPages.length || "—"} chapters, ${pages.length} pages, ${dieu.size} điều`
+    );
   }
 }
 

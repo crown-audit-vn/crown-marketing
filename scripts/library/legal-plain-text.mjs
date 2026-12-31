@@ -107,8 +107,10 @@ function isStructuralLine(line) {
   if (!t) return true;
   if (/^(CHƯƠNG|Chương\s+[IVX\d])/i.test(t)) return true;
   if (/^Mục\s+\d+/i.test(t)) return true;
-  if (/^Điều\s+\d+[a-zA-Z]?\.?/.test(t)) return true;
+  if (/^Điều\s+\d+[a-zA-Z]?\.(\s|$)/.test(t)) return true;
   if (/^Điều khoản được bãi bỏ/i.test(t)) return true;
+  if (/^PHỤ LỤC\b/i.test(t)) return true;
+  if (/^Phụ lục\s+[IVXLCDM\d]/i.test(t)) return true;
   if (/^(LUẬT|NGHỊ ĐỊNH|THÔNG TƯ)\b/i.test(t)) return true;
   if (/^[a-zđ]\)\s/i.test(t)) return true;
   if (/^\d+\.\s/.test(t)) return true;
@@ -186,7 +188,7 @@ function splitArticles(text, options = {}) {
   };
   for (const line of lines) {
     const m = line.match(/^Điều\s+(\d+[a-zA-Z]?)\.\s*(.*)$/);
-    if (m) {
+    if (m && isStructuralDieuLine(line)) {
       flush();
       curNum = parseInt(m[1], 10);
       buf = [line];
@@ -229,7 +231,7 @@ export function splitLawByChapterSpec(text, specs) {
   return out;
 }
 
-function extractPlainChapterSubtitle(chunk) {
+export function extractPlainChapterSubtitle(chunk) {
   const lines = chunk
     .split("\n")
     .map((l) => l.trim())
@@ -249,7 +251,7 @@ function extractPlainChapterSubtitle(chunk) {
 }
 
 function stripLeadingChapterHeader(chunk, subtitle) {
-  let rest = chunk.replace(/^(?:CHƯƠNG|Chương)\s+[IVXLCDM\d]+\s*/im, "").trim();
+  let rest = chunk.replace(/^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\b\s*/im, "").trim();
   if (subtitle) {
     const subRe = new RegExp(
       `^${subtitle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+")}\\s*`,
@@ -262,13 +264,19 @@ function stripLeadingChapterHeader(chunk, subtitle) {
 
 /** Split doc.txt with inline CHƯƠNG markers (NĐ 17). */
 export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS) {
-  const normalized = normalizePlainLawText(text);
+  const normalized = normalizePlainLawText(fixTaxOcrPlain(text));
   const leakTitles = collectChapterLeakTitles(chapterHints);
-  const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+[IVXLCDM\d]+)/im);
-  const chunks = parts.filter((p) => /^(?:CHƯƠNG|Chương)/im.test(p.trim()));
+  const parts = normalized.split(
+    /(?=^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\b)/im
+  );
+  const chunks = parts.filter((p) =>
+    /^(?:CHƯƠNG|Chương)\s+(?:[IVXLCDM]+|\d+)\.?\b/im.test(p.trim())
+  );
   return chunks.map((chunk, i) => {
+    const arabic = chunk.match(/^(?:CHƯƠNG|Chương)\s+(\d+)\.?\b/im)?.[1];
     const roman =
-      chunk.match(/^(?:CHƯƠNG|Chương)\s+([IVXLCDM\d]+)/im)?.[1] ||
+      chunk.match(/^(?:CHƯƠNG|Chương)\s+([IVXLCDM]+)\b/im)?.[1] ||
+      (arabic ? INT_TO_ROMAN[parseInt(arabic, 10)] || arabic : null) ||
       chapterHints[i]?.roman ||
       INT_TO_ROMAN[i + 1] ||
       String(i + 1);
@@ -294,6 +302,7 @@ export function plainLawTextToHtml(text, opts = {}) {
   const lines = normalized.split("\n");
   let html = "";
   let paraBuf = [];
+  let structuralDieuEmitted = 0;
   const flushPara = () => {
     if (!paraBuf.length) return;
     html += `<p>${esc(paraBuf.join(" ").replace(/\s+/g, " "))}</p>`;
@@ -331,10 +340,25 @@ export function plainLawTextToHtml(text, opts = {}) {
       html += `<h3>${esc(line)}</h3>`;
       continue;
     }
-    const dm = line.match(/^Điều\s+(\d+[a-zA-Z]?)\.?\s*(.*)$/);
-    if (dm) {
+    if (isStructuralDieuLine(line)) {
+      const slugMatch = line.match(/^Điều\s+(\d+[a-zA-Z]?)\./);
+      const slugRaw = slugMatch?.[1] || "";
+      const n = parseInt(slugRaw, 10);
+      if (/[a-zA-Z]$/.test(slugRaw)) {
+        paraBuf.push(line);
+        continue;
+      }
+      if (opts.maxDieuNumber != null && n > opts.maxDieuNumber) {
+        paraBuf.push(line);
+        continue;
+      }
+      if (opts.maxStructuralDieu && (structuralDieuEmitted >= opts.maxStructuralDieu || n > opts.maxStructuralDieu)) {
+        paraBuf.push(line);
+        continue;
+      }
       flushPara();
-      const id = `dieu-${dm[1].toLowerCase()}`;
+      structuralDieuEmitted += 1;
+      const id = `dieu-${slugRaw.toLowerCase()}`;
       html += `<h2 id="${id}">${esc(line)}</h2>`;
       continue;
     }
@@ -446,7 +470,109 @@ export function applyAmendmentIndex(html, index, amendingId) {
 }
 
 export function countArticlesInHtml(html) {
-  return [...html.matchAll(/<h2 id="dieu-(\d+)/gi)].map((m) => parseInt(m[1], 10));
+  const ids = new Set();
+  for (const m of html.matchAll(/<h2 id="dieu-(\d+[a-z]?)/gi)) {
+    const slug = m[1];
+    if (/[a-z]$/.test(slug)) continue;
+    ids.add(parseInt(slug, 10));
+  }
+  if (ids.size) return [...ids];
+  for (const m of html.matchAll(/<strong>\s*Điều\s+(\d+)\s*\./gi)) ids.add(parseInt(m[1], 10));
+  if (ids.size) return [...ids];
+  for (const m of html.matchAll(/Điều\s+(\d+)\s*\./g)) ids.add(parseInt(m[1], 10));
+  return [...ids];
+}
+
+/** Legacy patterns (prefer scanTaxBodyOcrTokens). */
+export const TAX_OCR_FAIL_PATTERNS = [];
+
+/** ASCII `\b` misses Vietnamese letters; wrap patterns for `u` flag. */
+const VN_LB = String.raw`(?<![\p{L}\p{M}])`;
+const VN_RB = String.raw`(?![\p{L}\p{M}])`;
+
+function vnRe(source, flags = "gi") {
+  const f = flags.includes("u") ? flags : `${flags}u`;
+  return new RegExp(`${VN_LB}${source}${VN_RB}`, f);
+}
+
+function vnFromAscii(re) {
+  const source = re.source.replace(/\\b/g, "");
+  return vnRe(source, re.flags);
+}
+
+const TAX_OCR_SCAN_RULES = [
+  { re: vnFromAscii(/\bthué\b/gi), label: "thué" },
+  { re: vnFromAscii(/\bkháu\s*trừ\b/gi), label: "kháu trừ" },
+  { re: vnFromAscii(/\bcung\s*cáp\b/gi), label: "cung cáp" },
+  { re: vnFromAscii(/\bvẻ\s+chứng\b/gi), label: "vẻ chứng" },
+  { re: vnFromAscii(/\bđói\s+với\b/gi), label: "đói với" },
+  { re: vnFromAscii(/\bthị\s+hành\b/gi), label: "thị hành" },
+  { re: vnFromAscii(/\bviphạm\b/gi), label: "viphạm" },
+  { re: vnFromAscii(/\bPhạm\s+vỉ\b/gi), label: "Phạm vỉ" },
+  { re: vnFromAscii(/\btô\s+chức\b/gi), label: "tô chức" },
+  { re: vnFromAscii(/\bquyêt\s+định\b/gi), label: "quyêt định" },
+  { re: vnFromAscii(/\bủ\s+ủy\s+quyền\b/gi), label: "ủ ủy quyền" },
+  { re: vnFromAscii(/\bbiểu\s+mẫu\s+chứng\s+từ\s+kế\s+toán\b/gi), label: "TT99 phụ lục title" },
+  { re: vnFromAscii(/\bchỉ\s+tiết\b/gi), label: "chỉ tiết" },
+];
+
+function scanMisreadCap(text) {
+  const hits = [];
+  for (const m of String(text || "").matchAll(vnFromAscii(/\bcáp\b/gi))) {
+    const i = m.index ?? 0;
+  const before = text.slice(Math.max(0, i - 48), i).toLowerCase();
+    const after = text.slice(i, i + 24).toLowerCase();
+    if (/dây|cuốn|tao,|bện|băn/.test(before)) continue;
+    if (/cáp\s+(quang|điện|mạng|đồng|biển)/.test(after)) continue;
+    if (/^\t.*\tcáp\b/.test(text.slice(text.lastIndexOf("\n", i) + 1, i + 8))) continue;
+    hits.push("cáp");
+    break;
+  }
+  return hits;
+}
+
+function scanDienTu(text) {
+  for (const m of String(text || "").matchAll(vnFromAscii(/\bđiện\s+từ\b/gi))) {
+    const after = text.slice(m.index + m[0].length, m.index + m[0].length + 12).toLowerCase();
+    if (/^\s*trường\b/.test(after)) continue;
+    return ["điện từ"];
+  }
+  return [];
+}
+
+function scanVe(text) {
+  if (vnFromAscii(/\bvẻ\b/gi).test(text)) return ["vẻ"];
+  return [];
+}
+
+/** Context-aware OCR token scan on visible body text (cho thuê / nhà thuê allowed). */
+export function isThuêLeaseContext(text, index) {
+  const start = Math.max(0, index - 32);
+  const ctx = text.slice(start, index + 48);
+  if (/cho\s+thuê/i.test(ctx)) return true;
+  if (/thuê\s+(nhà|đất|mặt|xe|tài|quyền|mặt bằng|tài sản)/i.test(ctx)) return true;
+  if (/nhà\s+thuê|hợp\s+đồng\s+thuê|bán\s+thuê/i.test(ctx)) return true;
+  if (/bên\s+thuê|đi\s+thuê|người\s+thuê|hình\s+thức\s+thuê|cho\s+người\s+khác\s+thuê/i.test(ctx)) return true;
+  return false;
+}
+
+export function scanTaxBodyOcrTokens(plainText) {
+  const hits = [];
+  const text = String(plainText || "");
+  for (const { re, label } of TAX_OCR_SCAN_RULES) {
+    re.lastIndex = 0;
+    if (re.test(text)) hits.push(label);
+  }
+  if (/thué/i.test(text)) hits.push("thué");
+  hits.push(...scanDienTu(text));
+  hits.push(...scanVe(text));
+  hits.push(...scanMisreadCap(text));
+  for (const m of text.matchAll(vnFromAscii(/\bthuê\b/gi))) {
+    if (isThuêLeaseContext(text, m.index ?? 0)) continue;
+    hits.push("thuê");
+    break;
+  }
+  return [...new Set(hits)];
 }
 
 export const OCR_GARBAGE_PATTERNS = [
@@ -458,6 +584,232 @@ export const OCR_GARBAGE_PATTERNS = [
   /quy định chỉ tiết/i,
   /OCR từ bản Công báo/i,
 ];
+
+const OCR_CHAPTER_ROMAN_FIX = new Map([
+  ["HI", "III"],
+  ["HII", "III"],
+  ["II1", "III"],
+  ["1II", "III"],
+  ["1V", "IV"],
+  ["V1", "VI"],
+]);
+
+/** Sentence-case phụ lục heading. */
+export function phuLucDisplayLabel(romanOrN, titleRaw) {
+  const r = String(romanOrN).toUpperCase();
+  const topic = vietnameseSentenceCase(titleRaw);
+  return topic ? `Phụ lục ${r} — ${topic}` : `Phụ lục ${r}`;
+}
+
+function fixMisreadCapPlain(t) {
+  return t.replace(vnFromAscii(/\bcáp\b/gi), (m, offset) => {
+    const before = t.slice(Math.max(0, offset - 48), offset).toLowerCase();
+    const after = t.slice(offset, offset + 28).toLowerCase();
+    if (/dây|cuốn|tao,|bện|băn/.test(before)) return m;
+    if (/cáp\s+(quang|điện|mạng|đồng|biển)/.test(after)) return m;
+    const lineStart = t.lastIndexOf("\n", offset) + 1;
+    if (/^\d+\t/.test(t.slice(lineStart, offset + 4))) return m;
+    return "cấp";
+  });
+}
+
+function fixDienTuPlain(t) {
+  return t.replace(vnFromAscii(/\bđiện\s+từ\b/gi), (m, offset) => {
+    const after = t.slice(offset + m.length, offset + m.length + 12).toLowerCase();
+    if (/^\s*trường\b/.test(after)) return m;
+    return "điện tử";
+  });
+}
+
+function fixThuêTaxPlain(t) {
+  return t.replace(vnFromAscii(/\bthuê\b/gi), (m, offset) =>
+    isThuêLeaseContext(t, offset) ? m : "thuế"
+  );
+}
+
+export function fixTaxOcrPlain(text) {
+  let t = String(text || "");
+  const reps = [
+    [/\bthué\b/gi, "thuế"],
+    [/\bkháu\b/gi, "khấu"],
+    [/\bcung\s+cáp\b/gi, "cung cấp"],
+    [/\btra\s+cứu\b/gi, "tra cứu"],
+    [/\bvẻ\s+chứng\b/gi, "về chứng"],
+    [/\bđói\s+với\b/gi, "đối với"],
+    [/\bđôi\s+với\b/gi, "đối với"],
+    [/\bthị\s+hành\b/gi, "thi hành"],
+    [/\bviphạm\b/gi, "vi phạm"],
+    [/\bPhạm\s+vỉ\b/gi, "Phạm vi"],
+    [/\btô\s+chức\b/gi, "tổ chức"],
+    [/\bchứng\s+từ\s+điện\s+tử\b/gi, "chứng từ điện tử"],
+    [/\b\.\.\s*hành\s+vi\b/gi, ".. hành vi"],
+    [/\bLuậ\s*t\b/g, "Luật"],
+    [/\bquyêt\s+định\b/gi, "quyết định"],
+    [/\bủ\s+ủy\s+quyền\b/gi, "ủy quyền"],
+    [/\bchỉ\s+tiết\b/gi, "chi tiết"],
+    [/\bsửa\s+đôi\b/gi, "sửa đổi"],
+    [/\bbô\s+sung\b/gi, "bổ sung"],
+    [/\bmột\s+sô\s+điêu\b/gi, "một số điều"],
+    [/\bLuật\s+Tì\s*Huế\b/gi, "Luật Thuế"],
+    [/\bLuật\s+Thuê\b/gi, "Luật Thuế"],
+    [/\bnghị\s+quyêt\b/gi, "nghị quyết"],
+    [/\bưu\s+đãi\s+thuê\b/gi, "ưu đãi thuế"],
+    [/\bsô\s+thuê\b/gi, "số thuế"],
+    [/\bkỳ\s+tính\s+thuê\b/gi, "kỳ tính thuế"],
+    [/\bQuôc\s+hội\b/gi, "Quốc hội"],
+    [/\bhăng\s+năm\b/gi, "hằng năm"],
+    [/\btỷ\s+đông\b/gi, "tỷ đồng"],
+    [/\btông\s+doanh\b/gi, "tổng doanh"],
+  ];
+  for (const [re, sub] of reps) t = t.replace(vnFromAscii(re), sub);
+  t = t.replace(/thué/gi, "thuế");
+  t = fixDienTuPlain(t);
+  t = t.replace(vnFromAscii(/\bvẻ\b/gi), "về");
+  t = fixMisreadCapPlain(t);
+  t = fixThuêTaxPlain(t);
+  t = t.replace(/^\s*Chương\s*H\s*$/gim, "Chương II");
+  t = t.replace(/^\s*ChươngH\s*$/gim, "Chương II");
+  t = t.replace(/[\s.`_]+Chương\s+([IVXLCDM]+)\s*[-–—„`"']+/gi, "\nChương $1\n");
+  t = t.replace(/^\s*[\s.`_"'„-]*Chương\s*IV\b[\s.`_"'„-]*/gim, "Chương IV");
+  t = t.replace(
+    /^[\s._\-–—*'"`„]+(Chương\s+)([A-Z]{1,4})\s*[\s._\-–—*'"`„]*$/gim,
+    (_, pre, r) => {
+      const fix = OCR_CHAPTER_ROMAN_FIX.get(r.toUpperCase()) || r.toUpperCase();
+      return `${pre}${fix}`;
+    }
+  );
+  t = t.replace(/^[\s._\-–—*'"`]*Chương\s+([IVXLCDM]+)\s*[\s._\-–—*'"`]*$/gim, "Chương $1");
+  t = t.replace(/^[\s'"‘’""`]+(?=Điều\s+\d)/gm, "");
+  t = t.replace(/^Phụ lục\s+HI\s*/gim, "Phụ lục III\n");
+  t = t.replace(/^Phụ lục\s+H\s*[`'”"]?(?:\s*$|\s*\n)/gim, "Phụ lục II\n");
+  t = t.replace(/^Phụ lục\s+1V\b/gim, "Phụ lục IV");
+  t = t.replace(/^Phụ lục\s+I\s*[`'""_.-]+/gim, "Phụ lục I\n");
+  t = t.replace(/\bPhụ lục\s+1V\b/gi, "Phụ lục IV");
+  t = t.replace(/^Phụ lục\s+V\s+s\d+/gim, "Phụ lục V\n");
+  t = t.replace(/^PHỤ LỤC\s+H\s*$/gim, "PHỤ LỤC II");
+  t = t.replace(/Điều\s+(\d+)\.([A-ZÀ-ỸĐ])/g, "Điều $1. $2");
+  t = t.replace(/Điều\s+(\d+[a-zA-Z]?),\s+/g, "Điều $1. ");
+  t = t.replace(/^Điều\s+(\d+[a-zA-Z]?)\s+(\S+)/gm, (full, num, word) => {
+    if (/^(?:Thông|Điều|Nghị|Luật|Quyết|Khoản|Điểm)\b/i.test(word)) return full;
+    if (full.includes(".")) return full;
+    return full.replace(/^Điều\s+(\d+[a-zA-Z]?)\s+/, `Điều ${num}. `);
+  });
+  t = t.replace(/([^\n])(Điều\s+\d+[a-zA-Z]?\.\s)/g, (full, before, dieuPart, offset, str) => {
+    const pre = str.slice(Math.max(0, offset - 40), offset + before.length);
+    if (/khoản\s+\d+\s*$/i.test(pre) || /điểm\s+[a-zđ]\s*$/i.test(pre) || /tại\s+$/i.test(pre)) return full;
+    return `${before}\n${dieuPart}`;
+  });
+  return t;
+}
+
+/** True when a line is this instrument's own Điều heading (not a cross-reference). */
+export function isStructuralDieuLine(line) {
+  const dmMatch = String(line || "")
+    .trim()
+    .match(/^Điều\s+(\d+[a-zA-Z]?)\.\s*(.*)$/);
+  if (!dmMatch) return false;
+  const rest = dmMatch[2].trim();
+  if (!rest) return true;
+  if (/^(?:Thông tư|Nghị định|Luật)\s*(?:số|\d)/i.test(rest)) return false;
+  if (/^Điều\s+\d/i.test(rest)) return false;
+  if (/^(khoản|điểm)\s+\d/i.test(rest)) return false;
+  if (/^(?:hoặc|và|,|\.)/i.test(rest)) return false;
+  if (/^(?:như sau|thuộc|tại|của)\b/i.test(rest)) return false;
+  return true;
+}
+
+/** True when a line starts a trailing phụ lục block (not an in-body cross-reference). */
+export function isStructuralPhuLucLine(line) {
+  const t = String(line || "").trim();
+  if (!t) return false;
+  if (/^PHỤ LỤC\s*$/i.test(t)) return true;
+  if (/^Phụ lục\s+một\s+số\b/i.test(t)) return true;
+  const m = t.match(/^(?:PHỤ LỤC|Phụ lục)\s+([IVXLCDM\d]+)\s*(.*)$/i);
+  if (!m) return false;
+  const rest = (m[2] || "").trim();
+  if (!rest) return true;
+  if (/^[-–—:.`"'„]/u.test(rest)) return true;
+  if (/^(BIỂU|MẪU|DANH MỤC|QUY ĐỊNH|BẢNG|MỤC LỤC|KÝ HIỆU|CÁC MẪU)/i.test(rest)) return true;
+  if (rest.length > 0 && rest.length < 48 && !/kèm theo/i.test(rest)) return true;
+  return false;
+}
+
+function lastStructuralDieuIndex(normalized) {
+  let maxN = 0;
+  let lastIdx = -1;
+  let pos = 0;
+  for (const line of normalized.split("\n")) {
+    if (isStructuralDieuLine(line)) {
+      const n = parseInt(line.match(/^Điều\s+(\d+)/)?.[1] || "0", 10);
+      if (n >= maxN) {
+        maxN = n;
+        lastIdx = pos;
+      }
+    }
+    pos += line.length + 1;
+  }
+  return lastIdx;
+}
+
+function findAppendixStartOffset(normalized) {
+  const afterLastDieu = lastStructuralDieuIndex(normalized);
+  const minFrom = afterLastDieu >= 0 ? afterLastDieu : Math.floor(normalized.length * 0.55);
+  const lines = normalized.split("\n");
+  let pos = 0;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (pos >= minFrom && isStructuralPhuLucLine(line)) {
+      return pos;
+    }
+    pos += line.length + 1;
+  }
+  return -1;
+}
+
+/** Main body + trailing phụ lục sections from plain text. */
+export function splitPhuLucPlain(text, opts = {}) {
+  const prepped = fixTaxOcrPlain(text).replace(/([^\n])\s+(PHỤ LỤC)\b/gi, "$1\n$2");
+  const normalized = normalizePlainLawText(prepped);
+  if (opts.ignoreAppendices) return { body: normalized, phuLuc: [] };
+  const idx = findAppendixStartOffset(normalized);
+  if (idx < 0) return { body: normalized, phuLuc: [] };
+  const body = normalized.slice(0, idx).trim();
+  const appendixTail = normalized.slice(idx);
+  if (opts.singlePhuLuc) {
+    const lines = appendixTail.trim().split("\n").map((l) => l.trim()).filter(Boolean);
+    const titleLine = lines.find((l) => isStructuralPhuLucLine(l)) || lines[0] || "Phụ lục I";
+    const label =
+      phuLucDisplayLabel("I", titleLine.replace(/^(?:PHỤ LỤC|Phụ lục)\s+[IVXLCDM\d]+\s*/i, "")) ||
+      "Phụ lục I";
+    return {
+      body,
+      phuLuc: [{ n: 1, roman: "I", title: label, text: appendixTail.trim() }],
+    };
+  }
+  const parts = appendixTail.split(
+    /(?=^(?:PHỤ LỤC|Phụ lục)(?:\s+[IVXLCDM\d]+)?\s*$)|(?=^Phụ lục\s+một\s+số\b)/im
+  );
+  const phuLuc = [];
+  const seenPl = new Set();
+  for (const chunk of parts) {
+    const lines = chunk.trim().split("\n").map((l) => l.trim()).filter(Boolean);
+    if (!lines.length || !isStructuralPhuLucLine(lines[0])) continue;
+    const m = chunk.trim().match(/^(?:PHỤ LỤC|Phụ lục)\s*([IVXLCDM\d]+)?\s*[-–—:.]?\s*(.*)$/im);
+    const roman = (m?.[1] || (lines[0] === "PHỤ LỤC" ? "I" : "")).toUpperCase() || "I";
+    const n = ROMAN[roman.toLowerCase()] || parseInt(roman, 10) || phuLuc.length + 1;
+    const key = m ? roman : "I";
+    if (seenPl.has(key)) continue;
+    seenPl.add(key);
+    let subtitle = (m?.[2] || "").split("\n")[0].trim();
+    if (!subtitle || subtitle.length < 4) {
+      const subLine = lines.find((l, i) => i > 0 && l.length > 4 && !/^STT\b/i.test(l));
+      subtitle = subLine || extractPlainChapterSubtitle(chunk);
+    }
+    const label = phuLucDisplayLabel(roman, subtitle);
+    phuLuc.push({ n, roman, title: label, text: chunk.trim() });
+  }
+  return { body, phuLuc };
+}
 
 export function findOcrGarbage(html) {
   const hits = [];

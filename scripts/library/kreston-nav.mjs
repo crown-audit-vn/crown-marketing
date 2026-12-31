@@ -14,6 +14,9 @@ const TT133 = "/ke-toan/che-do-ke-toan/tt133-2016/";
 const LUAT_KTDL = "/kiem-toan/luat-kiem-toan-doc-lap/";
 const ND17 = "/kiem-toan/nd-17-2012/";
 const ND90 = "/kiem-toan/nd-90-2025/";
+const THUE = "/thue/";
+
+const LEGAL_DOC_PREFIXES = [THUE];
 
 function isGdlkDocPath(path) {
   return path.startsWith(ND255) || path.startsWith(TT95_GDLK);
@@ -214,7 +217,21 @@ function normSearch(s) {
 }
 
 /** @param {string} path */
+function legalDocRoot(path) {
+  for (const hub of LEGAL_DOC_PREFIXES) {
+    if (!path.startsWith(hub)) continue;
+    const parts = path.split("/").filter(Boolean);
+    if (parts.length < 3) continue;
+    return `/${parts[0]}/${parts[1]}/${parts[2]}/`;
+  }
+  return null;
+}
+
 export function treeKind(path) {
+  if (legalDocRoot(path) && path !== THUE && !path.match(/^\/thue\/[^/]+\/$/)) {
+    const parts = path.split("/").filter(Boolean);
+    if (parts.length >= 3) return "legal-doc";
+  }
   if (path.includes("/tai-khoan/") || path === `${TT99}phu-luc-2/` || path.startsWith(`${TT99}phu-luc-2/`)) {
     return "tk";
   }
@@ -252,6 +269,18 @@ export function shellNoRail(path) {
   if (hubs.includes(path)) return true;
   if (path.startsWith(`${TT99}bctc/`)) return true;
   if (path === "/ke-toan/thuat-ngu/" || path === "/kiem-toan/thuat-ngu/") return true;
+  const lawHubs = [
+    THUE,
+    `${THUE}quan-ly-thue/`,
+    `${THUE}hoa-don-dien-tu/`,
+    `${THUE}thue-gtgt/`,
+    `${THUE}thue-tncn/`,
+    `${THUE}thue-tndn/`,
+    `${THUE}thue-xnk/`,
+    `${THUE}thue-ttdb/`,
+    `${THUE}thue-tai-nguyen/`,
+  ];
+  if (lawHubs.includes(path)) return true;
   return false;
 }
 
@@ -280,6 +309,7 @@ export function buildLibraryTree(currentPath) {
   const ttCur = currentPath.startsWith(TT99);
   const ktOpen = currentPath.startsWith("/kiem-toan");
   const gdlkOpen = currentPath.startsWith("/giao-dich-lien-ket");
+  const thueOpen = currentPath.startsWith(THUE);
   const ltOpen = currentPath.startsWith(LUAT_KT);
   const ktdlOpen = [LUAT_KTDL, ND17, ND90].some((p) => currentPath.startsWith(p));
   return `<input class="flt" type="search" placeholder="Lọc thư viện… (vd: 99, kiểm toán)" aria-label="Lọc cây thư viện" autocomplete="off" id="treeFilter">
@@ -317,6 +347,17 @@ export function buildLibraryTree(currentPath) {
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-khac/", "Chuẩn mực khác", { cur: currentPath === "/kiem-toan/chuan-muc-khac/", title: "Chuẩn mực khác" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kiểm toán", { cur: currentPath === "/kiem-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kiểm toán" })}</div></li>
     </ul></li>
+  <li class="l0 acc${thueOpen ? " open" : ""}" data-branch-id="thue"><div class="row">${tw(true, thueOpen)}${treeA(THUE, "Thuế", { cur: currentPath === THUE, title: "Thuế" })}</div>
+    <ul>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}quan-ly-thue/`, "Quản lý thuế", { cur: currentPath.startsWith(`${THUE}quan-ly-thue/`), title: "Quản lý thuế" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}hoa-don-dien-tu/`, "Hóa đơn điện tử", { cur: currentPath.startsWith(`${THUE}hoa-don-dien-tu/`), title: "Hóa đơn điện tử" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-gtgt/`, "Thuế GTGT", { cur: currentPath.startsWith(`${THUE}thue-gtgt/`), title: "Thuế GTGT" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-tncn/`, "Thuế TNCN", { cur: currentPath.startsWith(`${THUE}thue-tncn/`), title: "Thuế TNCN" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-tndn/`, "Thuế TNDN", { cur: currentPath.startsWith(`${THUE}thue-tndn/`), title: "Thuế TNDN" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-xnk/`, "Thuế XNK", { cur: currentPath.startsWith(`${THUE}thue-xnk/`), title: "Thuế XNK" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-ttdb/`, "Thuế TTĐB", { cur: currentPath.startsWith(`${THUE}thue-ttdb/`), title: "Thuế tiêu thụ đặc biệt" })}</div></li>
+  <li class="l1"><div class="row">${tw(false)}${treeA(`${THUE}thue-tai-nguyen/`, "Thuế tài nguyên", { cur: currentPath.startsWith(`${THUE}thue-tai-nguyen/`), title: "Thuế tài nguyên" })}</div></li>
+    </ul></li>
   <li class="l0 acc${gdlkOpen ? " open" : ""}" data-branch-id="giao-dich-lien-ket"><div class="row">${tw(true, gdlkOpen)}${treeA("/giao-dich-lien-ket/", "Giao dịch liên kết", { cur: currentPath === "/giao-dich-lien-ket/", title: "Giao dịch liên kết" })}</div>
     <ul>
   <li class="l1${currentPath.startsWith(GDLK_HUB) ? " open" : ""}" data-branch-id="gdlk-nd-tt"><div class="row">${tw(true, currentPath.startsWith(GDLK_HUB))}${treeA(GDLK_HUB, "Nghị định & Thông tư", { cur: currentPath === GDLK_HUB, title: "Nghị định và Thông tư giao dịch liên kết" })}</div>
@@ -346,6 +387,83 @@ function dieuLinks(chapterPath, html) {
  * @param {string} currentPath
  * @param {Map<string, object>} pagesByPath
  */
+function sortLegalChildPaths(a, b) {
+  const rank = (p) => {
+    const mCh = p.match(/chuong-([a-z0-9]+)\//i);
+    if (mCh) {
+      const slug = mCh[1];
+      const roman = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10 };
+      const n = roman[slug.toLowerCase()] ?? Number(slug) ?? 99;
+      return [0, n, p];
+    }
+    const mPl = p.match(/phu-luc-(\d+)\//);
+    if (mPl) return [1, Number(mPl[1]), p];
+    return [2, 0, p];
+  };
+  const ra = rank(a);
+  const rb = rank(b);
+  return ra[0] - rb[0] || ra[1] - rb[1] || ra[2].localeCompare(rb[2], "vi");
+}
+
+/**
+ * @param {string} currentPath
+ * @param {Map<string, object>} pagesByPath
+ */
+export function buildLegalDocTree(currentPath, pagesByPath) {
+  const docRoot = legalDocRoot(currentPath);
+  if (!docRoot) return buildLibraryTree(currentPath);
+  const parts = docRoot.split("/").filter(Boolean);
+  const hubPath = `/${parts[0]}/${parts[1]}/`;
+  const hubPage = pagesByPath.get(hubPath);
+  const rootPage = pagesByPath.get(docRoot);
+  const docName = rootPage?.title || docRoot;
+  const backLabel = hubPage?.title || parts[1];
+
+  const childPaths = [...pagesByPath.keys()]
+    .filter((p) => p.startsWith(docRoot) && p !== docRoot)
+    .sort(sortLegalChildPaths);
+
+  let chUl = "";
+  for (const chPath of childPaths) {
+    const page = pagesByPath.get(chPath);
+    if (!page) continue;
+    const label = page.title || chPath;
+    const onBranch = currentPath === chPath || currentPath.startsWith(chPath);
+    const open = onBranch && /chuong-\d|chuong-[ivx]+/i.test(chPath);
+    const dieu = /chuong-/i.test(chPath) ? dieuLinks(chPath, page.contentHtml) : [];
+    let inner = "";
+    for (const d of dieu) {
+      inner += `<li class="l1" data-branch-id="${escAttr(d.id)}"><div class="row">${tw(false)}${treeA(d.href, esc(d.text), { title: d.text })}</div></li>`;
+    }
+    chUl += `<li class="l0${open ? " open acc" : " acc"}" data-branch-id="${escAttr(chPath)}"><div class="row">${tw(dieu.length > 0, open)}${treeA(chPath, esc(label), { cur: currentPath === chPath, title: label })}</div>${inner ? `<ul>${inner}</ul>` : ""}</li>`;
+  }
+
+  return `<a class="back tree-nav" href="${escAttr(hubPath)}">${icon("i-list")}${esc(backLabel)}${navGo()}</a>
+    <div class="docname">${esc(docName)}</div>
+    <div class="docmeta">Văn bản quy phạm · Crown Thư viện</div>
+    <input class="flt" type="search" placeholder="Tìm Điều…" aria-label="Tìm Điều trong văn bản" autocomplete="off" id="treeFilter">
+    <ul class="res" hidden></ul>
+    <div class="nodes"><ul>${chUl}</ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
+}
+
+export function buildIfrsDocTree(currentPath, pagesByPath) {
+  const hub = IFRS_HUB;
+  const standards = [...pagesByPath.keys()]
+    .filter((p) => p.startsWith(hub) && p !== hub && !p.slice(hub.length).includes("/"))
+    .sort();
+  let ul = "";
+  for (const p of standards) {
+    const page = pagesByPath.get(p);
+    if (!page) continue;
+    ul += `<li class="l0 acc"><div class="row">${tw(false)}${treeA(p, esc(page.title), { cur: currentPath === p, title: page.title })}</div></li>`;
+  }
+  return `<a class="back tree-nav" href="/">${icon("i-home")}Thư viện${navGo()}</a>
+    <div class="docname">IFRS / IAS</div>
+    <div class="docmeta">Tóm tắt Crown · không phải bản chính thức IFRS Foundation</div>
+    <input class="flt" type="search" placeholder="Lọc chuẩn mực…" aria-label="Lọc IFRS" autocomplete="off" id="treeFilter">
+    <div class="nodes"><ul>${ul}</ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
+}
+
 export function buildGdlkDocTree(currentPath, pagesByPath) {
   const onNd = currentPath.startsWith(ND255);
   const docRoot = onNd ? ND255 : TT95_GDLK;
@@ -581,19 +699,21 @@ export function buildStandardTree(currentPath, mode) {
 export function buildKrestonSidebar(path, pagesByPath, level1 = []) {
   const kind = treeKind(path);
   const classes = ["tree"];
-  if (kind === "doc" || kind === "gdlk-doc") classes.push("doc");
+  if (kind === "doc" || kind === "gdlk-doc" || kind === "legal-doc") classes.push("doc");
   if (kind === "tk") classes.push("doc", "tk");
   if (kind === "standard") classes.push("doc", "standard-tree");
   let inner = "";
   if (kind === "lib") inner = buildLibraryTree(path);
   else if (kind === "doc") inner = buildTt99DocTree(path, pagesByPath);
   else if (kind === "gdlk-doc") inner = buildGdlkDocTree(path, pagesByPath);
+  else if (kind === "legal-doc") inner = buildLegalDocTree(path, pagesByPath);
   else if (kind === "tk") inner = buildAccountTree(path, level1);
   else inner = buildStandardTree(path, kind);
   const labels = {
     lib: "Cây thư viện",
     doc: "Cây văn bản Thông tư 99/2025/TT-BTC",
     "gdlk-doc": "Cây văn bản giao dịch liên kết",
+    "legal-doc": "Cây văn bản pháp luật",
     tk: "Danh sách tài khoản Phụ lục II",
     standard: "Danh sách chuẩn mực",
   };

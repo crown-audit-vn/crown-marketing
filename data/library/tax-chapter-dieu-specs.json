@@ -1,0 +1,443 @@
+{
+  "tt-89-2026": {
+    "expectedDieu": 101,
+    "chapters": 9,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Những quy định chung",
+        "from": 1,
+        "to": 6
+      },
+      {
+        "roman": "II",
+        "title": "Giao dịch điện tử trong quản lý thuế",
+        "from": 7,
+        "to": 16
+      },
+      {
+        "roman": "III",
+        "title": "Khai và nộp thuế, khoản thu khác",
+        "from": 17,
+        "to": 34
+      },
+      {
+        "roman": "IV",
+        "title": "Nộp thuế, khoản thu khác; gia hạn nộp; xử lý tiền thuế nộp thừa",
+        "from": 35,
+        "to": 44
+      },
+      {
+        "roman": "V",
+        "title": "Thủ tục hoàn thuế",
+        "from": 45,
+        "to": 64
+      },
+      {
+        "roman": "VI",
+        "title": "Miễn thuế, giảm thuế; nộp dần, khoanh, xóa nợ",
+        "from": 65,
+        "to": 86
+      },
+      {
+        "roman": "VII",
+        "title": "Kiểm tra thuế; kiểm tra, giám sát pháp luật thuế, phí, lệ phí",
+        "from": 87,
+        "to": 90
+      },
+      {
+        "roman": "VIII",
+        "title": "Kết nối trao đổi thông tin, dữ liệu trong TTHC thuế điện tử",
+        "from": 91,
+        "to": 94
+      },
+      {
+        "roman": "IX",
+        "title": "Một số vấn đề khác; điều khoản thi hành",
+        "from": 95,
+        "to": 101
+      }
+    ],
+    "phuLuc": 0
+  },
+  "nd-252-2026": {
+    "expectedDieu": 76,
+    "chapters": 7,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Quy định chung",
+        "from": 1,
+        "to": 5
+      },
+      {
+        "roman": "II",
+        "title": "Các chức năng quản lý thuế",
+        "from": 6,
+        "to": 39
+      },
+      {
+        "roman": "III",
+        "title": "Khai và nộp thuế, khoản thu khác đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác",
+        "from": 40,
+        "to": 46
+      },
+      {
+        "roman": "IV",
+        "title": "Hợp tác quốc tế về thuế; chế độ ưu tiên cho người nộp thuế; ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế",
+        "from": 47,
+        "to": 56
+      },
+      {
+        "roman": "V",
+        "title": "Quyền, nghĩa vụ, nhiệm vụ, quyền hạn của các bên liên quan trong quản lý thuế",
+        "from": 57,
+        "to": 64
+      },
+      {
+        "roman": "VI",
+        "title": "Cưỡng chế thi hành quyết định hành chính về quản lý thuế",
+        "from": 65,
+        "to": 73
+      },
+      {
+        "roman": "VII",
+        "title": "Điều khoản thi hành",
+        "from": 74,
+        "to": 76
+      }
+    ],
+    "phuLuc": 0
+  },
+  "nd-125-2020": {
+    "expectedDieu": 47,
+    "chapters": 5,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Quy định chung",
+        "from": 1,
+        "to": 9
+      },
+      {
+        "roman": "II",
+        "title": "Hành vi vi phạm hành chính về thuế",
+        "from": 10,
+        "to": 19
+      },
+      {
+        "roman": "III",
+        "title": "Hành vi vi phạm hành chính về hóa đơn",
+        "from": 20,
+        "to": 31
+      },
+      {
+        "roman": "IV",
+        "title": "Thẩm quyền xử phạt; một số thủ tục xử phạt vi phạm hành chính về thuế, hóa đơn",
+        "from": 32,
+        "to": 43
+      },
+      {
+        "roman": "V",
+        "title": "Điều khoản thi hành",
+        "from": 44,
+        "to": 47
+      }
+    ],
+    "phuLuc": 0
+  },
+  "tt-91-2026": {
+    "expectedDieu": 25,
+    "chapters": 5,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Quy định chung",
+        "from": 1,
+        "to": 2
+      },
+      {
+        "roman": "II",
+        "title": "Quy định đối với hóa đơn điện tử",
+        "from": 3,
+        "to": 16
+      },
+      {
+        "roman": "III",
+        "title": "Quy định về chứng từ điện tử",
+        "from": 17,
+        "to": 20
+      },
+      {
+        "roman": "IV",
+        "title": "Tra cứu, cung cấp, sử dụng thông tin hóa đơn điện tử",
+        "from": 21,
+        "to": 23
+      },
+      {
+        "roman": "V",
+        "title": "Điều khoản thi hành",
+        "from": 24,
+        "to": 25
+      }
+    ],
+    "phuLuc": 5
+  },
+  "nd-253-2026": {
+    "expectedDieu": 72,
+    "chapters": 7,
+    "phuLuc": 1,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Những quy định chung",
+        "from": 1,
+        "to": 5
+      },
+      {
+        "roman": "II",
+        "title": "Thu nhập chịu thuế thu nhập cá nhân",
+        "from": 6,
+        "to": 17
+      },
+      {
+        "roman": "III",
+        "title": "Thu nhập được miễn thuế, giảm thuế",
+        "from": 18,
+        "to": 44
+      },
+      {
+        "roman": "IV",
+        "title": "Căn cứ tính thuế thu nhập cá nhân đối với cá nhân cư trú",
+        "from": 45,
+        "to": 62
+      },
+      {
+        "roman": "V",
+        "title": "Căn cứ tính thuế thu nhập cá nhân đối với cá nhân không cư trú",
+        "from": 63,
+        "to": 65
+      },
+      {
+        "roman": "VI",
+        "title": "Kỳ tính thuế, khấu trừ, quyết toán, hoàn thuế",
+        "from": 66,
+        "to": 70
+      },
+      {
+        "roman": "VII",
+        "title": "Điều khoản thi hành",
+        "from": 71,
+        "to": 71
+      }
+    ]
+  },
+  "nd-254-2026": {
+    "expectedDieu": 45,
+    "chapters": 2,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Quy định chung",
+        "from": 1,
+        "to": 5
+      },
+      {
+        "roman": "II",
+        "title": "Quy định về hóa đơn điện tử, chứng từ điện tử",
+        "from": 6,
+        "to": 45
+      }
+    ],
+    "phuLuc": 0
+  },
+  "nd-320-2025": {
+    "expectedDieu": 26,
+    "chapters": 6,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Quy định chung",
+        "from": 1,
+        "to": 4
+      },
+      {
+        "roman": "II",
+        "title": "Căn cứ tính thuế",
+        "from": 5,
+        "to": 12
+      },
+      {
+        "roman": "III",
+        "title": "Thu nhập từ chuyển nhượng vốn, đầu tư chứng khoán",
+        "from": 13,
+        "to": 14
+      },
+      {
+        "roman": "IV",
+        "title": "Thu nhập từ chuyển nhượng bất động sản",
+        "from": 15,
+        "to": 17
+      },
+      {
+        "roman": "V",
+        "title": "Ưu đãi thuế thu nhập doanh nghiệp",
+        "from": 18,
+        "to": 23
+      },
+      {
+        "roman": "VI",
+        "title": "Điều khoản thi hành",
+        "from": 24,
+        "to": 26
+      }
+    ],
+    "phuLuc": 0
+  },
+  "luat-xnk-vbhn": {
+    "expectedDieu": 26,
+    "chapters": 5,
+    "phuLuc": 0,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Những quy định chung",
+        "from": 1,
+        "to": 4
+      },
+      {
+        "roman": "II",
+        "title": "Căn cứ tính thuế, thời điểm tính thuế và biểu thuế",
+        "from": 5,
+        "to": 11
+      },
+      {
+        "roman": "III",
+        "title": "Thuế chống bán phá giá, thuế chống trợ cấp và thuế tự vệ",
+        "from": 12,
+        "to": 15
+      },
+      {
+        "roman": "IV",
+        "title": "Miễn thuế, giảm thuế, hoàn thuế",
+        "from": 16,
+        "to": 19
+      },
+      {
+        "roman": "V",
+        "title": "Điều khoản thi hành",
+        "from": 20,
+        "to": 22
+      }
+    ]
+  },
+  "luat-tncn-04-2007": {
+    "expectedDieu": 35,
+    "chapters": 4,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Những quy định chung",
+        "from": 1,
+        "to": 9
+      },
+      {
+        "roman": "II",
+        "title": "Căn cứ tính thuế đối với cá nhân cư trú",
+        "from": 10,
+        "to": 24
+      },
+      {
+        "roman": "III",
+        "title": "Căn cứ tính thuế đối với cá nhân không cư trú",
+        "from": 25,
+        "to": 33
+      },
+      {
+        "roman": "IV",
+        "title": "ĐIỀU KHOẢN THI HÀNH",
+        "from": 34,
+        "to": 35
+      }
+    ],
+    "phuLuc": 0
+  },
+  "nd-117-2025": {
+    "expectedDieu": 13,
+    "chapters": 3,
+    "phuLuc": 1,
+    "ranges": [
+      { "roman": "I", "title": "Quy định chung", "from": 1, "to": 3 },
+      { "roman": "II", "title": "Phạm vi trách nhiệm, cách thức khai thuế", "from": 4, "to": 7 },
+      { "roman": "III", "title": "Hồ sơ, thủ tục khai thuế, nộp tiền thuế", "from": 8, "to": 13 }
+    ]
+  },
+  "nd-65-2013": {
+    "expectedDieu": 34,
+    "chapters": 4,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Những quy định chung",
+        "from": 1,
+        "to": 5
+      },
+      {
+        "roman": "II",
+        "title": "Căn cứ tính thuế đối với cá nhân cư trú",
+        "from": 6,
+        "to": 26
+      },
+      {
+        "roman": "III",
+        "title": "Căn cứ tính thuế đối với cá nhân không cư trú",
+        "from": 27,
+        "to": 32
+      },
+      {
+        "roman": "IV",
+        "title": "Điều khoản thi hành",
+        "from": 33,
+        "to": 34
+      }
+    ],
+    "phuLuc": 0
+  },
+  "vbhn-tt-33-2026": {
+    "expectedDieu": 13,
+    "chapters": 5,
+    "ranges": [
+      {
+        "roman": "I",
+        "title": "Những quy định chung",
+        "from": 1,
+        "to": 3
+      },
+      {
+        "roman": "II",
+        "title": "Căn cứ tính thuế",
+        "from": 4,
+        "to": 7
+      },
+      {
+        "roman": "III",
+        "title": "Khai thuế, nộp thuế",
+        "from": 8,
+        "to": 11
+      },
+      {
+        "roman": "IV",
+        "title": "Miễn, giảm thuế",
+        "from": 12,
+        "to": 12
+      },
+      {
+        "roman": "V",
+        "title": "Tổ chức thực hiện",
+        "from": 13,
+        "to": 13
+      }
+    ],
+    "phuLuc": 0
+  }
+}

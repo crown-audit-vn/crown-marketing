@@ -1,0 +1,30 @@
+[
+  {
+    "file": "Hóa đơn điện tử/29.signed_02.pdf",
+    "reason": "Công văn đính chính (không phải văn bản QPPL)"
+  },
+  {
+    "file": "Thuế GTGT/44 CĐ-CT_hết giảm thuế GTGT 8%.pdf",
+    "reason": "Công điện điều hành, không phải văn bản QPPL"
+  },
+  {
+    "file": "Thuế GTGT/82_2025_ND-CP_643688.docx",
+    "reason": "Chính sách gia hạn nộp thuế năm 2025 — không đăng theo plan"
+  },
+  {
+    "file": "Thuế TNCN/*pdf duplicates",
+    "reason": "Trùng bản Word"
+  },
+  {
+    "file": "Thuận GTGT/pdf duplicates",
+    "reason": "Trùng bản Word"
+  },
+  {
+    "file": "Luật quản lý thuế/*.pdf trùng Word",
+    "reason": "Dùng bản Word hoặc text sạch"
+  },
+  {
+    "file": "Thuế XNK, TTĐB, TTN/Thuế TTN/152_2015_TT-BTC_292704.docx",
+    "reason": "Thay bằng VBHN 33/2026"
+  }
+]

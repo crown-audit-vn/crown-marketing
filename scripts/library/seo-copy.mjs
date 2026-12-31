@@ -42,6 +42,16 @@ const ROUTE_DESC = {
     "Toàn văn Nghị định 255/2026/NĐ-CP quy định về giao dịch liên kết, phụ lục và mẫu tờ khai.",
   "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/":
     "Toàn văn Thông tư 95/2026/TT-BTC hướng dẫn giao dịch liên kết, hiệp định thuế và APA.",
+  "/thue/":
+    "Văn bản quy phạm về thuế trên Thư viện Crown: quản lý thuế, GTGT, TNCN, TNDN, XNK, TTĐB, tài nguyên và hóa đơn điện tử.",
+  "/thue/quan-ly-thue/": "Luật Quản lý thuế, Nghị định và Thông tư hướng dẫn về quản lý thuế.",
+  "/thue/hoa-don-dien-tu/": "Nghị định và Thông tư về hóa đơn, chứng từ điện tử và xử phạt vi phạm hành chính về thuế, hóa đơn.",
+  "/thue/thue-gtgt/": "Luật và văn bản hướng dẫn về thuế giá trị gia tăng (GTGT).",
+  "/thue/thue-tncn/": "Luật và văn bản hướng dẫn về thuế thu nhập cá nhân (TNCN).",
+  "/thue/thue-tndn/": "Luật và văn bản hướng dẫn về thuế thu nhập doanh nghiệp (TNDN).",
+  "/thue/thue-xnk/": "Luật và văn bản về thuế xuất khẩu, nhập khẩu (XNK).",
+  "/thue/thue-ttdb/": "Luật và văn bản về thuế tiêu thụ đặc biệt (TTĐB).",
+  "/thue/thue-tai-nguyen/": "Văn bản hợp nhất và Thông tư về thuế tài nguyên, bảo vệ môi trường.",
   "/dieu-khoan-su-dung/":
     "Điều khoản sử dụng Thư viện Crown: mục đích tra cứu, nguồn nguyên văn pháp luật, giới hạn trách nhiệm và quyền sở hữu trí tuệ.",
   "/chinh-sach-quyen-rieng-tu/":
