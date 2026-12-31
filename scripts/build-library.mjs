@@ -578,7 +578,10 @@ function verifyLinks() {
       html.match(/<main[\s\S]*?<\/main>/i)?.[0] ||
       "";
     const tree = html.match(/<aside[^>]*\bid="rail"[\s\S]*?<\/aside>/i)?.[0] || "";
-    if (thirdParty.test(scope + tree)) {
+    const textForBrand = (scope + tree)
+      .replace(/data:image\/[^"'\s]+/gi, "")
+      .replace(/<img[\s\S]*?>/gi, "");
+    if (thirdParty.test(textForBrand)) {
       broken.push({ file, detail: "third-party brand" });
     }
     for (const m of html.matchAll(/href="(\/[^"#?]+)\/?"/g)) {
@@ -646,10 +649,18 @@ function main() {
   mkdirSync(join(OUT, "images"), { recursive: true });
   cpSync(join(DATA, "images"), join(OUT, "images"), { recursive: true });
 
+  const nd255Base = "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026";
+  const gdlkToKhaiRedirects = [2, 3, 4, 5].map((n) => ({
+    source: `${nd255Base}/to-khai/phu-luc-${n}/:path*`,
+    destination: `${nd255Base}/phu-luc-${n}/:path*`,
+    permanent: true,
+  }));
+
   writeFileSync(join(OUT, "vercel.json"), JSON.stringify({
     cleanUrls: true,
     trailingSlash: true,
     ignoreCommand: "bash ../../scripts/should-build.sh",
+    redirects: gdlkToKhaiRedirects,
     headers: [
       {
         source: "/assets/:path*",

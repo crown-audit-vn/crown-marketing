@@ -2,10 +2,10 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 333,
+ "pageCount": 344,
  "countsByDocType": {
   "crown_original": 14,
-  "legal_full": 51,
+  "legal_full": 62,
   "bctc": 15,
   "voucher": 35,
   "account": 80,
@@ -16620,6 +16620,122 @@
    "metadata": null,
    "wordCount": 102523,
    "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-1.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chuong-2",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-2/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Thông tư 200/2014 — chuong-2 (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 190552,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-2.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt200-2014__chuong-3",
+   "path": "/ke-toan/che-do-ke-toan/tt200-2014/chuong-3/",
+   "section": "tt200-2014",
+   "docType": "legal_full",
+   "title": "Thông tư 200/2014 — chuong-3 (hết hiệu lực)",
+   "metadata": {
+    "status": "Hết hiệu lực",
+    "replacedBy": "/ke-toan/che-do-ke-toan/tt99-2025/"
+   },
+   "wordCount": 40390,
+   "file": "pages/ke-toan__che-do-ke-toan__tt200-2014__chuong-3.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-2",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-2/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-2",
+   "metadata": null,
+   "wordCount": 17751,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-2.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-3",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-3/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-3",
+   "metadata": null,
+   "wordCount": 3873,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-3.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-4",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-4/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-4",
+   "metadata": null,
+   "wordCount": 3284,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-4.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-5",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-5/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-5",
+   "metadata": null,
+   "wordCount": 6498,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-5.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-6",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-6/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-6",
+   "metadata": null,
+   "wordCount": 25683,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-6.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt202-2014__chuong-9",
+   "path": "/ke-toan/che-do-ke-toan/tt202-2014/chuong-9/",
+   "section": "tt202-2014",
+   "docType": "legal_full",
+   "title": "TT 202/2014 — chuong-9",
+   "metadata": null,
+   "wordCount": 344,
+   "file": "pages/ke-toan__che-do-ke-toan__tt202-2014__chuong-9.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__chuong-2",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-2/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "TT 133/2016 — chuong-2",
+   "metadata": null,
+   "wordCount": 61668,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-2.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__chuong-3",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-3/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "TT 133/2016 — chuong-3",
+   "metadata": null,
+   "wordCount": 35427,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-3.json"
+  },
+  {
+   "id": "ke-toan__che-do-ke-toan__tt133-2016__chuong-4",
+   "path": "/ke-toan/che-do-ke-toan/tt133-2016/chuong-4/",
+   "section": "tt133-2016",
+   "docType": "legal_full",
+   "title": "TT 133/2016 — chuong-4",
+   "metadata": null,
+   "wordCount": 2357,
+   "file": "pages/ke-toan__che-do-ke-toan__tt133-2016__chuong-4.json"
   }
  ]
 }

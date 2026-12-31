@@ -81,19 +81,39 @@ function writePage(page) {
 
 async function mammothHtml(file) {
   const { value } = await mammoth.convertToHtml({ buffer: readFileSync(file) });
-  return value.replace(/\sstyle="[^"]*"/gi, "");
+  return value
+    .replace(/\sstyle="[^"]*"/gi, "")
+    .replace(/<img[\s\S]*?>/gi, "");
 }
 
+function chapterPathSlug(raw) {
+  const s = String(raw).trim().toLowerCase();
+  if (/^\d+$/.test(s)) return s;
+  const roman = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10 };
+  return roman[s] ? String(roman[s]) : s;
+}
+
+const DOCX_CHAPTER_RES = [
+  /<p[^>]*>\s*<a id="chuong_\d+"[^>]*><\/a>\s*<strong>\s*Chương\s+([IVXLCDM\d]+)/gi,
+  /<p[^>]*>\s*<strong>\s*Chương\s+([IVXLCDM\d]+)[^<]*<\/strong>/gi,
+];
+
 function splitDocxChapters(html, prefix) {
-  const re = /<p[^>]*>\s*<strong>\s*Chương\s+([IVXLCDM\d]+)[^<]*<\/strong>/gi;
   const indices = [];
-  let m;
-  while ((m = re.exec(html))) indices.push({ idx: m.index, num: m[1] });
+  for (const re of DOCX_CHAPTER_RES) {
+    let m;
+    while ((m = re.exec(html))) {
+      if (!indices.some((x) => x.idx === m.index)) {
+        indices.push({ idx: m.index, num: m[1] });
+      }
+    }
+  }
+  indices.sort((a, b) => a.idx - b.idx);
   if (!indices.length) return [{ path: `${prefix}chuong-1/`, html }];
   const out = [];
   for (let i = 0; i < indices.length; i++) {
     const chunk = html.slice(indices[i].idx, indices[i + 1]?.idx ?? html.length);
-    const n = indices[i].num.toString().toLowerCase();
+    const n = chapterPathSlug(indices[i].num);
     out.push({ path: `${prefix}chuong-${n}/`, html: chunk });
   }
   return out;

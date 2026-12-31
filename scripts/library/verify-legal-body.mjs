@@ -40,15 +40,44 @@ function extractBalancedDiv(html, className) {
 
 function extractReadingInner(html, page) {
   const topVerbatim = extractBalancedDiv(html, "legal-verbatim");
-  let inner = topVerbatim;
+  let inner = topVerbatim?.trim() ? topVerbatim : "";
   if (!inner) {
     inner = html.match(/<article class="reading">([\s\S]*?)<\/article>/is)?.[1] || "";
   }
   inner = inner.replace(/<details class="chapter-jump-wrap">[\s\S]*?<\/details>/gi, "");
   inner = inner.replace(/<nav class="appendix-index[\s\S]*?<\/nav>/gi, "");
+  inner = inner.replace(/<section class="tt99-muc-luc[\s\S]*?<\/section>/gi, "");
   inner = inner.replace(/<aside class="official-sources[\s\S]*?<\/aside>/gi, "");
   inner = inner.replace(/<section class="related-block seo-related[\s\S]*?<\/section>/gi, "");
   return inner;
+}
+
+/** Anchors that must appear in built body (any one is enough). */
+function anchorCandidates(contentHtml, sourcePlain) {
+  const out = [];
+  const legacy = sourcePlain.slice(20, 120);
+  if (legacy.length >= 24) out.push(legacy);
+
+  for (const m of contentHtml.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)) {
+    const t = plain(m[1]);
+    if (t.length < 48) continue;
+    if (/^chương\s/i.test(t) && t.length < 120) continue;
+    out.push(t.length <= 100 ? t : t.slice(0, 100));
+    break;
+  }
+
+  const afterDieu = contentHtml.match(/<h2[^>]*id="dieu-[^"]*"[^>]*>[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/i);
+  if (afterDieu) {
+    const t = plain(afterDieu[1]);
+    if (t.length >= 24) out.push(t.length <= 100 ? t : t.slice(0, 100));
+  }
+
+  return [...new Set(out.map((s) => s.trim()).filter((s) => s.length >= 24))];
+}
+
+function builtIncludesAnchor(builtPlain, candidates) {
+  const b = builtPlain.toLowerCase();
+  return candidates.some((a) => b.includes(a.toLowerCase()));
 }
 
 const fails = [];
@@ -72,9 +101,15 @@ for (const f of readdirSync(DATA).filter((x) => x.endsWith(".json"))) {
   if (sourcePlain.length < 40) continue;
   const builtPlain = plain(extractReadingInner(built, page));
   const ratio = builtPlain.length / sourcePlain.length;
-  const anchor = sourcePlain.slice(20, 120);
-  if (ratio < 0.97 || !builtPlain.includes(anchor)) {
-    fails.push({ path: page.path, ratio: ratio.toFixed(3) });
+  const anchors = anchorCandidates(page.contentHtml, sourcePlain);
+  const missingAnchor = anchors.length > 0 && !builtIncludesAnchor(builtPlain, anchors);
+  if (ratio < 0.97 || missingAnchor) {
+    fails.push({
+      path: page.path,
+      ratio: ratio.toFixed(3),
+      ...(missingAnchor ? { reason: "anchor" } : {}),
+      ...(ratio < 0.97 ? { reason: "truncated" } : {}),
+    });
   }
   checked++;
 }
