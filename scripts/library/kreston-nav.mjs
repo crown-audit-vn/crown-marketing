@@ -3,6 +3,13 @@ import { icon } from "./icon.mjs";
 import { compareStatus, loadTt200Level1 } from "./archetype-render.mjs";
 
 const TT99 = "/ke-toan/che-do-ke-toan/tt99-2025/";
+const GDLK_HUB = "/giao-dich-lien-ket/nghi-dinh-thong-tu/";
+const ND255 = "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/";
+const TT95_GDLK = "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/";
+
+function isGdlkDocPath(path) {
+  return path.startsWith(ND255) || path.startsWith(TT95_GDLK);
+}
 
 const KRESTON_LOAI = [
   "Loại tài khoản tài sản",
@@ -213,6 +220,7 @@ export function treeKind(path) {
     return "standard";
   }
   if (path.startsWith(TT99)) return "doc";
+  if (isGdlkDocPath(path)) return "gdlk-doc";
   return "lib";
 }
 
@@ -223,6 +231,9 @@ export function shellNoRail(path) {
     "/ke-toan/",
     "/kiem-toan/",
     "/giao-dich-lien-ket/",
+    GDLK_HUB,
+    ND255,
+    TT95_GDLK,
     "/ke-toan/che-do-ke-toan/",
     TT99,
     `${TT99}bctc/`,
@@ -291,23 +302,78 @@ export function buildLibraryTree(currentPath) {
     </ul></li>
   <li class="l0 acc${gdlkOpen ? " open" : ""}" data-branch-id="giao-dich-lien-ket"><div class="row">${tw(true, gdlkOpen)}${treeA("/giao-dich-lien-ket/", "Giao dịch liên kết", { cur: currentPath === "/giao-dich-lien-ket/", title: "Giao dịch liên kết" })}</div>
     <ul>
-  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Nghị định, thông tư hướng dẫn</span></div></li>
-  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Hồ sơ xác định giá</span></div></li>
+  <li class="l1${currentPath.startsWith(GDLK_HUB) ? " open" : ""}"><div class="row">${tw(false)}${treeA(GDLK_HUB, "Nghị định & Thông tư", { cur: currentPath === GDLK_HUB, title: "Nghị định và Thông tư giao dịch liên kết" })}</div></li>
     </ul></li>
 </ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
 }
 
 function dieuLinks(chapterPath, html) {
   const links = [];
-  const re = /<h2[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/gi;
+  const re = /<h[23][^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h[23]>/gi;
   let m;
   while ((m = re.exec(html || ""))) {
     const id = m[1];
-  const text = m[2].replace(/<[^>]+>/g, "").trim();
+    const text = m[2].replace(/<[^>]+>/g, "").trim();
     if (!id.startsWith("dieu-")) continue;
     links.push({ id, text, href: `${chapterPath}#${id}` });
   }
   return links;
+}
+
+/**
+ * @param {string} currentPath
+ * @param {Map<string, object>} pagesByPath
+ */
+export function buildGdlkDocTree(currentPath, pagesByPath) {
+  const onNd = currentPath.startsWith(ND255);
+  const docRoot = onNd ? ND255 : TT95_GDLK;
+  const docName = onNd ? "Nghị định 255/2026/NĐ-CP" : "Thông tư 95/2026/TT-BTC";
+  const docMeta = onNd ? "Chính phủ · Giao dịch liên kết" : "Bộ Tài chính · Hướng dẫn giao dịch liên kết";
+
+  const order = onNd
+    ? [
+        `${ND255}chuong-1/`,
+        `${ND255}chuong-2/`,
+        `${ND255}chuong-3/`,
+        `${ND255}chuong-4/`,
+        `${ND255}phu-luc-1/`,
+        `${ND255}phu-luc-2/`,
+        `${ND255}phu-luc-3/`,
+        `${ND255}phu-luc-4/`,
+        `${ND255}phu-luc-5/`,
+        `${ND255}to-khai/phu-luc-1/`,
+        `${ND255}to-khai/01-tb-bcln/`,
+      ]
+    : [
+        `${TT95_GDLK}chuong-1/`,
+        `${TT95_GDLK}chuong-2/`,
+        `${TT95_GDLK}chuong-3/`,
+        `${TT95_GDLK}chuong-4/`,
+        `${TT95_GDLK}chuong-5/`,
+        `${TT95_GDLK}phu-luc-1/`,
+      ];
+
+  let chUl = "";
+  for (const chPath of order) {
+    const page = pagesByPath.get(chPath);
+    if (!page) continue;
+    const label = page.title || chPath;
+    const onBranch = currentPath === chPath || currentPath.startsWith(chPath);
+    const open = onBranch && chPath.includes("chuong-");
+    const dieu = chPath.includes("chuong-") ? dieuLinks(chPath, page.contentHtml) : [];
+    let inner = "";
+    for (const d of dieu) {
+      inner += `<li class="l1" data-branch-id="${escAttr(d.id)}"><div class="row">${tw(false)}${treeA(d.href, esc(d.text), { title: d.text })}</div></li>`;
+    }
+    chUl += `<li class="l0${open ? " open acc" : " acc"}" data-branch-id="${escAttr(chPath)}"><div class="row">${tw(dieu.length > 0, open)}${treeA(chPath, esc(label), { cur: currentPath === chPath, title: label })}</div>${inner ? `<ul>${inner}</ul>` : ""}</li>`;
+  }
+
+  return `<a class="back tree-nav" href="${escAttr(GDLK_HUB)}">${icon("i-list")}Nghị định &amp; Thông tư${navGo()}</a>
+    <div class="docname">${esc(docName)}</div>
+    <div class="docmeta">${esc(docMeta)}</div>
+    <input class="flt" type="search" placeholder="Tìm Điều…" aria-label="Tìm Điều trong văn bản" autocomplete="off" id="treeFilter">
+    <ul class="res" hidden></ul>
+    <div class="nodes"><ul>${chUl}</ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
 }
 
 /**
@@ -493,17 +559,19 @@ export function buildStandardTree(currentPath, mode) {
 export function buildKrestonSidebar(path, pagesByPath, level1 = []) {
   const kind = treeKind(path);
   const classes = ["tree"];
-  if (kind === "doc") classes.push("doc");
+  if (kind === "doc" || kind === "gdlk-doc") classes.push("doc");
   if (kind === "tk") classes.push("doc", "tk");
   if (kind === "standard") classes.push("doc", "standard-tree");
   let inner = "";
   if (kind === "lib") inner = buildLibraryTree(path);
   else if (kind === "doc") inner = buildTt99DocTree(path, pagesByPath);
+  else if (kind === "gdlk-doc") inner = buildGdlkDocTree(path, pagesByPath);
   else if (kind === "tk") inner = buildAccountTree(path, level1);
   else inner = buildStandardTree(path, kind);
   const labels = {
     lib: "Cây thư viện",
     doc: "Cây văn bản Thông tư 99/2025/TT-BTC",
+    "gdlk-doc": "Cây văn bản giao dịch liên kết",
     tk: "Danh sách tài khoản Phụ lục II",
     standard: "Danh sách chuẩn mực",
   };

@@ -2,16 +2,16 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 292,
+ "pageCount": 312,
  "countsByDocType": {
-  "account": 80,
+  "crown_original": 14,
+  "legal_full": 30,
   "bctc": 15,
+  "voucher": 35,
+  "account": 80,
   "book": 62,
-  "crown_original": 13,
-  "glossary": 2,
-  "legal_full": 13,
   "standard": 74,
-  "voucher": 33
+  "glossary": 2
  },
  "crownOriginalCount": 13,
  "sections": [
@@ -44,6 +44,21 @@
    "id": "thuat-ngu-kiem-toan",
    "title": "Thuật ngữ chuẩn mực kiểm toán",
    "root": "/kiem-toan/thuat-ngu/"
+  },
+  {
+   "id": "nd255-2026",
+   "title": "Nghị định 255/2026/NĐ-CP — Giao dịch liên kết",
+   "root": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/"
+  },
+  {
+   "id": "tt95-2026",
+   "title": "Thông tư 95/2026/TT-BTC — Giao dịch liên kết",
+   "root": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/"
+  },
+  {
+   "id": "giao-dich-lien-ket",
+   "title": "Giao dịch liên kết",
+   "root": "/giao-dich-lien-ket/"
   }
  ],
  "tree": {
@@ -1528,7 +1543,115 @@
    {
     "path": "/giao-dich-lien-ket/",
     "title": "Giao dịch liên kết",
-    "docType": "crown_original"
+    "docType": "crown_original",
+    "children": [
+     {
+      "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/",
+      "title": "Nghị định & Thông tư giao dịch liên kết",
+      "docType": "crown_original",
+      "children": [
+       {
+        "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/",
+        "title": "Nghị định 255/2026/NĐ-CP",
+        "docType": "legal_full",
+        "children": [
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-1/",
+          "title": "Chương I — ND 255/2026: - Quy định chung",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-2/",
+          "title": "Chương II — ND 255/2026: - Giao dịch liên kết",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-3/",
+          "title": "Chương III — ND 255/2026: - Hồ sơ xác định giá",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-4/",
+          "title": "Chương IV — ND 255/2026: - Điều khoản thi hành",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-1/",
+          "title": "Phụ lục I (ND 255/2026)",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/",
+          "title": "Phụ lục II (ND 255/2026)",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/",
+          "title": "Phụ lục III (ND 255/2026)",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/",
+          "title": "Phụ lục IV (ND 255/2026)",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/",
+          "title": "Phụ lục V (ND 255/2026)",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-1/",
+          "title": "Tờ khai — Phụ lục I (mẫu)",
+          "docType": "voucher"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/01-tb-bcln/",
+          "title": "Mẫu 01/TB-BCLN",
+          "docType": "voucher"
+         }
+        ]
+       },
+       {
+        "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/",
+        "title": "Thông tư 95/2026/TT-BTC",
+        "docType": "legal_full",
+        "children": [
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-1/",
+          "title": "Chương I — TT 95/2026: - Quy định chung",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-2/",
+          "title": "Chương II — TT 95/2026: - Hiệp định thuế và APA",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-3/",
+          "title": "Chương III — TT 95/2026: - Hồ sơ, tờ khai và xác định giá",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-4/",
+          "title": "Chương IV — TT 95/2026: - Trách nhiệm và xử lý vi phạm",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-5/",
+          "title": "Chương V — TT 95/2026: - Điều khoản thi hành",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/phu-luc-1/",
+          "title": "Phụ lục I (TT 95/2026)",
+          "docType": "legal_full"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    },
    {
     "path": "/dieu-khoan-su-dung/",
@@ -15898,6 +16021,223 @@
     "note": "Định nghĩa trích nguyên văn từ các chuẩn mực; xem nguồn từng định nghĩa"
    },
    "file": "pages/kiem-toan__thuat-ngu.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/",
+   "section": "giao-dich-lien-ket",
+   "docType": "crown_original",
+   "title": "Nghị định & Thông tư giao dịch liên kết",
+   "metadata": null,
+   "wordCount": 0,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu.json",
+   "instructions": "Trang không chứa văn bản pháp luật chính thức. CloudAgent/Crown tự viết nội dung 100% nguyên bản cho Crown."
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Nghị định 255/2026/NĐ-CP",
+   "metadata": {
+    "documentNumber": "255/2026/NĐ-CP",
+    "documentTitle": "Nghị định quy định về giao dịch liên kết",
+    "documentType": "Nghị định",
+    "issuingAuthority": "Chính phủ",
+    "issueDate": "2026-01-01",
+    "effectiveDate": "2026-02-15",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 118,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-1",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-1/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Chương I — ND 255/2026: - Quy định chung",
+   "metadata": null,
+   "wordCount": 2269,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-1.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-2",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-2/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Chương II — ND 255/2026: - Giao dịch liên kết",
+   "metadata": null,
+   "wordCount": 9005,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-2.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-3",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-3/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Chương III — ND 255/2026: - Hồ sơ xác định giá",
+   "metadata": null,
+   "wordCount": 4591,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-3.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-4",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-4/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Chương IV — ND 255/2026: - Điều khoản thi hành",
+   "metadata": null,
+   "wordCount": 2581,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__chuong-4.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-1",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-1/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục I (ND 255/2026)",
+   "metadata": null,
+   "wordCount": 10356,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-1.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-2",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục II (ND 255/2026)",
+   "metadata": null,
+   "wordCount": 1041,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-2.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-3",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục III (ND 255/2026)",
+   "metadata": null,
+   "wordCount": 1078,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-3.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-4",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục IV (ND 255/2026)",
+   "metadata": null,
+   "wordCount": 2481,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-4.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-5",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/",
+   "section": "nd255-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục V (ND 255/2026)",
+   "metadata": null,
+   "wordCount": 403,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__phu-luc-5.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__to-khai__phu-luc-1",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-1/",
+   "section": "nd255-2026",
+   "docType": "voucher",
+   "title": "Tờ khai — Phụ lục I (mẫu)",
+   "metadata": null,
+   "wordCount": 0,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__to-khai__phu-luc-1.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__to-khai__01-tb-bcln",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/01-tb-bcln/",
+   "section": "nd255-2026",
+   "docType": "voucher",
+   "title": "Mẫu 01/TB-BCLN",
+   "metadata": null,
+   "wordCount": 720,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__nd255-2026__to-khai__01-tb-bcln.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Thông tư 95/2026/TT-BTC",
+   "metadata": {
+    "documentNumber": "95/2026/TT-BTC",
+    "documentTitle": "Thông tư hướng dẫn giao dịch liên kết",
+    "documentType": "Thông tư",
+    "issuingAuthority": "Bộ Tài chính",
+    "issueDate": "2026-01-01",
+    "effectiveDate": "2026-02-15",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 537,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-1",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-1/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Chương I — TT 95/2026: - Quy định chung",
+   "metadata": null,
+   "wordCount": 1992,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-1.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-2",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-2/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Chương II — TT 95/2026: - Hiệp định thuế và APA",
+   "metadata": null,
+   "wordCount": 16792,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-2.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-3",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-3/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Chương III — TT 95/2026: - Hồ sơ, tờ khai và xác định giá",
+   "metadata": null,
+   "wordCount": 2398,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-3.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-4",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-4/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Chương IV — TT 95/2026: - Trách nhiệm và xử lý vi phạm",
+   "metadata": null,
+   "wordCount": 4227,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-4.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-5",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/chuong-5/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Chương V — TT 95/2026: - Điều khoản thi hành",
+   "metadata": null,
+   "wordCount": 250,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__chuong-5.json"
+  },
+  {
+   "id": "giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__phu-luc-1",
+   "path": "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/phu-luc-1/",
+   "section": "tt95-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục I (TT 95/2026)",
+   "metadata": null,
+   "wordCount": 4179,
+   "file": "pages/giao-dich-lien-ket__nghi-dinh-thong-tu__tt95-2026__phu-luc-1.json"
   }
  ]
 }

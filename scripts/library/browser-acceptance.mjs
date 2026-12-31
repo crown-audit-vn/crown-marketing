@@ -58,6 +58,16 @@ const layoutRoutes = [
   { name: "bctc-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/", checks: ["hub-list-stack", "crown-block"] },
   { name: "compare-tt200", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", checks: ["compare-table", "crown-block"] },
   { name: "gdlk-hub", path: "/giao-dich-lien-ket/", checks: ["crown-block", "hub-outline"] },
+  {
+    name: "nd255-ch1",
+    path: "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/chuong-1/",
+    checks: ["reading", "tree.doc"],
+  },
+  {
+    name: "gdlk-ndtt-hub",
+    path: "/giao-dich-lien-ket/nghi-dinh-thong-tu/",
+    checks: ["crown-block", "hub-list"],
+  },
 ];
 
 async function assertTreeActiveLabelPadding(page, routeName, vpTag) {

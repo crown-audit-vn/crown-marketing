@@ -35,7 +35,13 @@ const ROUTE_DESC = {
   "/kiem-toan/chuan-muc-khac/":
     "Toàn văn các chuẩn mực VSRE, VSAE, VSRS, khuôn khổ về hợp đồng dịch vụ đảm bảo và chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán.",
   "/giao-dich-lien-ket/":
-    "Chuyên mục giao dịch liên kết trên Thư viện kế toán và kiểm toán của Crown.",
+    "Tra cứu Nghị định 255/2026/NĐ-CP và Thông tư 95/2026/TT-BTC về giao dịch liên kết, phụ lục và mẫu tờ khai trên Thư viện Crown.",
+  "/giao-dich-lien-ket/nghi-dinh-thong-tu/":
+    "Danh mục Nghị định 255/2026/NĐ-CP và Thông tư 95/2026/TT-BTC về quản lý thuế và hướng dẫn giao dịch liên kết.",
+  "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/":
+    "Toàn văn Nghị định 255/2026/NĐ-CP quy định về giao dịch liên kết, phụ lục và mẫu tờ khai.",
+  "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/":
+    "Toàn văn Thông tư 95/2026/TT-BTC hướng dẫn giao dịch liên kết, hiệp định thuế và APA.",
   "/dieu-khoan-su-dung/":
     "Điều khoản sử dụng Thư viện Crown: mục đích tra cứu, nguồn nguyên văn pháp luật, giới hạn trách nhiệm và quyền sở hữu trí tuệ.",
   "/chinh-sach-quyen-rieng-tu/":

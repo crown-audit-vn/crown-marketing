@@ -288,6 +288,11 @@ function renderPage(page) {
   if (/^\/ke-toan\/che-do-ke-toan\/tt99-2025\/chuong-[1-6]\/$/.test(page.path)) {
     bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
   }
+  if (
+    /^\/giao-dich-lien-ket\/nghi-dinh-thong-tu\/(nd255-2026|tt95-2026)\/chuong-\d+\/$/.test(page.path)
+  ) {
+    bodyContent = buildChapterArticleIndex(page.contentHtml || "") + bodyContent;
+  }
   if (page.docType === "bctc" && page.lineItems?.length) {
     bodyContent = enhanceBctcTable(bodyContent, page.lineItems);
   }
