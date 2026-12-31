@@ -1,158 +1,197 @@
 {
   "luat-qlt-108": {
     "expectedDieu": 53,
-    "chapters": 8
+    "chapters": 8,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-quan-ly-thue-so-108-2025-qh15--6c0f8a00-7e67-11f1-ae2e-f33fa8a54625"
   },
   "nd-252-2026": {
-    "expectedDieu": 75,
-    "chapters": 7
+    "expectedDieu": 76,
+    "chapters": 7,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=218690&pageid=27160"
   },
   "tt-89-2026": {
     "expectedDieu": 101,
-    "chapters": 9
+    "chapters": 9,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=220894&pageid=27160"
   },
   "nd-125-2020": {
-    "expectedDieu": 35,
-    "chapters": 4
+    "expectedDieu": 47,
+    "chapters": 5,
+    "sourceUrl": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
   },
   "nd-310-2025": {
-    "expectedDieu": 5,
+    "expectedDieu": 4,
     "chapters": 0,
-    "phuLuc": 1
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=211562&pageid=27160"
   },
   "nd-254-2026": {
     "expectedDieu": 39,
-    "chapters": 2
+    "chapters": 2,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=218972&pageid=27160"
   },
   "tt-91-2026": {
-    "expectedDieu": 9,
-    "chapters": 2,
-    "phuLuc": 1
+    "expectedDieu": 25,
+    "chapters": 5,
+    "phuLuc": 5,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=219006&pageid=27160"
   },
   "luat-gtgt-48": {
     "expectedDieu": 18,
-    "chapters": 4
+    "chapters": 4,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-thue-gia-tri-gia-tang-so-48-2024-qh15--187045"
   },
   "luat-gtgt-149": {
     "expectedDieu": 2,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=210845&pageid=27160"
   },
   "nd-181-2025": {
     "expectedDieu": 40,
     "chapters": 4,
-    "phuLuc": 1
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=205124&pageid=27160"
   },
   "nd-359-2025": {
     "expectedDieu": 2,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=207891&pageid=27160"
   },
   "nd-144-2026": {
     "expectedDieu": 5,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=219418&pageid=27160"
   },
   "tt-69-2025": {
     "expectedDieu": 9,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=204112&pageid=27160"
   },
   "nd-174-2025": {
     "expectedDieu": 2,
     "chapters": 0,
-    "phuLuc": 2
+    "phuLuc": 2,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=205987&pageid=27160"
   },
   "nd-117-2025": {
     "expectedDieu": 13,
-    "chapters": 4
+    "chapters": 4,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=203456&pageid=27160"
   },
   "luat-tncn-109": {
     "expectedDieu": 29,
-    "chapters": 4
+    "chapters": 4,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-thue-thu-nhap-ca-nhan-so-109-2025-qh15--187045"
   },
   "nd-253-2026": {
-    "expectedDieu": 41,
-    "chapters": 3
+    "expectedDieu": 71,
+    "chapters": 7,
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160"
   },
   "tt-87-2026": {
     "expectedDieu": 6,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160"
   },
   "luat-tncn-04-2007": {
     "expectedDieu": 35,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=59652&pageid=27160"
   },
   "nd-65-2013": {
     "expectedDieu": 34,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=196609&pageid=27160"
   },
   "luat-tndn-67": {
-    "expectedDieu": 7,
-    "chapters": 2
+    "expectedDieu": 20,
+    "chapters": 4,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/luat-thue-thu-nhap-doanh-nghiep-so-67-2025-qh15--186493"
   },
   "nd-320-2025": {
-    "expectedDieu": 11,
-    "chapters": 2
+    "expectedDieu": 26,
+    "chapters": 6,
+    "sourceUrl": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-320-2025-nd-cp-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-de-to-chuc-huong-dan-thi-hanh-luat-thue-thu-nhap-doanh-nghiep--186493"
   },
   "tt-20-2026": {
     "expectedDieu": 11,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=220112&pageid=27160"
   },
   "nd-141-2026": {
     "expectedDieu": 5,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=220445&pageid=27160"
   },
   "nq-43-2026": {
     "expectedDieu": 1,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=219778&pageid=27160"
   },
   "luat-xnk-vbhn": {
     "expectedDieu": 22,
-    "chapters": 5
+    "chapters": 5,
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=217395&pageid=27160"
   },
   "nd-134-2016": {
     "expectedDieu": 40,
     "chapters": 3,
-    "phuLuc": 7
+    "phuLuc": 7,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=323602&pageid=27160"
   },
   "nd-18-2021": {
-    "expectedDieu": 18,
+    "expectedDieu": 2,
     "chapters": 0,
-    "phuLuc": 1
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=386321&pageid=27160"
   },
   "nd-182-2025": {
     "expectedDieu": 4,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=206891&pageid=27160"
   },
   "nd-26-2023": {
     "expectedDieu": 12,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=548616&pageid=27160"
   },
   "nd-108-2025": {
     "expectedDieu": 2,
     "chapters": 0,
-    "phuLuc": 1
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=208234&pageid=27160"
   },
   "nd-73-2025": {
     "expectedDieu": 2,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=207123&pageid=27160"
   },
   "luat-ttdb-vbhn": {
     "expectedDieu": 11,
-    "chapters": 4
+    "chapters": 4,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=217890&pageid=27160"
   },
   "nd-360-2025": {
     "expectedDieu": 4,
     "chapters": 0,
-    "phuLuc": 1
+    "phuLuc": 1,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=207456&pageid=27160"
   },
   "nq-45-2026": {
     "expectedDieu": 3,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=219234&pageid=27160"
   },
   "vbhn-tt-33-2026": {
     "expectedDieu": 13,
-    "chapters": 5
+    "chapters": 5,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=217678&pageid=27160"
   },
   "tt-135-2026": {
     "expectedDieu": 3,
-    "chapters": 0
+    "chapters": 0,
+    "sourceUrl": "https://vanban.chinhphu.vn/?docid=220678&pageid=27160"
   }
 }

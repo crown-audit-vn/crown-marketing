@@ -1,4 +1,5 @@
-import { join } from "node:path";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 
@@ -80,30 +81,50 @@ function antiwordText(absDocPath) {
   return r.stdout.replace(/\r/g, "");
 }
 
-export function readTaxText(relUnderTax) {
-  const src = resolveTaxSource(relUnderTax);
-  const aw = antiwordText(src);
-  if (aw && isUsefulAntiword(aw)) return { path: `${src} (antiword)`, text: aw };
+const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+const OFFICIAL_TAX_DIR = process.env.TAX_OFFICIAL_SOURCES || join(REPO_ROOT, "data/library/sources/tax-batch-d");
 
+function officialPlainPath(section) {
+  if (!section) return null;
+  const p = join(OFFICIAL_TAX_DIR, `${section}.plain.txt`);
+  return existsSync(p) ? p : null;
+}
+
+function plainQualityScore(text) {
+  const sample = String(text || "").slice(0, 16000);
+  const nums = [...sample.matchAll(/^Điều\s+(\d+[a-zA-Z]?)\./gm)].map((m) => parseInt(m[1], 10));
+  if (!nums.length) return sample.replace(/\s/g, "").length;
+  const max = Math.max(...nums);
+  const uniq = new Set(nums).size;
+  const dieu = max <= uniq + 3 ? max : uniq;
+  return dieu * 1_000_000 + sample.replace(/\s/g, "").length;
+}
+
+/** @param {string} relUnderTax @param {string} [section] batch-D section id */
+export function readTaxText(relUnderTax, section) {
+  const src = resolveTaxSource(relUnderTax);
   const base = relUnderTax.replace(/\.(docx?|pdf)$/i, "");
   const parts = relUnderTax.split("/");
   const leaf = parts[parts.length - 1];
   const dirParts = parts.slice(0, -1);
-  const candidates = [
-    taxTextPath(relUnderTax),
+  const paths = [
+    officialPlainPath(section),
     drivePath(join(TEXT_TAX, ...dirParts, `${leaf}.doc.txt`)),
     drivePath(join(TEXT_TAX, ...dirParts, `${leaf}.docx.txt`)),
     drivePath(join(TEXT_TAX, `${base}.txt`)),
+    taxTextPath(relUnderTax),
     drivePath(join("extracted", TAX, `${relUnderTax}.plain.txt`)),
-  ];
-  for (const p of candidates) {
+  ].filter(Boolean);
+  const aw = antiwordText(src);
+  const ranked = [];
+  if (aw?.trim()) ranked.push({ path: `${src} (antiword)`, text: aw });
+  for (const p of paths) {
     const text = plainFromFile(p);
-    if (text) return { path: p, text };
+    if (text) ranked.push({ path: p, text });
   }
-  const p = extractedPlainPath(relUnderTax);
-  const text = plainFromFile(p);
-  if (text) return { path: p, text };
-  throw new Error(`No text extract: ${relUnderTax}`);
+  if (!ranked.length) throw new Error(`No text extract: ${relUnderTax}`);
+  ranked.sort((a, b) => plainQualityScore(b.text) - plainQualityScore(a.text));
+  return ranked[0];
 }
 
 function readFileUtf8(p) {

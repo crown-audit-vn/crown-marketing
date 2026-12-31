@@ -1,0 +1,3667 @@
+Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+Email: thongtinchinhphu@chinhphu.vn
+Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+Thời gian ký: 28.07.2026 10:01:53 +07:00
+
+
+* `
+- điện từ từ nguồn kinh phí do ngân sách nhà nước bảo đảm trong dự toán chỉ
+thường xuyên hằng năm theo quy định của pháp luật;
+
+b) Việc đăng ký sử dụng chứng từ điện tử; định dạng chứng từ điện tử;
+xử lý chứng từ điện tử đã lập; ký hiệu mẫu, ký hiệu chứng từ điện tử và mẫu
+chứng từ điện tử tham khảo;
+
+©) Điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin, bảo mật dữ
+liệu của tổ chức cung cấp địch vụ hóa đơn điện tử, chứng từ điện tử.
+
+2. Quy định chỉ tiết khoản 1, khoản 3, khoản 5, khoản 7 Điều 4, điểm
+4.2.5, điểm b.1.5, điểm đ khoản 2 Điều 6, khoản 8 Điều 8, điểm a, điểm q
+khoản 4 Điều 9, khoản 7, khoản 8 Điều 10, điểm a.2, a.3, a.4 khoản 2 Điều
+12, điểm a.1, điểm a.2 khoản 3 Điều 16, khoản 2 Điều 22, điểm b khoản 3
+Điều 29, khoản 4 Điều 37, khoản 5 Điều 41, Điều 44 Nghị định số
+254/2026/NĐ-CP của Chính phủ, bao gồm:
+
+3) Trình tự, thủ tục cấp hóa đơn điện tử theo từng lần phát sinh;
+
+b) Nội dung hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế;
+
+©) Các trường hợp chuyển đữ liệu hóa đơn điện tử, chứng từ điện tử, cơ
+sở dữ liệu thông tin chỉ tiết giao địch phát sinh theo mẫu quy định bao gồm:
+hoạt động kinh doanh casino và trò chơi điện tử có thưởng; chuyển dữ liệu
+hóa đơn điện tử theo bảng tổng hợp dữ liệu hóa đơn điện tử; bảng tổng hợp dữ
+liệu biên lai điện tử; chuyển cơ sở dữ liệu thông tin chỉ tiết giao dịch theo
+bảng thông tin chỉ tiết giao dịch;
+
+4) Cung cấp, tra cứu thông tin hóa đơn điện tử; đăng ký mới, bổ sung
+thông tin đăng ký, thu hồi tài khoản truy cập Hệ thống thông tin quản lý thuế;
+chấm dứt sử dụng các hình thức cung cấp, sử dụng thông tin hóa đơn điện tử;
+
+đ) Mức khen thưởng, hình thức, trình tự, thủ tục khen thưởng, quản lý,
+sử dụng kinh phí khen thưởng người tiêu dùng tố giác người bán không lập và
+giao hóa đơn điện từ;
+
+e) Trình tự, thủ tục tiêu bủy bóa đơn đặt in của cơ quan thuế, biên lai
+giấy, hóa đơn bán hàng dự trữ quốc gia (hóa đơn bằng giấy).
+
+Điều 2. Đối tượng áp dụng
+
+Đối tượng áp dụng quy định tại Thông tư này là tổ chức, cá nhân quy
+định tại Điều 2 Nghị định số 254/2026/NĐ-CP.
+
+
+“ : 3
+Chương II
+QUY ĐỊNH ĐÓI VỚI HÓA ĐƠN ĐIỆN TỬ
+
+Điều 3. Định dạng hóa đơn điện tử
+
+1. Định đạng hóa đơn điện tử là tiêu chuẩn kỹ thuật quy định kiểu dữ
+liệu, chiều dài dữ liệu của các trường thông tin phục vụ truyền nhận, lưu trữ
+và hiển thị bóa đơn điện tử. Định dạng hóa đơn điện tử sử dụng ngôn ngữ
+định dạng văn bản XML (XML là chữ viết tắt của cụm từ tiếng Anh
+“eXtensible Markup Language” được tạo ra với mục đích chia sẻ dữ liệu điện
+tử giữa các hệ thống công nghệ thông tỉn).
+
+2. Định đạng hóa đơn điện tử gồm hai thành phần: thành phần chứa dữ
+liệu nghiệp vụ hóa đơn điện tử và thành phần chứa dữ liệu chữ ký số. Đối với
+hóa đơn điện tử có mã của cơ quan thuế thì có thêm thành phần chứa dữ liệu
+liên quan đến mã cơ quan thuế,
+
+3. Cục Thuế xây dựng thành phần chứa dữ liệu nghiệp vụ hóa đơn điện
+tử và phương thức truyền nhận với cơ quan thuế. Riêng với hóa đơn giá trị gia
+tăng kiêm tờ khai hoàn thuế, Cục Thuế chủ trì, Cục Hải quan phối hợp xây
+dựng thành phần chứa dữ liệu nghiệp vụ đối với các nội dung trên hoá đơn
+đành cho cơ quan hải quan và ngân hàng thương mại là đại lý hoàn thuế. Cục
+Thuế công bồ thành phần chứa dữ liệu nghiệp vụ hóa đơn điện tử và phương
+thức truyền nhận với cơ quan quản lý thuế để áp dụng thống nhất; cung cấp
+công cụ hiển thị các nội dung của hóa đơn điện tử theo quy định tại Thông tư
+này. Thành phần chứa dữ liệu chữ ký số thực hiện theo quy định của pháp luật
+giao địch điện tử.
+
+4. Tổ chức kinh tế theo quy định tại điểm b.1 khoản 3 Điều 16 Nghị
+định số 254/2026/NĐ-CP khi chuyển dữ liệu hóa đơn điện tử đến cơ quan
+thuế bằng hình thức gửi trực tiếp phải đáp ứng yêu cầu sau:
+
+4) Kết nối với Cục Thuế thông qua kênh thuê riêng hoặc kênh MPLS
+VPN Layer 3, gồm 1 kênh truyền chính và 1 kênh truyền dự phòng. Mỗi kênh
+truyền có băng thông tối thiểu 5 Mbps;
+
+b) Sử dụng dịch vụ Web (Web Service) hoặc Message Queue (MQ) có
+mã hóa làm phương thức để kết nối;
+
+©) Sử dụng giao thức SOAP để đóng gói và truyền nhận đữ liệu.
+
+Š. Hóa đơn điện tử phải được biển thị đầy đủ, chính xác các nội dung,
+của hóa đơn đảm bảo không dẫn tới cách hiểu sai lệch, để người mua có thể
+đọc được bằng phương tiện điện tử.
+
+
+4 St th TH nh
+Điều 4. Ký hiệu mẫu, ký hiệu và mẫu hóa đơn điện tử tham khảo ` ˆ
+1. Ký hiệu mẫu hóa đơn điện tử là ký tự có một chữ số tự nhiên là các
+số 1,2, 3, 4, 5, 6, 7, 8, 9 để phản ánh loại hóa đơn điện tử. ˆ
+2. Ký hiệu hóa đơn điện tử lã nhóm sáu ký tự gồn) cả chữ viết và chữ”.
+số thể hiện ký hiệu hóa đơn điện tử để Phản ánh các thông ti về loại hóa đơn  ~ ˆ”
+điện từ có mã của cơ quan thuế hoặc hóa đơn điện tử không có mã của cơ
+quan thuế, năm lập hóa đơn, loại hóa đơn điện tử được sử dụng. '
+3. Tên, địa chỉ, mã số thuế của bên nhận ủy nhiệm đối với hóa đơn điện
+tử ủy nhiệm.
+4. Quy định chỉ tiết về ký hiệu mẫu, ký hiệu hóa đơn tại Phụ lục I kèm
+theo Thông tư này.
+3. Mẫu hiển thị các loại hóa đơn điện tử quy định tại Phụ lục V kèm
+theo Thông tư này để các đối tượng tại Điều 2 Thông tư này tham.khảo trong
+quá trình thực hiện.
+6. Các trường hợp chuyển dữ liệu hóa đơn điện tử, chứng từ điện từ:
+a) Người nộp thuế theo quy định tại điểm q khoản 4 Điều 9 Nghị định
+số 254/2026/NĐ-CP thực hiện chuyển dữ liệu theo Bảng tổng hợp doanh thu
+theo Mẫu số 01/TH-DT Phụ lục III kèm theo Thông tư này;
+b) Người nộp thuế theo quy định tại điểm a.1 khoản 3 Điều 16 Nghị
+định số 254/2026/NĐ-CP thực hiện chuyển dữ liệu hóa đơn điện tử theo Bảng
+tổng hợp dữ liệu hóa đơn điện tử gửi cơ quan thuế theo Mẫu số 01/TH-HĐĐT
+Phụ lục III kèm theo Thông tư này;
+e) Người nộp thuế theo quy định tại điểm a.2 khoản 3 Điều 16 Nghị
+định số 254/2026/NĐ-CP thực hiện chuyển cơ sở dữ liệu thông tin chỉ tiếc
+giao dịch phát sinh theo Bảng thông tin chỉ tiết giao dịch theo Mẫu số
+01/TTGD Phụ lục II kèm theo Thông tư này;
+đ) Tế chức thu thuế, phí, lệ phí điện tử, tổ chức nhận ủy nhiệm lập biên
+lai theo quy định tại điểm b khoản 3 Điều 29 Nghị định số 254/2026/NĐ-CP
+thực hiện chuyển dữ liệu biên lai điện tử theo Bảng tổng hợp dữ liệu biên lai
+điện tử gửi cơ quan thuế theo Mẫu số 01/TH-BLĐT Phụ lục II kèm theo.
+Thông tư này.
+Điều 5. Nội dung hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế
+1. Nội dung hóa đơn
+: __ 8m s..
+
+
+.-“ ' ệ -
+§
+
+3) Phần A dành cho doanh nghiệp bán hàng hoàn thuế lập khi bán hàng
+hóa, gồm các nội dung sau:
+
+3.1) Tên hóa đơn: HÓA ĐƠN GIÁ TRỊ GIA TĂNG KIÊM TỜ KHAI
+HOÀN THUẾ;
+
+4.2) Ký hiệu hóa đơn, ký hiệu mẫu số hóa đơn;
+
+3.3) Thông tin về doanh nghiệp bán hàng gồm: Tên, địa chỉ, mã số thuế;
+
+3.4) Thông tin về khách hàng gồm: Họ tên, quốc tịch, thông tin về số hộ
+chiếu, ngày cấp hộ chiếu, ngày hết hạn hộ chiếu hoặc giấy tờ nhập xuất cảnh;
+
+a.5) Thông tin về hàng hóa gồm: Tên hàng hóa, đơn vị tính, số lượng,
+đơn giá hàng hóa; thành tiền chưa có thuế giá trị gia tăng, thuế suất thuế giá
+trị gia tăng, tổng số tiền thuế giá trị gia tăng theo từng loại thuế suất, tổng.
+cộng tiền thuế giá trị gia tăng, tổng tiền thanh toán đã có thuế giá trị gia tăng.
+
+Tên hàng hóa ghi rõ: nhãn hiệu, ký hiệu hàng hóa (số seri, model (nếu
+có), xuất xứ hàng hóa áp dụng đối với hàng hóa có nguồn gốc nhập khẩu, số
+máy áp dụng đối với mặt hàng cơ khí điện tử);
+
+a.6) Chữ ký số người bán, chữ ký của người mua trên bản hiển thị của
+hóa đơn điện tử.
+
+b) Phần B dành cho cơ quan hải quan lập để ghỉ kết quả kiểm tra hóa
+đơn giá trị gia tăng kiêm tờ khai hoàn thuế, hàng hóa, tính số thuế giá trị gia
+tăng người nước ngoài được hoàn, gồm các nội dung sau:
+
+b.1) Số thứ tự hàng hóa;
+
+b.2) Tên hàng hóa;
+
+b.3) Số lượng;
+
+b.4) Số tiền thuế giá trị gia tăng ghỉ trên hóa đơn giá trị gia tăng kiêm
+tờ khai hoàn thuế;
+
+b.5) Số tiền thuế giá trị gia tăng được hoàn theo quy định;
+
+b,6) Thời điểm công chức hải quan kiểm tra: ghỉ rõ ngày, tháng, năm;
+
+b.7) Tên, chữ ký, đóng dấu của công chức hải quan kiểm tra.
+
+e) Phần C dành cho Ngân hàng thương mại là đại lý hoàn thuế lập, gồm
+các nội dung:
+
+c.1) Số hiệu, ngày tháng chuyến bay/chuyến tàu của người nước ngoài
+. xuất cảnh;
+
+1
+
+Ị
+
+
+6` 2+ — "
+
+©.2) Số tiền thuế hoàn cho người nước ngoài xuất cảnh; l
+
+©.3) Hình thức thanh toán: ghỉ rõ số tiền thanh toán theo từng hình thức
+thanh toán: bằng tiền mặt hoặc thẻ quốc tế (ghi rõ tên thẻ, số thẻ);
+
+e.4) Thời điểm thanh toán: ghỉ rõ ngày, (háng, năm. °
+
+2. Chữ viết hiển thị trên hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế
+là tiếng Việt và tiếng Anh được đặt bên phải trong ngoặc đơn () hoặc ngay
+dưới dòng tiếng Việt và có cỡ chữ bằng hoặc nhỏ hơn chữ tiếng Việt.
+
+3. Các nội dung khoản 1 Điều này thực hiện theo quy định tại Điều 10
+Nghị định số 254/2026/NĐ-CP. Riêng nội dung về ký hiệu mẫu, ký hiệu hóa
+đơn thực hiện theo quy định tại Phụ lục I kèm theo Thông tư này.
+
+4. Mẫu hiển thị hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế được
+quy định tại Mẫu số 01/GTGT-TKHT Phụ lục V kèm theo Thông tư này.
+
+Điều 6. Đăng ký, thay đối nội dung đăng ký sử dụng hóa đơn điện
+tử
+
+1. Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh
+doanh không thuộc trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử
+theo quy định tại Điều 8 Thông tư này đăng ký, thay đổi nội dung đăng ký sử
+dụng hóa đơn điện từ (bao gồm cả đăng ký hóa đơn điện từ bán tài sản công,
+hóa đơn điện tử bán hàng dự trữ quốc gia) thông qua tổ chức cung cấp dịch vụ
+hóa đơn điện tử.
+
+Trường hợp sử dụng bóa đơn điện tử có mã của cơ quan thuế được
+miễn phí địch vụ, cơ quan thuế hoặc cơ quan được giao nhiệm vụ tổ chức, xử
+lý tài sản công theo quy định pháp luật về quản lý, sử dụng tài sản công có thể
+đăng ký sử dụng hóa đơn điện tử thông qua Hệ thống thông tin quản lý thuế
+hoặc tổ chức cung cấp địch vụ hóa đơn điện tử được Cục Thuế ủy thác cung
+cấp dịch vụ hóa đơn điện tử có mã của cơ quan thuế được miễn phí dịch vụ.
+
+Trường hợp doanh nghiệp là tổ chức kết nối chuyển dữ liệu hóa đơn
+điện tử theo hình thức gửi trực tiếp đến cơ quan thuế thì đăng ký sử dụng hóa
+đơn điện tử thông qua Hệ thống thông tin quản lý thuế hoặc Cổng Dịch vụ
+công Quốc gia.
+
+Trường hợp tổ chức nước ngoài có hoạt động kinh doanh, cung cấp
+địch vụ thông qua nền tảng thương mại điện tử, nền tảng số khác đăng ký tự
+nguyện sử dụng hóa đơn điện tử theo quy định tại Thông tư này thì đăng ký
+sử dụng hóa đơn điện tử thông qua Hệ thống thông tin quản lý thuế.
+
+độ hà: SN NI =
+
+
+` : 7 Si nệx Xe ~
+
+Nội dung thông tin đăng ký theo Mẫu số 01ĐKTĐ-HĐĐT Phụ lục III
+kèm theo Thông tư này.
+
+Hệ thống thông tin quản lý thuế gửi thông báo điện tử theo Mẫu số ˆ
+01/TB-TNĐT Phụ lục IV kèm theo Thông tư này về việc tiếp nhận/không tiếp
+nhận <tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn:điện tử/chứng từ" ˆ
+điện từ> qua địa chỉ thư điện tử đã đăng ký với cơ qưan thuế, qua tổ chức
+cung cấp dịch vụ hóa đơn điện tử đối với trường hợp tổ chức kinh tế, tổ chức.
+khác, hộ kinh doanh, cá nhân kinh doanh đăng ký sử dụng hóa đơn điện tử
+thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử hoặc Cổng Dịch vụ công
+Quốc gia.
+
+2. Trường hợp tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân
+kinh doanh đăng ký sử dụng hóa đơn điện tử:
+
+4) Trong thời gian 01 ngày làm việc kể từ ngày tiếp nhận đăng ký, Hệ
+thống thông tin quản lý thuế tự động đối chiếu thông tin (bao gồm thông tin
+sinh trắc học theo quy định về định danh và xác thực điện tử của Chính phủ)
+của người đại điện theo pháp luật, đại diện hộ kinh doanh, cá nhân kinh
+doanh, chủ doanh nghiệp tư nhân đăng ký sử dụng hóa đơn giữa dữ liệu về
+đăng ký doanh nghiệp, đăng ký thuế với dữ liệu tại Hệ thống Cơ sở dữ liệu
+quốc gia về dân cư hoặc theo dữ liệu tại Hệ thống định danh và xác thực điện
+tử. Trường hợp thông tin không khớp đúng, Hệ thống thông tin quản lý thuế
+tự động gửi Thông báo không chấp nhận đăng ký hóa đơn điện tử và cung cấp.
+các trường thông tin không khớp đúng cho người nộp thuế ngay trong ngày
+làm việc hoặc chậm nhất ngày làm việc tiếp theo để người nộp thuế điều
+chỉnh thông tin đã kê kbai. Trường hợp thông tin khớp đúng, Hệ thống thông
+tin quản lý thuế tự động gửi yêu cầu đề nghị người nộp thuế xác nhận qua địa
+chỉ thư điện tử, số điện thoại của người đại điện pháp luật, đại diện hộ kinh
+doanh, cá nhân kinh doanh hoặc chủ doanh nghiệp tư nhân theo thông tỉn
+trong hồ sơ đăng ký thuế, đăng ký doanh nghiệp. Người nộp thuế có trách
+nhiệm trả lời xác nhận ngay trong ngày làm việc hoặc chậm nhất ngày làm
+việc tiếp theo; trường hợp quá thời hạn mà người nộp thuế chưa xác nhận
+hoặc xác nhận không thành công, Hệ thống thông tin quản lý thuế tự động gửi
+Thông báo về việc không chấp nhận đăng ký sử dụng hóa đơn điện tử theo.
+Mẫu số 01/TB-ĐKĐT Phụ lục IV kèm theo Thông tư này ngay trong ngày
+làm việc hoặc chậm nhất ngày làm việc tiếp theo. Cơ quan thuế áp dụng công,
+nghệ sinh trắc học trong việc đăng ký sử dụng hóa đơn điện tử phù hợp quy
+định pháp luật;
+
+thôn -sÊ NÀY #
+Ki ".— sứ
+
+
+ẹ §
+
+b) Trường hợp người nộp thuế đã xác nhận đúng thời bạn trên Hệ thống
+thông tin quản lý thuế và người nộp thuế không thuộc trường hợp: người đại
+điện theo pháp luật, đại diện hộ kinh doanh, cá nhân kinh doanh, chủ doanh
+nghiệp tư nhân đang là người đại diện theo pháp luật, đại diện bộ kinh doanh,
+cá nhân kinh doanh hoặc chủ doanh nghiệp tư nhân khác mà người nộp thuế
+đó có trạng thái mã số thuế không hoạt động tại địa chỉ đăng ký kinh doanh,
+người nộp thuế ngừng hoạt động nhưng chưa hoàn thành thủ tục chấm dứt
+hiệu lực mã số thuế, người nộp thuế tạm ngừng hoạt động nhưng chưa hoàn
+thành nghĩa vụ thuế; người nộp thuế có hành vi vi phạm về thuế, hóa đơn,
+chứng từ, người nộp thuế có rủi ro cao trong đăng ký sử dụng hóa đơn điện tử
+theo quy định tại Điều 7 Thông tư này thì chậm nhất ngày làm việc tiếp theo,
+cơ quan thuế ban hành Thông báo chấp nhận đăng ký sử dụng hóa đơn điện tử
+theo quy định tại khoản 3 Điều này;
+
+©) Trường hợp kết quả đối chiều thông tin khớp đúng, người nộp thuế
+xác nhận trên Hệ thống thông tin quản lý thuế đúng thời hạn nhưng người nộp
+thuế thuộc trường hợp: người đại điện theo pháp luật, đại diện hộ kinh doanh,
+cá nhân kinh doanh hoặc chủ doanh nghiệp tư nhân đang là người đại diện
+theo pháp luật, đại diện hộ kinh doanh, cá nhân kinh doanh hoặc chủ doanh
+nghiệp tư nhân khác mà người nộp thuế đó có trạng thái mã số thuế người nộp.
+thuế ngừng hoạt động nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã
+số thuế, người nộp thuế tạm ngừng hoạt động nhưng chưa hoàn thành nghĩa
+vụ thuế; người nộp thuế có hành vi vi phạm về thuế, hóa đơn, chứng từ; người
+nộp thuế có rủi ro cao trong đăng ký sử dụng hóa đơn điện tử theo quy định
+tại Điều 7 Thông tư này thì trong thời hạn 01 ngày làm việc kể từ ngày tiếp
+nhận đãng ký sử dụng hóa đơn điện tử của người nộp thuế, cơ quan thuế ban
+hành Thông báo về việc giải trình, bổ sung thông tin, tài liệu theo Mẫu số
+01/TB-BSTT-NNT Phụ lục IV kèm theo Thông tư này gửi cho người nộp
+thuế hoặc cơ quan thuế quản lý trực tiếp thực hiện xác minh hoạt động thực tế
+tại địa chỉ đã đăng ký của người nộp thuế theo quy định của pháp luật về quản
+lý thuế.
+
+Người nộp thuế thực hiện giải trình, bỗ sung thông tin, tài liệu trong
+thời hạn 03 ngày làm việc kể từ ngày nhận được Thông báo về việc giải trình,
+bổ sung thông tin, tài liệu của cơ quan thuế;
+
+đ) Trường hợp cơ quan thuế chấp nhận thông tin giải trình, bỗ sung
+thông tin, tài liệu của người nộp thuế hoặc trường hợp kết quả xác minh người
+nộp thuế có hoạt động tại địa chỉ đăng ký thì cơ quan thuế quản lý trực tiếp
+ban hành Thông báo chấp nhận đăng ký sử dụng hóa đơn điện tử của người
+
+
+` - 9
+nộp thuế. Trường hợp người nộp thuế không giải trình hoặc quá thời hạn quy
+định mà không giải trình được thông tin hoặc kết quả xác minh người nộp
+thuế không hoạt động tại địa chỉ đăng ký thì chậm nhất ngày làm việc tiếp
+theo cơ quan thuế ban hành Thông báo về việc không chấp nhận đăng ký sử
+dụng hóa đơn điện tử của người nộp thuế và ghỉ rõ lý do theo quy định tại
+khoản 3 Điều này.
+
+3. Cơ quan thuế có trách nhiệm gửi thông báo điện tử theo Mẫu số
+01/TB-ĐKĐT Phụ lục IV kèm theo Thông tư này qua tổ chức cung cắp dịch
+vụ hóa đơn điện tử hoặc gửi thông báo trực tiếp đến tổ chức kinh tế, tổ chức.
+khác, hộ kinh doanh, cá nhân kinh doanh về việc chấp nhận hoặc không chấp.
+nhận đăng ký sử dụng hóa đơn điện tử.
+
+Đối với trường hợp tổ chức kinh tế đăng ký chuyển dữ liệu hóa đơn
+điện tử theo hình thức gửi trực tiếp đến cơ quan thuế theo quy định tại điểm
+b.] khoản 3 Điều 16 Nghị định số 254/2026/NĐ-CP được cơ quan thuế ra
+Thông báo về việc chấp nhận đăng ký sử dụng hóa đơn điện tử theo Mẫu số
+01/TB-ĐKĐT Phụ lục IV kèm theo Thông tư này nhưng chưa phối hợp với
+Cục Thuế về cầu hình hạ tầng kỹ thuật, kiểm thử kết nối, truyền nhận dữ liệu
+thì chậm nhất trong thời gian 05 ngày làm việc kể từ ngày cơ quan thuế gửi
+thông báo theo Mẫu số 01/TB-ĐKĐT Phụ lục TV kèm theo Thông tư này, tổ
+chức cần chuẩn bị đủ điều kiện về hạ tầng kỹ thuật và thông báo cho Cục
+Thuế đẻ phối hợp kết nối. Thời gian thực hiện kiểm thử kết nối trong 10 ngày
+Tàm việc kể từ ngày Cục Thuế nhận được đề nghị của tổ chức kinh tế. Trường
+hợp kết quả kiểm thử kết nối, truyền nhận dữ liệu thành công thì tổ chức kinh
+tế thực hiện gửi dữ liệu hóa đơn điện tử theo hình thức gửi trực tiếp đến cơ
+quan thuế theo quy định tại điểm b.1 khoản 3 Điều l6 Nghị định số
+254/2026/NĐ-CP. Trường hợp sau 05 ngày làm việc kể từ ngày cơ quan thuế
+gửi thông báo theo Mẫu số 01/TB-ĐKĐT Phụ lục IV kèm theo Thông tư này,
+tổ chức kinh tế không thông báo cho Cục Thuế để phối hợp kết nối hoặc kết
+quả kiểm thử kết nối, truyền nhận dữ liệu không thành công, tổ chức kinh tế
+thay đổi đăng ký sử dụng hóa đơn điện tử theo Mẫu số 01/ĐKTĐ-HĐĐT Phụ
+lục TH kèm theo Thông tư này và thực hiện chuyển dữ liệu qua tổ chức kết
+nối, nhận, truyền lưu trữ dữ liệu hóa đơn điện tử với cơ quan thuế.
+
+4. Trường hợp có thay đổi thông tin đã đăng ký sử dụng hóa đơn điện
+tử, trừ trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử theo quy định
+tại Điều 8 Thông tư này, thực hiện như sau:
+
+a) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh:
+thực hiện thay đổi thông tin theo Mẫu số 01/ĐKTĐ-HĐĐT Phụ lục III kèm
+
+
+10” —— Xa:
+theo Thông tư này qua Hệ thống thông tin quản lý thuế hoặc qua tổ chức cung.
+cấp dịch vụ hóa đơn điện tử. Trình tự thủ tục thực hiện theo quy định tại điểm
+a khoản 2 Điều này;
+
+b) Trường hợp công ty mẹ cần khai thác dữ liệu của các chỉ nhánh, đơn
+vị phụ thuộc thì thông báo tới cơ quan thuế quản lý trực tiếp công ty,mẹ theo £
+Mẫu số 01/ĐKTĐ-HĐĐT Phụ lục III kèm theo Thông tư này. F
+
+5. Định kỳ hàng tháng, cơ quan thuế quản lý trực tiếp tiến hành rà soát
+người nộp thuế sử dụng hóa đơn điện tử có mã của cơ quan thuế được miễn
+phí dịch vụ và gửi thông báo theo Mẫu số 01/TB-KTT Phụ lục IV kèm theo
+Thông tư này cho người nộp thuế để thông báo về việc chuyển sang sử dụng.
+hóa đơn điện tử có mã của cơ quan thuế thông qua tổ chức cung cấp dịch vụ
+về hóa đơn điện tử và thực hiện thay đổi thông tin sử dụng hóa đơn điện tử có
+mã của cơ quan thuế theo quy định tại khoản 4 Điều này.
+
+6. Đối với các trường hợp áp dụng hóa đơn điện tử không có mã của cơ
+quan thuế, định kỳ cơ quan thuế quản lý trực tiếp tiến hành rà soát để thông,
+báo tho Mẫu số 01/TB-KTT Phụ lục IV kèm theo Thông tư này nếu thuộc
+đối tượng chuyển sang sử dụng hóa đơn điện tử có mã của cơ quan thuế để
+đăng ký sử dụng hóa đơn điện tử có mã của cơ quan thuế theo quy định tại
+Điều này. :
+
+Điều 7. Tiêu chí xác định người nộp thuế có rủi ro cao trong đăng
+ký sử dụng hóa đơn điện tử
+
+Trường hợp kết quả đối chiếu thông tin tại điểm a khoản 2 Điều 6
+Thông tư này khớp đúng, người nộp thuế xác nhận trên Hệ thống thông tin
+quản lý thuế đúng thời hạn nhưng người nộp thuế có một trong những dấu
+hiệu sau thì thực hiện theo quy định tại điểm c khoản 2 Điều 6 Thông tư này:
+
+1. Người nộp thuế có chủ sở hữu hoặc người đại diện theo pháp luật,
+đại diện hộ kinh doanh, cá nhân kinh doanh hoặc chủ doanh nghiệp tư nhân
+đồng thời là chủ sở hữu hoặc người đại diện theo pháp luật, đại diện hộ kinh
+doanh, cá nhân kinh doanh hoặc chủ doanh nghiệp tư nhân có kết luận của cơ
+quan quản lý nhà nước có thẩm quyền có hành vi gian lận, mua bán hóa đơn
+trên cơ sở dữ liệu của cơ quan thuế.
+
+2. Người nộp thuế có chủ sở hữu hoặc người đại diện theo pháp luật,
+đại điện hộ kinh doanh, cá nhân kinh doanh hoặc chủ doanh nghiệp tư nhân
+thuộc danh sách có giao dịch đáng ngờ theo quy định của Luật Phòng, chống
+rửa tiền,
+
+KỦ “0Ð,
+
+
+số 11
+
+3. Người nộp thuế đăng ký địa chỉ trụ sở chính không có địa chỉ cụ thể
+theo địa giới hành chính hoặc tại căn hộ chung cư (không bao gồm căn hộ hoặc
+phần diện tích của nhà chung cư được phép sử dựng cho mục đích kinh doanh
+theo quy định của pháp luật), trừ trường hợp cá nhân kinh doanh.
+
+4. Người nộp thuế có người đại diện theo pháp luật hoặc chủ sở hữu
+đồng thời là người đại điện theo pháp luật boặc chủ sở hữu của người nộp
+thuế ở trạng thái mã số thuế người nộp thuế ngừng hoạt động nhưng chưa
+hoàn thành thủ tục chấm đứt hiệu lực mã số thuế hoặc ở trạng thái người nộp
+thuế không hoạt động tại địa chỉ đã đăng ký, người nộp thuế có hành vi vỉ
+phạm về thuế, hóa đơn, chứng từ theo quy định tại Thông tư số 94/2026/TT-
+BTC của Bộ trưởng Bộ Tài chính quy định về quản lý tuân thủ, quản lý rủi ro
+trong quản lý thuế,
+
+Š. Người nộp thuế có dấu hiệu rủi ro khác do cơ quan thuế xác định
+theo quy định Thông tư số 94/2026/TT-BTC và có thông báo cho người nộp
+thuế được biết và giải trình.
+
+Điều 8. Các trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện
+tử
+
+1. Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh
+thuộc các trường hợp sau thì ngừng, tạm ngừng sử dụng hóa đơn điện tử có
+mã của cơ quan thuế; ngừng, tạm ngừng sử dụng hóa đơn điện tử không có
+mã của cơ quan thuế; ngừng, tạm ngừng sử dụng hóa đơn điện tử khởi tạo từ
+máy tính tiền:
+
+a) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh
+chấm dứt hiệu lực mã số thuế;
+
+b) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh đoanh
+thuộc trường hợp cơ quan thuế xác minh và thông báo không hoạt động tại
+địa chỉ đã đăng ký;
+
+©) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh
+tạm ngừng kinh doanh;
+
+4) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh có
+quyết định của cơ quan thuế về việc ngừng sử dụng hóa đơn điện tử để thực
+hiện cưỡng chế nợ thuế bằng biện pháp ngừng sử dụng hóa đơn điện tử;
+
+đ) Trường hợp có hành vi sử dụng hóa đơn điện tử để bán hàng nhập
+lậu, hàng cấm, hàng giả, hàng hóa giả mạo về sở hữu trí tuệ, bị cơ quan có
+thâm quyền phát hiện và thông báo cho cơ quan thuế;
+
+
+27 bÉD caản Tưng n
+
+e) Trường hợp có hành vi lập hóa đơn điện tử phục vụ mục đích bán
+khống hàng hóa, cung cấp dịch vụ để chiếm doạt tiền của tổ chức, cá nhân bị
+cơ quan có thẩm quyền phát hiện, khởi tố và thông báo cho cơ quan thuế; cơ
+quan công an, viện kiểm sát, tòa án có văn bản đề nghị cơ quan thuế ngừng sử
+dụng hóa đơn điện tử của tổ chức, cá nhân nêu trên, .__._. ¬--
+
+ø) Trường hợp cơ quan đăng ký kinh doanh, cơ quan nhà nước có thâm ˆ
+quyền yêu cầu doanh nghiệp tạm ngừng kinh doanh ngành, nghề kinh doanh
+có điều kiện khi phát hiện doanh nghiệp không có đủ điều kiện kinh doanh
+theo quy định của pháp luật hoặc trường hợp cơ quan có thẩm quyền phát
+hiện và thông báo cho cơ quan thuế người nộp thuế có hành vi vi phạm pháp
+luật về thuế và hóa đơn;
+
+h) Tế chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh
+đang áp dụng hóa đơn điện tử khởi tạo từ máy tính tiền có thay đổi ngành
+nghề kinh doanh dẫn đến không đáp ứng điều kiện sử dụng hóa đơn điện tử
+khởi tạo từ máy tính tiền theo quy định tại điểm e khoản 1 Điều 6 Nghị định
+số 254/2026/NĐ-CP thì cơ quan thuế ra thông báo người nộp thuế ngừng sử
+dụng hóa đơn điện từ khởi tạo từ máy tính tiền; tạm ngừng sử dụng hóa đơn
+điện tử theo văn bản gửi cơ quan thuế theo Mẫu số 01ÐKTĐ-HĐĐT Phụ lục
+THÍ kèm theo Thông tư này;
+
+ï) Trường hợp hộ kinh doanh, cá nhân kinh doanh đã được cấp mã số
+thuế trước ngày 01 tháng 7 năm 2025 nhưng thông tỉn đăng ký thuế của hộ
+kinh doanh, cá nhân kinh doanh không khớp đúng với thông tin của cá nhân
+được lưu trữ trong cơ sở dữ liệu quốc gia về dân cư hoặc không đẩy đủ thì cơ
+quan thuế yêu cầu hộ kinh doanh, cá nhân kinh doanh bỗổ sung thông tin trong.
+thời hạn 10 ngày làm việc. Sau thời hạn này, trường hợp hộ kinh doanh, cá
+nhân kinh doanh chưa thực hiện, cơ quan thuế thực hiện tạm ngừng sử dụng
+hóa đơn điện tử của hộ kinh doanh, cá nhân kinh doanh;
+
+k) Trong quá trình kiểm tra, nếu cơ quan thuế xác định người nộp thuế
+có hành vi trốn thuế, người nộp thuế được thành lập để thực hiện mua bán, sử
+dụng hóa đơn điện tử không hợp pháp hoặc sử dụng không hợp pháp hóa đơn
+điện tử đễ trốn thuế theo quy định thì cơ quan thuế ban hành thông báo ngừng
+sử dụng hóa đơn điện tử; người nộp thuế bị xử lý theo quy định của pháp luật
+theo trình tự quy định tại điểm e khoản 2 Điều này;
+
+Ð Trường hợp người nộp thuế thuộc diện rủi ro cao về thuế và hóa đơn
+theo quy định tại Thông tư số 94/2026/TT-BTC, cơ quan thuế thực hiện biện
+pháp ngừng sử dụng hóa đơn điện tử theo quy định tại điểm d khoản 2 Điều
+này.
+
+H : Sử .g
+để hộ si “`.
+` a5... “ấM,
+
+
+¬ ˆ 51372 Siậu,
+
+2. Trình tự thực hiện ngừng sử dụng hóa đơn điện tử:
+
+2) Hệ thống thông tỉn quản lý thuế ngừng tiếp nhận hóa đơn điện tử và
+không gửi thông báo ngừng sử dụng hóa đơn điện tử đối với người nộp thuế
+thuộc trường hợp quy định tại điểm a, điểm b; điểm c, điểm d và điểm ¡ khoản
+1 Điều này kể từ ngày tổ chức, cá nhân: chấm đứt hiệu lực mã số thuế hoặc
+tạm ngừng kinh doanh hoặc kể từ ngày 'cợ”quan thuế bai hành thông báo
+người nộp thuế không hoạt động tại địa chỉ đã đăng ký hoặc quyết định cưỡng,
+chế nợ thuế hoặc kể từ ngày hết thời hạn hộ kinh doanh, cá nhân kinh doanh
+bổ sung thông tin theo yêu cầu của cơ quan thuế;
+
+b) Hệ thống thông tỉn quản lý thuế gửi thông báo điện tử về việc ngừng,
+sử dụng hóa đơn điện tử, ngừng sử dụng hóa đơn điện tử khởi tạo từ máy tính
+tiền theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo Thông tư này và ngừng
+tiếp nhận hóa đơn điện tử, ngừng tiếp nhận hóa đơn điện tử khởi tạo từ máy
+tính tiền đối với người nộp thuế thuộc trường hợp quy định tại điểm h khoản 1
+Điều này khi nhận được thông báo của cơ quan nhà nước có thẩm quyền về
+việc tạm ngừng kinh doanh hoặc văn bản của người nộp thuế về việc tạm
+ngừng sử dụng hóa đơn;
+
+©) Thủ trưởng cơ quan thuế quản lý trực tiếp ban hành thông báo điện
+
+: tử về việc ngừng sử dụng hóa đơn điện tử theo Mẫu số 01/TB-NSD Phụ lục
+IV kèm theo Thông tư này đến người nộp thuế thuộc trường hợp quy định tại
+điểm e khoản ] Điều này kể từ ngày cơ quan thuế nhận được thông báo của
+cơ quan có thẩm quyền; người nộp thuế thuộc trường hợp quy định tại điểm k
+khoản 1 Điều này.
+
+4) Thủ trưởng cơ quan thuế quản lý trực tiếp gửi thông báo điện tử đến
+người nộp thuế thuộc trường hợp: quy định tại điểm đ, điểm g khoản 1 Điều
+này trong thời gian 01 ngày làm việc sau khi nhận được thông báo của cơ
+quan có thẩm quyền gửi cơ quan thuế hoặc ngay sau khi xác định người nộp
+thuế thuộc điện rủi ro cao theo quy định tại điểm I khoản 1 Điều này hoặc các
+trường hợp giải trình, bổ sung thông tin, tài liệu theo quy định tại điểm c
+khoản 2 Điều 6 Thông tư này để yêu cầu người nộp thuế giải trình hoặc bổ
+sung thông tin, tài liệu liên quan đến việc sử dụng hóa đơn điện tử. Trong thời
+gian giải trình, bổ sung thông tin tài liệu, người nộp thuế thực biện sử dụng
+hóa đơn theo từng lần phát sinh theo quy định tại khoản 2 Điều 6 Nghị định
+số 254/2026/NĐ-CP:
+
+đ.1) Người nộp thuế giải trình hoặc bổ sung thông tỉn, tài liệu trong
+thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện tử,
+
+: SN trà
+L8 ¬".~ Km)
+
+
+14) '
+Người nộp thuế có thể đến cơ quan thuế giải trình trực tiếp hoặc giải trình, bề
+sung thông tin, tài liệu bằng văn bản hoặc bằng phương thức điện tử.
+
+4.2) Người nộp thuế tiếp tục sử dụng hóa đơn điện tử hoặc giải trình bổ
+sung, cụ thể:
+
+4.2.1) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin,
+tài liệu đầy đủ và chứng minh được việc sử dụng hóa đơn điện tử theo đúng
+quy định pháp luật thì người nộp thuế tiếp tục sử dụng hóa đơn điện tử;
+
+4.2.2) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tỉn,
+tài liệu mà không chứng minh được việc sử dụng hóa đơn điện tử theo đúng
+quy định pháp luật thì ngay trong ngày làm việc, cơ quan thuế tiếp tục gửi
+thông báo lần 2 yêu cầu người nộp thuế giải trình, bổ sung thông tỉn, tài liệu.
+Người nộp thuế thực hiện giải trình hoặc giải trình, bổ sung thông tin, tài liệu
+trong thời hạn 03 ngày làm việc kể từ ngày cơ quan thuế gửi thông báo điện
+tử lần 2;
+
+4.2.3) Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin
+tài liệu theo thông báo lần 2 mà không chứng minh được việc sử dụng hóa
+đơn điện từ theo đúng quy định pháp luật thì cơ quan thuế ban hành Thông
+báo về việc ngừng sử dụng hóa đơn theo Mẫu số 01/TB-NSD Phụ lục IV kèm
+theo Thông tư này và xử lý theo quy định.
+
+4.3) Hết thời hạn theo thông báo mà người nộp thuế không giải trình,
+bổ sung thông tin, tài liệu thì cơ quan thuế ban hành thông báo ngừng sử dụng
+hóa đơn điện tử có mã của cơ quan thuế hoặc ngừng sử dụng hóa đơn điện tử
+không có mã của cơ quan thuế theo Mẫu số 01/TB-NSD Phụ lục IV kèm theo
+Thông tư này và xử lý theo quy định;
+
+đ) Trường hợp người nộp thuế thuộc trường hợp ngừng, tạm ngừng sử
+dụng hóa đơn điện tử theo quy định tại khoản 1 Điều này ủy nhiệm lập hóa
+đơn điện tử thì cơ quan thuế gửi thông báo ngừng, tạm ngừng sử dụng hóa
+đơn điện tử cho người nộp thuế và bên nhận ủy nhiệm lập hóa đơn điện tử.
+
+3. Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh tại
+khoản 1 Điều này được tiếp tục sử dụng hóa đơn điện tử sau khi thông báo
+với cơ quan thuế về việc tiếp tục kinh doanh hoặc được cơ quan thuế khôi
+phục mã số thuế hoặc cơ quan thuế ban hành quyết định về việc chấm dứt
+hiệu lực quyết định cưỡng chế thi hành quyết định hành chính về quản lý thuế
+bằng biện pháp ngừng sử dụng:bóa đơn hoặc qua kiểm tra cơ quan thuế xác
+định người nộp thuế không còn thuộc diện rủi ro cao hoặc khi có thông báo
+của cơ quan chức năng.
+
+
+.* l "
+15
+
+Điều 9. Ủy nhiệm lập hóa đơn điện tử:
+
+1. Nguyên tắc ủy nhiệm lập hóa đơn:
+
+â) Người bán bàng hóa, cung cấp dịch vụ được ủy nhiệm cho bên thứ
+ba là đối tượng đủ điều kiện sử dụng boá đơn điện tử để lập hóa đơn điện tử
+cho hoạt động bán hàng hoá, cung cấp dịch vụ. Người bán và bên nhận ủy
+nhiệm không thuộc trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử
+theo quy định tại Điều 8 Thông tư này để lập hóa đơn điện tử cho hoạt động
+bán hàng hoá, cung cắp dịch vụ;
+
+b) Việc ủy nhiệm phải được lập bằng văn bản (hợp đồng hoặc thỏa
+thuận) giữa bên ủy nhiệm và bên nhận ủy nhiệm, trừ trường hợp bán tài sản
+thi hành án của cơ quan thỉ hành án;
+
+©) Việc ủy nhiệm phải thông báo cho cơ quan thuế khi đăng ký sử dụng
+hóa đơn điện tử,
+
+4) Hóa đơn điện tử do bên nhận ủy nhiệm lập là hóa đơn điện tử có mã
+hoặc không có mã của cơ quan thuế (bao gồm hóa đơn điện từ khởi tạo từ
+máy tính tiền) và phải thể hiện tên, địa chỉ, mã số thuế của bên ủy nhiệm và
+tên, địa chỉ, mã số thuế của bên nhận ủy nhiệm;
+
+đ) Bên ủy nhiệm và bên nhận ủy nhiệm có trách nhiệm niêm yết trên
+website của đơn vị mình hoặc trên giao điện gian hàng hoặc hệ thống của nền
+tảng hoặc thông báo công khai trên phương tiện thông tin đại chúng để người
+mua hàng hóa, dịch vụ được biết về việc ủy nhiệm lập hóa đơn. Khi hết thời
+hạn ủy nhiệm hoặc chấm dứt trước thời hạn ủy nhiệm lập hoá đơn điện tử
+theo thỏa thuận giữa các bên thì bên ủy nhiệm, bên nhận ủy nhiệm hủy các
+niêm yết, thông báo trên website của đơn vị mình hoặc thông báo công khai
+trên phương tiện thông tin đại chúng về việc hết thời hạn hoặc chấm dứt trước.
+thời hạn ủy nhiệm lập hóa đơn; _.
+
+©) Trường hợp hóa đơn ủy nhiệm là hóa đơn điện tử không có mã của
+cơ quan thuế thì bên ủy nhiệm và bên nhận ủy nhiệm thỏa thuận về chuyển dữ
+liệu hóa đơn điện từ đến cơ quan thuế quản lý trực tiếp hoặc thông qua tổ
+chức cung cấp địch vụ để chuyên dữ liệu hóa đơn điện tử đến cơ quan thuế
+quản lý trực tiếp;
+
+ø) Bên nhận ủy nhiệm có trách nhiệm lập hóa đơn điện tử ủy nhiệm
+theo đúng thực tế phát sinh, theo thỏa thuận với bên ủy nhiệm và tuân thủ
+nguyên tắc tại khoản 1 Điều này; .
+
+h) Hóa đơn điện tử do bên nhận ủy nhiệm lập phải phù hợp với phương
+pháp tính thuế giá trị gia tăng của bên ủy nhiệm.
+
+
+" .. ——. ⁄
+
+2. Hợp đồng ủy nhiệm hoặc thỏa thuận ủy nhiệm: sử"
+
+4) Hợp đồng ủy nhiệm hoặc thỏa thuận ủy nhiệm phải thể hiện đầy đủ
+các thông tin về bên ủy nhiệm và bên nhận ủy nhiệnh (tên, địa chỉ, mã §ố thuế
+hoặc số định danh cá nhân, chứng thư số); thông tin về hoá đơn điện tử ủy
+nhiệm (loại hoá đơn, ký hiệu hoá đơn, ký. biệu mẫu. Sã:hóa đơn); mục, đích äy
+nhiệm; thời hạn ủy nhiệm; phương thức thanh toán hòá đơn ủy nhiệm (shi,1õ
+trách nhiệm thanh toán tiền bàng hóa, dịch vụ trên hóa đơn ủy nhiệm);-....
+
+b) Bên ủy nhiệm và bên nhận ủy nhiệm có trách nhiệm lưu trữ văn bản
+ủy nhiệm và xuất trình khi cơ quan có thẩm quyền yêu cầu
+
+3. Thông báo với cơ quan thuế về việc ủy nhiệm lập hóa đơn điện tử:
+
+2) Việc ủy nhiệm được xác định là thay đổi thông tin đăng ký sử dụng
+hóa đơn điện tử theo quy định tại Điều 6 Thông tư này. Bên ủy nhiệm và bên
+nhận ủy nhiệm sử dụng Mẫu số 01⁄ÐĐKTĐ-HĐĐT Phụ lục III kèm theo Thông
+tư này để thông báo với cơ quan thuế về việc ủy nhiệm lập hóa đơn điện tử,
+bao gồm cả trường hợp chấm dứt trước thời hạn ủy nhiệm lập hoá đơn điện tử
+theo thỏa thuận giữa các bên;
+
+b) Bên ủy nhiệm điền thông tin của bên nhận ủy nhiệm, trừ trường hợp.
+bán tài sản thỉ hành án của cơ quan thỉ hành án và điểm e khoản này, bên nhận ủy
+nhiệm điền thông tin của bên ủy nhiệm tại Mẫu số 01/ĐKTĐ-HĐĐT Phụ lục
+TT kèm theo Thông tư này như sau:
+
+b.]) Đối với bên ủy nhiệm và bên nhận ủy nhiệm tại Phần 5 “Danh sách
+chứng thư số sử dụng”, điền thông tin đầy đủ chứng thư số sử dụng của cả hai
+bên;
+
+b.2) Đối với bên nhận ủy nhiệm tại cột 5 Phần 6 “Đăng ký ủy nhiệm
+lập hóa đơn”, điền thông tin tên tổ chức ủy nhiệm và mã số thuế hoặc số định
+danh cá nhân của bên ủy nhiệm;
+
+©) Trường hợp người bán hàng hóa, cung cấp dịch vụ là hộ kinh doanh,
+
+. eá nhân kinh doanh ủy nhiệm cho bên thứ ba là tổ chức kinh tế lập hóa đơn
+điện tử cho hoạt động bán hàng hóa, cung cắp địch vụ thì hộ kinh doanh, cá
+nhân kinh doanh có trách nhiệm cung cắp thông tin cho bên nhận uỷ nhiệm,
+bao gồm: tên, địa chỉ, mã số thuế và thuộc đối tượng áp dụng hóa đơn điện tử
+theo quy định tại Điều 6 Nghị định số 254/2026/NĐ-CP. Tổ chức kinh tế thực
+hiện thông báo danh sách hộ kinh doanh, cá nhân kinh doanh ủy nhiệm với cơ
+quan thuế theo Mẫu số 01/ĐKTP-HĐĐT Phụ lục III kèm theo Thông tư này.
+
+Điều 10. Xử lý hóa đơn điện tử đã lập
+
+1. Trường hợp phát hiện hóa đơn điện tử đã lập sai (bao gồm hóa đơn
+
+để XE 2 AI Đà : hy L9 l6
+`- ˆ "... "-..-
+
+
+` ' 1? suối _——
+điện tử đã được cấp mã của cơ quan thuế, hóa đơn điện tử không có mã của ˆ_ ˆ
+cơ quan thuế đã gửi dữ liệu đến cơ quan thuế) thì người bán thực biện xử lý
+như sau:
+
+2) Trường hợp sai về các nội dung trên hóa đơn như tên, địa chỉ, số tiền
+bằng chữ hoặc các nội dung khác nhưng không sai về: mã số-thuế, số tiền ghi --
+trên hóa đơn, thuế suất, tiền thuế hoặc hàng hóa ghỉ trên hóa'đơn thì người
+bán thông báo cho người mua về việc hóa đơn đã lập sai và không phải lập lại
+hóa đơn. Người bán thực biện thông báo với cơ quan thuế về hóa đơn điện tử đã
+lập sai theo Mẫu số 04/SS-HĐĐT Phụ lục IIT kèm theo Thông tư này;
+
+b) Trường hợp hóa đơn điện tử đã lập sai các nội dung về: mã số thuế,
+tên bàng hóa, hàng hóa ghỉ trên hóa đơn không đúng quy cách, chất lượng; số
+tiền ghi trên hóa đơn; thuế suất; tiền thuế hoặc các nội dung bắt buộc khác.
+(trừ trường hợp quy định tại điểm a khoản này) thì người bán có thể lựa chọn
+điều chỉnh hoặc thay thế hóa đơn điện tử như sau:
+
+b.1) Người bán lập hóa đơn điện tử điều chỉnh hóa đơn đã lập sai:
+
+Hóa đơn điện tử điều chỉnh hóa đơn điện tử đã lập sai phải có đồng chữ
+“Điều chỉnh cho hóa đơn Mẫu số... ký hiệu... số... ngày... tháng... năm”;
+
+b.2) Người bán lập hóa đơn điện tử mới thay thế cho hóa đơn điện tử
+lập sai:
+
+Hóa đơn điện tử mới thay thế hóa đơn điện tử đã lập sai phải có dòng
+chữ “Thay thế cho hóa đơn Mẫu số... ký hiệu... số... ngày... tháng... năm”.
+
+Người bán ký số trên hóa đơn điện tử mới điều chỉnh hoặc thay thế cho
+hóa đơn điện tử đã lập sai sau đó người bán gửi cho người mua (đối với
+trường hợp sử đụng hóa đơn điện tử không có mã của cơ quan thuế) hoặc gửi
+cơ quan thuế để cơ quan thuế cấp mã cho hóa đơn điện tử mới để gửi cho
+người mua (đối với trường hợp sử dụng hóa đơn điện tử có mã của cơ quan
+thuế).
+
+Trường hợp trong tháng người bán đã lập sai cùng thông tỉn về người
+mua, tên hàng, đơn giá, số lượng, thuế suất trên nhiều hóa đơn của cùng một
+người mua trong cùng tháng, thì người bán được lập một hóa đơn điều chỉnh
+hoặc thay thế cho nhiều hóa đơn điện tử đã lập sai trong cùng tháng và đính
+kèm bảng kê các hóa đơn điện tử đã lập sai theo Mẫu số 01/BK-ĐCTT Phụ
+lục II kèm theo Thông tư này.
+
+Trước khi điều chỉnh, thay thế hóa đơn điện tử đã lập sai theo quy định
+tại điểm b khoản 1 Điều này: Trường hợp người mua là tổ chức kinh tế, tổ
+chức khác, hộ kinh doanh, cá nhân kinh doanh thì người bán và người mua
+
+TỶ En j..
+
+
+.18 _— ¬-
+phải lập văn bản thỏa thuận ghỉ rõ nội dung sai; trường hợp người mua là cá
+nhân thì người bán phải thông báo cho người mua hoặc thông báo trên
+Website của người bán (nếu có). Người bán thực hiện lưu giữ văn bản thỏa
+thuận tại đơn vị và xuất trình khi cơ quan thuế hoặc cơ quan nhà nước có
+thâm quyền yêu cầu. :
+
+Người bán không bắt buộc phải lập văn bản thỏa thuận trong các
+trường hợp sau: chuyển đữ liệu hóa đơn điện tử theo Bảng tổng hợp dữ liệu
+hóa đơn điện tử theo quy định điểm a.1 khoản 3 Điều 16 Nghị định số
+254/2026/NĐ-CP; chuyên cơ sở dữ liệu thông tin chỉ tiết giao dịch phát sinh
+theo Bảng thông tỉn chỉ tiết giao dịch theo quy định tại điểm a.2 khoản 3 Điều
+16 Nghị định số 254/2026/NĐ-CP; hoạt động mua bán hàng hóa trên nền tảng
+thương mại điện tử, nền tảng số khác;
+
+©) Trường hợp hóa đơn điện tử đã lập sai là hóa đơn điện tử từ máy tính
+tiền hoặc hóa đơn điện tử bán hàng hóa là tài sản thuộc điện phải đăng ký
+quyền sở hữu, sử dụng tài sản thì người bán lập hóa đơn thay thế cho hóa đơn
+đã lập sai, trừ trường hợp quy định tại điểm c.2 khoản 5 Điều này;
+
+đ) Đối với ngành hàng không thì hóa đơn đổi, hoàn chứng từ vận
+chuyển hàng không được coi là hóa đơn điều chỉnh mà không cần có thông tin
+“Điều chỉnh tăng/giảm cho hóa đơn Mẫu số... ký hiệu... ngày... tháng... năm”.
+Doanh nghiệp vận chuyển hàng không được phép xuất hóa đơn của mình cho.
+các trường hợp hoàn, đổi chứng từ vận chuyển do đại lý xuất;
+
+đ) Đối với hóa đơn điện tử đã lập sai và người bán đã gửi Bảng tổng
+hợp dữ liệu hóa đơn điện tử thì người bán gửi thông tin điều chỉnh, thay thế
+trực tiếp trên Bảng tổng hợp dữ liệu hóa đơn điện tử của các kỳ tiếp theo mà
+không gửi thông báo hóa đơn điện tử đã lập sai theo Mẫu số 04/§S-HĐĐT
+Phụ lục III kèm theo Thông tư này đến cơ quan thuế;
+
+e) Trường hợp dữ liệu hóa đơn điện tử tại Bảng tổng hợp dữ liệu hóa
+đơn điện tử đã gửi cơ quan thuế thiếu hoặc sai thì người bán gửi Bảng tổng
+hợp dữ liệu hóa đơn điện từ bổ sung. Việc điều chỉnh dữ liệu hóa đơn trên
+Bảng tổng hợp dữ liệu hóa đơn điện tử phải điền đủ các thông tỉn: ký hiệu
+mẫu số hóa đơn, ký hiệu hóa đơn đối với trường hợp điều chỉnh dữ liệu hóa
+đơn trên Bảng tổng hợp dữ liệu hóa đơn điện số hóa đơn vào cột 18 “thông tin
+hóa đơn liên quan” tại Mẫu số 01/TH-HĐĐT Phụ lục Hi kèm theo Thông tư
+này (trừ trường hợp hóa đơn điện tử không nhất thiết phải có đầy đủ các
+thông tin ký hiệu mẫu số hóa đơn, ký hiệu hóa đơn, số hóa đơn theo quy định
+tại điểm 9 Phụ lục kèm theo Nghị định số 254/2026/NĐ-CP và hóa đơn điều
+chỉnh hoặc thay thế thuộc trường hợp lập bảng kê các hóa đơn điện tử đã lập
+
+z0 2E No,
+
+
+` l9 -
+sai theo Mẫu số 01/BK-ĐCTT tại Phụ lục III kèm theo Thông tư này).
+
+2. Trường hợp cơ sở dữ liệu thông tin chỉ tiết giao địch phát sinh gửi
+theo Bảng thông tin chỉ tiết giao dịch đã gửi cơ quan thuế bị thiếu hoặc sai thì
+người bán gửi Bảng thông tin chỉ tiết giao dịch bổ sung.
+
+3. Trường hợp cơ quan thuế phát hiện hóa đơn điện tử có mã của cơ
+quan thuế hoặc hóa đơn điện tử không có mã của cơ quan thuế đã lập sai thì
+cơ quan thuế thông báo cho người bán theo Mẫu số 01/TB-RSĐT Phụ lục IV
+kèm theo Thông tư này đề người bán kiểm tra nội dung sai.
+
+Người bán có trách nhiệm rà soát theo thông báo của cơ quan thuế và
+thực hiện điều chỉnh, thay thế hóa đơn theo quy định tại khoản 1 Điều này.
+
+4. Trường hợp người bán thực hiện theo quy định tại điểm a khoản 1
+Điều này thì Hệ thống thông tin quản lý thuế tự động thông báo về việc tiếp
+nhận theo Mẫu số 01/TB-SSÐT Phụ lục IV kèm theo Thông tư này.
+
+5. Xử lý hóa đơn điện tử đã lập trong một số trường hợp như sau:
+
+a) Đối với các hóa đơn điện tử đã lập khi bán hàng hóa, cung cắp dịch
+vụ không bị sai nhưng khi thanh toán thực tế hoặc khi quyết toán có sự thay
+đổi về giá trị, khối lượng trên cơ sở kết luận của cơ quan nhà nước có thẳm
+quyền theo quy định của pháp luật có liên quan thì người bán thực hiện lập
+hóa đơn điện tử mới đối với số chênh lệch qua quyết toán phản ánh theo đúng.
+nghiệp vụ kinh tế phát sinh (phát sinh giảm ghỉ số âm hoặc phát sinh tăng ghỉ
+số dương phù hợp với thực tế), cụ thể đối với các trường hợp sau:
+
+a.1) Điều chỉnh giá trị quyết toán dự án đầu tư khi có sự thay đổi về
+đơn giá, khối lượng; điều chỉnh giá bán theo quy định của pháp luật chuyên
+ngành;
+
+2.2) Điều chỉnh giá trị, khối lượng trên cơ sở kết luận của cơ quan nhà
+nước có thẳm quyền theo quy định của pháp luật có liên quan;
+
+a.3) Điều chỉnh giá bán buôn điện giữa Tập đoàn Điện lực Việt Nam
+với các Tổng công ty Điện lực và giữa các Tổng công ty Điện lực với các
+Công ty Điện lực.
+
+b) Trường hợp việc chiết khấu thương mại căn cứ vào số lượng, doanh
+số hàng hóa, dịch vụ thì số tiền chiết khấu của hàng hóa, dịch vụ đã bán được
+tính điều chỉnh trên hóa đơn bán hàng hóa, cung cấp địch vụ của lần mua cuối
+cùng hoặc kỳ tiếp sau đảm bảo số tiền chiết khẩu không vượt quá giá trị hàng
+hóa, dịch vụ ghi trên hóa đơn của lần mua cuối cùng hoặc kỳ tiếp sau hoặc
+
+Ị được lập hóa đơn điều chỉnh kèm theo bảng kê các số hóa đơn cần điều chỉnh,
+
+
+"
+20
+số tiền, tiền thuế điều chỉnh. Bảng kê được lưu tại đơn vị và xuất trình khi cơ
+quan thuế hoặc cơ quan nhà nước có thâm quyền yêu cầu;
+
+©) Xử lý hóa đơn điện tử trong trường hợp trả lại hàng hoá, dịch vụ:
+
+e.1) Trường hợp trả lại hàng hóa: Trường hợp người mua trả lại toàn bộ
+hoặc một phần hàng hóa (bao gồm cả trường hợp đổi hàng làm thay đổi giá trị
+của hàng hóa đã mua) thì người bán lập hóa đơn điều chỉnh, trừ trường hợp
+các bên có thỏa thuận về việc người mua lập hóa đơn khi trả lại hàng hóa thì
+người mua lập hóa đơn điện tử giao cho người bán; người bán, người mua
+thực hiện nghĩa vụ thuế theo quy định khi bán hàng hóa;
+
+e.2) Trường hợp hàng hoá là tài sản thuộc diện phải đăng ký quyền sử
+dụng, quyền sở hữu theo quy định của pháp luật và tài sản đã được đăng ký.
+theo tên người mua thì khi trả lại hàng hoá đảm bảo phù hợp với pháp luật
+liên quan, nếu người mua là đối tượng sử dụng hoá đơn điện tử thì người mua
+thực biện lập hoá đơn trả lại hàng cho người bán;
+
+©3) Đối với trường hợp hoàn phí, giảm phí, giảm hoa hồng môi giới
+bảo hiểm và các khoản chỉ để giảm thu khác theo quy định của pháp luật kinh
+doanh bảo hiểm: Căn cứ vào hóa đơn đã lập, người bán lập bóa đơn điều
+chỉnh giao cho khách hàng tham gia bảo hiểm, không phân biệt đã chỉ tiền
+hay chứa chỉ tiền. Trên hóa đơn ghỉ rõ số tiền phí bảo hiểm hoàn, giảm, lý do
+hoàn, giảm. Trường hợp người bán và người mua có thỏa thuận về việc lập
+văn bản thỏa thuận trước khi lập hóa đơn điều chỉnh thì biên bản hoặc thỏa
+thuận bằng văn bản được lưu giữ cùng với hóa đơn thu phí bảo hiểm tại
+doanh nghiệp và xuất trình khi cơ quan thuế hoặc cơ quan nhà nước có thẩm
+quyền yêu cầu.
+
+Đối với trường hợp phí bảo hiểm chưa thu được tiền mà doanh nghiệp
+bảo hiểm đã thực hiện lập hóa đơn theo quy định, doanh nghiệp bảo hiểm căn
+cứ vào dữ liệu phí bảo hiểm chưa thu được tiền để lập hóa đơn điều chỉnh
+tổng hợp cho các khoản phí chưa thu được tiền của tháng trước, kèm theo
+bảng kê các số hóa đơn, số tiền và tiền thuế điều chỉnh.
+
+Đối với các trường hợp quy định tại điểm c.1, điểm c.2, điểm c.3 khoản
+5 Điều này, người bán, người mua phải có đầy đủ bồ sơ, chứng từ liên quan
+đến việc trả lại hàng hoá, địch vụ và phải xuất trình khi cơ quan thuế hoặc cơ
+quan nhà nước có thẩm quyền yêu cầu;
+
+©.4) Trường hợp người bán đã lập hóa đơn khi thu tiền trước khi cung
+cấp dịch vụ hoặc lập hóa đơn thu tiền đối với hoạt động kinh doanh bất động
+sản, xây dựng cơ sở hạ tầng, xây dựng nhà để bán, nhà chuyển nhượng sau đó
+
+
+21
+phát sinh việc huỷ hoặc chấm dứt giao dịch và hủy một phần việc cung cấp
+dịch vụ thì người bán thực hiện điều chỉnh hóa đơn điện từ đã lập theo quy
+định tại điểm c.! khoản 5 Điều này.
+
+4) Trường hợp tổ chức tín dụng, tổ chức cung ứng địch vụ thanh toán
+không dùng tiền mặt (sau đây gọi là tổ chức cung ứng địch vụ thanh toán)
+thực hiện hoạt động ngân hàng, cung ứng dịch vụ thanh toán không dùng tiền
+mặt đã lập hóa đơn thu phí dịch vụ sau đó phát sinh giao địch hoàn phí địch
+vụ cho khách hàng thì tổ chức cung ứng dịch vụ thanh toán thực hiện lập hóa
+đơn để điều chỉnh, trên hóa đơn không cần có thông tin “Điều chỉnh cho hóa
+đơn số.... Mẫu số... ký hiệu... ngày...tháng...năm.” Trường hợp người bán
+và người mua có thỏa thuận về việc lập văn bản thỏa thuận trước khi lập hóa
+đơn điều chỉnh thì biên bản hoặc thỏa thuận bằng văn bản được lưu giữ cùng
+với hóa đơn thu địch vụ tại doanh nghiệp và xuất trình khi có yêu cầu;
+
+đ) Đối với trường hợp khách hàng sử dụng thẻ trả trước dịch vụ viễn
+thông di động để thanh toán cho các dịch vụ được chấp nhận thanh toán bằng.
+thẻ trả trước dịch vụ viễn thông di động theo quy định của pháp luật và khi bán
+thẻ, hoàn thành cung cấp dịch vụ doanh nghiệp viễn thông đã thực hiện lập hóa.
+đơn giá trị gia tăng theo quy định, doanh nghiệp viễn thông căn cứ vào dữ liệu
+trên bảng kê (gồm các thông tin: số thuê bao di động sử dụng thẻ để thanh toán
+dịch vụ, giá trị thẻ trước thuế giá trị gia tăng được sử dụng để thanh toán và
+thuế giá trị gia tăng tương ứng) để thực hiện lập hóa đơn điều chỉnh;
+
+e) Trường hợp bán khí thiên nhiên tại thị trường Việt Nam được xác
+định giá ghỉ trên bợp đồng mua bán khí bằng đồng tiền ngoại tệ tự do chuyển.
+đổi phù hợp với pháp luật liên quan và hợp đồng dầu khí, thanh toán và lập
+hóa đơn bằng đồng Việt Nam, khi bán khí đã lập hóa đơn điện tử không có sai
+sót nhưng khi thanh toán thực tế có sự thay đổi về giá trị do phải quy đổi ra
+'Việt Nam đồng thì người bán thực hiện lập hóa đơn điều chỉnh đối với phần
+chênh lệch nêu trên.
+
+6. Áp dụng hóa đơn điều chỉnh, thay thế
+
++) Trường hợp hóa đơn điện tử đã lập sai và người bán đã xử lý theo
+hình thức điều chỉnh hoặc thay thế theo quy định tại Điều này, sau đó lại phát
+hiện hóa đơn sai thì các lần xử lý tiếp theo người bán sẽ thực hiện theo hình
+thức đã áp dụng khi xử lý lần đầu;
+
+b) Trường hợp theo quy định hóa đơn điện tử được lập không có ký
+hiệu mẫu số hóa đơn, ký hiệu hóa đơn, số hóa đơn đã lập sai thì người bán chỉ
+thực hiện lập hóa đơn điều chỉnh;
+
+|
+
+
+' x...22 SN eoep: bề co SP
+
+©) Đối với nội dung về giá trị trên hóa đơn điều chỉnh thì bắt buộc điều
+chỉnh tăng (ghi số dương), điều chỉnh giảm (ghi số âm) đúng với thực tế điều
+chỉnh; : Thi TT
+
+4) Hóa đơn điều chỉnh đối với trường hợp quy định,tại khoản 5 Điệu s3
+này thì người bán kê khai vào kỳphát:sinh hóa đơn điều chỉnh, người-mua-Kê x2<#c :
+khai vào kỳ nhận được hóa đơn điều chỉnh. _. ¬--
+
+` ___. 7. Trường hợp hóa đơn điện tử theo từng lần phát sinh cần phải lập hóa - *
+
+đơn điều chỉnh hoặc thay thế, tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá
+nhân kinh doanh gửi đơn đề nghị cắp hóa đơn điện tử có mã của cơ quan thuế
+theo Mẫu số 06/ĐN-PSĐT Phụ lục III kèm theo Thông tư này đến cơ quan
+thuế để được cấp hóa đơn điện tử điều chỉnh hoặc thay thế cho hóa đơn đã
+lập. Việc lập hóa đơn điều chỉnh hoặc thay thế thực hiện theo quy định tại
+Điều 10 Thông tư này và việc nộp thuế, các khoản thu khác thuộc ngân sách
+nhà nước tính trên doanh thu chênh lệch tăng trên hóa đơn thực hiện theo quy
+định của pháp luật quản lý thuế.
+
+Điều 11. Chuyển đỗi áp dụng hóa đơn điện tử
+
+1. Người nộp thuế đang sử dụng hóa đơn điện tử không có mã của cơ
+quan thuế nếu có nhu cầu chuyển đổi áp dụng hóa đơn điện tử có mã của cơ
+quan thuế thì thực hiện thay đổi thông tin sử dụng hóa đơn điện tử theo quy `
+định tại Điều 6 Thông tư này.
+
+2. Người nộp thuế thuộc đối tượng sử dụng hóa đơn điện tử không có
+mã của cơ quan thuế theo quy định tại điểm b khoản 1 Điều 6 Nghị định số
+254/2026/NĐ-CP nếu thuộc trường hợp được xác định rủi ro cao về thuế theo
+quy định tại Thông tư số 94/2026/TT-BTC và được cơ quan thuế thông báo
+theo Mẫu số 01/TB-KTT Phụ lục IV kèm theo Thông tư này về việc chuyển
+đổi áp dụng hóa đơn điện tử có mã của cơ quan thuế thì phải chuyển đổi sang
+áp dụng hóa đơn điện tử có mã của cơ quan thuế. Trong thời gian 10 ngày làm
+việc kể từ ngày cơ quan thuế thông báo, người nộp thuế phải thay đổi thông.
+tin sử dụng hóa đơn điện tử (chuyển từ sử dụng hóa đơn điện tử không có mã
+của cơ quan thuế sang hóa đơn điện tử có mã của cơ quan thuế) theo quy định
+tại Điều 6 Thông tư này. Sau 12 tháng kể từ thời điểm chuyển sang sử dụng
+hóa đơn điện tử có mã của cơ quan thuế, người nộp thuế có nhu cầu sử dụng
+hóa đơn điện tử không có mã thì người nộp thuế thay đổi thông tin sử dụng
+bóa đơn điện tử theo quy định tại Điều 6 Thông tư này, cơ quan thuế căn cứ
+quy định tại Điều 6 Nghị định số 254/2026/NĐ-CP và quy định tại Thông tư
+số 94/2026/TT-BTC để xem xét, chấp nhận hoặc không chấp nhận.
+
+ven A SE _
+
+
+H 23 „r
+
+Điều 12. Điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin,
+bảo mật dữ liệu của tổ chức cung cấp dịch vụ hóa đơn điện tử, chứng từ
+điện tử
+
+1. Tiêu chí đối với tổ chức cung cấp giải pháp hóa đơn điện tử, chứng
+từ điện tử cho người bán và người mua. , :
+
+3) Về chủ thể: l
+
+2.1) Là tổ chức hoạt động trong lĩnh vực công nghệ thông tin được
+thành lập theo pháp luật Việt Nam;
+
+4.2) Thông tin về dịch vụ hóa đơn điện tử được công khai trên trang
+thông tin điện tử của tổ chức.
+
+b) Về nhân sự: Có tối thiểu 05 nhân sự trình độ đại học chuyên ngành
+về công nghệ thông tỉn;
+
+©) Về kỹ thuật: Có hạ tằng kỹ thuật, thiết bị công nghệ thông tin, hệ
+thống phần mềm đáp ứng yêu cầu:
+
+e.1) Cung cấp giải pháp khởi tạo, xử lý, lưu trữ dữ liệu hóa đơn điện tử
+cho người bán và người mua, chứng từ điện tử theo quy định của pháp luật về
+hoá đơn, chứng từ và pháp luật khác có liên quan;
+
+©.2) Có giải pháp nhận, truyền dữ liệu hóa đơn điện tử, chứng từ điện tử
+với người sử dụng dịch vụ; giải pháp truyền, nhận dữ liệu hoá đơn điện tử,
+chứng từ điện tử với cơ quan thuế thông qua tổ chức nhận, truyền, lưu trữ dữ
+liệu hoá đơn điện tử, chứng từ điện tử. Thông tin quá trình nhận, truyền dữ
+liệu phải được ghỉ nhật ký để phục vụ công tác đối soát;
+
+e.3) Có giải pháp sao lưu, khôi phục, bảo mật dữ liệu hóa đơn điện tử,
+chứng từ điện tử;
+
+e4) Có tài liệu kết quả kiểm thử kỹ thuật thành công về giải pháp
+truyền nhận dữ liệu hóa đơn điện tử, chứng từ điện tử với tổ chức cung cấp
+địch vụ nhận, truyền, lưu trữ dữ liệu hóa đơn điện tử, chứng từ điện từ.
+
+2. Tiêu chí đối với tổ chức cung cấp dịch vụ nhận, truyền, lưu trữ dữ
+liệu hóa đơn điện tử, chứng từ điện tử:
+
+4) Về chủ thể:
+
+a.1) Là tổ chức được thành lập theo pháp luật Việt Nam, có tối thiểu 05
+năm hoạt động trong lĩnh vực công nghệ thông tin;
+
+2.2) Thông tin về dịch vụ hóa đơn điện tử, chứng từ điện tử được công
+
+| khai trên trang thông tin điện tử của tổ chức.
+Ki ị liếm
+vơ 5l SẺ hoc
+
+
+24
+
+b) Về tài chính: Có ký quỹ tại một ngân hàng hoạt động hợp pháp tại
+Việt Nam hoặc có giấy bảo lãnh của một ngân hàng hoạt động hợp pháp tại
+Việt Nam với giá trị không dưới 05 tỷ đồng để giải quyết các rủi ro và bồi
+thường thiệt hại có thể xảy ra trong quá trình cung cấp dịch vụ;
+
+e) Về nhân sự: Có tối thiểu 20 nhân sự trình độ đại học chuyên ngành
+về công nghệ thông tin;
+
+d) Về kỹ thuật: Có hạ tầng kỹ thuật, thiết bị công nghệ thông tin, hệ
+thống phần mềm đáp ứng yêu cầu:
+
+đ.1) Cung cấp giải pháp khởi tạo, xử lý, lưu trữ dữ liệu hóa đơn điện tử
+có mã của cơ quan thuế, hóa đơn điện tử khởi tạo từ máy tính tiền, hóa đơn
+điện tử không có mã của cơ quan thuế cho người bán, người mua và chứng từ
+điện tử theo quy định của pháp luật về hoá đơn, chứng từ và pháp luật khác có.
+liên quan;
+
+4.2) Có giải pháp kết nồi, nhận, truyền, lưu trữ dữ liệu hóa đơn điện tử
+với tổ chức cung cấp dịch vụ hóa đơn điện tử cho người bán và người mua,
+chứng từ điện tử; giải pháp kết nói nhận, truyền, lưu trữ dữ liệu hóa đơn điện
+tử, chứng từ điện tử với cơ quan thuế. Thông tin quá trình nhận, truyền dữ
+liệu phải được ghi nhật ký để phục vụ công tác đối soát;
+
+4.3) Hệ thống hạ tầng kỹ thuật cung cắp dịch vụ hóa đơn điện tử, chứng
+từ điện tử được vận hành trên môi trường trung tâm dữ liệu chính và trung
+tâm dữ liệu dự phòng. Trung tâm dự phòng cách xa trung tâm dữ liệu chính
+tối thiểu 20km và sẵn sàng hoạt động khi hệ thống chính gặp sự cố;
+
+4.4) Hệ thống có khả năng phát hiện, cảnh báo, ngăn chặn các truy cập
+không hợp pháp, các hình thúc tấn công trên môi trường mạng để bảo đảm
+tính bảo mật, toàn vẹn của dữ liệu trao đổi giữa các bên tham gia;
+
+4.5) Có hệ thống sao lưu, khôi phục dữ liệu;
+
+4.6) Kết nối với Cục Thuế thông qua kênh thuê riêng hoặc kênh MPLS
+VPN Layer 3 hoặc tương đương, gồm 1 kênh truyền chính và 2 kênh truyền
+dự phòng. Mỗi kênh truyền có băng thông tối thiểu 20 Mbps; sử dụng dịch vụ
+Web (Web Service) hoặc hàng đợi (Queue) có mã hóa làm phương thức để
+kết nôi; sử dụng giao thức SOAP/TCP để đóng gói và truyền nhận dữ liệu.
+
+3. Cục Thuế đăng tải thông tin của tổ chức cung cấp giải pháp hóa đơn
+điện tử và tổ chức cung cắp dịch vụ nhận, truyền, lưu trữ đữ liệu hóa đơn với
+cơ quan thuế:
+
+4) Đăng tải công khai thông tin của tổ chức cung cấp giải pháp hóa đơn
+
+
+' 25
+
+điện tử lên Trang thông tin điện tử của Cục Thuế: Tổ chức cung cấp giải pháp.
+hóa đơn điện tử gửi hồ sơ chứng minh đáp ứng các tiêu chí tại khoản 1 Điều
+này, tài liệu mô tả dịch vụ và cam kết thực hiện đến Cục Thuế. Trong vòng ¡0
+ngày kể từ ngày nhận được hồ sơ, Cục Thuế đăng công khai tài liệu mô tả
+địch vụ và cam kết của tổ chức lên Trang thông tin điện tử của Cục Thuế. Các
+tổ chức phải chịu trách nhiệm về hồ sơ văn bản cung cấp. Trong quá trình
+hoạt động, trường hợp phát hiện tổ chức cung cấp địch vụ không đúng quy
+định, Cục Thuế thông báo và hủy thông tỉn công khai của tổ chức trên Trang
+thông tin điện tử của Cục Thuế;
+
+b) Đăng tải thông tin của tổ chức cung cấp dịch vụ nhận, truyền, lưu trữ
+dữ liệu hóa đơn với cơ quan thuế:
+
+Tổ chức phải đáp ứng các tiêu chí quy định tại khoản 2 Điều này đến
+Cục Thuế và thực hiện kết nói để chuyển dữ liệu hóa đơn điện tử đến cơ quan
+thuế theo quy định tại khoản 3 Điều 6 Thông tư này, Cục Thuế đăng công
+khai danh sách các tổ chức đáp ứng đầy đủ các quy định nêu trên lên Trang
+thông tỉn điện tử của Cục Thuế.
+
+Điều 13. Biện pháp khuyến khích người mua lấy hóa đơn khi mua
+hàng hóa, dịch vụ
+
+1. Người bán hàng hóa, cung cấp dịch vụ, tổ chức cung cấp dịch vụ hóa
+đơn điện tử, cơ quan thuế sử dụng cơ sở dữ liệu về hóa đơn điện tử để thực
+hiện các biện pháp khuyến khích người mua lấy hóa đơn khi mua hàng hóa,
+dịch vụ.
+
+2. Cơ quan thuế thực hiện các biện pháp khuyến khích người mua lấy
+hóa đơn khi mua hàng hóa, dịch vụ để đảm bảo thu hút, lan tỏa, xây dựng
+thói quen lấy hóa đơn khi tiêu dùng, bao gồm:
+
+4) Tổ chức chương trình hóa đơn may mắn hàng tháng và cuối năm
+đối với những hóa đơn điện tử có người mua là người tiêu dùng để trao
+thưởng bằng tiền;
+
+b) Các biện pháp khuyến khích khác.
+
+3. Mức kinh phí thực hiện các biện pháp khuyến khích quy định tại
+khoản 2 Điều này không quá 150 tỷ đồng/năm.
+
+4. Cục trưởng Cục Thuế xây dựng phương án tổ chức, giá trị giải
+
+thưởng chương trình hóa đơn may mắn trên cơ sở đữ liệu về hóa đơn điện
+tử và các biện pháp khuyến khích khác.
+: š. Ngân sách nhà nước hằng nằm bảo đảm ưu tiên bồ trí kinh phí triển
+
+
+26 -78E
+khai các biện pháp khuyến khích người mua lấy hóa đơn khi mua hàng hóa,
+địch vụ từ nguồn dự toán chỉ quản lý hành chính không giao thực hiện chế
+độ tự chủ của cơ quan thuế theo quy định.
+
+6. Việc lập, chấp hành dự toán, quản lý, sử dụng, kế toán, quyết toán,
+chuyển nguồn kinh phí thực hiện theo quy định của pháp luật về tài chính, z“
+ngân sách nhà nước và các văn bản quy định, hướng dẫn liên quan.
+
+Điều 14. Mức khen thưởng, hình thức, trình tự, thủ tục, quản lý, sử
+dụng kinh phí khen thưởng người tiêu dùng tố giác người bán không lập
+và giao hóa đơn
+
+1. Trình tự, thủ tục và thâm quyền xem xét khen thưởng:
+
+3) Cơ quan thuế tiếp nhận thông tin tố giác do người tiêu dùng cung
+cấp, phân loại đề kiểm tra, xác minh;
+
+b) Hồ sơ làm căn cứ khen thưởng bao gồm: Tài liệu, chứng cứ về hành
+vi vi phạm theo quy định tại Điều 41 Nghị định số 254/2026/NĐ-CP; Kết
+luận kiểm tra hoặc quyết định xử lý vi phạm hành chính về hóa đơn của cơ
+quan có thẩm quyền; Thông tỉn về cá nhân được đề nghị khen thưởng; Tài
+liệu khác có liên quan (nếu có);
+
+©) Trên cơ sở hồ sơ tại điểm b khoản này, cơ quan thuế ban hành quyết
+định khen thưởng đối với cá nhân cung cấp thông tin đáp ứng các điều kiện
+quy định tại khoản 1 Điều 41 Nghị định số 254/2026/NĐ-CP.
+
+2. Cơ quan thuế các cấp có trách nhiệm xem xét, lập hồ sơ đề nghị khen
+thưởng đối với các trường hợp thuộc phạm vi quản lý và quyết định khen
+thưởng trên cơ sở kết luận kiểm tra hoặc quyết định xử lý vi phạm hành chính
+về hóa đơn đã được ban hành.
+
+3. Cục trưởng Cục Thuế có trách nhiệm hướng dẫn việc tổ chức tiếp
+nhận, xử lý thông tin do cá nhân cung cấp; xem xét, lập hồ sơ đề nghị khen
+thưởng theo quy định; mức khen thưởng, quản lý, sử dụng kinh phí đúng mục
+đích, đúng chế độ, định mức; bảo đảm công khai, minh bạch trong việc chỉ
+khen thưởng.
+
+Điều 15. Trình tự, thủ tục cấp hóa đơn điện tử có mã của cơ quan
+thuế theo từng lần phát sinh
+
+1. Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh
+thuộc trường hợp được cấp hóa đơn điện tử có mã của cơ quan thuế theo từng
+lần phát sinh thực hiện như sau:
+
+2) Gửi đơn đề nghị cấp hóa đơn điện tử có mã của cơ quan thuế theo
+
+vIờN
+Sủã Si ôn
+
+
+` 2?
+Mẫu số 06/ĐN-PSĐT Phụ lục III kèm theo Thông tư này và truy cập vào Hệ
+thống thông tin quản lý thuế để lập hóa đơn điện tử;
+
+b) Trường hợp người nộp thuế thuộc trường hợp được cấp hóa đơn bán
+hàng theo từng lần phát sinh tại điểm a khoản 2 Điều 6 Nghị định số
+254/2026/NĐ-CP thì phải nộp đẩy đủ số thuế phát sinh trên hóa đơn đề nghị
+cấp theo quy định của pháp luật thuế giá trị gia tăng, thu nhập cá nhân, thu
+nhập doanh nghiệp hoặc số phát sinh phải nộp theo pháp luật quản lý thuế và
+các loại thuế, phí khác (nếu có);
+
+©) Trường hợp người nộp thuế thuộc trường hợp được cấp hóa đơn giá
+trị gia tăng theo từng lần phát sinh tại điểm b khoản 2 Điều 6 Nghị định số
+254/2026/NĐ-CP thì phải nộp số thuế giá trị gia tăng trên hóa đơn giá trị gia
+tăng theo từng lần phát sinh hoặc số phát sinh phải nộp theo pháp luật quản lý
+thuê;
+
+4) Người nộp thuế thuộc trường hợp được cấp hóa đơn bán tài sản công
+có mã của cơ quan thuế theo quy định tại điểm e khoản 2 Điều 6 Nghị định số
+
+„ 254/2026/NĐ-CP thì không phải khai và nộp số thuế phát sinh trên hóa đơn
+đề nghị cấp;
+
+đ) Sau khi tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh
+
+: doanh đã nộp đủ thuế hoặc số phát sinh phải nộp (nếu có) thì chậm nhất là
+ngày làm việc tiếp theo, cơ quan thuế cấp mã của cơ quan thuế trên hóa đơn
+điện tử.
+
+Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh tự
+chịu trách nhiệm về tính chính xác của các thông tin trên hóa đơn điện tử theo
+từng lần phát sinh được cơ quan thuế cắp mã;
+
+©) Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh
+khai bồ sơ khai thuế theo quy định pháp luật về quản lý thuế.
+
+2. Xác định cơ quan thuế cấp hóa đơn điện tử có mã của cơ quan thuế
+theo từng lần phát sinh:
+
+a) Đồi với tổ chức, doanh nghiệp: Cơ quan thuế quản lý trực tiếp hoặc
+cơ quan thuế nơi phát sinh hoạt động bán hàng hóa, cung cấp địch vụ;
+
+b) Đối với hộ kinh doanh, cá nhân kinh doanh:
+
+b.]) Đối với hộ kinh doanh, cá nhân kinh doanh có địa điểm kinh
+doanh cố định bao gồm cả kinh doanh thương mại điện tử có nhiều địa điểm
+kinh doanh (cửa hàng) hoạt động trên cùng địa bàn một tỉnh, thành phố hoặc
+
+: khác tỉnh, thành phố nộp hồ sơ đề nghị cấp hóa đơn điện tử có mã của cơ
+quan thuế theo từng lần phát sinh tại cơ quan thuế quản lý trực tiếp trụ sở của
+Ỉ
+|
+
+
+28- _
+hộ kinh doanh, cá nhân kinh doanh được xác định là địa điểm ghỉ trên giấy
+chứng nhận đăng ký kinh doanh đối với hộ kinh doanh hoặc trên tờ khai đăng
+ký thuế đối với cá nhân kinh doanh;
+
+b.2) Đối với hộ kinh doanh, cá nhân kinh doanh không có địa điểm
+kinh doanh có định: Hộ kinh doanh, cá. nhân kinh doanh nộp hồ sơ đề nghị
+cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh tại cơ
+quan thuế quản lý địa bàn nơi hộ kinh doanh, cá nhân kinh doanh cư trú: nơi ở
+hiện tại; nơi tạm trú hoặc nơi thường trú.
+
+Điều 16. Trình tự, thủ tục tiêu hủy hóa đơn đặt in của cơ quan
+thuế, biên lai giấy, hóa đơn bán hàng dự trữ quốc gia (hóa đơn bằng
+giấy)
+
+Cơ quan thuế thực hiện tiêu hủy biên lai, hóa đơn do cơ quan thuế đặt
+ïn đã thông báo phát hành chưa bán nhưng không tiếp tục sử dụng. Cục Thuế
+có trách nhiệm hướng dẫn quy trình tiêu hủy biên lai do cơ quan thuế đặt in.
+Trường hợp tổ chức, đơn vị sử dụng hoá đơn giấy bán hàng dự trữ quốc gia,
+tổ chức thu phí, lệ phí thực hiện tiêu hủy hóa đơn giấy, biên lai giấy thì gửi
+Thông báo kết quả tiêu hủy hóa đơn, biên lai theo Mẫu số 02/HUY-HĐBLG
+Phụ lục III kèm theo Thông tư này đến cơ quan thuế quản lý trực tiếp chậm
+nhất không quá 05 ngày làm việc kể từ ngày thực hiện tiêu hủy hóa đơn giấy
+(bao gồm hóa đơn giấy bán hàng dự trữ quốc gia), biên lai giấy, đồng thời lưu
+trữ tại đơn vị.
+
+Chương II
+QUY ĐỊNH VẺ CHỨNG TỪ ĐIỆN TỬ
+
+Điều 17. Đăng ký sử dụng chứng từ điện tử
+
+1. Tổ chức, cá nhân khấu trừ thuế thu nhập cá nhân, tổ chức thu các
+khoản thuế, phí, lệ phí trước khi sử dụng chứng từ điện tử theo khoản 1 Điều
+22 Nghị định số 254/2026/NĐ-CP thì thực hiện đăng ký sử dụng qua Hệ
+thống thông tin quản lý thuế, Trang thông tin điện tử của Cục Hải quan hoặc
+tô chức cung cấp dịch vụ hóa đơn điện tử. Đối với các khoản thu thuế, phí, lệ
+phí hàng hóa xuất khẩu, nhập khẩu thực hiện đăng ký sử dụng qua Trang
+thông tỉn điện tử của Cục Hải quan.
+
+Trường hợp tổ chức, cá nhân trả thu nhập thuộc trường hợp được miễn
+phí dịch vụ theo quy định tại Điều 28 Nghị định số 254/2026/NĐ-CP thì được
+lựa chọn đăng ký sử dụng chứng từ điện tử thông qua Hệ thống thông tin
+quản lý thuế hoặc tổ chức cung cấp dịch vụ hóa đơn điện tử được Cục Thuế
+ủy thác cung cấp dịch vụ. `
+
+ữ SÀN: Ăn ĐỀ :
+
+
+` " 29 Kế
+
+Nội dung thông tin đăng ký theo Mẫu số 01/ĐKTĐ-CTĐT Phụ lục III
+kèm theo Thông tư này.
+
+Hệ thống thông tỉn quản lý thuế, Trang thông tin điện tử của Cục Hải
+quan gửi thông báo theo Mẫu số 01/TB-TNĐT Phụ lục IV kèm theo Thông từ
+này về việc tiếp nhận đăng ký sử-dụng chứng từ điện từ qua địa chỉ thư điện
+tử đã đăng ký với cơ quan quản lý thuế, qua tổ chức củng cấp dịch vụ hóa đơn
+điện tử đối với trường hợp đăng ký sử dụng chứng từ điện tử thông qua tổ
+chức cung cấp dịch vụ hóa đơn điện tử.
+
+2. Trong thời gian 01 ngày làm việc kể từ ngày nhận được đăng ký sử
+dụng chứng từ điện tử, cơ quan quản lý thuế có trách nhiệm gửi thông báo
+điện tử theo Mẫu số 01/TB-ĐKĐT Phụ lục IV kèm theo Thông tư này qua tổ
+chức cung cấp dịch vụ hóa đơn điện tử và gửi thông báo điện tử trực tiếp đến
+tổ chức, cá nhân khẩu trừ thuế; tổ chức thu các khoản phí, lệ phí về việc chấp
+nhận hoặc không chấp nhận đăng ký sử dụng chứng từ điện tử.
+
+3. Trường hợp có thay đổi thông tin đã đăng ký sử dụng chứng từ điện
+tử, tổ chức, cá nhân tại khoản 1 Điều này thực hiện thay đổi thông tin và gửi
+lại cơ quan quản lý thuế theo Mẫu số 01ĐKTĐ-CTĐT Phụ lục II kèm theo
+Thông tư này qua Hệ thống thông tin quản lý thuế, Trang thông tin điện từ
+của Cục Hải quan hoặc qua tổ chức cung cấp địch vụ hóa đơn điện tử. Hệ
+thống thông tin quản lý thuế, Trang thông tin điện tử của Cục Hải quan tiếp
+nhận mẫu đăng ký thay đổi thông tin và cơ quan quản lý thuế thực hiện theo.
+quy định tại khoản 2 Điều này.
+
+Điều 18. Định đạng chứng từ điện tử
+
+1. Các loại chứng từ quy định tại Điều 22 Nghị định số 254/2026/NĐ-
+CP phải thực hiện theo định dạng sau:
+
+4) Định dạng chứng từ điện tử sử dụng ngôn ngữ định dạng văn bản
+XML (XML là chữ viết tắt của cụm từ tiếng Anh “eXtensible Markup
+Language” được tạo ra với mục đích chia sẻ dữ liệu điện tử giữa các hệ thống.
+công nghệ thông tin);
+
+b) Định dạng chứng từ điện tử gồm hai thành phần: thành phần chứa dữ
+liệu nghiệp vụ chứng từ điện tử và thành phần chứa dữ liệu chữ ký số;
+
+©) Cục Thuế, Cục Hải quan xây dựng và công bố thành phần chứa dữ
+liệu nghiệp vụ chứng từ điện tử và cung cắp công cụ hiển thị các nội dung của
+chứng từ điện tử theo quy định tại Thông tư này. Thành phần chứa dữ liệu
+chữ ký số thực hiện theo quy định của pháp luật giao dịch điện tử.
+
+' R R
+2. Chứng từ điện tử phải được hiển thị đầy đủ, chính xác các nội dung.
+chết _ A
+_.— ` h
+
+
+30
+của chứng từ đảm bảo không dẫn tới cách hiểu sai lệch, để người sử dụng có
+thể đọc được bằng phương tiện điện tử.
+
+Điều 19. Ký hiệu mẫu, ký hiệu chứng từ điện tử
+
+1. Chúng từ trong lĩnh vực quản lý thuế, phí, lệ phí của cơ quan quản lý
+thuế bao gồm: Chứng từ khấu trừ thuế, biên lai.
+
+2. Quy định chỉ tiết về ký hiệu mẫu, ký hiệu chứng từ điện tử thực hiện
+theo quy định tại Phụ lục II kèm theo Thông tư này.
+
+3. Thuế tỉnh, thành phố khởi tạo biên lai thuế điện tử Mẫu CTT50 Phụ
+lục V kèm theo Thông tư này để sử dụng thu thuế sử dụng đất nông nghiệp,
+thuế sử dụng đất phi nông nghiệp đối với hộ gia đình, cá nhân.
+
+Điều 20. Xử lý chứng từ điện tử đã lập
+
+1. Trường hợp sai về các nội dung trên chứng từ như tên, địa chỉ, số
+tiền bằng chữ hoặc các nội dung khác nhưng không sai về mã số thuế, số tiền
+ghỉ trên chứng từ thì tổ chức lập chứng từ điện tử thông báo cho bên nhận
+chứng từ điện tử về việc chứng từ đã lập sai và không phải lập lại chứng từ. Tổ
+chức lập chứng từ điện tử thông báo với cơ quan thuế về chứng từ đã lập sai
+theo Mẫu số 04/SS-CTĐT Phụ lục III kèm theo Thông tư này.
+
+2. Các trường hợp chứng từ điện tử đã lập sai ngoài các trường hợp quy
+định tại khoản 1 Điều này thì tổ chức lập chứng từ điện tử thay thế cho chứng
+từ điện tử đã lập sai.
+
+Chương IV
+'TRA CỨU, CUNG CÁP, SỬ DỤNG THÔNG TIN HÓA ĐƠN ĐIỆN TỬ
+
+Điều 21. Cung cấp, tra cứu thông tin hóa đơn điện tử
+
+1. Nội dung thông tỉn hóa đơn điện tử được cung cấp là các nội dung
+của hóa đơn điện tử theo quy định tại Điều 10 Nghị định số 254/2026/NĐ-CP
+và tình trạng hóa đơn điện tử.
+
+2. Thông tin hóa đơn điện tử được cơ quan thuế cung cấp dưới đạng
+văn bản hoặc dữ liệu điện tử.
+
+Điều 22. Đăng ký mới, bỗ sung thông tin đăng ký, thu hồi tài khoản
+truy cập Hệ thống thông tin quản lý thuế để khai thác sử dụng thông tin
+hóa đơn điện tử
+
+1. Đầu mối đăng ký của bên sử dụng thông tin gửi 01 văn bản đến Cục
+“Thuế hoặc Thuế tỉnh, thành phố để đề nghị đăng ký mới hoặc bỏ sung thông
+tin hoặc thu hồi tài khoản theo Mẫu số 01/CCTT-ĐK Phụ lục III kèm theo
+“Thông tư này.
+
+
+31
+
+_2. Trong thời hạn không quá 02 ngày làm việc kể từ khi nhận được văn
+bản đề nghị, Cục Thuế hoặc Thuế tỉnh, thành phố thực hiện việc cấp tài khoản
+mới hoặc bổ sung thông tin của tài khoản hoặc thu hồi tài khoản và thông báo
+cho bên sử dụng thông tin bằng văn bản. Trường hợp không chấp nhận đăng ký
+tài khoản hoặc không bỗ sung thời hạn sử dụng của tài khoản phải nêu rõ lý do.
+
+Các tài khoản đăng ký mới cấp cho từng cá nhân được thông báo bằng.
+hình thức gửi thư điện từ.
+
+„3. Thời hạn sử dụng tài khoản truy cập Hệ thống thông tin quản lý thuế
+đối với trường hợp đăng ký mới và bổ sung thông tin là 12 tháng hoặc do bên
+sử dụng thông tin đề nghị nhưng không quá 12 tháng tính từ ngày Cục Thuế
+hoặc Thuế tỉnh, thành phố gửi văn bản thông báo kết quả đăng ký của bên sử
+dụng thông tin. Trước khi hết thời hạn sử dụng tài khoản 30 ngày, Hệ thống
+thông tin quản lý thuế tự động gửi thông báo cảnh báo hết hạn cho bên sử
+dụng thông tin. Trường hợp bên sử dụng thông tin không thay đổi thông tin,
+không vi phạm quy định kết nối và có nhu cầu tiếp tục khai thác, việc gia hạn
+được thực hiện tự động thông qua phương thức điện tử xác thực bằng chữ ký
+số của bên sử dụng thông tin trên Hệ thống. Thời gian gia hạn mỗi lần không,
+quá 12 tháng.
+
+Điều 23. Chấm dứt sử dụng các hình thức cung cấp, sử dụng thông
+tin hóa đơn điện tử
+
+1. Cục Thuế, Thuế tỉnh, thành phố thực hiện việc thu hồi tài khoản truy
+cập Hệ thống thông tin quản lý thuế trong các trường hợp sau:
+
+3) Khi có đề nghị từ đầu mối đăng ký của bên sử dụng thông tin;
+
+b) Thời hạn sử dụng đã hết;
+
+©) Tài khoản truy cập Hệ thống thông tin quản lý thuế không thực hiện
+việc tra cứu thông tin trong thời gian 06 tháng liên tục;
+
+đ) Phát hiện trường hợp sử dụng thông tin hóa đơn điện tử không đúng
+mục đích, phục vụ cho hoạt động nghiệp vụ theo chức năng, nhiệm vụ của
+bên sử dụng thông tin, không đúng quy định của pháp luật về bảo vệ bí mật
+nhà nước.
+
+2. Chậm nhất là 05 ngày làm việc trước thời điểm chính thức chấm dứt
+sử dụng các hình thức cung cấp, sử dụng thông tin hóa đơn điện tử của bên sử
+
+' dụng thông tin (trừ trường hợp đầu mối đăng ký của bên sử dụng thông tin có
+đề nghị bằng văn bản), Cục Thuế, Thuế tỉnh, thành phố thông báo bằng hình
+thúc điện tử cho bên sử dụng thông tin về việc chấm đứt sử dụng các hình
+thức cung cấp, sử dụng thông tỉn hóa đơn điện tử, chúng từ điện tử.
+
+
+— —— ——
+qếU ị
+Chương V
+ĐIỀU KHOẢN THỊ HÀNH
+
+Điều 24. Quy định chuyển tiếp
+
+1. Trường hợp tổ chức cung cấp dịch vụ về hóa đơn điện tử đã ký hợp
+đồng cung cấp nhận, truyền, lưu trữ dữ liệu hóa đơn với Cục Thuế (trước
+ngày 01 tháng 3 năm 2025 là Tổng cục. Thuế) trước ngày Thông tư này có
+hiệu lực thi hành thì tiếp tục thực hiện theo hợp đồng đã ký.
+
+2. Kế từ thời điểm tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá
+nhân kinh đoanh sử dụng hóa đơn điện tử theo quy định tại Nghị định
+số 254/2026/NĐ-CP và quy định tại Thông tư này, nếu phát hiện hóa đơn đã
+lập theo quy định tại Nghị định số51⁄2010/NĐ-CP, Nghị định
+số 04/2014/NĐ-CP và các văn bản hướng dẫn của Bộ Tài chính mà hóa đơn
+đã lập sai thì người bán và người mua phải lập văn bản thỏa thuận ghỉ rõ nội
+dung sai và lập hóa đơn điện tử mới (hóa đơn điện tử có mã của cơ quan thuế
+hoặc hóa đơn điện tử không có mã) thay thế cho hóa đơn đã lập sai và cập
+nhật đầy đủ thông tin hóa đơn bị thay thế. Hóa đơn điện tử thay thế hóa đơn
+đã lập sai phải có dòng chữ “Thay thế cho hóa đơn Mẫu số... ký hiệu... số...
+ngày... tháng... năm”. Người bán ký số trên hóa đơn điện tử mới thay thế hóa
+đơn đã lập sai (hóa đơn lập theo Nghị định số 51/2010/NĐ-CP, Nghị định
+số 04/2014/NĐ-CP và các văn bản hướng dẫn của Bộ Tài chính) để gửi cho
+người mua (đối với trường hợp sử dụng hóa đơn điện tử không có mã của cơ
+quan thuế) hoặc người bán gửi cơ quan thuế để được cấp mã cho hóa đơn điện
+tử thay thế hóa đơn đã lập (đối với trường hợp sử dụng hóa đơn điện tử có mã
+của cơ quan thuế). Đối với hóa đơn đã lập theo Nghị định số 123/2020/NĐ-
+CP, Nghị định số 70/2025/NĐ-CP và Thông tư số 32/2025/TT-BTC thì thực
+hiện điều chỉnh hoặc thay thế theo quy định.
+
+Điều 25. Hiệu lực thi hành
+
+1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.
+
+2. Kể từ ngày Thông tư này có hiệu lực thi hành, Thông tư số
+32/2025/TT-BTC ngày 31 tháng 5 năm 2025 của Bộ trưởng Bộ Tài chính
+hướng dẫn thực hiện một số điều của Luật Quản lý thuế ngày 13 tháng 6 năm
+2019, Nghị định số 123/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính
+phủ quy định về hóa đơn, chứng từ, Nghị định số 70/2025/NĐ-CP ngày 20
+tháng 3 năm 2025 sửa đổi, bố sung một số điều của Nghị định số
+123/2020/NĐ-CP hết hiệu lực th hành.
+
+b
+Sản, Phê)
+: si Đ- Gnh:
+`..ỐẮ AM §G:
+
+
+33
+3. Thông tư này gồm 05 Phụ lục, các phụ lục từ Phụ lục I đến Phụ lục
+1V có tính bắt buộc, Phụ lục V có tính chất tham khảo (không bắt buộc).
+4. Trong quá trình thực hiện nêu có vướng mắc, đề nghị các tô chức, cá
+
+nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu giải quyế/QÐ
+Nơi nhận: KT. BỘ TRƯỞNG
+- Ban Bí thư Trung ương Đảng, THỨ TRƯỞNG
+~ Thủ tướng, các Phó Thủ tướng Chính phủ;
+~ Văn phòng Trung ương Đảng và các Ban của Đảng;
+~ Văn phòng Tổng Bí thư, ⁄ \
+~ Văn phòng Quốc hội; /⁄ 77%
+~ Văn phòng Chủ tịch nước; Ẩh TL) À Z
+~ Văn phòng Chính phủ; bì 275022)
+- Hội đồng Dân tộc và các Ủy ban của Quốc hội; \e ,
+~ Viện kiểm sát nhân dân tối cao; dế:
+~ Têa án nhân đãn tối cao; `
+~ Kiểm toán nhà nước; ^>.S=€ếo Anh Tuấn
+~ Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+~ Cơ quan Trung ương của các đoàn thể,
+- Các bộ, cơ quan ngang bộ;
+~ HĐND, ƯBND các tỉnh, TP trực thuộc trung ương,
+~ Sở Tài chính, Thuế các tỉnh, TP trực thuộc trung ương;
+~ Chỉ cục Hải quan, Kho bạc Nhà nước khu vực; .
+~ Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật,
+'Bộ Tư pháp;
+~ Cơ sở dữ liệu quốc gia về pháp luật,
+~ Công pháp luật quốc gia;
+
+- Công báo,
+
+~ Công thông tin điện tử của Chính phủ;
+
+~ Cổng thông tin điện từ Bộ Tài chính,
+
+~ Trang thông tin điện tử Cục Thuế;
+
+~ Các đơn vị thuộc Bộ Tài chính;
+
+~ Lm: VT,CT (CS b).//
+
+
+Phụ lục I `
+KÝ HIỆU MẪU, KÝ HIỆU HÓA ĐƠN
+(Kèm theo Thông tư số 91/2026/TT-BTC
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+
+1. Ký hiệu mẫu hóa đơn điện tử phản ánh loại hóa đơn điện tử như sáu:
+
+- Số 1: Phản ánh loại hóa đơn điện tử giá trị gia tăng;
+
+- Số 2: Phân ánh loại hóa đơn điện tử bán bàng;
+
+- Số 3: Phản ánh loại hóa đơn điện tử bán tài sản công;
+
+- Số 4: Phản ánh loại hóa đơn điện tử bán hàng dự trữ quốc gia;
+
+- Số 5: Phân ánh các loại hóa đơn điện tử khác là tem điện tử, vé điện tử,
+thẻ điện tử, phiếu thu điện tử hoặc các chứng từ điện tử có tên gọi khác nhưng có
+nội dung của hóa đơn điện tử theo quy định tại Điều 10 Nghị định số
+254/2026/NĐ-CP của Chính phủ;
+
+- Số 6: Phản ánh các chứng từ điện tử được sử dụng và quản lý như hóa đơn
+gồm phiếu xuất kho kiêm vận chuyển nội bộ điện tử, phiều xuất kho hàng gửi bán
+đại lý điện từ;
+
+- Số 7: Phản ánh hóa đơn thương mại điện tử;
+
+- Số 8: Phản ánh hóa đơn điện tử giá trị gia tăng tích hợp biên lai thu thuế,
+phí, lệ phí;
+
+- Số 9: Phản ánh hóa đơn điện tử bán hàng tích hợp biên lai thu thuế, phí,
+lệ phí.
+
+2. Sáu ký tự hóa đơn điện từ được quy định như sau:
+
+- Ký tự đầu tiên là một chữ cái được quy định là C hoặc K như sau: thể
+hiện hóa đơn điện tử có mã của cơ quan thuê, K thẻ hiện hóa đơn điện tử không
+có mã;
+
+- Hai ký tự tiếp theo là hai chữ số Ả rập thể hiện năm lập hóa đơn điện tử
+được xác định theo hai chữ số cuối của năm dương lịch. Ví dụ: năm lập hóa đơn
+điện tử là năm 2026 thì thể hiện là số 26;
+
+- Một ký tự tiếp theo là một chữ cái được quy định là: T, D,L,M,N, B, G,
+
+H, X, F thể hiện loại hóa đơn điện tử được sử dụng, cụ thẻ:
+
++ Chữ T: Áp dụng đối với hóa đơn điện tử do các doanh nghiệp, tổ chức,
+
+hộ kinh doanh, cá nhân kinh doanh đăng ký sử dụng với cơ quan thuế; vn
+Hy HUY
+KG bền Ố "=-
+
+
+; Ũ
+
++ Chữ D: Áp dụng đối với hóa đơn điện tử bán tài sản công và hóa đơn điện
+tử bán hàng dự trữ quốc gia hoặc hóa đơn điện tử đặc thà không nhất thiết phải có
+một số tiêu thức do các doanh nghiệp, tổ chức đăng ký sử dụng;
+
++ Chữ L: Áp dụng đối với hóa đơn điện tử của cơ quan thuế cấp theo tùng,
+lần phát sinh;
+
++ Chữ M: Áp dụng đối với hóa đơn điện từ được khởi tạo từ máy tính tiền;
+
++ Chữ N: Áp dụng đối với phiếu xuất kho kiêm vận chuyển nội bộ điện tử;
+
++ Chữ B: Áp dụng đối với phiếu xuất kho hàng gửi bán đại lý điện tử;
+
++ Chữ G: Áp dụng đối với tem, vé, thẻ điện tử là hóa đơn giá trị gia tăng;
+
++ Chữ H: Áp dụng đối với tem, vé, thẻ điện tử là hóa đơn bán hàng;
+
++ Chữ X: Áp dụng đối với hóa đơn thương mại điện tử;
+
++ Chữ F: Áp dụng đối với hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế,
+
+- Hai ký tự cuối là chữ viết do người bán tự xác định căn cứ theo nhu cầu
+quản lý. Trường hợp người bán sử dụng nhiều mẫu hóa đơn điện tử trong cùng,
+một loại hóa đơn thì sử dụng hai ký tự cuối nêu trên để phân biệt các mẫu hóa đơn
+khác nhau trong cùng một loại hóa đơn. Trường hợp không có nhu cầu quản lý thì
+sử dụng hai ký tự YY.
+
+- Tại bản thê hiện, ký hiệu hóa đơn điện tử và ký hiệu mẫu số hóa đơn điện
+tử được thể hiện ở phía trên bên phải của hóa đơn (hoặc ở vị trí đễ nhận biết);
+
+~ Ví dụ thể hiện các ký tự của ký hiệu mẫu hóa đơn điện tử và ký hiệu hóa
+đơn điện tử:
+
++ “1C26TAA” — là hóa đơn giá trị gia tăng có mã của cơ quan thuế được
+lập năm 2026 và là hóa đơn điện tử do doanh nghiệp, tổ chức đăng ký sử dụng với
+cơ quan thuế;
+
++ *2C26TBB” — là hóa đơn bán hàng có mã của cơ quan thuế được lập năm
+2026 và là hóa đơn điện tử do doanh nghiệp, tổ chức, hộ kinh doanh, cá nhân kinh
+doanh đăng ký sử dụng với cơ quan thuế;
+
++ *1C26LBB” ~ là hóa đơn giá trị gia tăng có mã của cơ quan thuế được.
+lập năm 2026 và là hóa đơn điện tử của cơ quan thuế cấp theo từng lần phát sinh;
+
++ *1K26TYY? ~ là hóa đơn giá trị gia tăng loại không có mã được lập năm
+2026 và là hóa đơn điện tử do doanh nghiệp, tổ chức đăng ký sử dụng với cơ quan
+thuế;
+
++ “1K26DAA” ~ là hóa đơn giá trị gia tăng loại không có mã được lập năm
+
+` SN SIM: #ẩ@N tiết .
+
+
+` 3
+
+2926 và là hóa đơn điện tử đặc thù không nhất thiết phải có một số tiêu thức bắt
+buộc do các doanh nghiệp, tổ chức đăng ký sử dụng;
+
++ “3C26DYY” ~ là hóa đơn điện tử bán tài sản công có mã được lập năm
+2026 của cơ quan thuế;
+
++ “3K26DYY"- là hóa đơn điện tử bán tài sản công không có mã được lập
+niăm 2026 của cơ quan thu,
+
++ “6K26NAB” - là phiếu xuất kho kiêm vận chuyển nội bộ điện từ loại
+không có mã được lập năm 2026 do doanh nghiệp đăng ký với cơ quan thuế;
+
++ “6K26BAB” - là phiếu xuất kho hàng gửi bán đại lý điện tử loại không
+có mã được lệp năm 2026 do doanh nghiệp đăng ký với cơ quan thuế;
+
++ *TK26XAB” - là hóa đơn thương mại điện tử loại không có mã được lập
+năm 2026 do doanh nghiệp đăng ký với cơ quan thuế.
+
+|
+#2 Si SNÀi
+
+
+Phụ lục H
+KÝ HIỆU MẪU, KÝ HIỆU CHỨNG TỪ ĐIỆN TỬ
+(Kèm theo Thông t số 91/2026/TT-BTC
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+
+1. Chứng từ khẩu trừ thuế thu nhập cá nhân điện tử
+
+a) Ký hiệu mẫu chứng từ là 03/TNCN;
+
+Ð) Ký hiệu chứng từ gồm sáu ký tự gồm cả chữ viết và chữ số được quy
+định như sau:
+
+- Hai chữ đầu *CT” là chữ viết tắt của chứng từ;
+
+- Hai ký tự tiếp theo là hai chữ số Ả-rập thể hiện năm lập chứng từ khấu trừ
+thuế thu nhập cá nhân điện tử được xác định theo hai chữ số cuối của năm dương
+lịch;
+
+- Hai ký tự cuối là chữ viết do tỗ chức, cá nhân khấu trừ thuế tự xác định
+căn cứ theo nhu cầu quản lý. Trường hợp tổ chức, cá nhân khấu trừ thuế sử dựng
+nhiều mẫu chứng từ điện tử trong cùng một loại chứng từ thì sử dụng hai ký tự
+cuối để phân biệt các mẫu chứng từ;
+
+Ví dụ: 03/TNCNCT26AA: Chứng từ khấu trừ thuế thu nhập cá nhân điện
+tử lập và cấp cho người nộp thuế trong năm 2026.
+
+- Số chứng từ khấu trừ thuế thu nhập cá nhân điện tử là số thứ tự được thể
+hiện trên chứng từ khẩu trừ thuế thu nhập cá nhân điện tử. Số chứng từ khấu trừ
+thuế thu nhập cá nhân điện tử được ghỉ bằng chữ số Ả-rập có tối đa tám chữ số
+bắt đầu từ số 01 vào ngày 01 tháng 01 hoặc ngày bắt đầu sử dụng chứng từ khấu
+trừ thuế thu nhập cá nhân điện tử và kết thúc vào ngày 31 tháng 12 hằng năm;
+
+- Tại bản thể hiện, ký hiệu mẫu, ký hiệu chứng từ khẩu trừ thuế thu nhập cá
+
+| nhân điện tử và số chứng từ khẩu trừ thuế thu nhập cá nhân điện tử được thẻ hiện
+ở phía trên bên phải của chứng từ khấu trừ thuế thu nhập cá nhân (hoặc ở vị trí dễ
+nhận biết).
+
+2. Biên lai
+
+: Ký hiệu mẫu biên lai là các thông tin thẻ hiện tên loại biên lai, số thứ tự
+mẫu trong một loại biên lai (một loại biên lai có thể có nhiều mẫu). Ký hiệu biên
+lai là dấu hiệu phân biệt biên lai bằng hệ thống các chữ cái tiếng Việt và hai chữ
+số cuối của năm dương lịch.
+
+| a) Ký hiệu mẫu biên lai điện tử có năm ký tự gồm:
+
+1
+
+|
+
+
+2s cge Si ` sẽ
+- Ba chữ cái (EBL) và hai ký tự số, cụ thể: (Ó1) th hiện biên laithủ phí, lệ
+phí không có mệnh giá, (02) thể hiện biên lai thu phí, lệ phí có mệnh giá.
+~ Ví dụ: EBL01, BBL02. : :
+b) Ký hiệu biên lai điện tử gồm năm ký tự: +2 - ..c :
+"”. "`. x —
+- Hai ký tự đầu tiên là hai chữ số Ả-rập thể hiện năm lập biên lại điện tử
+được xác định theo hai chữ số cuối của năm dương lịch. Ví dụ: Năm lập biên lai
+điện tử là năm 2026 thì thể hiện là số 26;
+- Một ký tự tiếp theo là một chữ cái được quy định là T áp dụng đối với
+biên lai điện tử do tổ chức đăng ký sử dụng với cơ quan thuế;
+- Hai ký tự tiếp theo là nhóm hai chữ cái trong bai mươi chữ cái in hoa của.
+bảng chữ cái tiếng Việt bao gồm: A, B, C, D, B, G, H, K, L, M, N, P, Q, R, §, T,
+U, V, X, Y thể biện ký hiệu biên lai được tự xác định, theo nhu cầu quản lý.
+SN vố Dê sả#hấhịớ
+tư NA 2A BE V).
+ý để: ". la.
+R D : N ".. .Ề.Ề ` -.' ` :
+
+
+Phụ lục HI
+HÒ SƠ HÓA ĐƠN, CHỨNG TỪ - NGƯỜI NỘP THUẾ
+(Kèm theo Thông tư số 91/2026/TT-BTC
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính) :
+Tênhồsø,nấn lu 7
+01/ĐKTĐ-HĐp+. | Tờ khai đăng kýAhay đổi thông tin sử dụng hóa đơn |
+điện tử
+01/TH-HĐĐT __ | Bảng tổng hợp dữ liệu hóa đơn điện tử gửi cơ quan thuế
+01/TH-BLĐT _ | Bảng tổng hợp đữ liệu biên lai điện tử gửi cơ quan thuế
+01/TH-DT Bảng tổng hợp đoanh thu
+01/TTGD Bảng thông tin chỉ tiết giao dịch
+04/⁄S§-HĐĐT _ | Thông báo hóa đơn điện tử đã lập sai
+—
+01/BK-ĐCTT | Bảng kê các hóa đơn điện tử đã lập sai
+l 06/ĐN-PSĐT _ | Đề nghị cấp hóa đơn điện từ có mã của cơ quan thuế
+| 01/ĐKTĐ.CTĐT IỆ khai đăng ký/“hay đổi (hông tin sử dụng chứng từ
+liện tử
+T
+| 04/SS-CTĐT | Thông báo chứng từ điện tử đã lập sai '
+———T TT...
+Ị 01/CCTT-Ðk __ | ĐỀ nghị đồng ký mới hoặc bổ sung nội dung cung cấp
+thông tin hóa đơn điện tử
+Ị 02/HUY-HĐBLG _| Thông báo kết quả tiêu hủy hóa đơn giấy, biên lai giấy
+'
+'
+
+
+Mẫu số: 01/ĐKTĐ-HĐĐT
+(Kèm theo Thông tự số 91/2026/TT-BTC.
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM -
+Độc lập - Tự do - Hạnh phúc
+TỜ KHAI
+Đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử
+© Đăng ký mới
+0 Thay đổi thông tin
+“Tên người nộp thu:................... 5c tt 139 12211211211211211211211 0712211221110 1g ce
+`... ~......................
+Cơ quan thuế quản lý:.............. St tt S St 1 v92 112212102121 12101 1 111tr
+Người liên hệ (Đại điện theo pháp luậƯ Hộ kinh doanh, cá phân kinh doanh):
+Ngày tháng năm sỈnh:................ s2 tì tt H221
+Số định danh cá nhân hoặc số hộ chiếu!:..............................c
+Điện thoại liên hệ (Đại điện theo pháp luậU Hộ kinh doanh, cá nhân kinh doanh):.......
+Địa chỉ liên hệ của người nộp thuế:...........................-S.Sn S t1 22121121121 1222 re
+Thư điện tử của người nộp thuế: .................... ¿1 S22 St 221212212111 11111111 xe
+“Theo Nghị định số 254/2026/NĐ-CP của Chính phủ, chúng tôi/tôi thuộc đối tượng sử
+dụng hóa đơn điện tử. Chúng tôi/tôi đăng ký/thay đổi thông tin đã đăng ký với cơ quan.
+thuế về việc sử dụng hóa đơn điện tử như sau:
+1. Hình thức hóa đơn:
+D Hóa đơn điện tử có mã của cơ quan thuế.
+a Hóa đơn điện tử khởi tạo từ máy tính tiền có mã của cơ quan thuế.
+0 Hóa đơn điện tử khởi tạo từ máy tính tiền không có mã của cơ quan thuế.
+a Hóa đơn điện tử không có mã của cơ quan thuế,
+2, Hình thức gi dữ liệu hóa đơn điện tử:
+a. o Trường hợp sử dụng hóa đơn điện tử có mã trên Hệ thống thông tìn quản lý thuế
+hoặc tổ chức cung cấp địch vụ hóa đơn điện tử được Cục Thuế ủy thác.
+© Doanh nghiệp nhỏ và vừa, hợp tác xã, liên hiệp hợp tác xã, hộ kinh doanh, cá nhân
+| kinh đoanh tại địa bàn có điều kiện kinh tế xã hội khó khăn, địa bàn có điều kiện kinh
+' * Đối với người đại diện là người Việt Nam điền thông tin số định danh cá nhân. Việc sử. dụng số định danh cá.
+| nhân theo quy định pháp luật về căn cước.
+|
+
+
+- ? trẻ —
+tế xã hội đặc biệt khó khăn (khoản 1 Điều 11 của Nghị định số 254/2026/NĐ-CP của
+Chính phủ).
+
+ö Cơ quan thuế hoặc cơ quan được giao nhiệm vụ tổ chức, xử lý tài sản công theo quy
+định pháp luật về quản lý, sử dụng tài sản công (khoản 2 Điều 11 của Nghị định số -
+254/2026/NĐ-CP của Chính phủ). "
+
+b.. Trường hợp sử dụng hóa đơn điện tử không có mã của cơ quan thuế;
+
+œ Gửi trực tiếp đến cơ quan thuế (điểm bl khoản 3 Điều 16 của Nghị định số
+254/2026/NĐ-CP của Chính phủ).
+
+0 Gửi đến cơ quan thuế thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử (điểm b2
+khoản 3 Điều 16 của Nghị định số 254/2026/NĐ-CP của Chính phủ).
+
+ä Tổ chức nước ngoài có hoạt động kinh doanh, cung cấp dịch vụ thông qua nền tảng,
+thương mại điện tử, nền tảng số khác (điểm a.1.3 khoản 3 Điều 16 của Nghị định số
+254/2026/NĐ-CP của Chính phù).
+
+3. Phương thức chuyển dữ liệu hóa đơn điện từ:
+
+c Chuyển đầy đủ nội dung từng hóa đơn.
+
+5 Chuyển dữ liệu bảng tổng hợp doanh thu theo Bảng tổng hợp doanh thu theo Mẫu số
+01/TH-DT (điểm a khoản 6 Điều 4 của Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ
+'Tài chính).
+
+ä Chuyển dữ liệu hóa đơn điện tử theo Bảng tổng hợp dữ liệu hóa đơn điện tử theo Mẫu
+số 01/TH-HĐĐT (điểm b khoản 6 Điều 4 của Thông tư số 91/2026/TT-BTC của Bộ
+trưởng Bộ Tài chính).
+
+© Chuyển cơ sở dữ liệu thông tin chỉ tiết giao dịch phát sinh theo Bảng thông tỉn chỉ tiết
+giao địch theo Mẫu số 01/TTGD (điểm c khoản 6 Điều 4 của Thông tư số 91/2026/TT-
+BTC của Bộ trưởng Bộ Tài chính).
+
+4. Loại hóa đơn sử dụng:
+
+a Hóa đơn GTGT.
+
+œ Hóa đơn GTGT tích hợp biên lai thu thuế, phí, lệ phí.
+
+© Hóa đơn bán hàng,
+
+£ Hóa đơn bán hàng tích hợp biên lai thu thuế, phí, lệ phí.
+
+© Hóa đơn thương mại.
+
+ö Hóa đơn nhà cung cấp ở nước ngoài không có cơ sở thường trú tại Việt Nam..
+
+© Hóa đơn bán tài sản công -
+
+© Hóa đơn bán hàng dự trữ quốc gia.
+
+œ Các loại hóa đơn khác.
+
+Ø Các chứng từ được in, phát hành, sử dụng và quản lý như hóa đơn. ,
+
+
+` 3
+Š. Danh sách chứng thư số sử dụng:
+Tên tổ chức cơ quan “Thời hạn sử dụng chứng | Hình thức đăng
+srr |chúng thực/cấp/công| Số sê-ri thư số ký (Thêm mới, |
+nhận chữ ký số, chữ chứng thư; l gia hạn, ngừng
+ký điện tử Từngày (Đếnngày| sửdụng j
+6. Đăng ký ủy nhiệm lập hóa đơn
+h _ —
+Tên loại hóa| hiệu | hiệu | nhiện/ | „| giạ | Thời | Phương thức
+STT| đonủy | mẫu | hóa | Bên danh 2` |hạn ủy | thanh toán hóa
+nhiệm | hóa |đơn ủy|nhận ủy| “ĐA | VỸ | nhiệm | đơn ủy nhiệm
+cá nhiệ
+đơn |nhiệm| nhiệm | '^
+nhân
+7. Tổ chức cung cấp dịch vụ
+H————_———ÌL—_—]} _—____.
+8. Thông tin đơn vị truyền nhận
+Tên đơn vị truyền | Vy cá tuệ 'Thời gian Ghi chú
+nhận
+H——Tk— m_=. ———
+Ï 9. Thông tin đơn vị hạch toán phụ thuộc cần cấp quyền tra cứu hóa đơn
+STT| 'Tên đơn vị Mã số thuế
+|
+
+
+h 4 _... “
+9a. Thông tin đơn vị được ủy quyền tra cứu hóa đơn ⁄
+| Hóa _ Thời điểm lập | Thời gian được ủy (
+| | Tan aạa [Mã đơn | hóa đơn quyền
+là mm số Jbán ra/ - - Ghi chú
+` jthuếi mua | Từ | Đến „Tụ Đến
+Ị | : Từ ngày | / :
+| vào | ngày | ngày ỀY ngày |
+10. Đề nghị tạm ngừng sử dụng hóa đơn điện tử
+Trong quá trình sử dụng hóa đơn điện tử, chúng tôi xin phép tạm ngừng sử dụng hóa
+đơn điện tử cụ thể như sau:
+Thời gian tạm ngừng sử - :
+dụng hóa đơn điện tử. | TỔ chức cung cấp | Số sê-ri Gỉ chú
+———T-~-——— dịch vụ chứng thư
+Từ ngày | Đếnngày
+11. Đăng ký tích hợp hóa đơn điện tử với chứng từ điện tử
+—————=——— +
+an goạ; | Ký hiệu : ụt |
+Tên loại | vĩ  nọa KÝ hÌỂM | Ten tổ chức được hoặc lđích| ThỜI | -
+TT| hóa đơn .¡ hóa đơn| ca lạn tích|Ghi chú
+tích hợp |Â®mch[¿.pun| nhậníehhgphóađơn |úeh| TU,
+hợp hợp
+Chúng tôi cam kết hoàn toàn chịu trách nhiệm trước pháp luật về tính chính xác, trung.
+thực của nội dung nêu trên và thực hiện theo đúng quy định của pháp luật.
+ssecsoy TBẦY,.....„ thẳng, ......DẤ.,.....
+NGƯỜI NỘP THUÊ hoặc
+ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ
+(Chữ ký số, chữ ký điện tử của người nộp thuế)
+ấy VN ..'
+t8 ni NG,
+
+
+Suuật .
+Mẫu số: 01/TH-HĐĐT *
+(Kèm theo Thông tr số 91/2026/TT-BTC
+gày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+BẢNG TỎNG HỢP DỮ LIỆU HÓA ĐƠN ĐIỆN TỬ GỬI CƠ QUAN THUÉ
+[01] Kỳ dữ liệu: Tháng.......năm.......hoặc quý........năm...........
+- [02)Lần đầu [] _ [03] Sửa đổi, bổ sung lần thứ [ ]
+[04] Tên người nộp thuẾ:................... vành uên
+TH e-nnnnnnnninmmn
+Số: .......... Đồng tiền:......
+Ký h
+hiệu Ngài Mã số [Tẳng giá Tỗn; mm Địa
+2a2|amẫu tưng thuế trị hàng | Thuế | Tổng | TỆB| | rạ, Kỳ | hóa | chỉ
+Sự gốhóa ,.. [A58] Tên . lhoá, dịch| suất | tiền | PP tráng só| tôn điều ạ ¬"
+2T dơn, |9Ố hóa| năm | guyợi | người Số l vụ bán | thuế | phí, lệ | #RP | thuế | ĐÊM |[ry „ịá [Trang  nịn| 6n |ngườih Ghỉ
+TT tg | đơn | lập | TP |mua/m T | ưa [GTG | mi | từ | grợr| thành | Ÿ#2 | mái [Í nạ Hiên | mua | chú
+hiệu hóa E khác có thuế | TT línêu có)| tiến toán liệu | 108 | (uếu
+hóa đơn hàng GiGT có) (nếu | có)
+đơn IRO F
+0Ì@ |@|@ | ø | @ | Ơø | @ | @ [an] an |d2| d9 | 69 | g3 | do |a2 a9 | a9 | ơo |
+T Sửa
+thông
+|tin trên
+bảng
+kê (do ‡
+tổng
+lợp di
+$ liệu từ]
+hóa
+: đơn
+
+
+2
+lên
+bảng.
+tổng.
+hợp bị
+sai)
+| Thông|
+tún ký:
+hiệu,
+kuẫu só
+hóa
+Hóa đơn,
+đơn ký
+thay hiệu
+thể, hóa
+điều đơn,
+chỉnh | — |sốhóa
+đơn,
+thay
+thể,
+điều
+chỉnh
+Tôi cam đoan tài liệu khai trên là đúng và chịu trách nhiệm trước pháp luật về những tài liệu đã khai.
+sec Rgầy,v... „thẳng, ......ẤM,......
+NGƯỜI NỌP THUÉ hoặc
+ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUẾ
+: (Chữ ký số, chữ ký điện tử của người nộp thuế)
+Ghi chú:
+- Trường hợp hóa đơn không nhất thiết có đầy đủ các nội dung quy định tại khoản 3 Điều 10 và điểm 9 Phụ lục ban hành kèm theo định số
+254/2026/NĐ-CP của Chính phủ thì bỏ trống các chỉ tiêu không có trên hóa đơn.
+
+
+3
+~ [03] Sửa đổi Bổ sung.
+- Chỉ tiêu (6): người bán điền mã số thuế, mã số QHVNS đối với người mua là tổ chức kinh doanh, cá nhân kinh doanh có mã số thuế/số định
+danh, trường hợp là cá nhân tiêu dùng cuối cùng không cung cấp thông tin thì để trồng; mã khách hàng đối với trường hợp bán điện, nước.
+cho khách hàng không có mã số thuế.
+
+
+` TT Mit0UTRBBT—- |.
+[ (Kèm theo Thông tư số 9Ì)2026/TT-BTC. :
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+BẰNG TỎNG HỢP DỮ LIỆU BIÊN LAI ĐIỆN TỬ GỬI CƠ QUAN THUÊ
+{01] Kỳ dữ liệu: Tháng.......năm......hoặc quý.......năm............
+{02)Lần đầu [] _ [03] Sửa đổi, Bổ sung lầnthứ [].. .
+[04] Tên Tổ chức thu thuế, phí, lệ phí: ::... .....................-cc THỂ key
+. Số: ......... Đồng tiền: .......
+Ký ạ
+hiệu| Ký Ngày |TÊnlag Kỳ w
+ăn tí ậ s ì Ị
+Srr| "29 tên Lien tháng năm| thuế, Lý yạ| Tỷ [rang điền | La. |oiji|GhỶ
+SỐ | biên |1 lan piên paji PM lỆ giá | thái [chỉnh |. ranlyinp|ehú
+biên| lai Wp biên AI nhí lam tiệu| °
+quan
+lai
+hông
+¡n ký
+lhiệu,
+Imẫu số
+biên
+lai, ký
+: lhiệu
+biên
+lai, số
+biên
+lai
+lay
+điều
+hình
+Tôi cam đoan tài liệu khai trên là đúng và chịu trách nhiệm trước pháp
+luật về những tài liệu đã khai./.
+sec; REẦY,...... thẳng, .....Bấm,......
+TỎ CHỨC THU THUẾ, PHÍ, LỆ PHÍ hoặc
+ĐẠI DIỆN HỢP PHÁP CỦA. TỎ CHỨC THU THUÉ, PHÍ,
+. LỆ PHÍ .
+(Chữ ký số, chữ ký điện tử của Tổ chức thu thuế, phí, lệ phí)
+
+
+` Miiwr0THPT
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+BẢNG TỎNG HỢP DOANH THU
+Ngày ... tháng ... năm....
+: Số:
+Ký hiệu:
+“Tên doanh nghiỆp:...............................--:-scsxntnttErrtrrtrrrriirrrree
+Điểm kinh doanh casino/trò chơi điện tử có thưởng:............................
+Đơn vị tính:...............
+Số tiền đã | Số tiền
+¬ _]  |đổirãcho| trả
+Quầy/số bàn/số ( Số tiền | khách | thưởng h
+STT máy | thu được| khôngsử | cho | Doanhthu |Ghiehú
+dụng hết | khách
+¬ (nếu có) | (nếu có) _] —
+@) () @®) @® @ |@=@)@-9| Œ)
+(8) Tổng doanh thụ mm
+Ghỉ chú:
+(7) Ghi cụ thể vào cột Ghi chú số tiền thu đã bao gồm hoặc chưa bao gồm thuế giá trị
+gia tăng.
+(8) Tổng doanh thu thu được là căn cứ để doanh nghiệp casino, trò chơi điện tử có
+thưởng lập hóa đơn.
+seo TBẬY...... tháng,......BĂm......
+“. NGƯỜI NỘP THUÉ hoặc
+ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘỌP THUÊ
+(Chữ ký số, chữ ký điện tử của người nộp thuế)
+
+
+` Mẫu số: 0UTTGD.
+(Kèm theo Thông tư số 91/2026/TT-BTC
+vày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+BẢNG THÔNG TIN CHI TIẾT GIAO DỊCH
+[01] Kỳ dữ liệu: Tháng ....... năm.....
+[02]Lần đầu [] __ [03] Sửa đổi, bổ sung lần thứ[ ]
+{04] Tên người nộp thuế:..................... 2. 0 2n HH re
+e3wä#e# [TTTTTTTTT] LH
+“Thời
+điểm
+phát Giá trị
+sinh trị ế ›
+Mã | giao | rạn | địhvụ ắc Số | Số tiền |
+STT | giao | địch | h chưa có | mu ¿ | thuế | thanh lưu |Ghi chú
+dịch | cu | PP VY tuế GTGI| toán
+(giờ, Grœr |GTGT
+ngày/
+tháng/
+năm)
+— Tgạ@m |} | | Ƒ— Ƒ |—]
+Tôi cam đoan tài liệu khai trên là đúng và chịu trách nhiệm trước pháp luật về
+những tài liệu đã khai./.
+se RBẦY,.......tắng,......năm. ......
+NGƯỜI NỘP THUÊ hoặc. ‹
+ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI
+,_ NỌPTHUÉ
+(Chữ ký số, chữ ký điện tử của người nộp
+thuế)
+
+
+' Mẫu số: 04/SS-HĐĐT „
+` _(Äèm theo Thông tư số 91/2026/TT-BTC
+Ingày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)|
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+THÔNG BÁO HÓA ĐƠN ĐIỆN TỬ ĐÃ LẬP SAI --
+Kính gửi: (Cơ quan thuế), —_
+Tên người nộp thuế:........................nttnỢỔ Ho HỢ xà
+Người nộp thuế thông báo về việc hóa đơn điện tử đã lập sai như sau:
+'Ký hiệu| Số Lý
+Mã | mẫu hóa | _ Thông
+STT| CQT lhóa đơn| KÝ hiệu | gọn |#ầY LẬP |, 2. vóa | báo/ Giải đo/Thông
+b hóa đơn| . ` |hóa đơn báo của
+cấp điện đơn điện| trình cọr
+từ tử
+Ghi chú:
+(2): Mã CQT cấp đối với hóa đơn có mã của CQT, hóa đơn không có mã của CQT đẻ
+trống.
+(8): Trường hợp hóa đơn điện tử đã lập sai và người bán thực hiện Thông báo/Trường
+hợp CQT thông báo thì người nộp thuế giải trình.
+se, TBầy,......tRẳng,.......Băm......
+NGƯỜI MUA. NGƯỜI NỘP THUÊ hoặc
+(Chữ ký số của người mua _ ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUÊ
+nếu có) (Chữ ký số, chữ ký điện tử của người nộp thuế)
+l 5 Hàn, ĐỒNG
+` Tới c "` 8 bự
+: cà SiEmiái AM or
+
+
+Mẫu sổ: 0/K-ĐCTT
+(Kèm theo Thông tư số 91/2026/TT-BTC. :
+gày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+BẰNG KÊ CÁC HÓA ĐƠN ĐIỆN TỬ ĐÃ LẬP SAI
+Điều chỉnh ø Thay thể œ
+Ngày... tháng......năm......
+Chúng tôi gồm:
+<4...
+..............sa..
+m.ẢÓỞ....................ỐỐ......
+1n.  ............ố na nnunuaanaana
+........ 11. cốc.
+Hai bên cùng nhau xác nhận điều chỉnh/thay thế các hóa đơn sau:
+“Thông tin trước điều chỉnh/thay thế J_—] “Thông 6n sau điều chỉnh/thay thế) — _ Ï Chênh lệch (*°
+Ký ến|
+» % Tên Ký 4 Tên Ả
+iệu| Ký ` © [Ký | v : Tổng |Thu| g
+|Errimáuhie.l hà Tế R Đon| Thà lrnuá| Thuế Tổng |„ „„„| Ghi hiệu biện Số Ms IbonlThành|rhuếl Thuê [rồnglKhl dên | ê liển|
+số |hóa| sóa |Iượn| „ra | nh | suất |GTGT tiền [Khác chú | 2n |hóa [aa| ie |Iượng| giá| tiền | suất |GTGTÍ tiền [ác |ruớc|GTth
+đơn | dịch | 8 tiền bồ hóa| "ó2 [&ơn|dịch| h
+hóa |đơn| lđơn thuế |GT| h
+vụ đơn vụ
+đơn \ oán|
+lolm|alel ø |e|e|e|e | o [ap|en|ư|ealasgolan|aø aø] eo |øn| e» |elfas esbrlen
+[Thay
+Jdòng|
+hàng|
+\C22| hóa
+gà tỊA |? 8% ^
+[băng
+dòng
+hàng
+
+
+2È 8B
+ấn
+2 _“-
+CHTLTLLELLLLTTETTTTL.TTTrTrTT
+pH X
+|_—_L _
+Ỉ xỊ |} | Ƒ | 63L} | |} _ J§9|1so0 |s%| 120 hgø| | j | |
+. lượn vỆng
+lc22| ø
+1A 200 8% bay| 2 200 8% | 48 |ó48
+hóa.
+từi
+liên 3
+'Tăng|
+số
+| lượn
+| 8
+Í hàng|
+hóa
+từ 4-|
+l>s
+lãng
+4. | 150 |600| 10% bởi 1250 | 8% | 100 (13504
+| 150
+lên
+| 250,
+| gi
+thuế
+suất
+| từ
+| 10%-
+- >8%
+L—ả——l—_'—E TL TT I TL ———
+
+
+: -
+¡C2
+TEEhI>T:#LI*LTT LTỊ
+—| TẠI | — ~— ——
+g| 0|n | ||
+'ñIm rẽ 8m | |; | LÍ | LLE | -
+|C22I Í {
+DEIHNIRE BRRRmInhnmnin
+LÌ Hai or lai BI Äi
+Lý do điều chỉnh/thay thế:
+(®) Đối với hóa đơn thay thế cho nhiều hóa đơn thì thông tin ở mục “Thông tin sau điều chỉnh/thay thế là căn cứ để lập hóa đơn thay thế.
+(*°) Đối với hóa đơn điều chỉnh cho nhiều hóa đơn thì thông tin ở mục “Chênh lệch” là căn cứ để lập hóa đơn điều chỉnh.
+Chú ý: - Hình thức 01 hóa đơn điều chinh/thay thế cho nhiều hóa đơn chỉ áp dụng, đối với hóa đơn đã lập cho cùng 01 người mua trong cùng,
+1 tháng và cùng sai thông tin (VD: cùng sai thông tin về thuế suất hoặc cùng sai thông tin về tiền thuế hoặc sai thông tin về tên hàng hóa);
+- Trường hợp bên bán là tổ chức tài chính, ngân hàng thì không bắt buộc bên mua phải có ký số;
+- Trường hợp bên mua không cung cắp thông tin thì không bắt buộc bên mua phải có ký số.
+......„ Igây........tháng.........năm......... "— =- „ tháng........năm. _.
+NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT BÊN MUA NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT BÊN BÁN
+(Chữ ký số, chữ ký điện tử) (Chữ ký số, chữ ký điện tử).
+
+
+: : mm... 06/BN-BSPT
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài in)|
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM.
+Độc lập - Tự đo - Hạnh phúc
+ĐÈ NGHỊ CÁP HÓA ĐƠN ĐIỆN TỬ CÓ MÃ CỦA CƠ QUAN THUÊ
+: (Theo từng lần phát sinh) '
+[01] Cấp mới[] _ [02] Điều chỉnh(]............Thay thế []
+Kính gửi: (Cơ quan thuế quản lý trực tiếp)...............
+1. TÔ CHỨC, CÁ NHÂN ĐÈ NGHỊ CÁP HÓA ĐƠN THEO TỪNG LÀN
+PHÁT SINH
+1. Tên tổ chức, cá nhân: ....................--. +2. 2 322112115111 211 512 1121515 re
+2. Mã số thuế/Mã số QHVNS (nếu có): ...................... co cvtrrire,
+3. Địa chỉ liên hệt................àcoc tt HH Hee
+Địa chỉ thư điện tử:........................................ Điện thoại liên bệ:...........
+4. Số Quyết định thành lập tổ chức (nếu có): .................. .- +. 1v St evey
+CẤp ngày: .................... cv. CƠ QUN CẤDT cà... tin
+5. Tên người đại diện theo pháp luật hoặc chủ doanh nghiệp hoặc đại diện hộ kinh
+doanh, cá nhân kinh đoanh:................... .- c5: St tre
+6. Số định danh cá nhâu/Hộ chiếu của người đại diện theo pháp luật hoặc chủ
+doanh nghiệp hoặc đại điện hộ kinh doanh, cá nhân kinh đoanh:.................--
+b .. . . . . ốc
+7. Mã hỖ sơ (HẾU €ó):.............. St Sọ n2 tr re
+1I.DOANH THU PHÁT SINH TỪ HOẠT ĐỘNG BÁN HÀNG HÓA, CUNG
+ỨNG DỊCH VỤ
+Số, ngày
+„ | Địa chỉ | MST/ |hợp đồng| Tên R
+srr| Tênngười | nuuời | Mãsế mua bán | hằng | SỐ Đơn _——
+mua mua |QHVNSlhànghóaj hô» |lượng| giá | tiển
+dịch vụ |đÍCh v|
+L—|
+L—|
+Tế |} | | | | | |
+II. Thông tin về tài khoản ngân hàng của tổ chức, cá nhân đề nghị cấp hoá
+đơn theo từng lần phát sinh trong trường hợp đang bị cưỡng chế nợ thuế
+bằng biện pháp ngừng sử dụng hóa đớn
+Tâm,
+
+
+- 2 .
+1, Tên tài Khoản:............. cu n0 tr na
+2. Số tài khoản:................ `...
+
+xa TH.
+1V. THÔNG TIN HÓA ĐƠN ĐIỀU CHỈNH/THAY THẺ
+1. Thông tin hóa đơn bị điều chỉnh/thay thế:
+I R đan | Số hót | re, | ng, h : dàn | Bùi
+ơn, ê n
+HIẦn, BỊHH am TH vui [nhe | ã Tin
+mẫu số | ˆ'Ê Ÿ. | mua 'QIIVNS| hàng hóa, |!" la GTG
+_ |hứa đơn [Am | đợt | | T
+@| @ | @ |@|] @ | œ
+BLL |} } |} | | ]|
+
+BÍ L LÍ] TT TL[TT TT]
+
+2. Nội dung cần điều chỉnh/thay thế
+Chỉ tiêu cần điều chỉnh/thay thể Ì— Thôngtin điền chỉnh/thay thế
+
+Weeighm da — TT
+bơn giá
+PhaM8B— TT —————
+Thành tần cm c tuếGtQT |} TT TT
+—
+Ông tiền cóthuếGTG1I — — m...
+hitiukhá
+-- mm ă  ăằa
+
+3. Thông tin số thuế:
+
+K  EEP VỢI ch
+
+hóa đơn, | Số hóa huế huế
+
+STTỶ ký hiệu. đơn/ngày| Thuế | Thuế | Thuế |khác| Thuế | Thuế | Thuế |khác|
+
+TÍ mẫu số |hóa đơn eltsbetEri DNITNCNI(nếu
+hóa đơn có) có)
+
+LTT | | L L TỊ LTIT
+
+
+` h 3
+Chúng tôi xin cam kết:
+- Các kê khai trên là hoàn toàn đúng sự thật, nếu khai sai hoặc không đầy đủ thì
+cơ quan thuế có quyền từ chối cắp hóa đơn.
+~ Quản lý hóa đơn đúng quy định của pháp luật. Nếu vi phạm chúng tôi xin hoàn
+toàn chịu trách nhiệm trước pháp luật.
+-- seo, BẤY, ..... thắng, ....iắm.......
+NGƯỜI NỘP THUÊ hoặc .
+ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỌP THUẾ
+(Chữ ký số, chữ ký điện từ của người nộp thuế),
+
+
+(Kèm theo Thông tư số 91/2026/TT-BTC...`...` |
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+TỜ KHAI t2 si = siêu
+Đăng ký/thay đổi thông tin sử dụng chứng từ điện tử 3
+ảMMAAaa.-I:A4Ÿ%
+D Thay đổi thông tin
+leo Nghị định số 254/NĐ-CP của Chính phủ, chúng tôi/tôi thuộc đối tượng sử dụngl
+_hứng từ điện tử. Chúng tôiôi đăng ký/thay đôi thông tỉn đã đăng ký với cơ quan thuế
+è việc sử dụng chứng từ điện tử như sau:
+lö Tổ chức, cá nhân phát hành.
+Chứng từ điện tử khấu trừ thuế thu nhập cá nhân.
+| Biên lai điện từ.
+o Biên lai thu thuế, phí, lệ phí không in sẵn mệnh giá
+b Biên lai thu thuế, phí, lệ phí in có sẵn mệnh giá
+o Biên lai thu thuế, phí, lệ phí
+3 Trên Hệ thống thông tin quản lý thuế của cơ quan thuế,
+li Thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử. ,
+b Thông qua tổ chức cung cấp địch vụ hóa đơn điện tử được Cục Thuế ủy thác.
+Gửi trực tiếp đến cơ quan thuế.
+LÂ Nũ, _ TH
+
+
+: .
+| Chuyên dữ liệu biên lai điện từ theo Bảng tổng hợp biên lai điện từ gửi cơ quan thuế
+theo Mẫu số 01/TH-BLĐT (điểm d khoản 6 Điều 4 của Thông tr số 9U2026TT-BTC
+ủa Bộ trưởng Bộ Tài chính). |
+4. Danh sách chứng thư số sử dụng
+'Tên tổ chức cơ là hạn sử dụng chứng thư|_ Hình thức
+quan chứng _ | Số sê-ri số đăng ký '
+STT thực/cấp/công | chứng L _——— ——] (Thêm mới,
+nhận chữ ký số, | thư |  ụngy — | Đến e hạn, ngừng
+chữ ký điện tử: _| | "§ầY| sử dụng)
+_—Ì | |
+5. Đăng ký ủy nhiệm lập biên lai
+- | Tên Phương
+loạ | KÝhiệu |K€hiệu| Bênny | thức
+lên tạj| mẫu biên | biên lai | nhiệm/Bên |  IẾÊ Í Trời hạn | qhạng
+STT biên)... CV D Ốc đích ủy | 2à £n bia
+h liủy | ủy | nhậnủy | lu. | ủy nhiệm loánbiên
+| nhiệm | nhiệm | nhiệm l lai ủy
+nhiệm l
+| nhiệm
+@ 6 | @ @ (@
+Chúng tôi cam kết hoàn toàn chịu trách nhiệm trước pháp luật về tính chỉnh xác, tung
+thực của nội dung nêu trên và thực hiện theo đúng quy định của pháp luật.
+-««««.; T8ẦY,......(háng........năm.......
+NGƯỜI NỘP THUÊ hoặc
+ĐẠI DIỆN HỢP PHÁP CỦA NGƯỜI NỘP THUÉ
+(Chữ ký số, chữ ký điện tử của người nộp thuế)
+bộ 3à Sàn
+
+
+` CÔ CS MRusễU4§§CTĐT — -
+(Kèm theo Thông tự số 91/2026/TT-BTC.
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chính)|
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+'THÔNG BÁO CHỨNG TỪ ĐIỆN TỬ ĐÃ LẬP SAI
+Kính gửi: (Cơ quan thuế)
+“Tên tổ chức, cá nhân lập chứng từ:.............................ecceeeerree
+Tổ chức, cá nhân lập chứng từ thông báo về việc chứng từ điện tử đã lập sai như
+Sau:
+' Ngày l
+Ký hiệu h 4 ˆ Loại
+STTỊ mẫu | Ký hiểu [Số chứng| lập | ưng qy| Thông báo/ [ ¡vao
+" „ | chứng từ |từ điện tử| chứng| .. °- Giải trình
+chứng từ sạc | điện từ
+seo; RgẦY......thắng,.......DĂm......
+TỎ CHỨC, CÁ NHÂN LẬP CHỨNG TỪ
+(Chữ ký số tổ chức, cá nhân lập chứng từ)
+
+
+x Mẫu số: 01/CCTT-ĐK:
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 thẳng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+'TÊN CƠ QUAN CỌNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Số:............. ....„„ ngày... tháng... năm.......
+V/v đăng ký tài khoản truy cập
+Hệ thống thông tin quản lý thuế
+Kính gửi: Cục Thuế.
+[Đăng ký mới
+E Thay đổi thông tin
+T1 Gia hạn
+[l Chấm dứt :
+1, Cơ quan đề nghị:
+Em. .AAIAglLl:..:
+Đầu mi liên hệ: 'Tên người liên hệ:........................-22222vcstrti.zc22222221rtrrrrrerr
+Điện thoại:................ nh Hee
+| Thư điện tử:............. 01021
+2. Nội dung để nghị:
+4) Đề nghị đăng ký mới hoặc bổ sung nội dung cung cấp thông tin hóa đơn điện tử,
+chứng từ điện tử với các chỉ tiêu thông tin như sau:
+Chỉ tiêu thông tin Mục đích sử dụng,
+b) Cấp mới tài khoản truy cập Hệ thống thông tìn quản lý thuế, chứng từ điện tử theo
+đanh sách sau:
+Ị Điện Mục Thời hạn
+Ô STT | Hy ĐT | thoại di | THIÊN Í đính sử | - sử dụng
+ị __ độn | T— | đạng | Qháng -
+©) Bồ sung thời hạn sử dụng tài khoản truy cập Hệ thống thông tin quản lý thuế theo
+danh sách sau:
+Điệ h
+Ô grr | Họvà | Đơn thoại Thư điện | Tên tài Na ạn
+| 3 tên vị _ tử Khoản sử dụng
+` _| di động : (tháng)
+TL T L L |. | TỊ — |
+4) Chấm đút sử dụng tài khoản truy cập Hệ thống thông tin quản lý thuế theo danh.
+sách sau:
+Ị Ũ
+
+
+đây ảccetễ -eatb% s.a h KoênI
+: lạ En TA H
++ | Hạvà Đơn | _ Thư điện | Tên ti Lý do thu
+s tên | vị | Phegidi tử — | khoản hồi
+_ ¡động
+3. Hình thức nhận văn bản trả lời: (Chọn một trồnã bại bình thức sa). 22c “—-
+£ Nhận văn bản giấy —— tin hết
+£ Nhận văn bản điện tử tại địa chỉ thư điện .
+Chúng tôi cam kết truy cập Hệ thống thông tín quân lý thuế của cơ quan Thuế
+đảm bảo bí mật nhà nước, bí một thông tỉn của người nộp thuế theo quy định của pháp
+Ruật; thực biện theo các hướng dẫn, thông báo của cơ quan thuế và phối hợp khi có yêu
+cầu của cơ quan thuế gửi đến địa chỉ thư điện tử chúng tôi đã đăng ký nêu trên theo quy
+định của pháp luật.
+Chúng tôi cam kết hoàn toàn chịu trách nhiệm quản lý và sử dụng tài khoản theo
+các quy định của cơ quan thuế và pháp luật vẻ thuế,
+"Trân trọng...
+THỦ TRƯỞNG ĐƠN VỊ _
+(Ký tên và đóng đầu hoặc chữ kỹ số tổ chức)
+suấn: J ÄMgoy AE húý
+công j..n “TÔ
+ỉ ':.âạàắ  “ -
+
+
+` _ na
+|ngày 30 tháng 6 năm 2026: của Bộ trưởng Bộ Tài chinh)|_- - ¡
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+THÔNG BÁO KẾT QUÁ TIÊU HỦY HÓA ĐƠN GIÁY, BIÊN LAI GIẦY. -'
+Kính gửi: (Cơ quan thuế).....................Ử
+
+“Tên tổ chức, cá nhân:..................... tr. rriirrtrrrrrertrree
+
+DA ....................
+
+Phương pháp hủy hóa đơn giấy, biên lai giấy:...........................cccosccccceeccver
+
+Hồi...... giờ...... ngày..... tháng....... năm........, (tổ chức, cá nhân) thông báo
+
+hủy hóa đơn giấy, biên lai giấy như sau:
+[ Tên loại Ký hiệu
+hóa đơn ¿ | hóa đơn trsá Ì Đề
+. ẫ Đến số | Số l
+| STT | váy pạn | Mẫusố | sá, mạn | Từsổ | Đến số | Số lượng
+lai giấy lai giấy
+Ngày......... tháng......... năm.........
+NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+(Ký, ghỉ rõ họ, tên và đóng đấu hoặc chữ ký số tổ chức)
+" BI. ni
+
+Km j. SÑ
+"- + SENNệo, TIẨI
+
+
+Phụ lục IV
+CÁC MÀU THÔNG BÁO CỦA CƠ QUAN THUẾ
+(Kèm theo Thông tr số 91/2026/TT-BTC ngày 30 tháng 6 năm 2026
+của Bộ trưởng Bộ Tài chính)
+Thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng
+01/TB-TNĐT | ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện
+tử>
+Thông báo về việc tiếp nhận và kết quả xử lý về việc hóa đơn
+01/TB-SSĐT Í gien từ/chứng từ điện từ đã lập sai
+01/TB-NSD. | Thông báo về việc ngừng sử dụng hóa đơn
+01/TB-SD _ | Thông báo về việc tiếp tục sử dụng hóa đơn điện tử
+Thông báo về việc sử dụng hóa đơn điện tử có mã của cơ
+01/TB-SDP§ quan thuế theo từng lần phát sinh
+01/TB-RSĐT | Thông báo về hóa đơn điện tử cần rà soát
+Thông báo về việc hết thời gian sử dụng hóa đơn điện tử có
+mã của cơ quan thuế miễn phí dịch vụ thông qua Hệ thống
+thông tin quản lý thuế/hoặc tổ chức cung cắp dịch vụ về hóa
+01/TB-KTT. | đơn điện từ được Cục Thuế ủy thác; không thuộc trường hợp
+sử dụng bóa đơn điện tử không có mã của cơ quan thuế/
+không đáp ứng điều kiện sử dụng hóa đơn điện tử có mã của
+cơ quan thuế khởi tạo từ máy tính tiền
+: Thông báo về việc chấp nhận/không chấp nhận đăng ký/thay
+01/TB-ĐKĐT | đồi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử
+01/T9-BSTT- | Thông báo về việe giả trình, bổ sung thông tỉ, ài liệu
+01/TB-KTDL | Thông báo về việc kết quả kiểm tra dữ liệu hóa đơn điện tử
+01/CCTT-TE | Thông báo về việc tiếp nhận và kết quả xử lý về việc đăng,
+ký mới hoặc bổ sung nội dung cung cấp thông tin/tài khoản
+truy cập Hệ thống thông tỉn quản lý thuế __
+
+
+(Kèm theo Thông tư số 91/2026/TT-BTC
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính |
+TÊN CƠ QUAN THUÊ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+F CÁP TRÊN. Độc lập - Tự đo - Hạnh phúc
+TÊN CƠ QUAN BAN HÀNH _—_—_
+VĂN BẢN
+Số:...../TB-HĐCTĐT ...-„ ñgầy ... thắng ... năm ......
+THÔNG BÁO
+Về việc tiếp nhận/không tiếp nhận <tờ khai đăng ký/thay đổi thông tin sử:
+dụng hóa đơn điện tử/chứng từ điện tử>
+Kính gửi: l
+Tên người nộp thuế: ...>
+<Mã số thuế của NNT:....>
+: <Trường hợp 1: Trường hợp tiếp nhận Tờ khai đăng ký sử dụng hóa đơn điện
+tửbiên lai điện tử/chứng từ điện tử >
+
+Căn cứ < Tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng
+từ điện tử - Mẫu số :.. - Ban hành kèm theo Thông tư số 91/2026/TT-BTC của
+Bộ trưởng Bộ Tài chính> của người nộp thuế (NNT) gửi tới cơ quan thuế lúc...
+giờ... phút ngày... tháng... năm...., cơ quan thuế tiếp nhận < Tờ khai đăng ký/thay
+đổi thông tin sử dụng hóa đơn điện từ/chứng từ điện tử > của NNT, cụ thể như
+sau:
+
+- Tên tờ khai:.................... tre. rerrrrree
+
+- Mã giao địch điện tử:..................... con 9v tt tre
+
+Tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử/cbứng từ điện tử
+của người nộp thuế đã được cơ quan thuế tiếp nhận vào lúc... giờ... phút ngày...
+tháng... năm... Tờ khai đăng ký/thay đôi thông tin sử dụng hóa đơn điện tử/chứng
+từ điện tử của người nộp thuế sẽ được cơ quan thuế tiếp tục kiểm tra.
+
+Trong thời gian 01 ngày làm việc kể từ ngày cơ quan thuế tiếp nhận Tờ khai
+ghỉ trên thông báo này, cơ quan thuế sẽ trả Thông báo về việc chấp nhận hoặc
+không chấp nhận đăng ký của NNT, trường hợp không chấp nhận, cơ quan thuế
+nêu rõ lý do không chấp nhận.
+
+Trường hợp 2: Trường hợp không tiếp nhận Tờ khai đăng ký/thay đổi thông
+tin sử dụng hóa đơn điện tử/chứng từ điện tử >
+
+Căn cứ < Tờ khai đăng ký/thay đổi thông tỉn sử dụng hóa đơn điện tử/chứng
+từ điện tử - Mẫu số........- Ban hành kèm theo Thông tư số 91/2026/TT-BTC của
+Bộ trưởng Bộ Tài chính> của người nộp thuế @NNT) gửi tới cơ quan thuế lúc...
+giờ... phút ngày... tháng... năm...., cơ quan thuế không tiếp nhận < Tờ khai đăng.
+ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử > của NNT, cụ thể
+
+như sau:
+
+~ Mã giao địch điện từ:.................. coi
+
+
+- Lý do không tiếp nhận:........................ 0tr
+
+- Đầu mối xử lý:................. 0.1.1 errrrrrreerrre
+
+“Trường hợp 3: Trường hợp tiếp nhận Tờ khai đăng ký/thay đổi thông tin sử
+dụng hóa đơn điện tử/chứng từ điện tử > '
+
+Căn cứ < Tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng
+từ điện tử - Mẫu số........ - Ban hành kèm theo Thông tr số 91/2026/TT-BTC của
+Bộ trưởng Bộ Tài chính> của người nộp thuế (NNT) gửi tới cơ quan thuế lúc...
+giờ... phút ngày... tháng... năm...., cơ quạn thuế tiếp nhận < Tờ khai đăng ký/thay
+đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử> của NNT, cụ thể như sau:
+
+- Mã giao dịch điện tử:.................... server
+
+Tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử
+của người nộp thuế đã được cơ quan thuế tiếp nhận vào lúc... giờ... phút ngày...
+tháng... năm... Tờ khai đăng ký/thay đôi thông tin sử dụng hóa đơn điện tử/chứng
+từ điện tử của người nộp thuế sẽ được cơ quan thuế tiếp tục kiểm tra.
+
+Cơ quan thuế sẽ trả Thông báo Mẫu số ... ban hành kèm theo Thông tư số
+91/2026/TT-BTC của Bộ trưởng Bộ Tài chính về việc chấp nhận hoặc không chấp
+nhận đăng ký của NNT, trường hợp không chấp nhận, cơ quan thuế nêu rõ lý do
+không chấp nhận.
+
+“Trường bợp 4: Trường hợp không tiếp nhận Tờ khai dăng ký/thay đổi thông.
+tin sử dụng hóa đơn điện tử/chứng từ điện tử >
+
+Căn cứ < Tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng
+từ điện tử - Mẫu số.... - Ban hành kèm theo Thông tư số 91/2026/TT-BTC của Bộ
+trưởng Bộ Tài chính> của người nộp thuế (NNT) gửi tới cơ quan thuế lúc... giờ...
+phút ngày... tháng... năm...., cơ quan thuế không tiếp nhận < Tờ khai đăng ký/thay.
+đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử> của NNT, cụ thể như sau:
+
+“2.7 ............
+
+- Mã giao địch điện tử:.........................cttiirrtirrrtrerreecie
+
+- Lý đo không chấp nhận:.............................tinistiireerosroree
+
+- Đầu mối xử lý:................ vo nnn0110111111erree
+
+Trường hợp NNT/Quý đơn vị cần biết thêm thông tin chỉ tiết, xin vui lòng
+truy cập theo đường dẫn <http//www.xxx.gdt.gov.vn> hoặc liên hệ với <tên cơ
+quan thuế giải quyết hồ sơ> để được hỗ trợ.
+
+Cơ quan thuế thông báo để người nộp thuế biết và thực hiện.
+
+<Chữ ký số của cơ quan thuế>
+
+Ghi chú:
+
+~ Chữ in nghiêng trong dấu <> nhằm mục đích giải thích rõ. Người nộp thuế, cơ
+quan thuế chọn trường hợp thông báo tương ứng.
+
+~ Cơ quan thuế gửi kèm danh sách hộ kinh doanh, cá nhân kinh doanh đáp ứng và
+không đáp ứng điều kiện sử dụng hóa đơn điện tử.
+
+
+v Mẫusổ:0/TB-SSĐT
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+„ ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chín:
+
+“TÊN CƠ QUAN THUẾ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM.
+
+_ CÁPTRÊN —_ Độc lập - Tự do - Hạnh phúc
+'TÊN CƠ QUAN BẠN HÀNH ——
+VĂN BẢN
+Số:....../TB.......... sang PBẦy .. thắng ... Bm „...
+THÔNG BẢO
+Về việc tiếp nhận và kết quả xử lý về việc hóa đơn điện tử/
+chứng từ điện tử đã lập sai
+Kính gửi: (Họ và tên người nộp thuế):........................
+(Mã số thuế của người nộp thuế):................
+
+Sau khi xem xét Thông báo hóa đơn điện tử/chứng từ điện tử đã lập sai ngày
+... thắng ... năm ... của:
+
+Người nộp thuế: ......................  s c2  2n120121.2101.11....itrrrer
+
+Cơ quan thuế thông báo (tiếp nhận/không tiếp nhận) hóa đơn điện tử/chứng
+từ điện tử đã lập sai.
+
+(Trong trường hợp tiếp nhận việc thông báo/giải trình hóa đơn điện từ/chứng,
+từ điện tử đã lập sai thì ghỉ: Cơ quan Thuế đã tiếp nhận Thông báo hóa đơn điện
+tử/chứng từ điện tử đã lập sai ngày... tháng ... năm ... của quý công ty).
+
+(Trong trường hợp không tiếp nhận việc thông báo/giải trình hóa đơn điện
+tử/chứng từ điện tử đã lập sai thì ghi: Đề nghị quý công ty kiểm tra, đối chiếu hóa
+đơn điện tử/chứng từ điện tử đã lập sai do thông tin chưa chính xác).
+
+„(Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuế)....... được biết và thực hiện./.
+„_ CƠ QUAN THUẾ/ „
+THỦ TRƯỞNG CƠ QUAN THUẾ
+(Chữ ký số)
+
+Ghi chú:
+
+~ Trường hợp cơ quan thuế tiếp nhận Mẫu số 04/SS-HĐĐT tại Phụ lục II ban hành.
+kèm theo Thông tư này đo người nộp thuế gửi đến theo quy định tại khoản 4 Điều 10,
+khoản 1 Điều 20 Thông tư này thì Hệ thống thông tỉn quản lý thuế tự động thông báo về
+việc tiếp nhận và “Chữ ký số” là chữ ký số của cơ quan thuế.
+
+- Trường hợp cơ quan thuế tiếp nhận Mẫu số 04/8§-HĐĐT ban hành kèm theo
+Thông tư này do người nộp thuế gửi đến theo quy định tại khoản 3 Điều 10 Thông tư
+này thì “Chữ ký số” là chữ ký số của Thủ trưởng cơ quan thuế.
+
+& vất SẼ ¡ HẠNH
+
+
+|
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+'ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+TÊN CƠ QUAN THUÊ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+CÁP TRÊN Độc lập - Tự do - Hạnh phúc
+TÊN CƠ QUAN BẠN HÀNH “mi
+VĂN BẢN
+Số:...../TB-......... ...-.„ hgây ... thắng ... năm .......
+THÔNG BÁO
+Về việc ngừng, tạm ngừng sử dụng hóa đơn
+
+Căn cứ Luật Quản lý thuế số 108/2025/QH15;
+
+Căn cứ Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính;
+
+Căn cứ Thông báo số ... ngày ... tháng ... năm ... của (Cơ quan chức năng
+gửi thông báo tới cơ quan Thuế/hoặc thông báo của cơ quan thuê) thuộc trường
+hợp tại điểm ... khoản 1 Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ
+Tài chính) thông báo tổ chức kinh tế, tổ chức khác, hộ, cá nhân kinh đoanh (lý do:
+ghỉ rõ lý do theo từng trường hợp cụ thể), Cơ quan Thuế thông báo:
+
+(Tên cơ quan ban hành văn bản)... thông báo về việc................. với..... (Tên
+người nộp thuế),
+
+Địa chỉ trụ sở kinh đoanh:.................... is
+
+Lý do thông báo ngừng, tạm ngừng sử dụng hóa đơn điện tử/hóa đơn điện tử
+khởi tạo từ máy tính tiền: ... (ghi rõ lý do các trường hợp tại điểm ... khoản 1 Điều
+8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính).
+
+"Thông báo ngừng sử dụng bóa đơn điện tử/hóa đơn điện tử khởi tạo từ máy
+tính tiền có hiệu lực kế từ.... giờ.... phút... giây ngày ... tháng ... năm ...
+
+Thông báo tạm ngừng sử dụng hóa đơn điện tử/hóa đơn điện tử khởi tạo từ
+máy tính tiền có hiệu lực kê từ... giờ ... phút... giây ngày ... tháng ... năm ... đến
+-‹ BÌỜ ... phút... giây ngày... tháng ... năm ...
+
+Người nộp thuế sử dụng hóa đơn điện tử/hóa đơn điện tử khởi tạo từ máy
+tính tiền kể từ thời điểm thông báo ngừng, tạm ngừng sử dụng hóa đơn có hiệu
+lực thi hành thì được coi là sử dụng hóa đơn không hợp pháp theo quy định tại
+điểm ... khoản .... Điều 4 Nghị định số 125/2020/NĐ-CP của Chính phủ quy định
+xử phạt vỉ phạm hành chính về thuế, hóa đơn hoặc các văn bản sửa đổi, bỗ sung,
+(nếu có).
+
+„_ CƠQUAN THUẾ/
+THỦ TRƯỞNG CƠ QUAN THUẾ
+(Chữ ký số)
+Ghi chú:
+- Trường hợp ngùng sử dụng hóa đơn điện tử theo quy định tại điểm h khoản
+
+
+` 2 sh#£ — =
+
+Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính, Hệ thống thông tin '
+quản lý thuế tự động ra Thông báo thì “Chữ ký số” là chữ ký số của cơ quan thuế.
+
+- Trường hợp ngừng sử dụng hóa đơn điện tử theo quy định tại điểm đ, e, g, k, Ì
+khoản 1 Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính, cơ quan
+thuế ra Thông báo thì “Chữ ký số” là chữ ký số của Thủ trưởng cơ quan thuế.
+
+~ Trường hợp ủy nhiệm lập hóa đơn điện tử thì gửi thông báo ngừng, tạm ngừng,
+sử dụng bóa đơn điện tử cho bên nhận ủy nhiệm lập hóa đơn điện tử. mẽ
+
+#Š bộ: giản “NI (CÔ NING tiệc Nà
+
+
+|
+(Kèm theo Thông bự số 91/2026/TT-BTC ` ”^Š
+|ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chỉnh
+TÊN CƠ QUAN THUÊ CÁP TRÊN _ CỘNGHÒA XÃ HỌICHỦNGHĨA VIỆTNAM
+TÊN CƠ QUAN BAN HÀNH VĂN BẢN Độc lập - Tự do - Hạnh phúc '
+Số: .../TB-.......... ..-.„ ngày, .....„. thắng,..... năm...........
+THỐNG BÁO "_ "¬¬-
+Về việc tiếp tục sử dụng hóa đơn điện tử _ˆ_
+Kính gửi: (Tên Người nộp thuế),...................- cv vc2vcrvrrrcrvee
+”........ƯLR.....
+Căn cứ khoản 1, khoản 2 Điều 8 Thông tư số 91/2026/TT-BTC của Bộ
+trưởng Bộ Tài chính quy định các trường hợp ngừng, tạm ngừng sử dụng hóa đơn
+điện từ.
+Sau khi rà soát, cơ quan thuế thông báo (tên người nộp thuế) ................
+kể từ ngày .... tháng .... năm ... được tiếp tục <sử dụng hóa đơn điện tử có mã của
+cơ quan thuế> hoặc <sử dụng hóa đơn điện tử không có mã của cơ quan thuế> đã
+đăng ký với cơ quan thuế.
+(Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuế)....... được biết và thực hiện./,
+Ai nhận: 'THỦ TRƯỞNG CƠ QUAN THUẾ RA THÔNG BÁO.
+~ Như trên; 2c h
+“ Tầng: VT, đơn vị soạn thảo TP, (Chữ ký số của Thủ trưởng cơ quan thuế)
+mi KỌIN/ iu Lên
+; _ ”. ..
+
+
+. [.¿ —— “Miễi0/NBSBB————”]
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chính |
+TÊN CƠ QUAN THUÊ CÁP TRÊN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+'TÊN CƠ QUAN BẠN HÀNH VĂN BẢN Độc lập - Tự do - Hạnh phúc.
+Số:..../TB-.......... -2+⁄+ Tầy,....... thắng, ..... năm...
+THÔNG BÁO _ˆ :
+'Về việc sử dụng hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh
+Kính gửi: (Tên người nộp thuế).........................-occsssrrcev
+`... ..............
+Địa chỉ liên hệ...........................- th HHHH.e.rrrrie
+Địa chỉ thư điện tử:............ uc HH0, n1 gai
+Căn cứ Luật Quản lý thuế số 108/2025/QH15.
+Căn cứ khoản 2 Điều 6 Nghị định số 254/2026/NĐ-CP của Chính phủ quy
+định chỉ tiết một số điều và biện pháp đẻ tô chức, hướng dẫn thi hành Luật Quản.
+lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử.
+Trong thời gian giải trình hoặc bổ sung thông tin, tài liệu quy định tại điểm
+d khoản 2 Điều 8 Thông tư số 91/2026/TT-BTC của Bộ trưởng Bộ Tài chính quy
+định các trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử, <Tên người nộp
+thuế> chuyển sang hình thức sử đụng hóa đơn điện tử có mã của cơ quan thuế
+theo từng lần phát sinh.
+(Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuế)........ được biết và thực hiện./.
+Nơi nhận: 'THỦ TRƯỞNG CƠ QUAN THUẾ RA THÔNG BÁO
+~ Như trên; (Chữ ký số của Thủ trưởng cơ quan thuế),
+~ Lưu: VT, đơn vị soạn thảo.
+TB.
+|
+_—- Đ Tng TU
+
+
+` Mẫu số: 01/TB-RSĐT-
+| (Kèm theo Thông tr số 01/2026/TT-BTC.
+ngày 30 thẳng 6 năm 2036 của Bộ trường Bộ TÀI chính
+TÊN CƠ QUAN THUÊ CÁP TRÊN _ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+TÊN CƠ Quan THUÊ Độc lập - Tự do - Hạnh phúc
+RA THÔNG BẢO - —
+Số:.../TB-......... -„+¿ ñ8ầy,....... thắng,..... năm...
+THÔNG BÁO VỀ HÓA ĐƠN ĐIỆN TỬ CẦN RÀ SOÁT
+Kính gửi: (Tên người nộp thuế)................... 22t 2222222212021. eree
+Địa chỉ liên hệ:.................... + stnerHertrtrrirrrrrrrrerrerree
+Địa chỉ thư điện tử:.................. nọ HH 1 11v
+Cơ quan thuế thông báo về việc hóa đơn điện tử của đơn vị cần rà soát như
+Sau:
+[ NgMumn LÔ “[anapamels-
+si Í bó ý MIỆN MẦM. ` | hóa đơn Ngày lập hóai hóa đơn Lý do cần
+óa đơn và ký hiệu | gen từ | đơn điện từ h rà soát
+| hóa đơn | điện tử
+ma =saninnnmmmnan
+Trong thời gian 02 ngày kể từ ngày nhận được thông báo của ....(ên cơ quan
+thuế), .... (tên người nộp thuế) thực hiện thông báo với cơ quan thuế./.
+THỦ TRƯỞNG CƠ QUAN THUẾ RA THÔNG BÁO.
+(Chữ ký số của Thủ trưởng cơ quan thuế)
+
+
+` [TT Mũn9:0UIBKTT-- = "
+| ˆ—> = fXêm theo Tháng số 91/2026/TT-BTC. »
+| ngày 30tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính:
+TÊN CƠ QUAN THUẾ __ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+CÁPTRÊN _ Độc lập - Tự đo - Hạnh phúc.
+TÊN CƠ QUAN BAN HÀNH —,
+VĂN BẢN Š =
+Số:......./TB........ ... sa, ngày... tháng ... nãữ cà. ...
+THÔNG BÁO
+'Về việc hết thời gian sử dụng hóa đơn điện tử có mã của cơ. quan thuế được
+miễn phí dịch vụ thông qua Hệ thống thông tin quản lý thuế/hoặc tổ chức.
+cung cấp địch vụ về hóa đơn điện tử được Cục Thuế ủy thác; không thuộc
+trường hợp sử dụng hóa đơn điện tử không có mã của cơ quan thuế/ không
+đáp ứng điều kiện sử dụng hóa đơn điện tử có mã của cơ quan thuế khởi
+tạo từ máy tính tiền
+Kính gửi: (Người nộp thuế:....)
+(Mã số thuế:....)
+
+Sau khi rà soát điều kiện thực hiện, cơ quan thuế thông báo người nộp thuế
+seessscosu. (Mã SỐ thUẾ: ..............) kế từ ngày.... tháng,... năm.... (bết thời
+gian sử dụng hóa đơn điện tử có mã của cơ quan thuế không phải trả tiền dịch vụ
+thông qua Hệ thống thông tỉn quản lý thuế/hoặc tổ chức cung cấp dịch vụ về hóa
+đơn điện tử được Cục Thuế ủy thác/không thuộc trường hợp sử dụng hóa đơn điện
+tử không có mã của cơ quan thuế/không đáp ứng điều kiện sử dụng hóa đơn điện
+tử có mã của cơ quan thuế khởi tạo từ máy tính tiền), đề nghị người nộp thuế sử
+dụng hóa đơn điện tử có mã của cơ quan thuế thông qua tổ chức cung cấp dịch vụ
+về hóa đơn điện tử.
+
+(Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuế)....... được biết và thực hiện./.
+THỦ TRƯỞNG CƠ QUAN THUẾ
+(Chữ ký số của Thủ trưởng cơ quan thuế)
+: điện,
+
+
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+lngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính
+TÊN CƠ QUAN THUÊ _ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+CÁP TRÊN - Độc lập - Tự do - Hạnh phúc
+TÊN CƠ QUAN BAN HÀNH ma.
+VĂN BẢN
+Số:...../TB-......... ...-.„ nầy ... thắng ... năm ......
+THÔNG BÁO
+'Về việc chấp nhận/không chấp nhận đăng ký/thay đổi thông tin sử dụng
+hóa đơn điện tử/chứng tù điện tử
+Kính gửi: (Họ tên người nộp thuế:........)
+(Mã số thuế của NNT:........)
+
+Sau khi xem xét tờ khai đăng ký/thay đổi thông tin sử dụng hóa đơn điện
+tử/biên lai điện tử/chứng từ điện tử ngày..../.......
+
+Cơ quan thuế thông báo (chấp nhận/không chấp nhận) đề nghị đăng ký/thay
+đôi thông tin sử dụng hóa đơn điện tử/biên lai điện tử/chứng từ điện tử của đơn
+vị.
+
+(Trong trường hợp chấp nhận người nộp thuế đăng ký/thay đổi thông tin sử
+dụng hóa đơn điện tử/biên lai điện tử/chứng từ điện tử thì ghỉ: Tài khoản đã được
+gửi đến hộp thư điện tử của người nộp thuế/điện thoại liên hệ, đề nghị người nộp
+thuế thực hiện khai báo các thông tin liên quan theo nội dung hướng dẫn của cơ
+quan thuế tại thư điện tử này).
+
+(Trong trường hợp không chấp nhận doanh nghiệp đăng ký/thay đổi thông
+tin sử dụng hóa đơn điện tử/biên lai điện tử/chứng từ điện tử thì ghỉ: Cơ quan thuế
+không chấp nhận người nộp thuế đăng ký/“thay đôi thông tin sử dụng hóa đơn điện
+tử/biên lai điện tử/chứng từ điện tử). Lý đo: (Lý đo không chấp nhận).
+
+(Trong trường hợp ủy thác qua tổ chức cung cấp dịch vụ hóa đơn điện tử thì
+cơ quan thuế thông báo người nộp thuế đăng ký giao dịch sử dụng hóa đơn điện
+tử miễn phí dịch vụ qua tô chức cung cấp dịch vụ hóa đơn điện tử). (Tên, địa chỉ
+đăng ký).
+
+_ (Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuế)....... được biết và thực biện./.
+„_ CƠQUAN THUÊ/ „
+THỦ TRƯỞNG CƠ QUAN THUÉ
+(Chữ ký số)
+Ghi chú: :
+..... Trường hợp Hệ thống thông tin quản lý thuế tự động ra Thông báo thì “Chữ ký
+số" là chữ ký số của cơ quan thuế. l -
+- Trường hợp cơ quan thuế ra Thông báo thì “Chữ ký số” là chữ ký số của Thủ
+trưởng cơ quan thuê.
+
+
+` E 85s ai
+(Kèm theo Thông tư số 91/2026/TT-BTC
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chỉnh.
+TÊN CƠ QUAN CÁP TRÊN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+TÊN CƠ QUAN QUẢN LÝ THUÊ Độc lập - Tự do - Hạnh phúc
+BẠN HÀNH THÔNG BÁO. —_—__
+Số:......./TB-... -„e..¿¿ ngầy .... thắng ..... nấm ......
+THÔNG BÁO
+'Về việc giải trình, bỗổ sung thông tin, tài liệu
+Kính gửi: (Tên người nộp thuế)......................: 522
+Địa chỉ nhận thông báo :.................... cuc tt He
+Căn cứ quy định của pháp luật thuế hiện bành về trách nhiệm của người nộp
+thuế trong việc cung cấp thông tin theo yêu cầu của cơ quan quản lý thuế;
+Để làm rõ các nội dung:
+"1a... ....
+(Tên cơ quan quản lý thuế ban hành thông báo)............... đề nghị (Tên
+người nộp thuệ)......................... giải trình và bổ sung thông tin, tài liệu sau
+đây:
+Văn bản giải trình, thông tin, tài liệu bỗ sung gửi về cơ quan quản lý thuế
+keesarsseesrexecesscv TRƯỚC ngày ... tháng ... năm...
+Nếu có vướng mắc, đề nghị người nộp thuế liên hệ với cơ quan quản lý thuế
+"—............ẻ...éố66Ajg
+„(Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuê)....... được biết và thực hiện./,
+ẢNơi nhận: 'THỦ TRƯỞNG CƠ QUAN QUẦN
+~ Như trên; LÝ THUẾ BAN HÀNH THÔNG BÁO
+- Lưu: VT,, (Ký, ghi rõ họ tên, đóng dấu)
+Ghi chú: Phần các nội dung cần giải trình, bổ sung thông tin tài liệu cần ghi rõ
+thuộc hồ sơ thuế nào (khai thuế, miễn giảm, hay hoàn thuế....) và kỳ tính thuế,
+
+
+` [ -Mh TEEN) —T
+| (Kèm theo Thông tư số 91/2026/TT-BTC
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chính
+“TÊN CƠ QUAN THUÊCÁP TRÊN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+“TÊN CƠ QUAN BẢN HÀNH Độc lập - Tự do - Hạnh phúc
+VĂN BẢN —=Ắ
+Số:...../TB-HĐĐT -„ 52a ngày ... thắng ... năm.......
+THÔNG BÁO
+'Về việc kết quả kiểm tra dữ liệu hóa đơn điện tử
+Kính gửi:<Tên người nộp thuê:...>
+<Mã số thuế của NNT:....>
+
+Trường hợp 1: Thông báo hóa đơn không đủ điều kiện cấp mã>
+
+Căn cứ <Thông điệp gửi hóa đơn tới cơ quan thuế để cấp mã> của người nộp
+thuế (NNT)/Tê chức cung cấp dịch vụ hóa đơn điện tử gửi tới cơ quan thuế lúc...
+giờ... phút ngày ... tháng... năm...., cơ quan thuế thông báo hóa đơn không đủ điều
+kiện cắp mã của NNT, cụ thể như sau:
+
+Ký hiệu hóa đơn:
+
+Ký hiệu mẫu hóa đơn:
+
+Số hóa đơn:
+
+Thời điểm lập hóa đơn:
+
+Mã giao dịch điện tử:
+
+Lý do không cấp mã:
+[I] smBeemmm | —— ——T— —]
+
+<Trường hợp 2: Thông báo kết quả kiểm tra sơ bộ tính hợp lệ của gói dữ liệu
+HĐĐT>
+
+Căn cú <Thông điệp chuyển đữ liệu hóa đơn điện từ không mã đến
+CQT/Thông điệp thông báo hùy/giải trình HĐĐT có mã/không mã đã lập sai
+/Thông điệp chuyển bảng tổng hợp dữ liệu HĐĐT không mã đến CỌT...> của
+người nộp thuế (NNT)/Tô chức cung cấp địch vụ hóa đơn điện tử gửi tới cơ quan
+thuế lúc... giờ... phút ngày ... tháng ... năm.... cơ quan thuế đã tiếp nhận gói dữ
+liệu hóa đơn điện tử:
+
+Mã giao dịch điện tử:....................s H001 11eerie
+
+Số lượng dữ liệu trong gói:................... on 20H n2 eereeeeeee
+
+Cơ quan thuế thông báo kết quả kiểm tra sơ bộ tính hợp lệ của gói dữ liệu
+
+| HĐĐT như sau:
+
+
+- 2 “
+< Trường hợp kết quả kiểm tra gói đữ liệu hợp lệ>
+___ Kết quả kiểm tra sơ bộ gói dữ liệu của người nộp thuế (NNT)/Tổ chức cung,
+cấp dịch vụ hóa đơn điện tử gửi tới cơ quan thuế là hợp lệ.
+"Trong trường hợp cơ quan thuế kiểm tra và phát hiện dữ liệu chỉ tiết đã gửi/đã
+lập sai, cơ quan thuế sẽ có thông báo đến người nộp thuế.
+<Trường hợp kết quả kiểm tra gói dữ liệu không hợp lệ>
+„__ Kết quả kiểm tra sơ bộ gói đữ liệu của người nộp thuế (NNT)/Tỏ chức cung
+cấp dịch vụ hóa đơn điện tử gửi tới cơ quan thuế là không hợp lệ.
+[r | aamemmn | — —Ƒ — —]
+Trường hợp NNT/Quý đơn vị cần biết thêm thông tin chỉ tiết, xin vui lòng
+truy cập theo đường dẫn <húp://Aww.xxx.gdtgov.vn> hoặc liên hệ với <tên cơ
+quan thuế giải quyết hề sơ> đề được hỗ trợ.
+(Tên cơ quan thuế ra thông báo)............. thông báo để (Tên người nộp
+thuế)....... được biết và thực hiện./.
+<Chữ ký số của cơ quan thuế>
+Ghỉ chú:
+Chữ in nghiêng trong đấu nhằm mục đích giải thích rõ hoặc đưa ra ví dụ.
+NNT chọn trường hợp thông báo theo tương ứng.
+
+
+|
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+hgày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính
+TÊN CƠ QUAN THUÊ CỌNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+CÁP TRÊN Độc lập - Tự do - Hạnh phúc.
+TÊN CƠ QUAN BẠN T—————————
+HÀNH VĂN BẢN
+Số:......./TB-...... sec, gầy, ..... thắng,..... năm...
+THÔNG BÁO
+'Về việc tiếp nhận và kết quả xử lý về việc đăng ký mới hoặc
+bổ sung nội dung cung cấp thông tin/tài khoản truy cập
+Hệ thống thông tin quản lý thuế
+Kính gửi: (Tên cơ quan đăng ký)
+Sau khi nhận được đề nghị đăng ký mới hoặc bỏ sung nội dung cung cấp thông
+tin/tài khoản truy cập hóa đơn điện tử, chứng từ điện tử sô .... ngày .../....... của:
+ch số ...............
+D0 .................
+Đầu mối liên hệ: Tên người liên hệ........................................---ccrrrcv
+Điện thoại....... Thư điệntử...................................
+(Tên cơ quan thuế) thông báo (tiếp nhận/không tiếp nhận) đề nghị đăng ký
+mới hoặc bổ sung nội dung cung cắp thông tìn/tài khoản truy cập hóa đơn điện tử,
+chứng từ điện tử. :
+(Trường hợp không để nghị đăng ký mới hoặc bổ sung nội dung cung cấp
+thông tintài khoản truy cập hóa đơn điện tử, chứng từ điện tử. Nêu rõ lý do:
+(Tên cơ quan thuế) thông báo đẻ quý cơ quan được biết./.
+THỦ TRƯỞNG CƠ QUAN THUÊ RA THÔNG BÁO
+(Chữ ký số của Thủ trưởng cơ quan thuế)
+`
+
+
+Phụ lục V s22 nát
+CÁC MẪU THAM KHẢO VỀ HÓA ĐON/BIÊN LAI ĐIỆN TỬ HIẾN THỊ
+(Kèm theo Thông tư số 91/2026/TT-BTC ngày 30 tháng 6 năm 2026
+của Bộ trưởng Bộ Tài chính) ¬
+dị 2G NEẾ Si su ng nối
+Mẫu hiển thị Tên loại.hóã đơn lnh
+0i/Grer _ |B6a đơn điện tử giá tị gia tăng (dùng cho tổ chức, cá nhân
+khai thuế giá trị gia tăng theo phương pháp khấu trừ)
+Hóa đơn điện tử giá trị gia tăng (dùng cho một số tổ chức,
+01GTGT-ĐT | ng, hiệp đặc thì)
+HHóa đơn điện tử giá trị gia tăng (dùng cho một số tổ chức,
+0UGTGTNT Lạnh nghiệp đặc thù thu bằng ngoại tệ)
+0/pm — Hóa đơn điện từ bán hàng (dùng cho tổ chức, cá nhân khai
+thuế giá trị gia tăng theo phương pháp trực tiếp)
+01/DTQG Hóa đơn bán hàng dự trữ quốc gia
+01/GTGT-TKHT Hóa đơn giá trị gia tăng kiêm tờ khai hoàn thuế
+01/GTGT-BL l Hóa đơn điện tử giá trị gia tăng tích hợp biên lai thu thuế, phí,
+lệ phí
+ma sa đơn điện từ bán hàng tích hợp biên lai thu thuế, phí, lệ
+p
+01TMĐT Hóa đơn thương mại điện từ
+0LBTS l đón đơn bán tài sản phải đăng ký quyền sử dụng, quyền sở
+03/XKNB _ Phiếu xuất kho kiêm vận chuyển nội bộ
+04/HGĐL Phiếu xuấtkho gửi bán hàng đại lý
+01/BK-CSGH lBảng kê hàng hóa bán ra
+03/TNCN hứng từ khấu trừ thuế thu nhập cá nhân
+CTT50 Biên lai thu phí, lệ phí
+01/PLPĐT Biên lai thu phí, lệ phí điện từ
+: mì v ..
+BIẾN TU .
+san, ` 98t.
+cư _. `.
+ .Ắ 6S
+
+
+` — Mmsi:0UGTGT —”——|
+_ (Kèm theo Thẳng tự số 91/2026/TT-BTC
+|ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+HÓA ĐƠN GIÁ TRỊ GIÁ TĂNG
+Ký hiệu:..........
+Ngày.......... tháng,.... năm........ „
+'ên người bán:...................seeirD EreriiiiiirrriiriTeieereerre
+kiện thoại:................................... SỐ tài khoản:,............. coi
+BC 2000 T0 va ẮẦẤ7ƒ7ỠŸ71.1.....
+Ên người muA:...............  . s si tt HH HH1 tre
+` ................
+|Hình thức thanh toán:............................. Số tài khoản.............................
+Đồng tiền thanh toán: VND
+Thành Thành
+srr [Tên hàng hó Số _ | Đơn | Thuế | tiền chưa (Tiền thuế, tiền có
+dịch vụ lượng | giá | suất | cóthuế | GTGT | thuế
+GTGT GTGT
+'+—+E—-----
+Tổng tiền chưa có thuế GTGT:
+'ổng tiền thuế giá trị gia tăng theo từng loại thuế suất:............................ooo
+Số tiền viết bằng chữ:...................... 000.2001.010. saereerree
+NGƯỜI MUA HÀNG NGƯỜI BÁN HÀNG
+(Chữ ký số (nếu có)) (Chữ ký điện tử, chữ ký số)
+— (ầnkiễm ta đối chiếu khi lập, nhận hóa đơn)
+THĂNG CN
+
+
+` L “Mã 0IGTGEBT — 24)
+: (Kèm theo Thông tự số J/2026/TT-BTC
+[ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chỉnl)|
+HÓA ĐƠN GIÁ TRỊ GIÁ TĂNG
+Ký hiệu:...........
+Ngày......... tháắng...... năm........
+h1... .....g..a
+lã SỐ hUẾ:............. cọ Họ. HH HH HH HH nude
+|Điện thoại:................................ Số tài khoản................ coi
+` Ì`:' sẽ. ..... ga .ẻ. can
+|Hình thức thanh toán:................... Số tài khoản......................sceiooeeeee
+Đồng tiền thanh toán: VND.
+m —? CB 3]
+mm aaaaaaaaaaa na
+ma TH . . nnằẶỸỆỲä
+'ổng tiền thanh toán: ............. .- St St 2322 222 2111 11 11x ryer
+NGƯỜI MUA HÀNG NGƯỜI BẢN HÀNG ˆ
+Chữ ký số (nếu có) (Chữ ký điện từ, chữ ký số)
+—— (Cầnkiểm tra, đối chiếu khi lập, giao,nhậnhóađm) .  ˆ
+
+
+` —————“Nều:0UGRGENT— T7]
+(Kèm theó Thông từ số 91/2026/TT-BTC *ˆ*¬ `}
+_30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+HÓA ĐƠN GIÁ TRỊ GIÁ TĂNG
+Ký hiệu:.....
+Số..........
+Ngày....... thắng...... năm... ; "¬
+5 6ẽốẽ6........ố.ố.
+lĐiện thoại:................................. SỐ tãi KhOẨN........  uueirree
+no. acổẶ.ỐỐộỐộỘộốẶ.ằố..ốứnẽ
+Hình thức thanh toán:................... Số tài khoản...........................csccssrroce
+Đồng tiền thanh toán USD
+| " Thành
+Tên hàng |Đơn| ,„ ¿| Thành tiền | Tiền |. Tỷ giá
+ISTT| hóa, dịch | vị tông “m > lhưa có thuế| thuế " (USD/
+vụ - |tính GIGT |GTGT| Ty | VND)
+HENHHHHESISTI
+—ÍÌ —L L | L | | | | |
+'ổng tiền chưa có thuế GTGTT..................... 1+ s20 tre 1.eeree
+ng số tiền thuế giá trị gia tăng theo từng loại thuế suắt:...................--ss.sces
+ông tiền thanh toán đã có thuế GTGT:.......................- 20c v2 erreerereerser
+Số tiền viết bằng chữ...................... 111122012. 00ueevee
+NGƯỜI MUA HÀNG NGƯỜI BÁN HÀNG
+Chữ ký số (nếu có) (Chữ ký điện tử, chữ ký số)
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+
+
+Mẫu số: 02/BH
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+. ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+HÓA ĐƠN BÁN HÀNG
+Ký hiệu:..............
+Ngày........ tháng....... năm........
+'ên người bán:.................... tt trHgttrirtrtrtrrrirrrtrrrrrrrrrerrree
+` ...................
+|Mã địa điểm kinh doanh (áp dụng đối với hộ kinh doanh, cá nhân kinh doanh có nhiề
+"An"...
+lố tài khoản:................. HH nH.0.,,111.1nH11g1 01.1.1110...
+|Họ tên người mua hàng:........................- 2tr
+lên người muA:.................. 21 tt. HH treo
+tĐịa chỉ:................................ Số tài khoản,......... seo
+|Hình thức thanh toán:.................... MST:................ ii
+Đồng tiền thanh toán: VND
+Tên hàng hóa, dịch vụ Số lượng Thành tiền
+'—————-————
+“Tổng tiền thanh toán:......................... tt ÖHHrE.....ntrrrirrree
+Số tiền viết bằng chữ:,.....................-. 2222220022111...
+NGƯỜI MUA HÀNG NGƯỜI BÁN HÀNG
+Chữ ký số (nếu có) (Chữ ký điện từ, chữ ký số)
+(Cần kiểm tra, đối chiếu khi lập, nhận hóa đơn)
+Phần gia hạn thời gian vận chuyển (nếu có) ;
+- Lý do gia hạn Ộ :
+- Thời gian gia hạn vận chuyển: Từ ngày... tháng... năm... đến ngày... tháng... năm...
+- Đơn vị gia hạn (Ký tên, đóng đấu): m1
+Các chỉ tiêu có dâu (*) chỉ áp dụng đối với tài sản là hàng hóa nhập khẩu bị tịch thu.
+
+
+` Mẫusô:0DTQG ——
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+|ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)|
+TÊN ĐƠN VỊ DỰ TRỮ.............................. () Mẫu số..... |
+HÓA ĐƠN BÁN HÀNG DỰ TRỮ QUỐC GIA | Ký hiệu:.... |
+(Chỉ sử dụng cho bán hàng dự trữ quốc gia) | §ố.............
+Ngày....... tháng,.... năm... |
+
+bU ....ộẹcẶẲẶ (ÁAa(Á
+b0 ..7......1...........
+Số tài khoản .......... —————————————————
+Điện thoại: ————————MST: [[]LLLLTTTTTTTTI
+Họ tên người mua hằng:—=—ằ ====c=========
+Số định đanh cá nhân, giấy tờ tùy thân hoặc số hộ chiếu (Trường hợp chưa đăng ký thuế):
+B0 ~..... ¬ñ.............
+b0 sd||LJ.......
+Số tài khoản... tạïngânhàn:,.._.........._
+Hình thức thanh toán:.............. MST: [TTTTTTTTTTTTT]
+Số An bà Đơn vị Số Đơn | _
+
+TT 'Tên hàng hóa tnh lượng | giá “Thành tiền
+F'F—>—k—k——_-—~~-
+S1. U.5AaaaẳaẳẦầđầiaaẳẳẳ
+Số tiền viết bằng chữ...................... 22 22111201111 .11..1..111xrrrrrrrvereeeee
+
+ĐƠN VỊ DỰ TRỮ:
+
+NGƯỜI MUA HÀNG _ KẾ TOÁN TRƯỞNG @) THỦ TRƯỞNG ĐƠN VỊ
+Chữ ký số (nếu có) (Chữ ký điệntử, chữký số) (Chữ ký điện tử, chữ ký số)
+(MST là mã số thuế tương ứng với đơn vị mua hoặc bán hàng DTQG)
+
+(Cần kiểm tra, đối chiếu khi lập, giao, nhận hóa đơn)
+(In tại.............................. tã số thuẾ......................)
+Ghi chú: (1) Tên đơn vị dự trữ
+42) Đối với đơn vị dự trữ không có chức danh Kế toán trưởng thì người ký là phụ
+trách kế toán.
+
+
+` Mẫu số: 0/GTGT-TKHT
+' (Kèm theo Thông tư số 91/2026/TT-BTC.
+|hgày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)|
+'Trang 1 (Page 1) Mẫu số (Fom No):.......
+Ký hiệu (Reference No):.......
+- Số (Noỳ:........
+HÓA ĐƠN GIÁ TRỊ GIÁ TĂNG KIÊM TỜ KHAI HOÀN THUẾ:
+(VAT INVOICE CUM TAX REEUND DECLARATION)
+-----.„ngày...tháng, ....năm....(,....đây ... month..... yeâr....)
+PHẦN A (đo cửa hàng ghi)
+PART A (eompleted by retaile) —- _
+1. Thông tin về doanh nghiệp (Company)s information)
+Ra. Tên đơn vị bán hàng (Name of retailer):................  nitierreerore
+b. Mã số thuế (Tax eode):.................... 22.22222111 11.2110. 11110111 tcee
+- Địa chỉ (A đảreS$):........ . HH HH 10 0 ee
+2. Thông tin về khách hàng (Tourist's information)
+- Họ và tên (Full name):.................... s0 trntHrrtrrrrrrerrerrroe
+b. Số hộ chiếu (Passport number)/Giấy tờ nhập xuất cảnh (Entry or exit documents):........
+Ngày cắp hộ chiếu (Date of ssue)/Giấy tờ nhập xuất cảnh (Entry or exit documents):......
+ẢNgày hết hạn hộ chiếu (Date of expiry)/Giấy tờ nhập xuất cảnh (Entry or exit đocuments):
+3. Thông tin về hàng hóa (Commodities" information)
+tành tiề: "
+Đại "1w...
+sTr |_„ Tên bàng hóa tính | luyn Đơn gi| ái thuế |Tiềnthuế GTGT
+(No) | (Nameofgoods) |(UniLoi Qua) (ai | Ty | GTGT | GTGT (Amount
+đ@®) tmeasurcl Prie) | aue) | (Amount| (VAT) | nang
+men) (exeluding Ÿ AT)
+— ——— — ~ VAT)
+LỆ z— |+ | + |z | elmsiennbrm
+tt ^ |} | |. || | | —|
+| 5° | | | | | +
+=—E*E—=-—===
+tổng tiên chưa có thuế GTGT (Total exeluding VAT): ` a4
+tống số tiền thuế GTGT (Total VAT): "
+tổng cộng tiền thanh toán (Total paymen\): ma
+: Shg Sÿểm
+
+
+- 2 ñ
+Số tiễn viết bằng chữ (Total payment by word); “......
+Người nước ngoài mua hàng Đại diện đơn vị bán hàng (Seller)
+(Touris)) (Chữ ký số người bán
+(Kỷ, ghỉ rõ họ tên) sung ›
+(Signature and full name)
+Trang 1/2 (page 1/2)
+Ghi chú: (1) bao gồm nhãn hiệu, ký hiệu bàng hóa (số seri, model (nếu c6), xuất xứ hàng hóa
+áp dụng đổi với hàng hóa có nguồn gốc nhập khẩu, số máy áp dụng đối với mặt hàng cơ khí
+điện tử.
+Note: (1) ineluding trađemarks and markings (products'serial, model numibers (If available),
+origin for imported goods, or engine number for electro-mechanical goods
+“Trang 2 (page 2) Mẫu số (Form No):......
+Ký kiệu (Reference No):........
+Số (No):........
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG KIÊM TỜ KHAI HOÀN THUÊ
+(VAT INVOICE CUM TAX REFUND DECLARATION)
+„ngày... háng......năm.....(......đay.... month..... year....)
+'Thông tin quan trọng cho người nước ngoài (Important notiee to tourists)
+
+Bạn phải đáp ứng đầy đủ điều kiện tại Thông tư số 72/2014/TT-BTC ngày 30/5/2014; Thông
+tư số 92/2019/TT-BTC ngày 31/12/2019 sửa đôi, bổ sung Thông tư số 72/2014/TT-BTC của
+lBộ trưởng Bộ Tài chính để được hoàn thuế giá trị gia tăng;
+
+(Tourists must full all the condidons specified in Circular No 72/2014/TT-BTC dated
+80/5/2014; Cireular No 92/TT-BTC dated 31/12/2019 amending, supplementing the Circula
+ẲNo 72/2014/TT-BTC by the Minister of Finanee to be eligible for VAT refund)
+
+Bạn phải làm thủ tục hoàn thuế trong vòng 60 ngày kể từ ngày mua hàng (kể từ ngày phát
+hành hóa đơn); (Tourists must claim for VAT refund within 60 days from the date of purehasc|
+(rom the đate of issuing invoice)
+
+Bạn được hoàn thuế GTGT khi đi đường hàng không/ đường biển tại sân bay quốc tế/ cảng
+iển quốc tế, (Tourists shall claim for VAT refund when đepafaring from Intemational Airpo:
+International Seaport)
+
+Phần B (Dành cho cơ quan hải quan) (Part B (completed by customs))
+
+[Ghi kết quả kiểm tra hóa đơn kiêm tờ khai hoàn thuế, hàng hóa, tính số thuế giá trị gia tăng!
+người nước ngoài được hoàn (Examiination results of VAT refund invoiee and đeclaration,
+eoods; calculation of VAT amount refunded to tourist)
+
+Kết quả kiểm tra hàng hóa, tính số thuế GTGT được hoàn (Result of goods examination,
+
+aleulation of VAT refund amoun\:
+
+Số tiền thuế GTGT |_ Số tiền thuế GTGT được hoàn
+\ hi trên hóa đơn _| (heo công thức quy định tại Điều
+Tên hàng | s¿
+ST. | (emeof | Số lượng | kiêm tờ khai hoàn |12 Thông tư số 72/2014/TT-BTC
+(No) | Xa) J(Quamig) thuế của Bộ trưởng Bộ Tài chính
+(VAT amount _ | (VAT amountrefmnded to tourist
+đeelared in VAT. |using the formula stated in Article
+
+
+` 3
+Í refand invoice and ]_ 12 of the Cireular 72/2014/TT-
+|__ đeclaraion) | BTC ofthe Minister ofFinanee)
+BlkaÐa^ˆeT | |. |
++ >T TT ——-
+: "`+—†——
+Tổng cộng
+(Total)
++eeesoeRBRY.........,thắng, ..... năm ..... („đây ... monH... yeâr ...)
+Người kiểm tra (Examination officer)
+(Ký, đóng đấu công chức, ghỉ rố họ tên) (Signature, stamp and full name)
+PHÀN C (Dành cho ngân hàng thương mại là đại lý hoàn thuế)
+Part C (completed by commereial bank approved as VAT refund agent)
+
+Số hiệu, ngày tháng chuyển bay/chuyển tàu của người nước ngoài xuất cảnh:
+[Date and number of the FlighShip of the tourist)
+
+Số tiền thuế hoàn cho người nước ngoài xuất cảnh:
+(VAT amount refunded for the tourist)
+Í Hình thức thanh toán (Payment method):
+
++ Tiền mặt (Cash)
+
+Qua thẻ quốc tế (Via intemational card) œ
++ Số thê (6 số đầu và 4 số cuối của thẻ)
+ard number (first sỉx and last four đigits of a card).
+"Tên thẻ:
+(Cardholder name)
+„«.„ ngày... tháng....năm...... (.....đây....tmonth.....ye8r....)
+(Ký, đóng dấu, ghỉ rõ họ tên) (Signature, stamp and full narne)
+
+
+` {———Wằs0feTeFBE——-
+- (Kèm theo Thông tư số 91/2026/TT-BTC ~
+|ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)|
+m_"—m—."..--...—.ĐỀ—-ẶẶẶỀỆậẶ..nR
+| HÓA ĐƠN ĐIỆN TỪ GIÁ TRỊ GIA TĂNG TÍCH HỢP BIÊN LAI THU THUÉ, |
+| PHÍ, LỆ PHÍ
+| Ngày .... tháng ....năm .. Kýhiệu:........
+PHÀN I: HÓA ĐƠN GIÁ TRỊ GIA TĂNG- MSEOYI lạ lo
+no... rằố rcn ghe ằẰ an
+bi -........444i1...
+Địa chỉ:,................... 222022 222220 22212 2120112 2220115122221 cay
+Tên người mu: ...........................cccctrtcvecctrrtEErrrrerrrrrrrerrrrrrrrrerrrsrrrerrree
+dịch vụ
+L1| 2? _— |} 3_— | 43 | šs | #=#S |
+——|——_—_ | — |} __—T | —
+Thành tiên chưa có thuệ GTGT:.......................... ti EEEnnnnnnnnieniine
+Thuế suất GTGT: _. —% — TiểnthuếGTGT:,........................................
+B ốnốă .ốằẶố  .ẻ ïaằắ.n.ằẽốắnẽnan
+Số tiền bằng chữ: .................................. vi... 0 2n eeeee
+PHẪN II: BIÊN LAI THU THUẾ, PHÍ, LỆ PRÍ Mẫu số: ......
+Ký hiệu:......
+SỐ: ..........
+Tên đơn vị thú:.................. ào. vn 01 eo ray
+Bố ố ố ố ố ố h. ABẦ..
+Tên của tổ chức hoặc người nộp tiền: ................... nhe
+óI  .-........aaaA...
+E)-1. PT ng 0 ng an nan
+Căn cứ thông báo nộp thuế của: | Số thuế phải nộp theo thông báo:.......................
+Số.....ngày.....tháng.... năm
+Nội đùng thu:.......
+NGƯỜI MUA HÃNG NGƯỜI BẢN HÀNG CC
+(Chữ ký số (nếu có) (Chữ ký số)
+ả tê 3# My :
+=. ĐH &š
+„ J=... “
+
+
+` —— Mẫusô:0/BH-BD — ——~
+(Kờm theo Thông tư số 91/2026/TT-BTC
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+HÓA ĐƠN ĐIỆN TỬ BÁN HÀNG TÍCH HỢP BIÊN LAI THU THUẾ, PHÍ, LỆ PHÍ
+Ngày...... tháng ....năm.... Ký hiệu:......
+Số:.............
+PHÀN I: HÓA ĐƠN BẢN HÀNG
+=> ......... `...
+"`1 ....6.Ẽ6Ề6 6. ỌQ.ng nen
+bu... . ...........
+Điện thoại:........................àccsecsc.c.....c. SỐ tài KhOẢNE 2.u2..22222 2222220202022 22
+"`... e.....c.cct  ăăx
+)U ..... (caaẳảẢỶẢẢ...
+0 .ốốốốố.ố.ố.
+Hình thức thanh toán: ................Số tài khoản:.............. Đồng tiền thanh toán: VND.
+STT Tên hànghóa, | Đơn vị tính | Số lượng | Đơn giá 'Thành tiền
+địch vụ |
+ma na  x . an
+"H.. Sẽ ẽốaaAAaa.nẽn
+7117  ố.ÔẼa. .aaaa
+PHẢN II: BIÊN LAI THU THUÉ, PHÍ, LỆ PHÍ Mẫu số: .......
+Ký hiệu:......
+Số:............
+`... —.-............d......
+Địa CHỈ: ........... on HH HH 1n 2122121
+"Tên của tổ chức hoặc người nộp tiỄn: ..................... 2-5. St tt St SE SE E2 E111 71c xe
+D0. ố ố ố ố ố .. .
+Căn cứ thông báo nộp thuê, _ | Số thuế, phí, lệ phí phải nộp theo thông báo:
+phí, lệ phí của: d4...
+Số....ngày.....tháng......năm.
+Nội dung thụ:,..............
+NGƯỜI MUA HÀNG NGƯỜI BÁN HÀNG
+(Chữ ký số (nếu có)) (Chữ ký số)
+
+
+` ——— Mẫusễ:01/TMĐT
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+Ingày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+TỶ
+HÓA ĐƠN THƯƠNG MẠI ĐIỆN TỪ Ký hiệu (Reference number):.....
+(Commercial Invoice) Số (Invoiee numbe):...............
+Mẫu số (Form number):................
+Ngày.........tháng........năm 20.....
+
+(Date.....month..... year. ...)
+—————————.t..mọnh. và).
+Tên người bán (The Seller name):...................... cv tt tr SvECEEvvtrrrirrrtrrrrrrrererrreerive
+Mã số thuế (Tax cođ€):.................. 62 S22 111 E11 27111.21121.1EEEEEeereeree
+Địa Chỉ (Ađđre88): ............. vu cv nh HH TH HH HH 12 211 re
+Điện thoại (Phone number):.................................. Số tài khoản (Bank aocounQ:............
+Tên người mua (The Buyer nam€):................. cọc ttvvt 21922211211 E21
+b6 ma... ..c nr.aeốgốeốa.aẽ
+Số tài khoản (Bank accoun:............................ Đồng tiễn thanh toán (Cureney):..............
+STT| Tênhànghóadịhvu | Đơnvị | Số lượng Đơn giá "Thành
+@®o) (Đescription) tính | (QuanH@) (Unit Price) tiên
+
+(Đni0) (Amoun0)
+
+D 3 | x* +} x | =s|
+“Tổng cộng tiền thanh toán (Tofal amOn):.............. 5s cv TH nước
+Số tiền viết bằng chữ (Total amount in wordã):.................. cv s2 x21 1511211 cEcxceg
+NGƯỜI MUA HÀNG NGƯỜI BÁN HÀNG
+(THE BUYER) (THE SELLER)
+
+(Chữ ký số)
+| (Œ- Signature)
+'
+
+
+LOẠI TT Mẫus&0UBS 7] '
+(Kèm theo Thông trsố 94/2026/TT-BTC |
+¬ 77 Lngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính) M x
+HÓA ĐƠN BÁN TÀI SẢN PHẢI ĐĂNG KÝ QUYÊN SỬ DỤNG, QUYỀN SỞ HỮU bị bi rong
+Ngày .... tháng .... Năm 2026 ,
+bị mm. _(
+Mã số thuế boặc số CCCD (trường hợp chưa có MST):........................----::--:: ——— ———
+Ngày tháng năm sinh (trường hợp chưa có MST):..................--::--55::z-55::-5525s> —— —
+Địa chỉ đăng ký X€:.................-s22s.2nt. ng SỰ 8E ng 2n. 11tr
+Số điện thoại:......................... Email:............... |
+-
+x STT Đơn | Số |Đơn Thành | Tiên | Thành
+# Loại |Tình [Số [Số |SốGiấy |Sốsei |Thông | vị |Hượng| giá tiền | thuế | tiền có
+tài | trạng | khung | máy | chứng | giấy tin dính | chưa |GTGT| thuế
+sản | tài nhận Phiếu phương | có GTGT |
+Ị sản chất kimtra |tiện thuế m¬ q
+| lượng an | chất GTGT |. 1 )
+: toàn kỹ | lượng Ệ |
+Viết á | | thuật và | xuất |
+ng | | bảo vệ | xưởng
+bung B | | môi (xe sản |
+bò | | trường _ | xuất lấp |
+| | ˆ (xe nhập | ráp trong. ;
+| khẩu) - | nước : :
+1 2a ]2b J2c 2d [2e 2t 2g 3 5 7= s= HN Hi
+: | 4x5 [2v ECi ‡>
+NếE
+bờ
+
+
+2
+Nhãn
+| hiệu,
+| ¡Tên
+| ( thương,
+| | mại, kiểu
+| |ios,
+| | nước sản
+| | xuất,
+| ¡ năm sản
+| | xuất, thể
+¡ tích/công
+: suất,
+trọng tải,
+mầu sắc,
+[biên
+kiểm
+l Soát,...
+- ——k— — L—} | _} _ +
+E—TELET+kS—TTL_—_D_DD—_ L— TT | [| L— | Ì |
+“Tổng số tiễn thuế giá trị gia tăng theo từng loại thuế suất:.............................-.-s--ce--:
+NGƯỜI MUA HÀNG NGƯỜI BẢN HÃNG
+| (Chữ ký số (nếu có)) (Chữ ký số)
+
+
+` Mẫu sô: 03/XKNB
+` (Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+Tên người xuất hàng: Công ty A
+Theo lệnh điều động số 578 của Chỉ nhánh B về việc vận chuyển hàng hóa
+Địa chỉ kho xuất hàng: 125 Nguyễn Văn Cừ, Long Biên, Hà Nội
+Tên người vận chuyển: Trần Văn Đức.
+Phương tiện vận chuyển: ô tô bán tải số 30 A 410,67
+Mã số thuế người xuất hằng:................. s21 1 011.0210.111
+PHIẾU XUÁT KHO KIÊM VẬN CHUYÊN NỘI BỘ
+Ngày......... tháng........ năm... Ký hiệu:...........
+SỐ:..................
+“Tên người nhận hàng: Trần Văn C
+Địa điểm nhận hàng: 99 Cầu Giấy, Hà Nội
+Mã số thuế:.....................snHH.H HH H001 01. eeerree
+'Tên nhãn hiện, quy „| _—_ Số lượng
+STT | cách, phẩm chất vật tr| Mã số | Đơn vị E=TTTpu, | Đơn [Thành
+Nà! l tính ự tực | giá | tiền
+(sản phẩm, hàng hóa) xuất | nhập
+Tông cộng:
+THỦ TRƯỞNG ĐƠN VỊ
+(Chữ ký số).
+
+
+` Mẫu số: 04/HGĐL Ì
+(Kèm theo Thông tư số 91/2026/TT-BTC. |
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chính) |
+“Tên tổ chức, cá nhân:.................. series. — KÝhIẾN
+D00...
+PHIÊU XUẤT KHO HÀNG GỬI BÁN ĐẠI LÝ
+NNgày........ tháng......... năm........
+Căn cứ hợp đồng kinh tế số:.................... _ Ngày......... tháng............ năm............
+CỦA,..................... Với (tổ chức, cá nhân).................i. MẾTY s.... 226cc
+Họ tên người vận chuyển:......................................... —_ Hợp đồng SỐ:..................
+Phương tiện vận chuyển:......................... +. 22k... 1.1.1. 1...1...
+bi ........................
+Nhập tại kho:................... cọ Họng HH gio
+Tên nhãn hiệu, quy cách, Mww à
+STT phẩm chất vật tr _— | Số lượng m —
+_(sản phẩm, hàng hóa) _ s
+NGƯỜINHẬN NGƯỜILẬP THỦKHO NGƯỜIVẬN THỦKHO
+HÀNG (Ký, ghỉ rõ họ XUẤT CHUYỂN NHẬP
+(Ký, ghi rõ họ tên) tên) (Ký,ghirõhọ (Ký,ghirõhotên) (Ký, ghirõ họ
+tên) tên)
+(Cần kiểm tra, đối chiều khi lập, giao, nhận hóa đơn)
+
+
+¬ Mẫu số: 01/BK-CSGH.
+"gày 30 thắng 6 năm 2036 của Độ trường Bộ Tài chính)
+BẢNG KÊ HÀNG HÓA BÁN RA
+(Gửi cho cơ sở có hàng hóa điều chuyển hoặc cơ sở có hàng hóa gửi bán)
+: Kính gửi: Tên cơ sở có hàng hóa điều chuyển, cơ sở có hàng hóa gửi bán
+Địa chỉ:............... sieu
+“Tên cơ sở hạch toán phụ thuộc, chỉ nhánh, cửa hàng, cơ sở nhận làm đại lý
+P.4... :(::ỞÃ-ÖÕ4.Ô
+bô ................
+Xin gửi bảng kê hàng hóa bán ra để làm cơ sở lập hóa đơn giá trị gia tăng
+như Sau:
+| Hóa đơn, chứng từ I1 - _ |
+{ bán ra Loại só | Đơngiá ñ
+STT| Số |Ngày,tháng | hàng |¡ | chưa có | Thuế | Thành
+hóa | nămlập | hóa P"ế | thuế | suất | tiền
+đơn | hóađơn — |
+am...
+đổpg_ Tp Ð Ị
+-» Ngày...... thắng....... năm......
+ĐẠI DIỆN HỢP PHÁP CỦA CƠ SỞ HẠCH TOÁN PHỤ THUỘC,
+CHI NHÁNH, CỬA HÀNG, CƠ SỞ NHẬN LÀM ĐẠI LÝ
+(Ký, ghỉ rõ họ tên; chức vụ và đóng dấu (nếu có)
+I Ms
+
+
+Mẫu số: 03/TNCN
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 thắng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+CHỨNG TỪ KHÁU TRỪ THUẾ THU NHẬP CÁ NHÂN
+Mẫu số:
+Ký hiệu:
+Số:
+1. THÔNG TIN TỎ CHỨC TRẢ THU NHẬP.
+[01] Tên tổ chức trả thu nhập:..................... 5c 222222 22v2EtcEcrvsrrrrrcry
+[02] Mã số thuế:......................... s22 2012222011.T....areer
+[03] Địa chỉ:........................ sen reee
+{04] Điện thoại:...........................ssHHHHHHHHHgg ri
+1. THÔNG TIN CÁ NHÂN, HỘ KINH DOANH, CÁ NHÂN KINH DOANH
+[05] Họ và tên:........................... 2H...
+DI. ..................
+ID .....................
+[08] Cá nhân cư trú: [09] Cá nhân không cư trú:
+00 —~.............,ÔỎ.
+[11] Điện thoại liên hệ:......................à. HH1.
+t2) N định danh cá nhân, giấy tờ tùy thân hoặc số hộ chiếu (Trường hợp chưa đăng ký.
+II. THÔNG TIN THUÊ THU NHẬP CÁ NHÂN KHÁU TRỪ
+[13] Khoản thu nhập: <chọn 1 trong các loại thu nhập đã khấu trừ trong danh mục: 1.
+“Thu nhập từ tiền lương, tiền công; 2. Thu nhập từ hoạt động kinh doanh xổ số; 3. Thu
+nhập từ hoạt động bảo hiểm; 4. Thu nhập từ hoạt động bán hàng đa cấp; 5. Thu nhập từ
+hoạt động kinh doanh trên sàn TMĐT; 6. Thu nhập từ hợp tác kinh doanh với tổ chức;
+7. Thu nhập từ hoạt động môi giới>
+[14] Khoản đóng bảo hiểm bắt buộc: ........................ cv He
+[15] Khoân đóng từ thiện, nhân đạo, khuyến học:....................-- 252222
+{16] Thời điểm trả thu nhập: Từ tháng: .......đến tháng:.........păm.........
+[17] Tổng thu nhập chịu thuế phải khấu trừ:......................-22cc 2s
+[18] Tổng thu nhập tính thuế:................. St n1 TT 2125 5101 1 xe
+[19] Số thuế thu nhập cá nhân đã khấu trừ:.................... 2c ccsonnr 2s vey
+l +, 1G... thẲnGg,...... HIẾM, ....
+ĐẠI DIỆN TỎ CHỨC KHẨU TRỪ.
+(Chữ ký điện tử, chữ ký số)
+i
+
+
+* Mẫu số: CTTS0. -.....
+(Kèm theo Thông tư sắ 91/2026/TT:BTC
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+BỘ TÀI CHÍNH | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA XÃ NGHĨA VIỆT NAM
+CỤC THUẾ Độc lập - Tự do - Hạnh phúc Ký hiệu:
+Số:
+Cơ quan thu: BIÊN LAI THU THUẾ, Đồ
+b0 An  ££uadddddaa..
+` `) 5... ....................
+10. ...............
+Căn cứ thông báo nộp thuế của: Số thuế phải nộp theo thông báo:
+Số: .... ngày ... thắng ... năm ...
+Nội đưng thu:
+J"ẽ...ẽn / AxAAdd
+Số thuế nợ kỳ trước (nẾU CÓ):............... c2 2123212 3 1101215121153 1 12715 11 xe
+'TTổng cộng số thuẾ HỘp:............ óc 2S: S E33 v27.
+Số tiền bằng chữ:...................... tt 1211112211 rên
++ ñgày,.... thắng.... năm .......
+TÔ CHỨC THU THUẾ
+(Chữ ký số)
+đu suyệc
+là TY ĐÊM D0 IỤÊN
+GẮN Ốc TÌ NhÁg Nhúy ST NÀ ước
+
+
+.. L
+k Mẫu số: 01/PLPĐT
+(Kèm theo Thông tư số 91/2026/TT-BTC.
+ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính)
+Mẫu số:...............
+BIÊN LAI THU PHÍ, LỆ PHÍ ĐIỆN TỬ Ký hiệu:............
+SỐ:..................c,
+Ngày —_— tháng __.. năm _...
+l5--:-Ô'Ô'-4ồẢ...
+Điện thoại:........................... 2c... Số tài Không... se
+"1... neẽeẽan.u.aan
+00 .-.4.........ẻ.ẻ.eaa...
+b1 adđiảiđai..
+Số tiỂn:................ n2 TH eeeereee
+(Số tiền bằng chữ):..................... n2 22H52 rei
+Hình thức thanh toán:....................:- 22t 21121222111. 222111120211121202210021 e7
+“Tổ chức thu phí, lệ phí
+(Chữ ký số)

@@ -1,6 +1,6 @@
 {
   "nd-252-2026": {
-    "expectedDieu": 75,
+    "expectedDieu": 76,
     "chapters": 7,
     "ranges": [
       { "roman": "I", "title": "Quy định chung", "from": 1, "to": 5 },
@@ -28,13 +28,39 @@
     ]
   },
   "nd-125-2020": {
-    "expectedDieu": 35,
-    "chapters": 4,
+    "expectedDieu": 47,
+    "chapters": 5,
+    "ranges": [
+      { "roman": "I", "title": "Quy định chung", "from": 1, "to": 9 },
+      { "roman": "II", "title": "Hành vi vi phạm hành chính về thuế", "from": 10, "to": 19 },
+      { "roman": "III", "title": "Hành vi vi phạm hành chính về hóa đơn", "from": 20, "to": 31 },
+      { "roman": "IV", "title": "Thẩm quyền xử phạt; một số thủ tục xử phạt vi phạm hành chính về thuế, hóa đơn", "from": 32, "to": 43 },
+      { "roman": "V", "title": "Điều khoản thi hành", "from": 44, "to": 47 }
+    ]
+  },
+  "tt-91-2026": {
+    "expectedDieu": 25,
+    "chapters": 5,
     "ranges": [
       { "roman": "I", "title": "Quy định chung", "from": 1, "to": 2 },
-      { "roman": "II", "title": "Hành vi vi phạm về hóa đơn bị xử phạt", "from": 3, "to": 19 },
-      { "roman": "III", "title": "Hành vi vi phạm về chứng từ bị xử phạt", "from": 20, "to": 30 },
-      { "roman": "IV", "title": "Điều khoản thi hành", "from": 31, "to": 36 }
+      { "roman": "II", "title": "Quy định đối với hóa đơn điện tử", "from": 3, "to": 16 },
+      { "roman": "III", "title": "Quy định về chứng từ điện tử", "from": 17, "to": 20 },
+      { "roman": "IV", "title": "Tra cứu, cung cấp, sử dụng thông tin hóa đơn điện tử", "from": 21, "to": 23 },
+      { "roman": "V", "title": "Điều khoản thi hành", "from": 24, "to": 25 }
+    ]
+  },
+  "nd-253-2026": {
+    "expectedDieu": 71,
+    "chapters": 7,
+    "phuLuc": 1,
+    "ranges": [
+      { "roman": "I", "title": "Những quy định chung", "from": 1, "to": 5 },
+      { "roman": "II", "title": "Thu nhập chịu thuế thu nhập cá nhân", "from": 6, "to": 17 },
+      { "roman": "III", "title": "Thu nhập được miễn thuế, giảm thuế", "from": 18, "to": 44 },
+      { "roman": "IV", "title": "Căn cứ tính thuế thu nhập cá nhân đối với cá nhân cư trú", "from": 45, "to": 62 },
+      { "roman": "V", "title": "Căn cứ tính thuế thu nhập cá nhân đối với cá nhân không cư trú", "from": 63, "to": 65 },
+      { "roman": "VI", "title": "Kỳ tính thuế, khấu trừ, quyết toán, hoàn thuế", "from": 66, "to": 70 },
+      { "roman": "VII", "title": "Điều khoản thi hành", "from": 71, "to": 71 }
     ]
   }
 }

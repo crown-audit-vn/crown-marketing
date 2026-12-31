@@ -41,6 +41,19 @@ import { fixTaxOcrPlain, normalizePlainLawText } from "./legal-plain-text.mjs";
  * @param {object[]} manifestSnippet
  * @param {LegalDocSpec} spec
  */
+function patchTaxPlainSource(section, text) {
+  let t = String(text || "");
+  if (section === "nd-310-2025") {
+    t = t.replace(/^Người ký:[\s\S]*?(?=\n\d+\.|\nĐiều\s+\d)/m, "").trim();
+    if (!/^Điều\s+1\./m.test(t)) {
+      t =
+        "Điều 1. Sửa đổi, bổ sung một số điều, khoản, điểm của Nghị định số 125/2020/NĐ-CP quy định xử phạt vi phạm hành chính về thuế, hóa đơn\n\n" +
+        t;
+    }
+  }
+  return t;
+}
+
 export async function importLegalDocument(PAGES, manifestSnippet, spec) {
   const {
     prefix,
@@ -99,17 +112,18 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
   }
 
   let text;
+  const loadPlain = (raw) => patchTaxPlainSource(section, raw);
   if (spec.taxRel) {
-    text = fixTaxOcrPlain(readTaxText(spec.taxRel).text);
+    text = fixTaxOcrPlain(loadPlain(readTaxText(spec.taxRel, section).text));
   } else if (existsSync(filePath + ".txt")) {
-    text = fixTaxOcrPlain(readFileSync(filePath + ".txt", "utf8"));
+    text = fixTaxOcrPlain(loadPlain(readFileSync(filePath + ".txt", "utf8")));
   } else if (existsSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt")) {
-    text = fixTaxOcrPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8"));
+    text = fixTaxOcrPlain(loadPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8")));
   } else if (extname(filePath).toLowerCase() === ".txt") {
-    text = fixTaxOcrPlain(readFileSync(filePath, "utf8"));
+    text = fixTaxOcrPlain(loadPlain(readFileSync(filePath, "utf8")));
   } else {
-    const tryTxt = spec.taxRel ? readTaxText(spec.taxRel) : null;
-    if (tryTxt) text = fixTaxOcrPlain(tryTxt.text);
+    const tryTxt = spec.taxRel ? readTaxText(spec.taxRel, section) : null;
+    if (tryTxt) text = fixTaxOcrPlain(loadPlain(tryTxt.text));
     else throw new Error(`No plain text for ${spec.prefix}`);
   }
 
@@ -129,6 +143,10 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     introHtml,
     superseded,
     chapterDieuRanges,
+    maxStructuralDieu:
+      expectedDieu != null && expectedDieu <= 6 && !chapterDieuRanges?.length
+        ? expectedDieu
+        : undefined,
   });
   registerVerify(
     section,

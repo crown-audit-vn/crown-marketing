@@ -138,6 +138,13 @@ if (existsSync(TAX_VERIFY)) {
         fail(`tax ${section}: wrong TT99-style phụ lục title: ${pl.title}`);
       }
     }
+    const officialPath = join(__dirname, "..", "..", "data", "library", "tax-official-counts.json");
+    const officialAll = existsSync(officialPath)
+      ? JSON.parse(readFileSync(officialPath, "utf8"))
+      : {};
+    if (!officialAll[section]?.sourceUrl) {
+      fail(`tax ${section}: missing sourceUrl in tax-official-counts.json`);
+    }
     if (!spec.expectedDieu) fail(`tax ${section}: missing expectedDieu in .tax-verify-counts.json`);
     else if (dieu.size !== spec.expectedDieu) {
       fail(`tax ${section}: ${dieu.size} điều, expected ${spec.expectedDieu}`);

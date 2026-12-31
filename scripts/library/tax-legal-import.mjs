@@ -151,9 +151,23 @@ function findTaxAppendixStart(html) {
  * @param {object[]} opts.manifestSnippet
  * @param {string} [opts.extraRootHtml]
  */
+function promoteTaxDocxDieuHeadings(html) {
+  let out = html.replace(
+    /<p>(?:<a id="dieu_(\d+)"[^>]*>\s*)?<strong>\s*Điều\s+(\d+[a-zA-Z]?)\.\s*([^<]*)<\/strong>\s*<\/p>/gi,
+    (_m, a, n, title) =>
+      `<h2 id="dieu-${String(n).toLowerCase()}">Điều ${n}. ${title.replace(/\s+/g, " ").trim()}</h2>`
+  );
+  out = out.replace(
+    /<p>\s*<strong>\s*Điều\s+(\d+[a-zA-Z]?)\.\s*([^<]*)<\/strong>\s*<\/p>/gi,
+    (_m, n, title) =>
+      `<h2 id="dieu-${String(n).toLowerCase()}">Điều ${n}. ${title.replace(/\s+/g, " ").trim()}</h2>`
+  );
+  return out;
+}
+
 export async function importTaxFromDocx(opts) {
   const { docxFile, prefix, section, rootPage, PAGES, manifestSnippet, extraRootHtml = "" } = opts;
-  const html = await mammothHtml(docxFile);
+  const html = promoteTaxDocxDieuHeadings(await mammothHtml(docxFile));
   const expired = rootPage.metadata?.status === "Hết hiệu lực";
   const banner = expired
     ? supersededBanner(rootPage.metadata.replacedBy || prefix, rootPage.replacedByLabel || "văn bản thay thế")
@@ -260,7 +274,9 @@ export function importTaxPlainPages({
   introHtml = "",
   superseded = false,
   chapterDieuRanges = null,
+  maxStructuralDieu = null,
 }) {
+  const dieuHtmlOpts = maxStructuralDieu ? { maxStructuralDieu } : {};
   const fixed = fixTaxOcrPlain(text);
   const { body, phuLuc } = splitPhuLucPlain(fixed);
   const chapters = chapterDieuRanges?.length
@@ -280,7 +296,7 @@ export function importTaxPlainPages({
   const rootHtml =
     chapters.length || phuLuc.length
       ? rootBody
-      : notice + banner + introHtml + plainLawTextToHtml(body);
+      : notice + banner + introHtml + plainLawTextToHtml(body, dieuHtmlOpts);
   writePage(PAGES, {
     id: pathToId(prefix),
     path: prefix,
@@ -295,7 +311,7 @@ export function importTaxPlainPages({
 
   if (!chapters.length && body.trim()) {
     const pPath = `${prefix}noi-dung/`;
-    const html = notice + banner + plainLawTextToHtml(body);
+    const html = notice + banner + plainLawTextToHtml(body, dieuHtmlOpts);
     writePage(PAGES, {
       id: pathToId(pPath),
       path: pPath,
@@ -311,7 +327,7 @@ export function importTaxPlainPages({
 
   for (const ch of chapters) {
     const chPath = `${prefix}${ch.slug}/`;
-    const bodyHtml = banner + plainLawTextToHtml(ch.text);
+    const bodyHtml = banner + plainLawTextToHtml(ch.text, dieuHtmlOpts);
     const p = writePage(PAGES, {
       id: pathToId(chPath),
       path: chPath,

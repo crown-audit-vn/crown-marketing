@@ -99,7 +99,7 @@ const DOCS = [
     section: "luat-gtgt-48",
     title: "Luật Thuế GTGT 48/2024/QH15",
     taxRel: "Thuế GTGT/Luật thuế GTGT 48.2024.docx",
-    format: "docx",
+    format: "plain",
     metadata: { documentNumber: "48/2024/QH15", status: "Còn hiệu lực" },
   },
   {
@@ -107,7 +107,7 @@ const DOCS = [
     section: "luat-gtgt-149",
     title: "Luật 149/2025/QH15 (sửa Luật Thuế GTGT)",
     taxRel: "Thuế GTGT/Luật thuế GTGT 149sửa đổi luật 48.docx",
-    format: "docx",
+    format: "plain",
     metadata: { documentNumber: "149/2025/QH15", status: "Còn hiệu lực" },
   },
   {
@@ -252,7 +252,7 @@ const DOCS = [
     section: "luat-xnk-vbhn",
     title: "Văn bản hợp nhất 96/VBHN-VPQH — Luật Thuế XNK",
     taxRel: "Thuế XNK, TTĐB, TTN/Thuế XNK/96_Luật thuế XK-NK.docx",
-    format: "docx",
+    format: "plain",
     metadata: { documentNumber: "96/VBHN-VPQH", status: "Còn hiệu lực" },
   },
   {
@@ -268,7 +268,7 @@ const DOCS = [
     section: "nd-18-2021",
     title: "Nghị định 18/2021/NĐ-CP (sửa NĐ 134/2016)",
     taxRel: "Thuế XNK, TTĐB, TTN/Thuế XNK/18_2021_ND-CP_386321.docx",
-    format: "docx",
+    format: "plain",
     metadata: { documentNumber: "18/2021/NĐ-CP", status: "Còn hiệu lực" },
   },
   {
@@ -465,7 +465,7 @@ async function main() {
         ...spec,
         expectedDieu: spec.expectedDieu ?? ranged.expectedDieu ?? official.expectedDieu,
         expectedChapters: ranged.chapters ?? official.chapters,
-        expectedPhuLuc: official.phuLuc,
+        expectedPhuLuc: official.phuLuc ?? ranged.phuLuc,
         chapterDieuRanges: ranged.ranges,
       };
       const r = await importLegalDocument(PAGES, manifestSnippet, specWithCounts);

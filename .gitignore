@@ -10,3 +10,4 @@ Thumbs.db
 !.env.example
 
 .secrets/
+data/library/sources/tax-batch-d/bin/
