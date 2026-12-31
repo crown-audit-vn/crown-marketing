@@ -50,6 +50,19 @@ function walkHtml(dir, fn) {
 walkHtml(OUT, (file) => {
   const html = readFileSync(file, "utf8");
   const rel = relative(OUT, file);
+  for (const m of html.matchAll(/<span class="lbl">([^<]*)</g)) {
+    const lbl = m[1];
+    if (lbl.includes("<") || /&lt;a/i.test(lbl)) {
+      errors.push({ path: rel, kind: "tree-label-html-leak", title: lbl.slice(0, 80) });
+      break;
+    }
+  }
+  for (const m of html.matchAll(/\btitle="([^"]*)"/g)) {
+    if (m[1].includes("Điều") && /&lt;a/i.test(m[1])) {
+      errors.push({ path: rel, kind: "tree-title-html-leak", title: m[1].slice(0, 80) });
+      break;
+    }
+  }
   const h1s = [...html.matchAll(/<h1[\s>][\s\S]*?<\/h1>/gi)];
   if (h1s.length !== 1 && rel !== "404.html") {
     errors.push({ path: rel, kind: "h1-count", title: String(h1s.length) });

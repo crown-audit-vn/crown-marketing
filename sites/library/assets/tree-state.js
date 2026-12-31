@@ -106,9 +106,18 @@
     document.documentElement.classList.add("tree-restored");
 
     const port = scrollPort(tree);
+    const hadRatio = saved && typeof saved.scrollRatio === "number" && saved.scrollRatio > 0;
     const hadScroll = saved && typeof saved.scroll === "number" && saved.scroll > 0;
-    if (hadScroll && port) {
-      port.scrollTop = saved.scroll;
+    if (port && (hadRatio || hadScroll)) {
+      const applyScroll = () => {
+        const max = Math.max(0, port.scrollHeight - port.clientHeight);
+        if (hadRatio && max > 0) port.scrollTop = Math.round(saved.scrollRatio * max);
+        else if (hadScroll) port.scrollTop = Math.min(saved.scroll, max);
+      };
+      requestAnimationFrame(() => {
+        applyScroll();
+        requestAnimationFrame(applyScroll);
+      });
     } else {
       scrollCurIfNeeded(tree);
     }
@@ -117,7 +126,10 @@
   function save(tree) {
     if (!tree) return;
     const port = scrollPort(tree);
-    write({ open: collectOpen(tree), scroll: port ? port.scrollTop : 0 });
+    const max = port ? Math.max(0, port.scrollHeight - port.clientHeight) : 0;
+    const scrollTop = port ? port.scrollTop : 0;
+    const scrollRatio = max > 0 ? scrollTop / max : 0;
+    write({ open: collectOpen(tree), scroll: scrollTop, scrollRatio });
   }
 
   function attach(tree) {

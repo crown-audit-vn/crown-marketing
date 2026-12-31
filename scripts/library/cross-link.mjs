@@ -64,7 +64,27 @@ export function buildCrossLinkMaps(pagesByPath) {
     "B09-DN": "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dn/",
   };
 
-  return { accountHref, standardHref, staticPaths, bctcPaths };
+  /** @type {Map<string, Map<string, string>>} */
+  const accountByRegime = new Map();
+  for (const page of pagesByPath.values()) {
+    const acc = page.path.match(/^(\/ke-toan\/che-do-ke-toan\/[^/]+\/)tai-khoan\/(\d{3})\//);
+    if (!acc) continue;
+    if (!accountByRegime.has(acc[1])) accountByRegime.set(acc[1], new Map());
+    accountByRegime.get(acc[1]).set(acc[2], page.path);
+  }
+
+  return { accountHref, accountByRegime, standardHref, staticPaths, bctcPaths };
+}
+
+function resolveAccountHref(code, pagePath, maps, pagesByPath) {
+  const regime = pagePath.match(/^(\/ke-toan\/che-do-ke-toan\/[^/]+\/)/)?.[1];
+  if (regime) {
+    const inRegime = maps.accountByRegime?.get(regime)?.get(code);
+    if (inRegime && pagesByPath.has(inRegime)) return inRegime;
+  }
+  const fallback = maps.accountHref.get(code);
+  if (fallback && pagesByPath.has(fallback)) return fallback;
+  return null;
 }
 
 /**
@@ -72,7 +92,7 @@ export function buildCrossLinkMaps(pagesByPath) {
  * @param {string} pagePath
  * @param {ReturnType<buildCrossLinkMaps>} maps
  */
-export function autoLinkContent(html, pagePath, maps) {
+export function autoLinkContent(html, pagePath, maps, pagesByPath) {
   if (!html?.trim()) return html || "";
   const selfAcc = pagePath.match(/\/tai-khoan\/(\d{3})\//)?.[1] || null;
   const { document } = parseHTML(`<div id="root">${html}</div>`);
@@ -83,16 +103,18 @@ export function autoLinkContent(html, pagePath, maps) {
     {
       re: /\b(Tài khoản)\s+(\d{3})\b/gi,
       link(code, _m, label) {
-        const href = maps.accountHref.get(code);
-        if (!href || code === selfAcc) return null;
+        if (code === selfAcc) return null;
+        const href = resolveAccountHref(code, pagePath, maps, pagesByPath);
+        if (!href) return null;
         return { href, text: `${label} ${code}` };
       },
     },
     {
       re: /\b(TK)\s+(\d{3})\b/g,
       link(code, _m, label) {
-        const href = maps.accountHref.get(code);
-        if (!href || code === selfAcc) return null;
+        if (code === selfAcc) return null;
+        const href = resolveAccountHref(code, pagePath, maps, pagesByPath);
+        if (!href) return null;
         return { href, text: `${label} ${code}` };
       },
     },

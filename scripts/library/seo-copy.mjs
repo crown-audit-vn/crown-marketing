@@ -35,7 +35,13 @@ const ROUTE_DESC = {
   "/kiem-toan/chuan-muc-khac/":
     "Toàn văn các chuẩn mực VSRE, VSAE, VSRS, khuôn khổ về hợp đồng dịch vụ đảm bảo và chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán.",
   "/giao-dich-lien-ket/":
-    "Chuyên mục giao dịch liên kết trên Thư viện kế toán và kiểm toán của Crown.",
+    "Tra cứu Nghị định 255/2026/NĐ-CP và Thông tư 95/2026/TT-BTC về giao dịch liên kết, phụ lục và mẫu tờ khai trên Thư viện Crown.",
+  "/giao-dich-lien-ket/nghi-dinh-thong-tu/":
+    "Danh mục Nghị định 255/2026/NĐ-CP và Thông tư 95/2026/TT-BTC về quản lý thuế và hướng dẫn giao dịch liên kết.",
+  "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/":
+    "Toàn văn Nghị định 255/2026/NĐ-CP quy định về giao dịch liên kết, phụ lục và mẫu tờ khai.",
+  "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/":
+    "Toàn văn Thông tư 95/2026/TT-BTC hướng dẫn giao dịch liên kết, hiệp định thuế và APA.",
   "/dieu-khoan-su-dung/":
     "Điều khoản sử dụng Thư viện Crown: mục đích tra cứu, nguồn nguyên văn pháp luật, giới hạn trách nhiệm và quyền sở hữu trí tuệ.",
   "/chinh-sach-quyen-rieng-tu/":
@@ -175,33 +181,88 @@ function formDisplayName(page, slug) {
   return { code, name };
 }
 
+function gdlkDocMeta(path) {
+  if (path.startsWith("/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/")) {
+    return "Nghị định 255/2026/NĐ-CP";
+  }
+  if (path.startsWith("/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/")) {
+    return "Thông tư 95/2026/TT-BTC";
+  }
+  return null;
+}
+
+/** Short SEO label for accounting regimes (not TT99 hubs). */
+function regimeSeoLabel(page) {
+  const md = page.metadata?.documentNumber;
+  if (md?.match(/^\d+\/\d+\/TT-BTC/)) {
+    return `Thông tư ${md.match(/^(\d+\/\d+)/)[1]}`;
+  }
+  const path = page.path || "";
+  if (path.includes("/tt133-2016/")) return "Thông tư 133/2016";
+  if (path.includes("/tt200-2014/")) return "Thông tư 200/2014";
+  if (path.includes("/tt202-2014/")) return "Thông tư 202/2014";
+  if (path.includes("/tt99-2025/")) return "Thông tư 99";
+  return null;
+}
+
+function regimeSeoFull(page) {
+  const md = page.metadata?.documentNumber;
+  if (md?.includes("/TT-BTC")) return `Thông tư ${md}`;
+  const short = regimeSeoLabel(page);
+  if (!short || short === "Thông tư 99") return TT99;
+  return `${short}/TT-BTC`;
+}
+
 function titleLegal(page) {
   const path = page.path || "";
   const raw = fullName(page);
+  const gdlkDoc = gdlkDocMeta(path);
+  if (gdlkDoc) {
+    const ch = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+)$/i);
+    if (ch) return `${ch[1]} ${gdlkDoc}: ${toSentenceCasePhrase(ch[2])}`;
+    const pl = raw.match(/^(Phụ lục\s+[IVXLC\d]+)(?:\.\s*(.+))?$/i);
+    if (pl) {
+      const tail = pl[2] ? `: ${toSentenceCasePhrase(pl[2])}` : "";
+      return `${pl[1]} ${gdlkDoc}${tail}`;
+    }
+    if (path.match(/\/nd255-2026\/?$/) || path.match(/\/tt95-2026\/?$/)) return raw;
+    return `${gdlkDoc}: ${raw}`;
+  }
+  const regime = regimeSeoLabel(page) || "Thông tư 99";
   if (path.match(/\/tt99-2025\/?$/)) return raw;
   if (path.includes("/phu-luc-4/") && /\/muc-\d+/.test(path)) {
     const mucNum = path.match(/muc-(\d+)/)?.[1] || raw.match(/Mục\s+(\d+)/i)?.[1] || "1";
     const topic = toSentenceCasePhrase(raw.replace(/^Mục\s+\d+\s*[-–—]\s*/i, ""));
-    return `Mục ${mucNum} Phụ lục IV Thông tư 99: ${topic}`;
+    return `Mục ${mucNum} Phụ lục IV ${regime}: ${topic}`;
   }
-  const ch = raw.match(/^(Chương\s+[IVXLC]+)\s*[-–—]\s*(.+)$/i);
+  const lawChuong =
+    /\/(luat-ke-toan|luat-kiem-toan-doc-lap|nd-17-2012)\/chuong-\d+\//.test(path);
+  const chDot = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+?)(?:\s+—\s+|$)/i);
+  if (chDot && lawChuong) {
+    const doc = raw.split(/\s+—\s+/)[1]?.trim();
+    const head = `${chDot[1]}. ${toSentenceCasePhrase(chDot[2].trim())}`;
+    return doc ? `${head} — ${doc}` : head;
+  }
+  const ch = raw.match(/^(Chương\s+[IVXLC]+)\.\s*(.+)$/i) || raw.match(/^(Chương\s+[IVXLC]+)\s*[-–—]\s*(.+)$/i);
   if (ch || path.includes("/chuong-")) {
-    const roman = ch ? ch[1] : raw.split(/\s*[-–—]\s*/)[0];
-    const topic = toSentenceCasePhrase(ch ? ch[2] : raw.replace(/^Chương\s+[IVXLC]+\s*[-–—]?\s*/i, ""));
-    return `${roman} Thông tư 99: ${topic}`;
+    const roman = ch ? ch[1] : raw.split(/\s*[.—–—]\s*/)[0];
+    const topicSource = ch ? ch[2].split(/\s+—\s+/)[0] : raw.replace(/^Chương\s+[IVXLC]+\s*[-–—.]?\s*/i, "");
+    const topic = toSentenceCasePhrase(topicSource);
+    if (ch && String(ch[0]).includes(".")) return `${roman}. ${topic}`;
+    return `${roman} ${regime}: ${topic}`;
   }
   const pl = raw.match(/^(Phụ lục\s+[IVXLC\d]+)\s*[-–—]\s*(.+)$/i) || raw.match(/^(Phụ lục\s+\d+)\s*[-–—]\s*(.+)$/i);
   if (pl || (path.includes("/phu-luc-") && !/\/phu-luc-4\/muc-\d+/.test(path))) {
     const head = pl ? pl[1] : raw.split(/\s*[-–—]\s*/)[0];
     const tail = pl ? pl[2] : raw.replace(/^Phụ lục\s+[^-–—]+\s*[-–—]?\s*/i, "");
-    return `${head} Thông tư 99: ${toSentenceCasePhrase(tail)}`;
+    return `${head} ${regime}: ${toSentenceCasePhrase(tail)}`;
   }
   const muc = raw.match(/^(Mục\s+\d+)\s*[-–—]\s*(.+)$/i);
   if (muc) {
-    return `${muc[1]} Thông tư 99: ${toSentenceCasePhrase(muc[2])}`;
+    return `${muc[1]} ${regime}: ${toSentenceCasePhrase(muc[2])}`;
   }
   if (/\/dieu-\d+/.test(path)) {
-    return raw.includes("Thông tư 99") ? raw : `Thông tư 99 — ${raw}`;
+    return raw.includes(regime) ? raw : `${regime} — ${raw}`;
   }
   return raw;
 }
@@ -234,7 +295,8 @@ function titleAccount(page) {
   const acc = path.match(/tai-khoan\/(\d{3})/)?.[1];
   if (acc) {
     const name = fullName(page).replace(/^Tài khoản\s+\d+\s*[-–:]\s*/i, "");
-    return `Tài khoản ${acc} Thông tư 99: ${name}`;
+    const regime = regimeSeoLabel(page) || "Thông tư 99";
+    return `Tài khoản ${acc} ${regime}: ${name}`;
   }
   return fullName(page);
 }
@@ -297,39 +359,39 @@ function describeStandard(page) {
 
 function describeBctc(page) {
   const headline = titleBctc(page);
-  return metaDescription(
-    `${headline}. Biểu mẫu và hướng dẫn theo Phụ lục IV Thông tư 99/2025/TT-BTC.`
-  );
+  const regime = regimeSeoFull(page);
+  return metaDescription(`${headline}. Biểu mẫu và hướng dẫn theo Phụ lục IV ${regime}.`);
 }
 
 function describeAccount(page) {
   const path = page.path || "";
   const name = fullName(page);
+  const regime = regimeSeoFull(page);
   if (path.includes("/phu-luc-2/nguyen-tac-")) {
-    return metaDescription(`${name}. Nội dung thuộc Phụ lục II Thông tư 99/2025/TT-BTC.`);
+    return metaDescription(`${name}. Nội dung thuộc Phụ lục II ${regime}.`);
   }
   if (path.match(/tai-khoan\/(\d{3})/)) {
     const short = titleAccount(page);
-    return metaDescription(`${short}. Hạch toán và nguyên tắc theo Phụ lục II Thông tư 99/2025/TT-BTC.`);
+    return metaDescription(`${short}. Hạch toán và nguyên tắc theo Phụ lục II ${regime}.`);
   }
-  return metaDescription(`${name}. Hạch toán và nguyên tắc theo Phụ lục II Thông tư 99/2025/TT-BTC.`);
+  return metaDescription(`${name}. Hạch toán và nguyên tắc theo Phụ lục II ${regime}.`);
 }
 
 function describeLegal(page) {
   const path = page.path || "";
   const display = titleLegal(page);
+  const regime = regimeSeoFull(page);
   if (path.match(/\/tt99-2025\/?$/)) {
     return metaDescription(`${display}. Toàn văn theo ${TT99}.`);
   }
-  return metaDescription(`${display}. Toàn văn thuộc Thông tư 99/2025/TT-BTC.`);
+  return metaDescription(`${display}. Toàn văn thuộc ${regime}.`);
 }
 
 function describeBookOrVoucher(page) {
   const headline = titleBookOrVoucher(page);
   const annex = page.docType === "book" ? "Phụ lục III" : "Phụ lục I";
-  return metaDescription(
-    `${headline}. Biểu mẫu và hướng dẫn theo ${annex} Thông tư 99/2025/TT-BTC.`
-  );
+  const regime = regimeSeoFull(page);
+  return metaDescription(`${headline}. Biểu mẫu và hướng dẫn theo ${annex} ${regime}.`);
 }
 
 function describeGlossary(page) {

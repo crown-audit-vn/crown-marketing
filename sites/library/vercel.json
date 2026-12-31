@@ -2,6 +2,28 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "ignoreCommand": "bash ../../scripts/should-build.sh",
+  "redirects": [
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-2/:path*",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-2/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-3/:path*",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-3/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-4/:path*",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-4/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/to-khai/phu-luc-5/:path*",
+      "destination": "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/phu-luc-5/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/assets/:path*",

@@ -1,8 +1,23 @@
 import { esc, escAttr } from "./escape.mjs";
 import { icon } from "./icon.mjs";
 import { compareStatus, loadTt200Level1 } from "./archetype-render.mjs";
+import { dieuHeadingText } from "./gdlk-html.mjs";
 
 const TT99 = "/ke-toan/che-do-ke-toan/tt99-2025/";
+const GDLK_HUB = "/giao-dich-lien-ket/nghi-dinh-thong-tu/";
+const ND255 = "/giao-dich-lien-ket/nghi-dinh-thong-tu/nd255-2026/";
+const TT95_GDLK = "/giao-dich-lien-ket/nghi-dinh-thong-tu/tt95-2026/";
+const LUAT_KT = "/ke-toan/luat-ke-toan/";
+const TT200 = "/ke-toan/che-do-ke-toan/tt200-2014/";
+const TT202 = "/ke-toan/che-do-ke-toan/tt202-2014/";
+const TT133 = "/ke-toan/che-do-ke-toan/tt133-2016/";
+const LUAT_KTDL = "/kiem-toan/luat-kiem-toan-doc-lap/";
+const ND17 = "/kiem-toan/nd-17-2012/";
+const ND90 = "/kiem-toan/nd-90-2025/";
+
+function isGdlkDocPath(path) {
+  return path.startsWith(ND255) || path.startsWith(TT95_GDLK);
+}
 
 const KRESTON_LOAI = [
   "Loại tài khoản tài sản",
@@ -213,6 +228,7 @@ export function treeKind(path) {
     return "standard";
   }
   if (path.startsWith(TT99)) return "doc";
+  if (isGdlkDocPath(path)) return "gdlk-doc";
   return "lib";
 }
 
@@ -223,6 +239,9 @@ export function shellNoRail(path) {
     "/ke-toan/",
     "/kiem-toan/",
     "/giao-dich-lien-ket/",
+    GDLK_HUB,
+    ND255,
+    TT95_GDLK,
     "/ke-toan/che-do-ke-toan/",
     TT99,
     `${TT99}bctc/`,
@@ -261,53 +280,122 @@ export function buildLibraryTree(currentPath) {
   const ttCur = currentPath.startsWith(TT99);
   const ktOpen = currentPath.startsWith("/kiem-toan");
   const gdlkOpen = currentPath.startsWith("/giao-dich-lien-ket");
+  const ltOpen = currentPath.startsWith(LUAT_KT);
+  const ktdlOpen = [LUAT_KTDL, ND17, ND90].some((p) => currentPath.startsWith(p));
   return `<input class="flt" type="search" placeholder="Lọc thư viện… (vd: 99, kiểm toán)" aria-label="Lọc cây thư viện" autocomplete="off" id="treeFilter">
     <div class="tree-actions"><button type="button" data-a="open">Mở tất cả</button><button type="button" data-a="close">Thu gọn</button></div>
     <div class="nodes"><ul>
   <li class="l0${keOpen ? " open acc" : " acc"}" data-branch-id="ke-toan">
     <div class="row">${tw(true, keOpen)}${treeA("/ke-toan/", "Kế toán", { cur: currentPath === "/ke-toan/", title: "Kế toán" })}</div>
     <ul>
-  <li class="l1 soon" data-branch-id="ke-toan-luat"><div class="row">${tw(true, false)}<span class="lbl" title="Sắp có">Luật kế toán</span></div>
-    <ul><li class="l2 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật Kế toán 88/2015/QH13</span></div></li></ul>
+  <li class="l1${ltOpen ? " open" : ""}" data-branch-id="ke-toan-luat"><div class="row">${tw(true, ltOpen)}<span class="lbl" title="Luật kế toán">Luật kế toán</span></div>
+    <ul><li class="l2"><div class="row">${tw(false)}${treeA(LUAT_KT, "Luật Kế toán 88/2015/QH13", { cur: currentPath.startsWith(LUAT_KT), title: "Luật Kế toán 88/2015/QH13 (hợp nhất)" })}</div></li></ul>
   </li>
   <li class="l1${cdOpen ? " open" : ""}" data-branch-id="ke-toan-che-do"><div class="row">${tw(true, cdOpen)}${treeA("/ke-toan/che-do-ke-toan/", "Chế độ kế toán", { cur: currentPath === "/ke-toan/che-do-ke-toan/", title: "Chế độ kế toán" })}</div>
     <ul>
   <li class="l2${cdOpen ? " open" : ""}" data-branch-id="ke-toan-che-do-dn"><div class="row">${tw(true, cdOpen)}<span class="lbl" title="Chế độ kế toán doanh nghiệp">Chế độ kế toán doanh nghiệp</span></div>
     <ul>
   <li class="l3"><div class="row">${tw(false)}${treeA(TT99, "Thông tư 99/2025/TT-BTC", { cur: ttCur, title: "Thông tư 99/2025/TT-BTC" })}</div></li>
-  <li class="l3 soon expired"><div class="row">${tw(false)}<span class="lbl expired" title="Hết hiệu lực">Thông tư 200/2014/TT-BTC</span></div></li>
+  <li class="l3"><div class="row">${tw(false)}${treeA(TT200, "Thông tư 200/2014/TT-BTC", { cur: currentPath.startsWith(TT200), title: "Thông tư 200/2014/TT-BTC (hết hiệu lực)" })}</div></li>
+  <li class="l3"><div class="row">${tw(false)}${treeA(TT202, "Thông tư 202/2014/TT-BTC", { cur: currentPath.startsWith(TT202), title: "Thông tư 202/2014/TT-BTC" })}</div></li>
     </ul></li>
-  <li class="l2 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Chế độ kế toán doanh nghiệp nhỏ và vừa</span></div></li>
+  <li class="l2${currentPath.startsWith(TT133) ? " open" : ""}" data-branch-id="ke-toan-che-do-dnnvv"><div class="row">${tw(true, currentPath.startsWith(TT133))}<span class="lbl" title="Chế độ kế toán doanh nghiệp nhỏ và vừa">Chế độ kế toán doanh nghiệp nhỏ và vừa</span></div>
+    <ul><li class="l3"><div class="row">${tw(false)}${treeA(TT133, "Thông tư 133/2016/TT-BTC", { cur: currentPath.startsWith(TT133), title: "Thông tư 133/2016/TT-BTC" })}</div></li></ul></li>
     </ul></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/ke-toan/chuan-muc-ke-toan/", "Chuẩn mực kế toán (VAS)", { cur: currentPath === "/ke-toan/chuan-muc-ke-toan/", title: "Chuẩn mực kế toán (VAS)" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/ke-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kế toán", { cur: currentPath === "/ke-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kế toán" })}</div></li>
     </ul></li>
   <li class="l0 acc${ktOpen ? " open" : ""}" data-branch-id="kiem-toan"><div class="row">${tw(true, ktOpen)}${treeA("/kiem-toan/", "Kiểm toán", { cur: currentPath === "/kiem-toan/", title: "Kiểm toán" })}</div>
     <ul>
-  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Luật Kiểm toán độc lập</span></div></li>
+  <li class="l1${ktdlOpen ? " open" : ""}" data-branch-id="kiem-toan-luat"><div class="row">${tw(true, ktdlOpen)}<span class="lbl" title="Luật Kiểm toán độc lập và văn bản hướng dẫn">Luật Kiểm toán độc lập</span></div>
+    <ul>
+  <li class="l2"><div class="row">${tw(false)}${treeA(LUAT_KTDL, "Luật Kiểm toán độc lập 67/2011/QH12", { cur: currentPath.startsWith(LUAT_KTDL), title: "Luật Kiểm toán độc lập 67/2011/QH12 (hợp nhất)" })}</div></li>
+  <li class="l2"><div class="row">${tw(false)}${treeA(ND17, "Nghị định 17/2012/NĐ-CP", { cur: currentPath.startsWith(ND17), title: "Nghị định 17/2012/NĐ-CP" })}</div></li>
+  <li class="l2"><div class="row">${tw(false)}${treeA(ND90, "Nghị định 90/2025/NĐ-CP", { cur: currentPath.startsWith(ND90), title: "Nghị định 90/2025/NĐ-CP" })}</div></li>
+    </ul></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-kiem-toan/", "Chuẩn mực kiểm toán (VSA)", { cur: currentPath === "/kiem-toan/chuan-muc-kiem-toan/", title: "Chuẩn mực kiểm toán (VSA)" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/chuan-muc-khac/", "Chuẩn mực khác", { cur: currentPath === "/kiem-toan/chuan-muc-khac/", title: "Chuẩn mực khác" })}</div></li>
   <li class="l1"><div class="row">${tw(false)}${treeA("/kiem-toan/thuat-ngu/", "Thuật ngữ chuẩn mực kiểm toán", { cur: currentPath === "/kiem-toan/thuat-ngu/", title: "Thuật ngữ chuẩn mực kiểm toán" })}</div></li>
     </ul></li>
   <li class="l0 acc${gdlkOpen ? " open" : ""}" data-branch-id="giao-dich-lien-ket"><div class="row">${tw(true, gdlkOpen)}${treeA("/giao-dich-lien-ket/", "Giao dịch liên kết", { cur: currentPath === "/giao-dich-lien-ket/", title: "Giao dịch liên kết" })}</div>
     <ul>
-  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Nghị định, thông tư hướng dẫn</span></div></li>
-  <li class="l1 soon"><div class="row">${tw(false)}<span class="lbl" title="Sắp có">Hồ sơ xác định giá</span></div></li>
+  <li class="l1${currentPath.startsWith(GDLK_HUB) ? " open" : ""}" data-branch-id="gdlk-nd-tt"><div class="row">${tw(true, currentPath.startsWith(GDLK_HUB))}${treeA(GDLK_HUB, "Nghị định & Thông tư", { cur: currentPath === GDLK_HUB, title: "Nghị định và Thông tư giao dịch liên kết" })}</div>
+    <ul>
+  <li class="l2"><div class="row">${tw(false)}${treeA(ND255, "Nghị định 255/2026/NĐ-CP", { cur: currentPath.startsWith(ND255), title: "Nghị định 255/2026/NĐ-CP" })}</div></li>
+  <li class="l2"><div class="row">${tw(false)}${treeA(TT95_GDLK, "Thông tư 95/2026/TT-BTC", { cur: currentPath.startsWith(TT95_GDLK), title: "Thông tư 95/2026/TT-BTC" })}</div></li>
+    </ul></li>
     </ul></li>
 </ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
 }
 
 function dieuLinks(chapterPath, html) {
   const links = [];
-  const re = /<h2[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/gi;
+  const re = /<h[23][^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h[23]>/gi;
   let m;
   while ((m = re.exec(html || ""))) {
     const id = m[1];
-  const text = m[2].replace(/<[^>]+>/g, "").trim();
+    const text = dieuHeadingText(m[2]);
+    if (text.includes("<") || /^&lt;a/i.test(text)) continue;
     if (!id.startsWith("dieu-")) continue;
     links.push({ id, text, href: `${chapterPath}#${id}` });
   }
   return links;
+}
+
+/**
+ * @param {string} currentPath
+ * @param {Map<string, object>} pagesByPath
+ */
+export function buildGdlkDocTree(currentPath, pagesByPath) {
+  const onNd = currentPath.startsWith(ND255);
+  const docRoot = onNd ? ND255 : TT95_GDLK;
+  const docName = onNd ? "Nghị định 255/2026/NĐ-CP" : "Thông tư 95/2026/TT-BTC";
+  const docMeta = onNd ? "Chính phủ · Giao dịch liên kết" : "Bộ Tài chính · Hướng dẫn giao dịch liên kết";
+
+  const order = onNd
+    ? [
+        `${ND255}chuong-1/`,
+        `${ND255}chuong-2/`,
+        `${ND255}chuong-3/`,
+        `${ND255}chuong-4/`,
+        `${ND255}phu-luc-1/`,
+        `${ND255}phu-luc-2/`,
+        `${ND255}phu-luc-3/`,
+        `${ND255}phu-luc-4/`,
+        `${ND255}phu-luc-5/`,
+        `${ND255}to-khai/phu-luc-1/`,
+        `${ND255}to-khai/01-tb-bcln/`,
+      ]
+    : [
+        `${TT95_GDLK}chuong-1/`,
+        `${TT95_GDLK}chuong-2/`,
+        `${TT95_GDLK}chuong-3/`,
+        `${TT95_GDLK}chuong-4/`,
+        `${TT95_GDLK}chuong-5/`,
+        `${TT95_GDLK}phu-luc-1/`,
+      ];
+
+  let chUl = "";
+  for (const chPath of order) {
+    const page = pagesByPath.get(chPath);
+    if (!page) continue;
+    const label = page.title || chPath;
+    const onBranch = currentPath === chPath || currentPath.startsWith(chPath);
+    const open = onBranch && chPath.includes("chuong-");
+    const dieu = chPath.includes("chuong-") ? dieuLinks(chPath, page.contentHtml) : [];
+    let inner = "";
+    for (const d of dieu) {
+      inner += `<li class="l1" data-branch-id="${escAttr(d.id)}"><div class="row">${tw(false)}${treeA(d.href, esc(d.text), { title: d.text })}</div></li>`;
+    }
+    chUl += `<li class="l0${open ? " open acc" : " acc"}" data-branch-id="${escAttr(chPath)}"><div class="row">${tw(dieu.length > 0, open)}${treeA(chPath, esc(label), { cur: currentPath === chPath, title: label })}</div>${inner ? `<ul>${inner}</ul>` : ""}</li>`;
+  }
+
+  return `<a class="back tree-nav" href="${escAttr(GDLK_HUB)}">${icon("i-list")}Nghị định &amp; Thông tư${navGo()}</a>
+    <div class="docname">${esc(docName)}</div>
+    <div class="docmeta">${esc(docMeta)}</div>
+    <input class="flt" type="search" placeholder="Tìm Điều…" aria-label="Tìm Điều trong văn bản" autocomplete="off" id="treeFilter">
+    <ul class="res" hidden></ul>
+    <div class="nodes"><ul>${chUl}</ul><p class="tree-filter-empty" hidden>Không có mục nào khớp.</p></div>`;
 }
 
 /**
@@ -493,17 +581,19 @@ export function buildStandardTree(currentPath, mode) {
 export function buildKrestonSidebar(path, pagesByPath, level1 = []) {
   const kind = treeKind(path);
   const classes = ["tree"];
-  if (kind === "doc") classes.push("doc");
+  if (kind === "doc" || kind === "gdlk-doc") classes.push("doc");
   if (kind === "tk") classes.push("doc", "tk");
   if (kind === "standard") classes.push("doc", "standard-tree");
   let inner = "";
   if (kind === "lib") inner = buildLibraryTree(path);
   else if (kind === "doc") inner = buildTt99DocTree(path, pagesByPath);
+  else if (kind === "gdlk-doc") inner = buildGdlkDocTree(path, pagesByPath);
   else if (kind === "tk") inner = buildAccountTree(path, level1);
   else inner = buildStandardTree(path, kind);
   const labels = {
     lib: "Cây thư viện",
     doc: "Cây văn bản Thông tư 99/2025/TT-BTC",
+    "gdlk-doc": "Cây văn bản giao dịch liên kết",
     tk: "Danh sách tài khoản Phụ lục II",
     standard: "Danh sách chuẩn mực",
   };
