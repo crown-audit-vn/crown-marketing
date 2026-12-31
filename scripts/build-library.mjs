@@ -667,7 +667,7 @@ function main() {
     const label = `Phụ lục ${roman[n]} Nghị định 255/2026/NĐ-CP`;
     const dir = join(OUT, ...`${nd255Base}/to-khai/phu-luc-${n}`.split("/").filter(Boolean));
     mkdirSync(dir, { recursive: true });
-    writeFileSync(join(dir, "index.html"), `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${label} | Crown</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://library.crown.com.vn${to}"><meta http-equiv="refresh" content="0;url=${to}"><script>location.replace(${JSON.stringify(to)})</script></head><body><h1>${label}</h1><p>Trang đã chuyển tới <a href="${to}">${label}</a>.</p></body></html>`);
+    writeFileSync(join(dir, "index.html"), `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${label} | Crown</title><meta name="robots" content="noindex,follow"><meta name="crown-redirect-stub" content="1"><link rel="canonical" href="https://library.crown.com.vn${to}"><meta http-equiv="refresh" content="0;url=${to}"><script>location.replace(${JSON.stringify(to)})</script></head><body><h1>${label}</h1><p>Trang đã chuyển tới <a href="${to}">${label}</a>.</p></body></html>`);
   }
 
   writeFileSync(join(OUT, "vercel.json"), JSON.stringify({

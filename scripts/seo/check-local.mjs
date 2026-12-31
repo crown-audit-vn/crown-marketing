@@ -57,6 +57,8 @@ export function checkLocalSeo(target = "all") {
       else if (name.endsWith(".html")) {
         htmlCount++;
         const text = readFileSync(p, "utf8");
+        // Redirect fallback pages (noindex, canonical to the target) are not real pages.
+        if (text.includes('name="crown-redirect-stub"')) continue;
         const isLibrary404 =
           rel === "sites/library/404.html" || rel === "sites\\library\\404.html";
         const requiredTokens = isLibrary404
