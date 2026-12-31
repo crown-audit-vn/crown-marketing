@@ -1,5 +1,6 @@
 import { join } from "node:path";
 import { existsSync, readFileSync, statSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 
 export const DRIVE_BATCH2 =
   process.env.DRIVE_BATCH2 || "/cursor/stores/bot/drive-batch2";
@@ -45,6 +46,12 @@ export function extractedPlainPath(relUnderTax) {
   return built;
 }
 
+function isUsefulAntiword(text) {
+  const head = text.slice(0, 8000);
+  const dieu = (head.match(/Điều\s+\d+/g) || []).length;
+  return dieu >= 3 || text.replace(/\s/g, "").length > 8000;
+}
+
 function isUsefulExtract(path) {
   try {
     const st = statSync(path);
@@ -66,7 +73,18 @@ function plainFromFile(path) {
   return readFileUtf8(path);
 }
 
+function antiwordText(absDocPath) {
+  if (!existsSync(absDocPath) || !/\.doc$/i.test(absDocPath)) return null;
+  const r = spawnSync("antiword", [absDocPath], { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
+  if (r.status !== 0 || !r.stdout?.trim()) return null;
+  return r.stdout.replace(/\r/g, "");
+}
+
 export function readTaxText(relUnderTax) {
+  const src = resolveTaxSource(relUnderTax);
+  const aw = antiwordText(src);
+  if (aw && isUsefulAntiword(aw)) return { path: `${src} (antiword)`, text: aw };
+
   const base = relUnderTax.replace(/\.(docx?|pdf)$/i, "");
   const parts = relUnderTax.split("/");
   const leaf = parts[parts.length - 1];

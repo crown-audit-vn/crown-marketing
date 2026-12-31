@@ -8,18 +8,13 @@ import {
   pathToId,
   wc,
   writePage,
-  mammothHtml,
   supersededBanner,
   consolidationNotice,
 } from "./legal-import-common.mjs";
-import {
-  plainLawTextToHtml,
-  splitChaptersPlainNormalized,
-  normalizePlainLawText,
-  countArticlesInHtml,
-} from "./legal-plain-text.mjs";
-import { importRegimeFromDocx } from "./import-regime-docx.mjs";
+import { countArticlesInHtml } from "./legal-plain-text.mjs";
 import { drivePath, resolveTaxSource, readTaxText } from "./drive-batch2-path.mjs";
+import { importTaxFromDocx, importTaxPlainPages } from "./tax-legal-import.mjs";
+import { fixTaxOcrPlain, normalizePlainLawText } from "./legal-plain-text.mjs";
 
 /**
  * @typedef {object} LegalDocSpec
@@ -36,7 +31,9 @@ import { drivePath, resolveTaxSource, readTaxText } from "./drive-batch2-path.mj
  * @property {object} [consolidation] { base, baseHref, amending, amendingHref }
  * @property {string} [introHtml] extra html on root only
  * @property {number} [expectedDieu] for verify registration
- * @property {boolean} [extractForms] default true for docx regimes
+ * @property {number} [expectedChapters]
+ * @property {number} [expectedPhuLuc]
+ * @property {{ roman: string, title: string, from: number, to: number }[]} [chapterDieuRanges]
  */
 
 /**
@@ -55,8 +52,10 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
     replacedByLabel,
     consolidation,
     introHtml = "",
-    extractForms = true,
     expectedDieu,
+    expectedChapters,
+    expectedPhuLuc,
+    chapterDieuRanges,
   } = spec;
 
   let filePath;
@@ -74,9 +73,7 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
   const banner = superseded
     ? supersededBanner(replacedBy || "/", replacedByLabel || "văn bản thay thế")
     : "";
-  const notice = consolidation
-    ? consolidationNotice(consolidation)
-    : "";
+  const notice = consolidation ? consolidationNotice(consolidation) : "";
 
   if (format === "docx" && existsSync(filePath) && extname(filePath).toLowerCase() === ".docx") {
     const rootPage = {
@@ -86,8 +83,9 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
         ...(superseded ? { status: "Hết hiệu lực", replacedBy } : {}),
       },
       contentHtml: notice + introHtml,
+      replacedByLabel,
     };
-    await importRegimeFromDocx({
+    const r = await importTaxFromDocx({
       docxFile: filePath,
       prefix,
       section,
@@ -96,102 +94,71 @@ export async function importLegalDocument(PAGES, manifestSnippet, spec) {
       manifestSnippet,
       extraRootHtml: notice + introHtml,
     });
-    registerVerify(section, prefix, expectedDieu, manifestSnippet);
-    return { format: "docx", filePath };
+    registerVerify(section, prefix, expectedDieu, manifestSnippet, expectedChapters ?? r.chapters, expectedPhuLuc ?? r.phuLuc);
+    return { format: "docx", filePath, ...r };
   }
 
   let text;
   if (spec.taxRel) {
-    text = readTaxText(spec.taxRel).text;
+    text = fixTaxOcrPlain(readTaxText(spec.taxRel).text);
   } else if (existsSync(filePath + ".txt")) {
-    text = readFileSync(filePath + ".txt", "utf8");
+    text = fixTaxOcrPlain(readFileSync(filePath + ".txt", "utf8"));
   } else if (existsSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt")) {
-    text = readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8");
+    text = fixTaxOcrPlain(readFileSync(filePath.replace(/\.(docx?|pdf)$/i, "") + ".txt", "utf8"));
   } else if (extname(filePath).toLowerCase() === ".txt") {
-    text = readFileSync(filePath, "utf8");
+    text = fixTaxOcrPlain(readFileSync(filePath, "utf8"));
   } else {
     const tryTxt = spec.taxRel ? readTaxText(spec.taxRel) : null;
-    if (tryTxt) text = tryTxt.text;
+    if (tryTxt) text = fixTaxOcrPlain(tryTxt.text);
     else throw new Error(`No plain text for ${spec.prefix}`);
   }
 
-  const chapters = splitChaptersPlainNormalized(text);
-  const meta = {
-    ...metadata,
-    ...(superseded ? { status: "Hết hiệu lực", replacedBy } : {}),
-  };
-
-  if (!chapters.length) {
-    const html = notice + banner + plainLawTextToHtml(text);
-    writePage(PAGES, {
-      id: pathToId(prefix),
-      path: prefix,
-      section,
-      docType: "legal_full",
-      title,
-      metadata: meta,
-      contentHtml: html,
-      wordCount: wc(html),
-    });
-    manifestSnippet.push({ path: prefix, docType: "legal_full", section });
-    registerVerify(section, prefix, expectedDieu ?? new Set(countArticlesInHtml(html)).size, manifestSnippet);
-    return { format: "plain", chapters: 0 };
-  }
-
-  const firstCh = chapters[0];
-  const rootBody =
-    notice +
-    banner +
-    introHtml +
-    `<p><a href="${prefix}${firstCh.slug}/">Bắt đầu tại ${firstCh.pageTitle.split("\n")[0]} →</a></p>`;
-  writePage(PAGES, {
-    id: pathToId(prefix),
-    path: prefix,
+  const r = importTaxPlainPages({
+    text,
+    prefix,
     section,
-    docType: "legal_full",
     title,
-    metadata: meta,
-    contentHtml: rootBody,
-    wordCount: wc(rootBody),
+    metadata: {
+      ...metadata,
+      ...(superseded ? { status: "Hết hiệu lực", replacedBy } : {}),
+    },
+    PAGES,
+    manifestSnippet,
+    banner,
+    notice,
+    introHtml,
+    superseded,
+    chapterDieuRanges,
   });
-  manifestSnippet.push({ path: prefix, docType: "legal_full", section });
-
-  for (const ch of chapters) {
-    const chPath = `${prefix}${ch.slug}/`;
-    const body = banner + plainLawTextToHtml(ch.text);
-    const p = writePage(PAGES, {
-      id: pathToId(chPath),
-      path: chPath,
-      section,
-      docType: "legal_full",
-      title: `${ch.pageTitle} — ${title.split("—")[0].trim()}`,
-      metadata: superseded ? { status: "Hết hiệu lực", replacedBy } : null,
-      contentHtml: body,
-      wordCount: wc(body),
-    });
-    manifestSnippet.push({ path: chPath, title: p.title, docType: "legal_full" });
-  }
-
-  const allHtml = chapters.map((c) => plainLawTextToHtml(c.text)).join("\n");
-  const dieu = new Set(countArticlesInHtml(allHtml)).size;
-  registerVerify(section, prefix, expectedDieu ?? dieu, manifestSnippet, chapters.length);
-  return { format: "plain", chapters: chapters.length, dieu };
+  registerVerify(
+    section,
+    prefix,
+    expectedDieu ?? r.dieu,
+    manifestSnippet,
+    expectedChapters ?? r.chapters,
+    expectedPhuLuc ?? r.phuLuc
+  );
+  return { format: "plain", ...r };
 }
 
-/** @type {Map<string, { prefix: string, expectedDieu?: number, chapters?: number }>} */
+/** @type {Map<string, { prefix: string, expectedDieu?: number, chapters?: number, phuLuc?: number }>} */
 export const VERIFY_REGISTRY = new Map();
 
-function registerVerify(section, prefix, expectedDieu, _snippet, chapters) {
+function registerVerify(section, prefix, expectedDieu, _snippet, chapters, phuLuc) {
   VERIFY_REGISTRY.set(section, {
     prefix,
     expectedDieu,
     chapters,
+    phuLuc,
   });
 }
 
 export function countDieuInPlain(text) {
-  const n = normalizePlainLawText(text);
-  const ids = new Set();
-  for (const m of n.matchAll(/^Điều\s+(\d+[a-zA-Z]?)\./gm)) ids.add(m[1]);
-  return ids.size;
+  const n = normalizePlainLawText(fixTaxOcrPlain(text));
+  const nums = [...n.matchAll(/^Điều\s+(\d+[a-zA-Z]?)\./gm)].map((m) => parseInt(m[1], 10));
+  if (!nums.length) return 0;
+  const max = Math.max(...nums);
+  const uniq = new Set(nums);
+  if (max <= uniq.size + 3) return max;
+  return uniq.size;
 }

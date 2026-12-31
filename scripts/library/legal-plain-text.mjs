@@ -262,7 +262,7 @@ function stripLeadingChapterHeader(chunk, subtitle) {
 
 /** Split doc.txt with inline CHƯƠNG markers (NĐ 17). */
 export function splitChaptersPlainNormalized(text, chapterHints = ND_17_CHAPTERS) {
-  const normalized = normalizePlainLawText(text);
+  const normalized = normalizePlainLawText(fixTaxOcrPlain(text));
   const leakTitles = collectChapterLeakTitles(chapterHints);
   const parts = normalized.split(/(?=^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\b)/im);
   const chunks = parts.filter((p) => /^(?:CHƯƠNG|Chương)\s+[IVXLCDM]+\b/im.test(p.trim()));
@@ -446,8 +446,30 @@ export function applyAmendmentIndex(html, index, amendingId) {
 }
 
 export function countArticlesInHtml(html) {
-  return [...html.matchAll(/<h2 id="dieu-(\d+)/gi)].map((m) => parseInt(m[1], 10));
+  const ids = new Set();
+  for (const m of html.matchAll(/<h2 id="dieu-(\d+)/gi)) ids.add(parseInt(m[1], 10));
+  if (ids.size) return [...ids];
+  for (const m of html.matchAll(/<strong>\s*Điều\s+(\d+[a-zA-Z]?)\s*\./gi)) ids.add(parseInt(m[1], 10));
+  if (ids.size) return [...ids];
+  for (const m of html.matchAll(/Điều\s+(\d+[a-zA-Z]?)\./g)) ids.add(parseInt(m[1], 10));
+  return [...ids];
 }
+
+/** Common OCR mis-reads on /thue/ content — verify fails if present in HTML. */
+export const TAX_OCR_FAIL_PATTERNS = [
+  /\bthuê\b/i,
+  /\bthué\b/i,
+  /\bkháu\s*trừ\s*thuê/i,
+  /\bcung\s*cáp\b/i,
+  /\bvẻ\s+chứng/i,
+  /\bđói\s+với/i,
+  /\bđiện\s+từ\b/i,
+  /\bthị\s+hành\b/i,
+  /\bviphạm\b/i,
+  /\bPhạm\s+vỉ\b/i,
+  /\btô\s+chức\b/i,
+  /\bbiểu\s+mẫu\s+chứng\s+từ\s+kế\s+toán/i,
+];
 
 export const OCR_GARBAGE_PATTERNS = [
   /CHƯƠNG\s+VỊ/i,
@@ -458,6 +480,79 @@ export const OCR_GARBAGE_PATTERNS = [
   /quy định chỉ tiết/i,
   /OCR từ bản Công báo/i,
 ];
+
+const OCR_CHAPTER_ROMAN_FIX = new Map([
+  ["HI", "III"],
+  ["HII", "III"],
+  ["II1", "III"],
+  ["1II", "III"],
+  ["1V", "IV"],
+  ["V1", "VI"],
+]);
+
+/** Sentence-case phụ lục heading. */
+export function phuLucDisplayLabel(romanOrN, titleRaw) {
+  const r = String(romanOrN).toUpperCase();
+  const topic = vietnameseSentenceCase(titleRaw);
+  return topic ? `Phụ lục ${r} — ${topic}` : `Phụ lục ${r}`;
+}
+
+export function fixTaxOcrPlain(text) {
+  let t = String(text || "");
+  const reps = [
+    [/\bthuê\b/gi, "thuế"],
+    [/\bthué\b/gi, "thuế"],
+    [/\bkháu\b/gi, "khấu"],
+    [/\bcung\s+cáp\b/gi, "cung cấp"],
+    [/\btra\s+cứu\b/gi, "tra cứu"],
+    [/\bvẻ\s+chứng\b/gi, "về chứng"],
+    [/\bđói\s+với\b/gi, "đối với"],
+    [/\bđiện\s+từ\b/gi, "điện tử"],
+    [/\bthị\s+hành\b/gi, "thi hành"],
+    [/\bviphạm\b/gi, "vi phạm"],
+    [/\bPhạm\s+vỉ\b/gi, "Phạm vi"],
+    [/\btô\s+chức\b/gi, "tổ chức"],
+    [/\bchứng\s+từ\s+điện\s+tử\b/gi, "chứng từ điện tử"],
+    [/\b\.\.\s*hành\s+vi\b/gi, ".. hành vi"],
+    [/\bLuậ\s*t\b/g, "Luật"],
+  ];
+  for (const [re, sub] of reps) t = t.replace(re, sub);
+  t = t.replace(/^\s*Chương\s*H\s*$/gim, "Chương II");
+  t = t.replace(/^\s*ChươngH\s*$/gim, "Chương II");
+  t = t.replace(/[\s.`_]+Chương\s+([IVXLCDM]+)\s*[-–—„`"']+/gi, "\nChương $1\n");
+  t = t.replace(/^\s*[\s.`_"'„-]*Chương\s*IV\b[\s.`_"'„-]*/gim, "Chương IV");
+  t = t.replace(
+    /^[\s._\-–—*'"`„]+(Chương\s+)([A-Z]{1,4})\s*[\s._\-–—*'"`„]*$/gim,
+    (_, pre, r) => {
+      const fix = OCR_CHAPTER_ROMAN_FIX.get(r.toUpperCase()) || r.toUpperCase();
+      return `${pre}${fix}`;
+    }
+  );
+  t = t.replace(/^[\s._\-–—*'"`]*Chương\s+([IVXLCDM]+)\s*[\s._\-–—*'"`]*$/gim, "Chương $1");
+  return t;
+}
+
+/** Main body + trailing phụ lục sections from plain text. */
+export function splitPhuLucPlain(text) {
+  const normalized = normalizePlainLawText(fixTaxOcrPlain(text));
+  const idx = normalized.search(/^(?:PHỤ LỤC|Phụ lục)\s+[IVXLCDM\d]+/im);
+  if (idx < 0) return { body: normalized, phuLuc: [] };
+  const body = normalized.slice(0, idx).trim();
+  const tail = normalized.slice(idx);
+  const parts = tail.split(/(?=^(?:PHỤ LỤC|Phụ lục)\s+[IVXLCDM\d]+)/im);
+  const phuLuc = [];
+  for (const chunk of parts) {
+    const m = chunk.trim().match(/^(?:PHỤ LỤC|Phụ lục)\s+([IVXLCDM\d]+)\s*[-–—:.]?\s*(.*)$/im);
+    if (!m) continue;
+    const roman = m[1].toUpperCase();
+    const n = ROMAN[roman.toLowerCase()] || parseInt(roman, 10) || phuLuc.length + 1;
+    let subtitle = (m[2] || "").split("\n")[0].trim();
+    if (!subtitle || subtitle.length < 4) subtitle = extractPlainChapterSubtitle(chunk);
+    const label = phuLucDisplayLabel(roman, subtitle);
+    phuLuc.push({ n, roman, title: label, text: chunk.trim() });
+  }
+  return { body, phuLuc };
+}
 
 export function findOcrGarbage(html) {
   const hits = [];

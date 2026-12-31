@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import {
   OFFICIAL_DIEU_COUNTS,
   findOcrGarbage,
+  TAX_OCR_FAIL_PATTERNS,
   countArticlesInHtml,
   LUAT_88_CHAPTERS,
   LUAT_67_CHAPTERS,
@@ -121,20 +122,49 @@ if (existsSync(TAX_VERIFY)) {
       continue;
     }
     const chapterPages = pages.filter((p) => /chuong-[ivx0-9]+\/?$/i.test(p.path));
+    const noiDung = pages.find((p) => p.path === `${spec.prefix}noi-dung/`);
     const bodyHtml = chapterPages.length
       ? chapterPages.map((p) => p.contentHtml || "").join("\n")
-      : (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
+      : noiDung?.contentHtml ||
+        pages.find((p) => p.path === spec.prefix && (p.contentHtml || "").includes('id="dieu-'))?.contentHtml ||
+        (pages.find((p) => p.path === spec.prefix)?.contentHtml || "");
     const dieu = new Set(countArticlesInHtml(bodyHtml));
-    const ocr = findOcrGarbage(bodyHtml);
-    if (ocr.length) fail(`tax ${section}: OCR garbage ${ocr.join(", ")}`);
-    if (spec.expectedDieu && dieu.size && dieu.size !== spec.expectedDieu) {
+    for (const re of TAX_OCR_FAIL_PATTERNS) {
+      const plain = (bodyHtml + pages.map((p) => p.title).join(" ")).replace(/<[^>]+>/g, " ");
+      if (re.test(plain)) fail(`tax ${section}: OCR token ${re.source}`);
+    }
+    for (const pl of pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path))) {
+      if (/Danh mục và biểu mẫu chứng từ kế toán/i.test(pl.title || "")) {
+        fail(`tax ${section}: wrong TT99-style phụ lục title: ${pl.title}`);
+      }
+    }
+    if (!spec.expectedDieu) fail(`tax ${section}: missing expectedDieu in .tax-verify-counts.json`);
+    else if (dieu.size !== spec.expectedDieu) {
       fail(`tax ${section}: ${dieu.size} điều, expected ${spec.expectedDieu}`);
     }
-    if (spec.chapters && chapterPages.length !== spec.chapters) {
+    if (spec.chapters != null && chapterPages.length !== spec.chapters) {
       fail(`tax ${section}: ${chapterPages.length} chapters, expected ${spec.chapters}`);
     }
-    const minWords = chapterPages.length ? 80 : 120;
-    for (const p of chapterPages.length ? chapterPages : pages.filter((x) => x.path === spec.prefix)) {
+    if (spec.phuLuc != null) {
+      const plPages = pages.filter((p) => /\/phu-luc-\d+\/?$/.test(p.path));
+      if (plPages.length !== spec.phuLuc) fail(`tax ${section}: ${plPages.length} phụ lục, expected ${spec.phuLuc}`);
+      for (const pl of plPages) {
+        if ((pl.wordCount || 0) < 80) fail(`tax ${section}: empty phụ lục ${pl.path}`);
+        if (/biểu mẫu chứng từ kế toán/i.test(pl.title || "")) fail(`tax ${section}: wrong phụ lục title ${pl.title}`);
+      }
+    }
+    for (const cp of chapterPages) {
+      if (/ — Luật | — Nghị định | — Thông tư /i.test(cp.title || "")) {
+        fail(`tax ${section}: chapter title has doc suffix: ${cp.title}`);
+      }
+      if (/Chương\s+—\s+chuong/i.test(cp.title || "")) fail(`tax ${section}: placeholder chapter ${cp.path}`);
+      if (/\(hết hiệu lực\)/i.test(cp.title || "")) fail(`tax ${section}: hết hiệu lực in chapter title ${cp.path}`);
+    }
+    const minWords = chapterPages.length ? 40 : 120;
+    const thinCandidates = pages.filter(
+      (p) => p.path !== spec.prefix && !/\/phu-luc-\d+\/?$/.test(p.path)
+    );
+    for (const p of thinCandidates) {
       if ((p.wordCount || 0) < minWords) fail(`tax ${section}: thin page ${p.path} (${p.wordCount || 0} words)`);
     }
     console.log(

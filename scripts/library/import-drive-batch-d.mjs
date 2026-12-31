@@ -6,12 +6,19 @@ import { mkdirSync, writeFileSync, readdirSync, unlinkSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { importLegalDocument, countDieuInPlain, VERIFY_REGISTRY } from "./import-legal-document.mjs";
 import { readTaxText } from "./drive-batch2-path.mjs";
-import { writePage, pathToId, wc } from "./legal-import-common.mjs";
+import { writePage, pathToId, wc, esc } from "./legal-import-common.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, "..", "..");
+const OFFICIAL = JSON.parse(
+  readFileSync(join(root, "data/library/tax-official-counts.json"), "utf8")
+);
+const CHAPTER_DIEU_SPECS = JSON.parse(
+  readFileSync(join(root, "data/library/tax-chapter-dieu-specs.json"), "utf8")
+);
 const PAGES = join(root, "data", "library", "pages");
 const SNIPPET = join(root, "data", "library", ".drive-batch-d-snippet.json");
 const VERIFY_EXTRA = join(root, "data", "library", ".tax-verify-counts.json");
@@ -353,22 +360,80 @@ async function main() {
       path: "/thue/",
       id: "thue",
       title: "Thuế",
-      html: `<section class="crown-block"><p>Văn bản quy phạm về thuế: quản lý thuế, GTGT, TNCN, TNDN, XNK, TTĐB, tài nguyên, hóa đơn điện tử.</p></section>`,
+      blurb:
+        "Tra cứu Luật, Nghị định, Thông tư và văn bản hợp nhất về quản lý thuế, các sắc thuế, hóa đơn điện tử và tài nguyên — bản toàn văn có điều hướng chương, điều, phụ lục.",
     },
-    { path: "/thue/quan-ly-thue/", title: "Quản lý thuế", parent: "/thue/" },
-    { path: "/thue/hoa-don-dien-tu/", title: "Hóa đơn, chứng từ điện tử", parent: "/thue/" },
-    { path: "/thue/thue-gtgt/", title: "Thuế GTGT", parent: "/thue/" },
-    { path: "/thue/thue-tncn/", title: "Thuế TNCN", parent: "/thue/" },
-    { path: "/thue/thue-tndn/", title: "Thuế TNDN", parent: "/thue/" },
-    { path: "/thue/thue-xnk/", title: "Thuế XNK", parent: "/thue/" },
-    { path: "/thue/thue-ttdb/", title: "Thuế tiêu thụ đặc biệt", parent: "/thue/" },
-    { path: "/thue/thue-tai-nguyen/", title: "Thuế tài nguyên", parent: "/thue/" },
+    {
+      path: "/thue/quan-ly-thue/",
+      title: "Quản lý thuế",
+      blurb: "Luật Quản lý thuế và các văn bản hướng dẫn thi hành, quy định chi tiết về quản lý, khai thuế và cơ quan quản lý thuế.",
+    },
+    {
+      path: "/thue/hoa-don-dien-tu/",
+      title: "Hóa đơn, chứng từ điện tử",
+      blurb: "Nghị định và Thông tư về hóa đơn, chứng từ điện tử, xử phạt vi phạm và kỹ thuật hóa đơn.",
+    },
+    {
+      path: "/thue/thue-gtgt/",
+      title: "Thuế GTGT",
+      blurb: "Luật Thuế giá trị gia tăng, văn bản sửa đổi, nghị định chi tiết và các chính sách giảm thuế GTGT.",
+    },
+    {
+      path: "/thue/thue-tncn/",
+      title: "Thuế TNCN",
+      blurb: "Luật Thuế thu nhập cá nhân hiện hành, văn bản chi tiết và các văn bản lịch sử (đã hết hiệu lực).",
+    },
+    {
+      path: "/thue/thue-tndn/",
+      title: "Thuế TNDN",
+      blurb: "Luật Thuế thu nhập doanh nghiệp, nghị định và thông tư hướng dẫn, nghị quyết giảm thuế.",
+    },
+    {
+      path: "/thue/thue-xnk/",
+      title: "Thuế XNK",
+      blurb: "Luật Thuế xuất khẩu, nhập khẩu, biểu thuế ưu đãi và các nghị định sửa đổi biểu thuế.",
+    },
+    {
+      path: "/thue/thue-ttdb/",
+      title: "Thuế tiêu thụ đặc biệt",
+      blurb: "Luật Thuế TTĐB (văn bản hợp nhất), nghị định chi tiết và nghị quyết về thuế xăng.",
+    },
+    {
+      path: "/thue/thue-tai-nguyen/",
+      title: "Thuế tài nguyên",
+      blurb: "Văn bản hợp nhất thông tư thuế tài nguyên và thông tư sửa đổi liên quan.",
+    },
   ];
 
+  const hubDocs = (hubPath) =>
+    DOCS.filter((d) => d.prefix.startsWith(hubPath) && d.prefix !== hubPath).map((d) => {
+      const o = OFFICIAL[d.section] || {};
+      const md = d.metadata || {};
+      return {
+        href: d.prefix,
+        number: md.documentNumber || "",
+        name: d.title.replace(/\s*\(.*\)\s*$/, "").trim(),
+        status: md.status || "Còn hiệu lực",
+        issued: md.issuedDate || "",
+        dieu: o.expectedDieu,
+      };
+    });
+
+  function hubHtml(h) {
+    if (h.html) return h.html;
+    const docs = hubDocs(h.path);
+    const intro = `<p>${esc(h.blurb || `Tuyển tập văn bản quy phạm pháp luật về ${h.title.toLowerCase()} trên cổng thư viện Crown.`)}</p>`;
+    const rows = docs
+      .map(
+        (d) =>
+          `<tr><td><a href="${esc(d.href)}">${esc(d.number)}</a></td><td><a href="${esc(d.href)}">${esc(d.name)}</a></td><td>${esc(d.issued)}</td><td>${esc(d.status)}</td></tr>`
+      )
+      .join("");
+    return `<section class="crown-block">${intro}<table class="legal-index"><thead><tr><th>Số hiệu</th><th>Tên văn bản</th><th>Ngày ban hành</th><th>Hiệu lực</th></tr></thead><tbody>${rows}</tbody></table></section>`;
+  }
+
   for (const h of hubs) {
-    const body =
-      h.html ||
-      `<section class="crown-block"><p>Danh mục văn bản — ${h.title}.</p></section>`;
+    const body = hubHtml(h);
     writePage(PAGES, {
       id: pathToId(h.path),
       path: h.path,
@@ -394,7 +459,16 @@ async function main() {
   let importFailures = 0;
   for (const spec of DOCS) {
     try {
-      const r = await importLegalDocument(PAGES, manifestSnippet, spec);
+      const official = OFFICIAL[spec.section] || {};
+      const ranged = CHAPTER_DIEU_SPECS[spec.section] || {};
+      const specWithCounts = {
+        ...spec,
+        expectedDieu: spec.expectedDieu ?? ranged.expectedDieu ?? official.expectedDieu,
+        expectedChapters: ranged.chapters ?? official.chapters,
+        expectedPhuLuc: official.phuLuc,
+        chapterDieuRanges: ranged.ranges,
+      };
+      const r = await importLegalDocument(PAGES, manifestSnippet, specWithCounts);
       let expected = spec.expectedDieu;
       if (expected == null && spec.taxRel) {
         try {
@@ -423,7 +497,7 @@ async function main() {
 
   const verifyCounts = {};
   for (const [section, v] of VERIFY_REGISTRY) {
-    verifyCounts[section] = v;
+    verifyCounts[section] = { ...OFFICIAL[section], ...v };
   }
   writeFileSync(VERIFY_EXTRA, JSON.stringify(verifyCounts, null, 2) + "\n");
   writeFileSync(SNIPPET, JSON.stringify(manifestSnippet, null, 2) + "\n");

@@ -1,0 +1,40 @@
+{
+  "nd-252-2026": {
+    "expectedDieu": 75,
+    "chapters": 7,
+    "ranges": [
+      { "roman": "I", "title": "Quy định chung", "from": 1, "to": 5 },
+      { "roman": "II", "title": "Các chức năng quản lý thuế", "from": 6, "to": 39 },
+      {
+        "roman": "III",
+        "title": "Khai và nộp thuế, khoản thu khác đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác",
+        "from": 40,
+        "to": 46
+      },
+      {
+        "roman": "IV",
+        "title": "Hợp tác quốc tế về thuế; chế độ ưu tiên cho người nộp thuế; ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế",
+        "from": 47,
+        "to": 56
+      },
+      {
+        "roman": "V",
+        "title": "Quyền, nghĩa vụ, nhiệm vụ, quyền hạn của các bên liên quan trong quản lý thuế",
+        "from": 57,
+        "to": 64
+      },
+      { "roman": "VI", "title": "Cưỡng chế thi hành quyết định hành chính về quản lý thuế", "from": 65, "to": 73 },
+      { "roman": "VII", "title": "Điều khoản thi hành", "from": 74, "to": 76 }
+    ]
+  },
+  "nd-125-2020": {
+    "expectedDieu": 35,
+    "chapters": 4,
+    "ranges": [
+      { "roman": "I", "title": "Quy định chung", "from": 1, "to": 2 },
+      { "roman": "II", "title": "Hành vi vi phạm về hóa đơn bị xử phạt", "from": 3, "to": 19 },
+      { "roman": "III", "title": "Hành vi vi phạm về chứng từ bị xử phạt", "from": 20, "to": 30 },
+      { "roman": "IV", "title": "Điều khoản thi hành", "from": 31, "to": 36 }
+    ]
+  }
+}

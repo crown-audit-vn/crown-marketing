@@ -2,10 +2,10 @@
  "site": "library.crown.com.vn",
  "language": "vi",
  "description": "Clean dataset of official Vietnamese accounting and auditing legal texts (Thông tư 99/2025/TT-BTC, VAS, VSA and related standards, official glossary definitions) with cross-links, BCTC line-item guidance mappings, glossary term references and anchors.",
- "pageCount": 754,
+ "pageCount": 752,
  "countsByDocType": {
   "crown_original": 23,
-  "legal_full": 231,
+  "legal_full": 229,
   "bctc": 17,
   "voucher": 101,
   "account": 205,
@@ -91,6 +91,11 @@
    "root": "/ke-toan/che-do-ke-toan/tt202-2014/"
   },
   {
+   "id": "hoa-don-dien-tu",
+   "title": "Hóa đơn điện tử",
+   "root": "/thue/hoa-don-dien-tu/"
+  },
+  {
    "id": "thue",
    "title": "Thuế",
    "root": "/thue/"
@@ -99,11 +104,6 @@
    "id": "quan-ly-thue",
    "title": "Quản lý thuế",
    "root": "/thue/quan-ly-thue/"
-  },
-  {
-   "id": "hoa-don-dien-tu",
-   "title": "Hóa đơn điện tử",
-   "root": "/thue/hoa-don-dien-tu/"
   },
   {
    "id": "thue-gtgt",
@@ -2562,47 +2562,42 @@
         "children": [
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-1/",
-          "title": "Chương I. Quy định chung — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương I. Quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-2/",
-          "title": "Chương II. Các chức năng quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương II. Các chức năng quản lý thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-3/",
-          "title": "Chương III. Hóa đơn điện tử, chứng từ điện tử — Luật Quản lý thuế 108/2025/QH15",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/quan-ly-thue/luat-108-2025/chuong-4/",
-          "title": "Chương IV. Hợp tác quốc tế về thuế, quản lý thuế quốc tế — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương III. Hóa đơn điện tử, chứng từ điện tử",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-5/",
-          "title": "Chương V. Quản lý rủi ro, quản lý tuân thủ, ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương V. Quản lý rủi ro, quản lý tuân thủ, ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-6/",
-          "title": "Chương VI. Quyền, nghĩa vụ; nhiệm vụ, quyền hạn của bên liên quan trong quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương VI. Quyền, nghĩa vụ; nhiệm vụ, quyền hạn của bên liên quan trong quản lý thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-7/",
-          "title": "Chương VII. Khiếu nại, tố cáo, giải quyết tranh chấp — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương VII. Khiếu nại, tố cáo, giải quyết tranh chấp",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-8/",
-          "title": "Chương VIII. Xử lý vi phạm hành chính về quản lý thuế và cưỡng chế thi hành quyết định hành chính về quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương VIII. Xử lý vi phạm hành chính về quản lý thuế và cưỡng chế thi hành quyết định hành chính về quản lý thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/luat-108-2025/chuong-9/",
-          "title": "Chương IX. Điều khoản thi hành — Luật Quản lý thuế 108/2025/QH15",
+          "title": "Chương IX. Điều khoản thi hành",
           "docType": "legal_full"
          }
         ]
@@ -2614,7 +2609,37 @@
         "children": [
          {
           "path": "/thue/quan-ly-thue/nd-252-2026/chuong-1/",
-          "title": "Chương I. Quy định chung — Nghị định 252/2026/NĐ-CP",
+          "title": "Chương I. Quy định chung",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/quan-ly-thue/nd-252-2026/chuong-2/",
+          "title": "Chương II. Các chức năng quản lý thuế",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/quan-ly-thue/nd-252-2026/chuong-3/",
+          "title": "Chương III. Khai và nộp thuế, khoản thu khác đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/quan-ly-thue/nd-252-2026/chuong-4/",
+          "title": "Chương IV. Hợp tác quốc tế về thuế; chế độ ưu tiên cho người nộp thuế; ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/quan-ly-thue/nd-252-2026/chuong-5/",
+          "title": "Chương V. Quyền, nghĩa vụ, nhiệm vụ, quyền hạn của các bên liên quan trong quản lý thuế",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/quan-ly-thue/nd-252-2026/chuong-6/",
+          "title": "Chương VI. Cưỡng chế thi hành quyết định hành chính về quản lý thuế",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/quan-ly-thue/nd-252-2026/chuong-7/",
+          "title": "Chương VII. Điều khoản thi hành",
           "docType": "legal_full"
          }
         ]
@@ -2626,52 +2651,47 @@
         "children": [
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-1/",
-          "title": "Chương I. Những quy định chung — Thông tư 89/2026/TT-BTC",
+          "title": "Chương I. Những quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-10/",
-          "title": "Chương X. Điều khoản thi hành — Thông tư 89/2026/TT-BTC",
+          "title": "Chương X. Điều khoản thi hành",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-2/",
-          "title": "Chương II. Giao dịch điện tử trong quản lý thuế — Thông tư 89/2026/TT-BTC",
+          "title": "Chương II. Giao dịch điện tử trong quản lý thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-3/",
-          "title": "Chương III. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; phân bổ thuế, khoản thu khác — Thông tư 89/2026/TT-BTC",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/quan-ly-thue/tt-89-2026/chuong-4/",
-          "title": "Chương IV. Nộp thuế, khoản thu khác; gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt; xử lý tiền thuế, tiền chậm nộp, tiền phạt — Thông tư 89/2026/TT-BTC",
+          "title": "Chương III. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; phân bổ thuế, khoản thu khác",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-5/",
-          "title": "Chương V. Thủ tục hoàn thuế — Thông tư 89/2026/TT-BTC",
+          "title": "Chương V. Thủ tục hoàn thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-6/",
-          "title": "Chương VI. Miễn thuế, giảm thuế; nộp dần tiền thuế nợ; khoanh tiền thuế nợ; xóa tiền thuế nợ — Thông tư 89/2026/TT-BTC",
+          "title": "Chương VI. Miễn thuế, giảm thuế; nộp dần tiền thuế nợ; khoanh tiền thuế nợ; xóa tiền thuế nợ",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-7/",
-          "title": "Chương VII. Kiểm tra thuế; kiểm tra, giám sát việc thực hiện pháp luật về thuế, phí, lệ phí — Thông tư 89/2026/TT-BTC",
+          "title": "Chương VII. Kiểm tra thuế; kiểm tra, giám sát việc thực hiện pháp luật về thuế, phí, lệ phí",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-8/",
-          "title": "Chương VIII. Kết nối trao đổi thông tin, dữ liệu giữa cơ quan thuế với các cơ quan quản lý nhà nước có thẩm quyền, tổ chức, cá nhân trong tiếp nhận và giải quyết thủ tục hành chính thuế cho người nộp thuế bằng phương thức điện tử — Thông tư 89/2026/TT-BTC",
+          "title": "Chương VIII. Kết nối trao đổi thông tin, dữ liệu giữa cơ quan thuế với các cơ quan quản lý nhà nước có thẩm quyền, tổ chức, cá nhân trong tiếp nhận và giải quyết thủ tục hành chính thuế cho người nộp thuế bằng phương thức điện tử",
           "docType": "legal_full"
          },
          {
           "path": "/thue/quan-ly-thue/tt-89-2026/chuong-9/",
-          "title": "Chương IX. Một số vấn đề khác — Thông tư 89/2026/TT-BTC",
+          "title": "Chương IX. Một số vấn đề khác",
           "docType": "legal_full"
          }
         ]
@@ -2689,8 +2709,23 @@
         "docType": "legal_full",
         "children": [
          {
+          "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-1/",
+          "title": "Chương I. Quy định chung",
+          "docType": "legal_full"
+         },
+         {
           "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-2/",
-          "title": "Chương II. .. hành vi viphạm hành chính về hóa đơn, hình thức xử phạt và biện pháp khác phục hậu quả — Nghị định 125/2020/NĐ-CP (xử phạt thuế, hóa đơn)",
+          "title": "Chương II. Hành vi vi phạm về hóa đơn bị xử phạt",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-3/",
+          "title": "Chương III. Hành vi vi phạm về chứng từ bị xử phạt",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-4/",
+          "title": "Chương IV. Điều khoản thi hành",
           "docType": "legal_full"
          }
         ]
@@ -2702,13 +2737,30 @@
         "children": [
          {
           "path": "/thue/hoa-don-dien-tu/nd-254-2026/chuong-2/",
-          "title": "Chương II. Quy định đói với hóa đơn điện từ — Nghị định 254/2026/NĐ-CP (hóa đơn, chứng từ điện tử)",
+          "title": "Chương II. Quy định đói với hóa đơn điện từ",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/hoa-don-dien-tu/nd-254-2026/chuong-3/",
+          "title": "Chương III. Quy định về chứng từ điện tử",
           "docType": "legal_full"
          }
         ]
        },
        {
         "path": "/thue/hoa-don-dien-tu/nd-310-2025/",
+        "title": "Nghị định 310/2025/NĐ-CP (sửa NĐ 125/2020)",
+        "docType": "legal_full",
+        "children": [
+         {
+          "path": "/thue/hoa-don-dien-tu/nd-310-2025/phu-luc-1/",
+          "title": "Phụ lục M — Ột số biểu mẫu sử dụng trong xử phạt vi phạm hành chính về thuế, hóa đơn ban hành kèm theo nghị định số 125/2020/nđ-cp. mẫu biên bản và mẫu quyết định sử dụng trong xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn thực hiện theo quy định của nghị định quy định chỉ tiết một số điều và biện pháp thi hành luật xử lý vi phạm hành chính. tại biên bản vi phạm hành chính, quyêt định xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn người có thẩm quyền xử phạt bổ sung thông tin mã số thuế của người nộp thuế vi phạm và thể hiện đầy đủ nội dung các biện pháp khắc phục hậu quả được áp dụng.",
+          "docType": "legal_full"
+         }
+        ]
+       },
+       {
+        "path": "/thue/hoa-don-dien-tu/nd-310-2025/noi-dung/",
         "title": "Nghị định 310/2025/NĐ-CP (sửa NĐ 125/2020)",
         "docType": "legal_full",
         "children": []
@@ -2720,22 +2772,22 @@
         "children": [
          {
           "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-2/",
-          "title": "Chương II. Quy định vẻ chứng từ điện tử — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
+          "title": "Chương II. Quy định về chứng từ điện tử",
           "docType": "legal_full"
          },
          {
           "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-2/",
-          "title": "Chương II. Quy định vẻ chứng từ điện tử — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-4/",
-          "title": "Chương IV. 'tra cứu, cung cáp, sử dụng thông tin hóa đơn điện tử — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
+          "title": "Chương II. Quy định về chứng từ điện tử",
           "docType": "legal_full"
          },
          {
           "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-5/",
-          "title": "Chương V. Điều khoản thị hành — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
+          "title": "Chương V. Điều khoản thi hành",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-4/",
+          "title": "Phụ lục IV — Các màu thông báo của cơ quan thuế (kèm theo thông tr số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính) thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng 01/tb-tnđt | ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử> thông báo về việc tiếp nhận và kết quả xử lý về việc hóa đơn 01/tb-ssđt í gien từ/chứng từ điện từ đã lập sai 01/tb-nsd. | thông báo về việc ngừng sử dụng hóa đơn 01/tb-sd _ | thông báo về việc tiếp tục sử dụng hóa đơn điện tử thông báo về việc sử dụng hóa đơn điện tử có mã của cơ 01/tb-sdp§ quan thuế theo từng lần phát sinh 01/tb-rsđt | thông báo về hóa đơn điện tử cần rà soát thông báo về việc hết thời gian sử dụng hóa đơn điện tử có mã của cơ quan thuế miễn phí dịch vụ thông qua hệ thống thông tin quản lý thuế/hoặc tổ chức cung cắp dịch vụ về hóa 01/tb-ktt. | đơn điện từ được cục thuế ủy thác; không thuộc trường hợp sử dụng bóa đơn điện tử không có mã của cơ quan thuế/ không đáp ứng điều kiện sử dụng hóa đơn điện tử có mã của cơ quan thuế khởi tạo từ máy tính tiền : thông báo về việc chấp nhận/không chấp nhận đăng ký/thay 01/tb-đkđt | đồi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử 01/t9-bstt- | thông báo về việe giả trình, bổ sung thông tỉ, ài liệu 01/tb-ktdl | thông báo về việc kết quả kiểm tra dữ liệu hóa đơn điện tử 01/cctt-te | thông báo về việc tiếp nhận và kết quả xử lý về việc đăng, ký mới hoặc bổ sung nội dung cung cấp thông tin/tài khoản truy cập hệ thống thông tỉn quản lý thuế __ (kèm theo thông tư số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính | tên cơ quan thuê cộng hòa xã hội chủ nghĩa việt nam f cáp trên. độc lập - tự đo - hạnh phúc tên cơ quan ban hành _—_—_ văn bản số:...../tb-hđctđt ...-„ ñgầy ... thắng ... năm ...... thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng ký/thay đổi thông tin sử: dụng hóa đơn điện tử/chứng từ điện tử> kính gửi: l tên người nộp thuế: ...> <mã số thuế của nnt:....> : <trường hợp 1: trường hợp tiếp nhận tờ khai đăng ký sử dụng hóa đơn điện tửbiên lai điện tử/chứng từ điện tử >",
           "docType": "legal_full"
          }
         ]
@@ -2751,13 +2803,13 @@
         "path": "/thue/thue-gtgt/luat-149-2025/",
         "title": "Luật 149/2025/QH15 (sửa Luật Thuế GTGT)",
         "docType": "legal_full",
-        "children": [
-         {
-          "path": "/thue/thue-gtgt/luat-149-2025/chuong-1/",
-          "title": "Chương — chuong-1",
-          "docType": "legal_full"
-         }
-        ]
+        "children": []
+       },
+       {
+        "path": "/thue/thue-gtgt/luat-149-2025/noi-dung/",
+        "title": "Luật 149/2025/QH15 (sửa Luật Thuế GTGT)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/thue/thue-gtgt/luat-48-2024/",
@@ -2776,12 +2828,12 @@
          },
          {
           "path": "/thue/thue-gtgt/luat-48-2024/chuong-3/",
-          "title": "Chương III",
+          "title": "Chương I. Ii",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/luat-48-2024/chuong-4/",
-          "title": "Chương IV",
+          "title": "Chương IV. Điều khoản thi hành",
           "docType": "legal_full"
          }
         ]
@@ -2793,22 +2845,22 @@
         "children": [
          {
           "path": "/thue/thue-gtgt/nd-117-2025/chuong-1/",
-          "title": "Chương I. Quy định chung",
+          "title": "Chương I",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-117-2025/chuong-2/",
-          "title": "Chương II. Phạm vi trách nhiệm, cách thức khấu trừ, nộp thuế thay, kê khai số thuế đã khấu trừ của tổ chức quản lý nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộp thuế thay",
+          "title": "Chương II",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-117-2025/chuong-3/",
-          "title": "Chương III. Hồ sơ, thủ tục khai thuế, nộp thuế và hoàn thuế của các hộ, cá nhân có hoạt động kinh doanh trên nền tảng thương mại điện tử",
+          "title": "Chương I. Ii",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-117-2025/chuong-4/",
-          "title": "Chương IV. Tổ chức thực hiện và điều khoản thi hành",
+          "title": "Chương IV",
           "docType": "legal_full"
          }
         ]
@@ -2820,31 +2872,33 @@
         "children": []
        },
        {
+        "path": "/thue/thue-gtgt/nd-144-2026/noi-dung/",
+        "title": "Nghị định 144/2026/NĐ-CP (sửa NĐ 181/2025)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-gtgt/nd-174-2025/",
         "title": "Nghị định 174/2025/NĐ-CP (giảm thuế GTGT theo NQ 204/2025)",
         "docType": "legal_full",
         "children": [
          {
-          "path": "/thue/thue-gtgt/nd-174-2025/chuong-1/",
-          "title": "Chương — chuong-1",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-gtgt/nd-174-2025/phu-luc-1/",
-          "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
-          "docType": "legal_full"
-         },
-         {
           "path": "/thue/thue-gtgt/nd-174-2025/phu-luc-2/",
-          "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+          "title": "Phụ lục II",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-174-2025/phu-luc-3/",
-          "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+          "title": "Phụ lục III",
           "docType": "legal_full"
          }
         ]
+       },
+       {
+        "path": "/thue/thue-gtgt/nd-174-2025/noi-dung/",
+        "title": "Nghị định 174/2025/NĐ-CP (giảm thuế GTGT theo NQ 204/2025)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/thue/thue-gtgt/nd-181-2025/",
@@ -2853,22 +2907,27 @@
         "children": [
          {
           "path": "/thue/thue-gtgt/nd-181-2025/chuong-1/",
-          "title": "Chương I. Những quy định chung — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+          "title": "Chương I. Những quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-181-2025/chuong-2/",
-          "title": "Chương II. Căn cứ và phương pháp tính thuế — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+          "title": "Chương II. Căn cứ và phương pháp tính thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-181-2025/chuong-3/",
-          "title": "Chương III. Khấu trừ, hoàn thuế — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+          "title": "Chương III. Khấu trừ, hoàn thuế",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-gtgt/nd-181-2025/chuong-4/",
-          "title": "Chương IV. Điều khoản thi hành — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+          "title": "Chương IV",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-5/",
+          "title": "Phụ lục V — Xác định tỷ trọng trị giá tài nguyên, khoáng sản và chi phí năng lượng trên giá thành sản phẩm (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) sản phẩm xuất khẩu là hàng hóa được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng trị giá tài nguyên, khoáng sản cộng với chi phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên.",
           "docType": "legal_full"
          }
         ]
@@ -2880,7 +2939,19 @@
         "children": []
        },
        {
+        "path": "/thue/thue-gtgt/nd-359-2025/noi-dung/",
+        "title": "Nghị định 359/2025/NĐ-CP (sửa NĐ 181/2025)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-gtgt/tt-69-2025/",
+        "title": "Thông tư 69/2025/TT-BTC (hướng dẫn Luật Thuế GTGT)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
+        "path": "/thue/thue-gtgt/tt-69-2025/noi-dung/",
         "title": "Thông tư 69/2025/TT-BTC (hướng dẫn Luật Thuế GTGT)",
         "docType": "legal_full",
         "children": []
@@ -2896,28 +2967,13 @@
         "path": "/thue/thue-tncn/luat-04-2007/",
         "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
         "docType": "legal_full",
-        "children": [
-         {
-          "path": "/thue/thue-tncn/luat-04-2007/chuong-1/",
-          "title": "Chương 1: (hết hiệu lực)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/luat-04-2007/chuong-2/",
-          "title": "Chương 2: (hết hiệu lực)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/luat-04-2007/chuong-3/",
-          "title": "Chương 3: (hết hiệu lực)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/luat-04-2007/chuong-4/",
-          "title": "Chương 4: (hết hiệu lực)",
-          "docType": "legal_full"
-         }
-        ]
+        "children": []
+       },
+       {
+        "path": "/thue/thue-tncn/luat-04-2007/noi-dung/",
+        "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/thue/thue-tncn/luat-109-2025/",
@@ -2926,22 +2982,22 @@
         "children": [
          {
           "path": "/thue/thue-tncn/luat-109-2025/chuong-1/",
-          "title": "Chương I. Những quy định chung",
+          "title": "Chương I",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tncn/luat-109-2025/chuong-2/",
-          "title": "Chương II. Căn cứ tính thuế đối với cá nhân cư trú",
+          "title": "Chương II",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tncn/luat-109-2025/chuong-3/",
-          "title": "Chương III. Căn cứ tính thuế đối với cá nhân không cư trú",
+          "title": "Chương I. Ii",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tncn/luat-109-2025/chuong-4/",
-          "title": "Chương IV. Điều khoản thi hành",
+          "title": "Chương IV",
           "docType": "legal_full"
          }
         ]
@@ -2953,37 +3009,17 @@
         "children": [
          {
           "path": "/thue/thue-tncn/nd-253-2026/chuong-1/",
-          "title": "Chương I. Những quy định chung — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
+          "title": "Chương I. Những quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tncn/nd-253-2026/chuong-2/",
-          "title": "Chương II. Thu nhập chịu thuế thu nhập cá nhân — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
+          "title": "Chương II. Thu nhập chịu thuế thu nhập cá nhân",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tncn/nd-253-2026/chuong-3/",
-          "title": "Chương III. Thu nhập được miễn thuế, giảm thuế — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-253-2026/chuong-4/",
-          "title": "Chương IV. Căn cứ tính thuế đối với thu nhập của cá nhân cư trú — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-253-2026/chuong-5/",
-          "title": "Chương V. Căn cứ tính thuế đối với thu nhập của cá nhân không cư trú — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-253-2026/chuong-6/",
-          "title": "Chương VI. Kỳ tính thuế, khấu trừ thuế, khai thuế thay, nộp thuế thay, quyết toán thuế và hoàn thuế — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-253-2026/chuong-7/",
-          "title": "Chương VII. Điều khoản thi hành — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
+          "title": "Chương III. Thu nhập được miễn thuế, giảm thuế",
           "docType": "legal_full"
          }
         ]
@@ -2992,31 +3028,22 @@
         "path": "/thue/thue-tncn/nd-65-2013/",
         "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
         "docType": "legal_full",
-        "children": [
-         {
-          "path": "/thue/thue-tncn/nd-65-2013/chuong-1/",
-          "title": "Chương 1. (hết hiệu lực)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-65-2013/chuong-2/",
-          "title": "Chương 2. (hết hiệu lực)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-65-2013/chuong-3/",
-          "title": "Chương 3. (hết hiệu lực)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tncn/nd-65-2013/chuong-4/",
-          "title": "Chương 4. (hết hiệu lực)",
-          "docType": "legal_full"
-         }
-        ]
+        "children": []
+       },
+       {
+        "path": "/thue/thue-tncn/nd-65-2013/noi-dung/",
+        "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/thue/thue-tncn/tt-87-2026/",
+        "title": "Thông tư 87/2026/TT-BTC (chi tiết Luật Thuế TNCN)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
+        "path": "/thue/thue-tncn/tt-87-2026/noi-dung/",
         "title": "Thông tư 87/2026/TT-BTC (chi tiết Luật Thuế TNCN)",
         "docType": "legal_full",
         "children": []
@@ -3035,22 +3062,12 @@
         "children": [
          {
           "path": "/thue/thue-tndn/luat-67-2025/chuong-1/",
-          "title": "Chương I. Những quy định chung — Luật Thuế TNDN 67/2025/QH15",
+          "title": "Chương I. Những quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tndn/luat-67-2025/chuong-2/",
-          "title": "Chương II. Căn cứ và phương pháp tính thuế — Luật Thuế TNDN 67/2025/QH15",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tndn/luat-67-2025/chuong-3/",
-          "title": "Chương III. Ưu đãi thuế thu nhập doanh nghiệp — Luật Thuế TNDN 67/2025/QH15",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tndn/luat-67-2025/chuong-4/",
-          "title": "Chương IV. Điều khoản thi hành — Luật Thuế TNDN 67/2025/QH15",
+          "title": "Chương II. Căn cứ và phương pháp tính thuế",
           "docType": "legal_full"
          }
         ]
@@ -3062,38 +3079,24 @@
         "children": []
        },
        {
+        "path": "/thue/thue-tndn/nd-141-2026/noi-dung/",
+        "title": "Nghị định 141/2026/NĐ-CP (sửa NĐ 68/2026, NĐ 320/2025)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-tndn/nd-320-2025/",
         "title": "Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
         "docType": "legal_full",
         "children": [
          {
           "path": "/thue/thue-tndn/nd-320-2025/chuong-1/",
-          "title": "Chương I. Quy định chung — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
+          "title": "Chương I. Quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-tndn/nd-320-2025/chuong-2/",
-          "title": "Chương II. Căn cứ và phương pháp tính thuế — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tndn/nd-320-2025/chuong-3/",
-          "title": "Chương III. Thu nhập từ chuyển nhượng vốn, chuyển nhượng chứng khoán — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tndn/nd-320-2025/chuong-4/",
-          "title": "Chương IV. Thu nhập từ chuyển nhượng bất động sản — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tndn/nd-320-2025/chuong-5/",
-          "title": "Chương V. Ưu đãi thuế thu nhập doanh nghiệp — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-tndn/nd-320-2025/chuong-6/",
-          "title": "Chương VI. Điều khoản thi hành — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
+          "title": "Chương II. Căn cứ và phương pháp tính thuế",
           "docType": "legal_full"
          }
         ]
@@ -3105,7 +3108,19 @@
         "children": []
        },
        {
+        "path": "/thue/thue-tndn/nq-43-2026/noi-dung/",
+        "title": "Nghị quyết 43/2026/QH16 (giảm thuế TNCN, TNDN)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-tndn/tt-20-2026/",
+        "title": "Thông tư 20/2026/TT-BTC (chi tiết Luật Thuế TNDN)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
+        "path": "/thue/thue-tndn/tt-20-2026/noi-dung/",
         "title": "Thông tư 20/2026/TT-BTC (chi tiết Luật Thuế TNDN)",
         "docType": "legal_full",
         "children": []
@@ -3124,27 +3139,27 @@
         "children": [
          {
           "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-1/",
-          "title": "Chương I. Những quy định chung",
+          "title": "Chương I",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-2/",
-          "title": "Chương II. Căn cứ tính thuế, thời điểm tính thuế và biểu thuế",
+          "title": "Chương II",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-3/",
-          "title": "Chương III. Thuế chống bán phá giá, thuế chống trợ cấp, thuế tự vệ",
+          "title": "Chương I. Ii",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-4/",
-          "title": "Chương IV. Miễn thuế, giảm thuế, hoàn thuế",
+          "title": "Chương IV",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-5/",
-          "title": "Chương V. Điều khoản thi hành [6]",
+          "title": "Chương V",
           "docType": "legal_full"
          }
         ]
@@ -3155,16 +3170,17 @@
         "docType": "legal_full",
         "children": [
          {
-          "path": "/thue/thue-xnk/nd-108-2025/chuong-1/",
-          "title": "Chương — chuong-1",
-          "docType": "legal_full"
-         },
-         {
           "path": "/thue/thue-xnk/nd-108-2025/phu-luc-1/",
-          "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+          "title": "Phụ lục I",
           "docType": "legal_full"
          }
         ]
+       },
+       {
+        "path": "/thue/thue-xnk/nd-108-2025/noi-dung/",
+        "title": "Nghị định 108/2025/NĐ-CP (sửa NĐ 26/2023)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/thue/thue-xnk/nd-134-2016/",
@@ -3173,37 +3189,52 @@
         "children": [
          {
           "path": "/thue/thue-xnk/nd-134-2016/chuong-1/",
-          "title": "Chương I. Quy định chung",
+          "title": "Chương I",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/nd-134-2016/chuong-2/",
-          "title": "Chương II. Miễn thuế, giảm thuế, hoàn thuế",
+          "title": "Chương II",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/nd-134-2016/chuong-3/",
-          "title": "Chương III. Điều khoản thi hành",
+          "title": "Chương II. I",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/nd-134-2016/phu-luc-1/",
-          "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+          "title": "Phụ lục I",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/nd-134-2016/phu-luc-2/",
-          "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+          "title": "Phụ lục II",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/nd-134-2016/phu-luc-3/",
-          "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+          "title": "Phụ lục III",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-xnk/nd-134-2016/phu-luc-4/",
-          "title": "Phụ lục IV — Hướng dẫn lập và trình bày BCTC",
+          "title": "Phụ lục IV",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-xnk/nd-134-2016/phu-luc-5/",
+          "title": "Phụ lục V",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-xnk/nd-134-2016/phu-luc-6/",
+          "title": "Phụ lục VI",
+          "docType": "legal_full"
+         },
+         {
+          "path": "/thue/thue-xnk/nd-134-2016/phu-luc-7/",
+          "title": "Phụ lục VII",
           "docType": "legal_full"
          }
         ]
@@ -3214,83 +3245,29 @@
         "docType": "legal_full",
         "children": [
          {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-10/",
-          "title": "Chương 10",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-12/",
-          "title": "Chương 12",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-13/",
-          "title": "Chương 13",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-14/",
-          "title": "Chương 14",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-18/",
-          "title": "Chương 18",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-40/",
-          "title": "Chương 40",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-53/",
-          "title": "Chương 53",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-7/",
-          "title": "Chương 7",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-8/",
-          "title": "Chương 8",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/chuong-9/",
-          "title": "Chương 9",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-1/",
-          "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-2/",
-          "title": "Phụ lục II — Hệ thống tài khoản kế toán",
-          "docType": "legal_full"
-         },
-         {
-          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-3/",
-          "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+          "path": "/thue/thue-xnk/nd-18-2021/phu-luc-8/",
+          "title": "Phụ lục V — Iii",
           "docType": "legal_full"
          }
         ]
        },
        {
+        "path": "/thue/thue-xnk/nd-18-2021/noi-dung/",
+        "title": "Nghị định 18/2021/NĐ-CP (sửa NĐ 134/2016)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-xnk/nd-182-2025/",
         "title": "Nghị định 182/2025/NĐ-CP (sửa NĐ 134/2016)",
         "docType": "legal_full",
-        "children": [
-         {
-          "path": "/thue/thue-xnk/nd-182-2025/chuong-1/",
-          "title": "Chương — chuong-1",
-          "docType": "legal_full"
-         }
-        ]
+        "children": []
+       },
+       {
+        "path": "/thue/thue-xnk/nd-182-2025/noi-dung/",
+        "title": "Nghị định 182/2025/NĐ-CP (sửa NĐ 134/2016)",
+        "docType": "legal_full",
+        "children": []
        },
        {
         "path": "/thue/thue-xnk/nd-26-2023/",
@@ -3299,7 +3276,19 @@
         "children": []
        },
        {
+        "path": "/thue/thue-xnk/nd-26-2023/noi-dung/",
+        "title": "Nghị định 26/2023/NĐ-CP (biểu thuế XNK ưu đãi)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-xnk/nd-73-2025/",
+        "title": "Nghị định 73/2025/NĐ-CP (sửa biểu thuế NK ưu đãi)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
+        "path": "/thue/thue-xnk/nd-73-2025/noi-dung/",
         "title": "Nghị định 73/2025/NĐ-CP (sửa biểu thuế NK ưu đãi)",
         "docType": "legal_full",
         "children": []
@@ -3318,22 +3307,22 @@
         "children": [
          {
           "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-1/",
-          "title": "Chương I. Những quy định chung — Văn bản hợp nhất 111/VBHN-VPQH",
+          "title": "Chương I. Những quy định chung",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-2/",
-          "title": "Chương II. Căn cứ tính thuê — Văn bản hợp nhất 111/VBHN-VPQH",
+          "title": "Chương II. Căn cứ tính thuê",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-3/",
-          "title": "Chương III. Hoàn thué, kháu trừ thuê, giảm thuê — Văn bản hợp nhất 111/VBHN-VPQH",
+          "title": "Chương III. Hoàn thué, khấu trừ thuê, giảm thuê",
           "docType": "legal_full"
          },
          {
           "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-4/",
-          "title": "Chương IV. Điều khoản thị hành? — Văn bản hợp nhất 111/VBHN-VPQH",
+          "title": "Chương IV",
           "docType": "legal_full"
          }
         ]
@@ -3344,14 +3333,26 @@
         "docType": "legal_full",
         "children": [
          {
-          "path": "/thue/thue-ttdb/nd-360-2025/chuong-1/",
-          "title": "Chương — chuong-1",
+          "path": "/thue/thue-ttdb/nd-360-2025/phu-luc-1/",
+          "title": "Phụ lục I",
           "docType": "legal_full"
          }
         ]
        },
        {
+        "path": "/thue/thue-ttdb/nd-360-2025/noi-dung/",
+        "title": "Nghị định 360/2025/NĐ-CP (chi tiết Luật Thuế TTĐB)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
         "path": "/thue/thue-ttdb/nq-45-2026/",
+        "title": "Nghị quyết 45/2026/NQ-CP (thuế TTĐB đối với xăng)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
+        "path": "/thue/thue-ttdb/nq-45-2026/noi-dung/",
         "title": "Nghị quyết 45/2026/NQ-CP (thuế TTĐB đối với xăng)",
         "docType": "legal_full",
         "children": []
@@ -3365,6 +3366,12 @@
       "children": [
        {
         "path": "/thue/thue-tai-nguyen/tt-135-2026/",
+        "title": "Thông tư 135/2026/TT-BTC (sửa TT 152/2015)",
+        "docType": "legal_full",
+        "children": []
+       },
+       {
+        "path": "/thue/thue-tai-nguyen/tt-135-2026/noi-dung/",
         "title": "Thông tư 135/2026/TT-BTC (sửa TT 152/2015)",
         "docType": "legal_full",
         "children": []
@@ -3386,7 +3393,7 @@
          },
          {
           "path": "/thue/thue-tai-nguyen/vbhn-33-2026/chuong-3/",
-          "title": "Chương III",
+          "title": "Chương I. Ii",
           "docType": "legal_full"
          },
          {
@@ -3396,7 +3403,7 @@
          },
          {
           "path": "/thue/thue-tai-nguyen/vbhn-33-2026/chuong-5/",
-          "title": "Chương V",
+          "title": "Chương V. Tổ chức thực hiện",
           "docType": "legal_full"
          }
         ]
@@ -22513,7 +22520,7 @@
    "docType": "crown_original",
    "title": "Thuế",
    "metadata": null,
-   "wordCount": 20,
+   "wordCount": 330,
    "file": "pages/thue.json"
   },
   {
@@ -22523,7 +22530,7 @@
    "docType": "crown_original",
    "title": "Quản lý thuế",
    "metadata": null,
-   "wordCount": 8,
+   "wordCount": 60,
    "file": "pages/thue__quan-ly-thue.json"
   },
   {
@@ -22533,7 +22540,7 @@
    "docType": "crown_original",
    "title": "Hóa đơn, chứng từ điện tử",
    "metadata": null,
-   "wordCount": 11,
+   "wordCount": 59,
    "file": "pages/thue__hoa-don-dien-tu.json"
   },
   {
@@ -22543,7 +22550,7 @@
    "docType": "crown_original",
    "title": "Thuế GTGT",
    "metadata": null,
-   "wordCount": 7,
+   "wordCount": 87,
    "file": "pages/thue__thue-gtgt.json"
   },
   {
@@ -22553,7 +22560,7 @@
    "docType": "crown_original",
    "title": "Thuế TNCN",
    "metadata": null,
-   "wordCount": 7,
+   "wordCount": 69,
    "file": "pages/thue__thue-tncn.json"
   },
   {
@@ -22563,7 +22570,7 @@
    "docType": "crown_original",
    "title": "Thuế TNDN",
    "metadata": null,
-   "wordCount": 7,
+   "wordCount": 63,
    "file": "pages/thue__thue-tndn.json"
   },
   {
@@ -22573,7 +22580,7 @@
    "docType": "crown_original",
    "title": "Thuế XNK",
    "metadata": null,
-   "wordCount": 7,
+   "wordCount": 83,
    "file": "pages/thue__thue-xnk.json"
   },
   {
@@ -22583,7 +22590,7 @@
    "docType": "crown_original",
    "title": "Thuế tiêu thụ đặc biệt",
    "metadata": null,
-   "wordCount": 10,
+   "wordCount": 54,
    "file": "pages/thue__thue-ttdb.json"
   },
   {
@@ -22593,7 +22600,7 @@
    "docType": "crown_original",
    "title": "Thuế tài nguyên",
    "metadata": null,
-   "wordCount": 8,
+   "wordCount": 47,
    "file": "pages/thue__thue-tai-nguyen.json"
   },
   {
@@ -22615,7 +22622,7 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-1/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương I. Quy định chung — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương I. Quy định chung",
    "metadata": null,
    "wordCount": 3496,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-1.json"
@@ -22625,7 +22632,7 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-2/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương II. Các chức năng quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương II. Các chức năng quản lý thuế",
    "metadata": null,
    "wordCount": 12267,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-2.json"
@@ -22635,27 +22642,17 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-3/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương III. Hóa đơn điện tử, chứng từ điện tử — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương III. Hóa đơn điện tử, chứng từ điện tử",
    "metadata": null,
-   "wordCount": 1331,
+   "wordCount": 2640,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-3.json"
-  },
-  {
-   "id": "thue__quan-ly-thue__luat-108-2025__chuong-4",
-   "path": "/thue/quan-ly-thue/luat-108-2025/chuong-4/",
-   "section": "luat-qlt-108",
-   "docType": "legal_full",
-   "title": "Chương IV. Hợp tác quốc tế về thuế, quản lý thuế quốc tế — Luật Quản lý thuế 108/2025/QH15",
-   "metadata": null,
-   "wordCount": 1309,
-   "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-4.json"
   },
   {
    "id": "thue__quan-ly-thue__luat-108-2025__chuong-5",
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-5/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương V. Quản lý rủi ro, quản lý tuân thủ, ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương V. Quản lý rủi ro, quản lý tuân thủ, ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế",
    "metadata": null,
    "wordCount": 1748,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-5.json"
@@ -22665,7 +22662,7 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-6/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương VI. Quyền, nghĩa vụ; nhiệm vụ, quyền hạn của bên liên quan trong quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương VI. Quyền, nghĩa vụ; nhiệm vụ, quyền hạn của bên liên quan trong quản lý thuế",
    "metadata": null,
    "wordCount": 7882,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-6.json"
@@ -22675,7 +22672,7 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-7/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương VII. Khiếu nại, tố cáo, giải quyết tranh chấp — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương VII. Khiếu nại, tố cáo, giải quyết tranh chấp",
    "metadata": null,
    "wordCount": 632,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-7.json"
@@ -22685,7 +22682,7 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-8/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương VIII. Xử lý vi phạm hành chính về quản lý thuế và cưỡng chế thi hành quyết định hành chính về quản lý thuế — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương VIII. Xử lý vi phạm hành chính về quản lý thuế và cưỡng chế thi hành quyết định hành chính về quản lý thuế",
    "metadata": null,
    "wordCount": 3556,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-8.json"
@@ -22695,9 +22692,9 @@
    "path": "/thue/quan-ly-thue/luat-108-2025/chuong-9/",
    "section": "luat-qlt-108",
    "docType": "legal_full",
-   "title": "Chương IX. Điều khoản thi hành — Luật Quản lý thuế 108/2025/QH15",
+   "title": "Chương IX. Điều khoản thi hành",
    "metadata": null,
-   "wordCount": 577,
+   "wordCount": 593,
    "file": "pages/thue__quan-ly-thue__luat-108-2025__chuong-9.json"
   },
   {
@@ -22719,10 +22716,70 @@
    "path": "/thue/quan-ly-thue/nd-252-2026/chuong-1/",
    "section": "nd-252-2026",
    "docType": "legal_full",
-   "title": "Chương I. Quy định chung — Nghị định 252/2026/NĐ-CP",
+   "title": "Chương I. Quy định chung",
    "metadata": null,
-   "wordCount": 68698,
+   "wordCount": 5688,
    "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-1.json"
+  },
+  {
+   "id": "thue__quan-ly-thue__nd-252-2026__chuong-2",
+   "path": "/thue/quan-ly-thue/nd-252-2026/chuong-2/",
+   "section": "nd-252-2026",
+   "docType": "legal_full",
+   "title": "Chương II. Các chức năng quản lý thuế",
+   "metadata": null,
+   "wordCount": 32739,
+   "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-2.json"
+  },
+  {
+   "id": "thue__quan-ly-thue__nd-252-2026__chuong-3",
+   "path": "/thue/quan-ly-thue/nd-252-2026/chuong-3/",
+   "section": "nd-252-2026",
+   "docType": "legal_full",
+   "title": "Chương III. Khai và nộp thuế, khoản thu khác đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác",
+   "metadata": null,
+   "wordCount": 3939,
+   "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-3.json"
+  },
+  {
+   "id": "thue__quan-ly-thue__nd-252-2026__chuong-4",
+   "path": "/thue/quan-ly-thue/nd-252-2026/chuong-4/",
+   "section": "nd-252-2026",
+   "docType": "legal_full",
+   "title": "Chương IV. Hợp tác quốc tế về thuế; chế độ ưu tiên cho người nộp thuế; ứng dụng công nghệ, dữ liệu và chuyển đổi số trong quản lý thuế",
+   "metadata": null,
+   "wordCount": 6733,
+   "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-4.json"
+  },
+  {
+   "id": "thue__quan-ly-thue__nd-252-2026__chuong-5",
+   "path": "/thue/quan-ly-thue/nd-252-2026/chuong-5/",
+   "section": "nd-252-2026",
+   "docType": "legal_full",
+   "title": "Chương V. Quyền, nghĩa vụ, nhiệm vụ, quyền hạn của các bên liên quan trong quản lý thuế",
+   "metadata": null,
+   "wordCount": 10858,
+   "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-5.json"
+  },
+  {
+   "id": "thue__quan-ly-thue__nd-252-2026__chuong-6",
+   "path": "/thue/quan-ly-thue/nd-252-2026/chuong-6/",
+   "section": "nd-252-2026",
+   "docType": "legal_full",
+   "title": "Chương VI. Cưỡng chế thi hành quyết định hành chính về quản lý thuế",
+   "metadata": null,
+   "wordCount": 8069,
+   "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-6.json"
+  },
+  {
+   "id": "thue__quan-ly-thue__nd-252-2026__chuong-7",
+   "path": "/thue/quan-ly-thue/nd-252-2026/chuong-7/",
+   "section": "nd-252-2026",
+   "docType": "legal_full",
+   "title": "Chương VII. Điều khoản thi hành",
+   "metadata": null,
+   "wordCount": 748,
+   "file": "pages/thue__quan-ly-thue__nd-252-2026__chuong-7.json"
   },
   {
    "id": "thue__quan-ly-thue__tt-89-2026",
@@ -22743,7 +22800,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-1/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung — Thông tư 89/2026/TT-BTC",
+   "title": "Chương I. Những quy định chung",
    "metadata": null,
    "wordCount": 4923,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-1.json"
@@ -22753,7 +22810,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-2/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương II. Giao dịch điện tử trong quản lý thuế — Thông tư 89/2026/TT-BTC",
+   "title": "Chương II. Giao dịch điện tử trong quản lý thuế",
    "metadata": null,
    "wordCount": 8535,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-2.json"
@@ -22763,27 +22820,17 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-3/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương III. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; phân bổ thuế, khoản thu khác — Thông tư 89/2026/TT-BTC",
+   "title": "Chương III. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; phân bổ thuế, khoản thu khác",
    "metadata": null,
-   "wordCount": 27918,
+   "wordCount": 43643,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-3.json"
-  },
-  {
-   "id": "thue__quan-ly-thue__tt-89-2026__chuong-4",
-   "path": "/thue/quan-ly-thue/tt-89-2026/chuong-4/",
-   "section": "tt-89-2026",
-   "docType": "legal_full",
-   "title": "Chương IV. Nộp thuế, khoản thu khác; gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt; xử lý tiền thuế, tiền chậm nộp, tiền phạt — Thông tư 89/2026/TT-BTC",
-   "metadata": null,
-   "wordCount": 15725,
-   "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-4.json"
   },
   {
    "id": "thue__quan-ly-thue__tt-89-2026__chuong-5",
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-5/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương V. Thủ tục hoàn thuế — Thông tư 89/2026/TT-BTC",
+   "title": "Chương V. Thủ tục hoàn thuế",
    "metadata": null,
    "wordCount": 11890,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-5.json"
@@ -22793,7 +22840,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-6/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương VI. Miễn thuế, giảm thuế; nộp dần tiền thuế nợ; khoanh tiền thuế nợ; xóa tiền thuế nợ — Thông tư 89/2026/TT-BTC",
+   "title": "Chương VI. Miễn thuế, giảm thuế; nộp dần tiền thuế nợ; khoanh tiền thuế nợ; xóa tiền thuế nợ",
    "metadata": null,
    "wordCount": 26049,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-6.json"
@@ -22803,7 +22850,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-7/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương VII. Kiểm tra thuế; kiểm tra, giám sát việc thực hiện pháp luật về thuế, phí, lệ phí — Thông tư 89/2026/TT-BTC",
+   "title": "Chương VII. Kiểm tra thuế; kiểm tra, giám sát việc thực hiện pháp luật về thuế, phí, lệ phí",
    "metadata": null,
    "wordCount": 4442,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-7.json"
@@ -22813,7 +22860,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-8/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương VIII. Kết nối trao đổi thông tin, dữ liệu giữa cơ quan thuế với các cơ quan quản lý nhà nước có thẩm quyền, tổ chức, cá nhân trong tiếp nhận và giải quyết thủ tục hành chính thuế cho người nộp thuế bằng phương thức điện tử — Thông tư 89/2026/TT-BTC",
+   "title": "Chương VIII. Kết nối trao đổi thông tin, dữ liệu giữa cơ quan thuế với các cơ quan quản lý nhà nước có thẩm quyền, tổ chức, cá nhân trong tiếp nhận và giải quyết thủ tục hành chính thuế cho người nộp thuế bằng phương thức điện tử",
    "metadata": null,
    "wordCount": 3743,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-8.json"
@@ -22823,7 +22870,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-9/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương IX. Một số vấn đề khác — Thông tư 89/2026/TT-BTC",
+   "title": "Chương IX. Một số vấn đề khác",
    "metadata": null,
    "wordCount": 2401,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-9.json"
@@ -22833,7 +22880,7 @@
    "path": "/thue/quan-ly-thue/tt-89-2026/chuong-10/",
    "section": "tt-89-2026",
    "docType": "legal_full",
-   "title": "Chương X. Điều khoản thi hành — Thông tư 89/2026/TT-BTC",
+   "title": "Chương X. Điều khoản thi hành",
    "metadata": null,
    "wordCount": 2408,
    "file": "pages/thue__quan-ly-thue__tt-89-2026__chuong-10.json"
@@ -22848,18 +22895,48 @@
     "documentNumber": "125/2020/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 26,
+   "wordCount": 9,
    "file": "pages/thue__hoa-don-dien-tu__nd-125-2020.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__nd-125-2020__chuong-1",
+   "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-1/",
+   "section": "nd-125-2020",
+   "docType": "legal_full",
+   "title": "Chương I. Quy định chung",
+   "metadata": null,
+   "wordCount": 136,
+   "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__chuong-1.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__nd-125-2020__chuong-2",
    "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-2/",
    "section": "nd-125-2020",
    "docType": "legal_full",
-   "title": "Chương II. .. hành vi viphạm hành chính về hóa đơn, hình thức xử phạt và biện pháp khác phục hậu quả — Nghị định 125/2020/NĐ-CP (xử phạt thuế, hóa đơn)",
+   "title": "Chương II. Hành vi vi phạm về hóa đơn bị xử phạt",
    "metadata": null,
-   "wordCount": 24601,
+   "wordCount": 8806,
    "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__chuong-2.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__nd-125-2020__chuong-3",
+   "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-3/",
+   "section": "nd-125-2020",
+   "docType": "legal_full",
+   "title": "Chương III. Hành vi vi phạm về chứng từ bị xử phạt",
+   "metadata": null,
+   "wordCount": 3701,
+   "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__chuong-3.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__nd-125-2020__chuong-4",
+   "path": "/thue/hoa-don-dien-tu/nd-125-2020/chuong-4/",
+   "section": "nd-125-2020",
+   "docType": "legal_full",
+   "title": "Chương IV. Điều khoản thi hành",
+   "metadata": null,
+   "wordCount": 2016,
+   "file": "pages/thue__hoa-don-dien-tu__nd-125-2020__chuong-4.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__nd-310-2025",
@@ -22871,8 +22948,31 @@
     "documentNumber": "310/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 7362,
+   "wordCount": 139,
    "file": "pages/thue__hoa-don-dien-tu__nd-310-2025.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__nd-310-2025__noi-dung",
+   "path": "/thue/hoa-don-dien-tu/nd-310-2025/noi-dung/",
+   "section": "nd-310-2025",
+   "docType": "legal_full",
+   "title": "Nghị định 310/2025/NĐ-CP (sửa NĐ 125/2020)",
+   "metadata": {
+    "documentNumber": "310/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 6806,
+   "file": "pages/thue__hoa-don-dien-tu__nd-310-2025__noi-dung.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__nd-310-2025__phu-luc-1",
+   "path": "/thue/hoa-don-dien-tu/nd-310-2025/phu-luc-1/",
+   "section": "nd-310-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục M — Ột số biểu mẫu sử dụng trong xử phạt vi phạm hành chính về thuế, hóa đơn ban hành kèm theo nghị định số 125/2020/nđ-cp. mẫu biên bản và mẫu quyết định sử dụng trong xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn thực hiện theo quy định của nghị định quy định chỉ tiết một số điều và biện pháp thi hành luật xử lý vi phạm hành chính. tại biên bản vi phạm hành chính, quyêt định xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn người có thẩm quyền xử phạt bổ sung thông tin mã số thuế của người nộp thuế vi phạm và thể hiện đầy đủ nội dung các biện pháp khắc phục hậu quả được áp dụng.",
+   "metadata": null,
+   "wordCount": 556,
+   "file": "pages/thue__hoa-don-dien-tu__nd-310-2025__phu-luc-1.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__nd-254-2026",
@@ -22892,10 +22992,20 @@
    "path": "/thue/hoa-don-dien-tu/nd-254-2026/chuong-2/",
    "section": "nd-254-2026",
    "docType": "legal_full",
-   "title": "Chương II. Quy định đói với hóa đơn điện từ — Nghị định 254/2026/NĐ-CP (hóa đơn, chứng từ điện tử)",
+   "title": "Chương II. Quy định đói với hóa đơn điện từ",
    "metadata": null,
-   "wordCount": 24418,
+   "wordCount": 12666,
    "file": "pages/thue__hoa-don-dien-tu__nd-254-2026__chuong-2.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__nd-254-2026__chuong-3",
+   "path": "/thue/hoa-don-dien-tu/nd-254-2026/chuong-3/",
+   "section": "nd-254-2026",
+   "docType": "legal_full",
+   "title": "Chương III. Quy định về chứng từ điện tử",
+   "metadata": null,
+   "wordCount": 11750,
+   "file": "pages/thue__hoa-don-dien-tu__nd-254-2026__chuong-3.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__tt-91-2026",
@@ -22915,30 +23025,30 @@
    "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-2/",
    "section": "tt-91-2026",
    "docType": "legal_full",
-   "title": "Chương II. Quy định vẻ chứng từ điện tử — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
+   "title": "Chương II. Quy định về chứng từ điện tử",
    "metadata": null,
-   "wordCount": 1016,
+   "wordCount": 1710,
    "file": "pages/thue__hoa-don-dien-tu__tt-91-2026__chuong-2.json"
-  },
-  {
-   "id": "thue__hoa-don-dien-tu__tt-91-2026__chuong-4",
-   "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-4/",
-   "section": "tt-91-2026",
-   "docType": "legal_full",
-   "title": "Chương IV. 'tra cứu, cung cáp, sử dụng thông tin hóa đơn điện tử — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
-   "metadata": null,
-   "wordCount": 694,
-   "file": "pages/thue__hoa-don-dien-tu__tt-91-2026__chuong-4.json"
   },
   {
    "id": "thue__hoa-don-dien-tu__tt-91-2026__chuong-5",
    "path": "/thue/hoa-don-dien-tu/tt-91-2026/chuong-5/",
    "section": "tt-91-2026",
    "docType": "legal_full",
-   "title": "Chương V. Điều khoản thị hành — Thông tư 91/2026/TT-BTC (hóa đơn điện tử)",
+   "title": "Chương V. Điều khoản thi hành",
    "metadata": null,
-   "wordCount": 16555,
+   "wordCount": 7696,
    "file": "pages/thue__hoa-don-dien-tu__tt-91-2026__chuong-5.json"
+  },
+  {
+   "id": "thue__hoa-don-dien-tu__tt-91-2026__phu-luc-4",
+   "path": "/thue/hoa-don-dien-tu/tt-91-2026/phu-luc-4/",
+   "section": "tt-91-2026",
+   "docType": "legal_full",
+   "title": "Phụ lục IV — Các màu thông báo của cơ quan thuế (kèm theo thông tr số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính) thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng 01/tb-tnđt | ký/thay đổi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử> thông báo về việc tiếp nhận và kết quả xử lý về việc hóa đơn 01/tb-ssđt í gien từ/chứng từ điện từ đã lập sai 01/tb-nsd. | thông báo về việc ngừng sử dụng hóa đơn 01/tb-sd _ | thông báo về việc tiếp tục sử dụng hóa đơn điện tử thông báo về việc sử dụng hóa đơn điện tử có mã của cơ 01/tb-sdp§ quan thuế theo từng lần phát sinh 01/tb-rsđt | thông báo về hóa đơn điện tử cần rà soát thông báo về việc hết thời gian sử dụng hóa đơn điện tử có mã của cơ quan thuế miễn phí dịch vụ thông qua hệ thống thông tin quản lý thuế/hoặc tổ chức cung cắp dịch vụ về hóa 01/tb-ktt. | đơn điện từ được cục thuế ủy thác; không thuộc trường hợp sử dụng bóa đơn điện tử không có mã của cơ quan thuế/ không đáp ứng điều kiện sử dụng hóa đơn điện tử có mã của cơ quan thuế khởi tạo từ máy tính tiền : thông báo về việc chấp nhận/không chấp nhận đăng ký/thay 01/tb-đkđt | đồi thông tin sử dụng hóa đơn điện tử/chứng từ điện tử 01/t9-bstt- | thông báo về việe giả trình, bổ sung thông tỉ, ài liệu 01/tb-ktdl | thông báo về việc kết quả kiểm tra dữ liệu hóa đơn điện tử 01/cctt-te | thông báo về việc tiếp nhận và kết quả xử lý về việc đăng, ký mới hoặc bổ sung nội dung cung cấp thông tin/tài khoản truy cập hệ thống thông tỉn quản lý thuế __ (kèm theo thông tư số 91/2026/tt-btc ngày 30 tháng 6 năm 2026 của bộ trưởng bộ tài chính | tên cơ quan thuê cộng hòa xã hội chủ nghĩa việt nam f cáp trên. độc lập - tự đo - hạnh phúc tên cơ quan ban hành _—_—_ văn bản số:...../tb-hđctđt ...-„ ñgầy ... thắng ... năm ...... thông báo về việc tiếp nhận/không tiếp nhận <tờ khai đăng ký/thay đổi thông tin sử: dụng hóa đơn điện tử/chứng từ điện tử> kính gửi: l tên người nộp thuế: ...> <mã số thuế của nnt:....> : <trường hợp 1: trường hợp tiếp nhận tờ khai đăng ký sử dụng hóa đơn điện tửbiên lai điện tử/chứng từ điện tử >",
+   "metadata": null,
+   "wordCount": 8859,
+   "file": "pages/thue__hoa-don-dien-tu__tt-91-2026__phu-luc-4.json"
   },
   {
    "id": "thue__thue-gtgt__luat-48-2024",
@@ -22950,7 +23060,7 @@
     "documentNumber": "48/2024/QH15",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 9642,
+   "wordCount": 8,
    "file": "pages/thue__thue-gtgt__luat-48-2024.json"
   },
   {
@@ -22960,7 +23070,7 @@
    "docType": "legal_full",
    "title": "Chương I",
    "metadata": null,
-   "wordCount": 2634,
+   "wordCount": 54,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-1.json"
   },
   {
@@ -22970,7 +23080,7 @@
    "docType": "legal_full",
    "title": "Chương II",
    "metadata": null,
-   "wordCount": 3208,
+   "wordCount": 2634,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-2.json"
   },
   {
@@ -22978,9 +23088,9 @@
    "path": "/thue/thue-gtgt/luat-48-2024/chuong-3/",
    "section": "luat-gtgt-48",
    "docType": "legal_full",
-   "title": "Chương III",
+   "title": "Chương I. Ii",
    "metadata": null,
-   "wordCount": 3461,
+   "wordCount": 3208,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-3.json"
   },
   {
@@ -22988,9 +23098,9 @@
    "path": "/thue/thue-gtgt/luat-48-2024/chuong-4/",
    "section": "luat-gtgt-48",
    "docType": "legal_full",
-   "title": "Chương IV",
+   "title": "Chương IV. Điều khoản thi hành",
    "metadata": null,
-   "wordCount": 287,
+   "wordCount": 3746,
    "file": "pages/thue__thue-gtgt__luat-48-2024__chuong-4.json"
   },
   {
@@ -23003,18 +23113,21 @@
     "documentNumber": "149/2025/QH15",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 457,
+   "wordCount": 8,
    "file": "pages/thue__thue-gtgt__luat-149-2025.json"
   },
   {
-   "id": "thue__thue-gtgt__luat-149-2025__chuong-1",
-   "path": "/thue/thue-gtgt/luat-149-2025/chuong-1/",
+   "id": "thue__thue-gtgt__luat-149-2025__noi-dung",
+   "path": "/thue/thue-gtgt/luat-149-2025/noi-dung/",
    "section": "luat-gtgt-149",
    "docType": "legal_full",
-   "title": "Chương — chuong-1",
-   "metadata": null,
+   "title": "Luật 149/2025/QH15 (sửa Luật Thuế GTGT)",
+   "metadata": {
+    "documentNumber": "149/2025/QH15",
+    "status": "Còn hiệu lực"
+   },
    "wordCount": 457,
-   "file": "pages/thue__thue-gtgt__luat-149-2025__chuong-1.json"
+   "file": "pages/thue__thue-gtgt__luat-149-2025__noi-dung.json"
   },
   {
    "id": "thue__thue-gtgt__nd-181-2025",
@@ -23034,7 +23147,7 @@
    "path": "/thue/thue-gtgt/nd-181-2025/chuong-1/",
    "section": "nd-181-2025",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+   "title": "Chương I. Những quy định chung",
    "metadata": null,
    "wordCount": 3779,
    "file": "pages/thue__thue-gtgt__nd-181-2025__chuong-1.json"
@@ -23044,7 +23157,7 @@
    "path": "/thue/thue-gtgt/nd-181-2025/chuong-2/",
    "section": "nd-181-2025",
    "docType": "legal_full",
-   "title": "Chương II. Căn cứ và phương pháp tính thuế — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+   "title": "Chương II. Căn cứ và phương pháp tính thuế",
    "metadata": null,
    "wordCount": 10321,
    "file": "pages/thue__thue-gtgt__nd-181-2025__chuong-2.json"
@@ -23054,7 +23167,7 @@
    "path": "/thue/thue-gtgt/nd-181-2025/chuong-3/",
    "section": "nd-181-2025",
    "docType": "legal_full",
-   "title": "Chương III. Khấu trừ, hoàn thuế — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+   "title": "Chương III. Khấu trừ, hoàn thuế",
    "metadata": null,
    "wordCount": 12811,
    "file": "pages/thue__thue-gtgt__nd-181-2025__chuong-3.json"
@@ -23064,10 +23177,20 @@
    "path": "/thue/thue-gtgt/nd-181-2025/chuong-4/",
    "section": "nd-181-2025",
    "docType": "legal_full",
-   "title": "Chương IV. Điều khoản thi hành — Nghị định 181/2025/NĐ-CP (chi tiết Luật Thuế GTGT)",
+   "title": "Chương IV",
    "metadata": null,
-   "wordCount": 10417,
+   "wordCount": 9853,
    "file": "pages/thue__thue-gtgt__nd-181-2025__chuong-4.json"
+  },
+  {
+   "id": "thue__thue-gtgt__nd-181-2025__phu-luc-5",
+   "path": "/thue/thue-gtgt/nd-181-2025/phu-luc-5/",
+   "section": "nd-181-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục V — Xác định tỷ trọng trị giá tài nguyên, khoáng sản và chi phí năng lượng trên giá thành sản phẩm (kèm theo nghị định số 181/2025/nđ-cp ngày 01 tháng 7 năm 2025 của chính phủ) sản phẩm xuất khẩu là hàng hóa được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng trị giá tài nguyên, khoáng sản cộng với chi phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên.",
+   "metadata": null,
+   "wordCount": 564,
+   "file": "pages/thue__thue-gtgt__nd-181-2025__phu-luc-5.json"
   },
   {
    "id": "thue__thue-gtgt__nd-359-2025",
@@ -23083,6 +23206,19 @@
    "file": "pages/thue__thue-gtgt__nd-359-2025.json"
   },
   {
+   "id": "thue__thue-gtgt__nd-359-2025__noi-dung",
+   "path": "/thue/thue-gtgt/nd-359-2025/noi-dung/",
+   "section": "nd-359-2025",
+   "docType": "legal_full",
+   "title": "Nghị định 359/2025/NĐ-CP (sửa NĐ 181/2025)",
+   "metadata": {
+    "documentNumber": "359/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 909,
+   "file": "pages/thue__thue-gtgt__nd-359-2025__noi-dung.json"
+  },
+  {
    "id": "thue__thue-gtgt__nd-144-2026",
    "path": "/thue/thue-gtgt/nd-144-2026/",
    "section": "nd-144-2026",
@@ -23094,6 +23230,19 @@
    },
    "wordCount": 6841,
    "file": "pages/thue__thue-gtgt__nd-144-2026.json"
+  },
+  {
+   "id": "thue__thue-gtgt__nd-144-2026__noi-dung",
+   "path": "/thue/thue-gtgt/nd-144-2026/noi-dung/",
+   "section": "nd-144-2026",
+   "docType": "legal_full",
+   "title": "Nghị định 144/2026/NĐ-CP (sửa NĐ 181/2025)",
+   "metadata": {
+    "documentNumber": "144/2026/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 6841,
+   "file": "pages/thue__thue-gtgt__nd-144-2026__noi-dung.json"
   },
   {
    "id": "thue__thue-gtgt__tt-69-2025",
@@ -23109,6 +23258,19 @@
    "file": "pages/thue__thue-gtgt__tt-69-2025.json"
   },
   {
+   "id": "thue__thue-gtgt__tt-69-2025__noi-dung",
+   "path": "/thue/thue-gtgt/tt-69-2025/noi-dung/",
+   "section": "tt-69-2025",
+   "docType": "legal_full",
+   "title": "Thông tư 69/2025/TT-BTC (hướng dẫn Luật Thuế GTGT)",
+   "metadata": {
+    "documentNumber": "69/2025/TT-BTC",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 10059,
+   "file": "pages/thue__thue-gtgt__tt-69-2025__noi-dung.json"
+  },
+  {
    "id": "thue__thue-gtgt__nd-174-2025",
    "path": "/thue/thue-gtgt/nd-174-2025/",
    "section": "nd-174-2025",
@@ -23118,35 +23280,28 @@
     "documentNumber": "174/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 13026,
+   "wordCount": 8,
    "file": "pages/thue__thue-gtgt__nd-174-2025.json"
   },
   {
-   "id": "thue__thue-gtgt__nd-174-2025__chuong-1",
-   "path": "/thue/thue-gtgt/nd-174-2025/chuong-1/",
+   "id": "thue__thue-gtgt__nd-174-2025__noi-dung",
+   "path": "/thue/thue-gtgt/nd-174-2025/noi-dung/",
    "section": "nd-174-2025",
    "docType": "legal_full",
-   "title": "Chương — chuong-1",
-   "metadata": null,
-   "wordCount": 13026,
-   "file": "pages/thue__thue-gtgt__nd-174-2025__chuong-1.json"
-  },
-  {
-   "id": "thue__thue-gtgt__nd-174-2025__phu-luc-1",
-   "path": "/thue/thue-gtgt/nd-174-2025/phu-luc-1/",
-   "section": "nd-174-2025",
-   "docType": "legal_full",
-   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
-   "metadata": null,
-   "wordCount": 10512,
-   "file": "pages/thue__thue-gtgt__nd-174-2025__phu-luc-1.json"
+   "title": "Nghị định 174/2025/NĐ-CP (giảm thuế GTGT theo NQ 204/2025)",
+   "metadata": {
+    "documentNumber": "174/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 11932,
+   "file": "pages/thue__thue-gtgt__nd-174-2025__noi-dung.json"
   },
   {
    "id": "thue__thue-gtgt__nd-174-2025__phu-luc-2",
    "path": "/thue/thue-gtgt/nd-174-2025/phu-luc-2/",
    "section": "nd-174-2025",
    "docType": "legal_full",
-   "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+   "title": "Phụ lục II",
    "metadata": null,
    "wordCount": 737,
    "file": "pages/thue__thue-gtgt__nd-174-2025__phu-luc-2.json"
@@ -23156,7 +23311,7 @@
    "path": "/thue/thue-gtgt/nd-174-2025/phu-luc-3/",
    "section": "nd-174-2025",
    "docType": "legal_full",
-   "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+   "title": "Phụ lục III",
    "metadata": null,
    "wordCount": 357,
    "file": "pages/thue__thue-gtgt__nd-174-2025__phu-luc-3.json"
@@ -23171,7 +23326,7 @@
     "documentNumber": "117/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 7198,
+   "wordCount": 8,
    "file": "pages/thue__thue-gtgt__nd-117-2025.json"
   },
   {
@@ -23179,9 +23334,9 @@
    "path": "/thue/thue-gtgt/nd-117-2025/chuong-1/",
    "section": "nd-117-2025",
    "docType": "legal_full",
-   "title": "Chương I. Quy định chung",
+   "title": "Chương I",
    "metadata": null,
-   "wordCount": 570,
+   "wordCount": 263,
    "file": "pages/thue__thue-gtgt__nd-117-2025__chuong-1.json"
   },
   {
@@ -23189,9 +23344,9 @@
    "path": "/thue/thue-gtgt/nd-117-2025/chuong-2/",
    "section": "nd-117-2025",
    "docType": "legal_full",
-   "title": "Chương II. Phạm vi trách nhiệm, cách thức khấu trừ, nộp thuế thay, kê khai số thuế đã khấu trừ của tổ chức quản lý nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộp thuế thay",
+   "title": "Chương II",
    "metadata": null,
-   "wordCount": 1718,
+   "wordCount": 570,
    "file": "pages/thue__thue-gtgt__nd-117-2025__chuong-2.json"
   },
   {
@@ -23199,9 +23354,9 @@
    "path": "/thue/thue-gtgt/nd-117-2025/chuong-3/",
    "section": "nd-117-2025",
    "docType": "legal_full",
-   "title": "Chương III. Hồ sơ, thủ tục khai thuế, nộp thuế và hoàn thuế của các hộ, cá nhân có hoạt động kinh doanh trên nền tảng thương mại điện tử",
+   "title": "Chương I. Ii",
    "metadata": null,
-   "wordCount": 1040,
+   "wordCount": 1718,
    "file": "pages/thue__thue-gtgt__nd-117-2025__chuong-3.json"
   },
   {
@@ -23209,9 +23364,9 @@
    "path": "/thue/thue-gtgt/nd-117-2025/chuong-4/",
    "section": "nd-117-2025",
    "docType": "legal_full",
-   "title": "Chương IV. Tổ chức thực hiện và điều khoản thi hành",
+   "title": "Chương IV",
    "metadata": null,
-   "wordCount": 3609,
+   "wordCount": 4647,
    "file": "pages/thue__thue-gtgt__nd-117-2025__chuong-4.json"
   },
   {
@@ -23224,7 +23379,7 @@
     "documentNumber": "109/2025/QH15",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 6487,
+   "wordCount": 8,
    "file": "pages/thue__thue-tncn__luat-109-2025.json"
   },
   {
@@ -23232,9 +23387,9 @@
    "path": "/thue/thue-tncn/luat-109-2025/chuong-1/",
    "section": "luat-tncn-109",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung",
+   "title": "Chương I",
    "metadata": null,
-   "wordCount": 2361,
+   "wordCount": 76,
    "file": "pages/thue__thue-tncn__luat-109-2025__chuong-1.json"
   },
   {
@@ -23242,9 +23397,9 @@
    "path": "/thue/thue-tncn/luat-109-2025/chuong-2/",
    "section": "luat-tncn-109",
    "docType": "legal_full",
-   "title": "Chương II. Căn cứ tính thuế đối với cá nhân cư trú",
+   "title": "Chương II",
    "metadata": null,
-   "wordCount": 2514,
+   "wordCount": 2361,
    "file": "pages/thue__thue-tncn__luat-109-2025__chuong-2.json"
   },
   {
@@ -23252,9 +23407,9 @@
    "path": "/thue/thue-tncn/luat-109-2025/chuong-3/",
    "section": "luat-tncn-109",
    "docType": "legal_full",
-   "title": "Chương III. Căn cứ tính thuế đối với cá nhân không cư trú",
+   "title": "Chương I. Ii",
    "metadata": null,
-   "wordCount": 1255,
+   "wordCount": 2514,
    "file": "pages/thue__thue-tncn__luat-109-2025__chuong-3.json"
   },
   {
@@ -23262,9 +23417,9 @@
    "path": "/thue/thue-tncn/luat-109-2025/chuong-4/",
    "section": "luat-tncn-109",
    "docType": "legal_full",
-   "title": "Chương IV. Điều khoản thi hành",
+   "title": "Chương IV",
    "metadata": null,
-   "wordCount": 283,
+   "wordCount": 1536,
    "file": "pages/thue__thue-tncn__luat-109-2025__chuong-4.json"
   },
   {
@@ -23285,7 +23440,7 @@
    "path": "/thue/thue-tncn/nd-253-2026/chuong-1/",
    "section": "nd-253-2026",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
+   "title": "Chương I. Những quy định chung",
    "metadata": null,
    "wordCount": 984,
    "file": "pages/thue__thue-tncn__nd-253-2026__chuong-1.json"
@@ -23295,7 +23450,7 @@
    "path": "/thue/thue-tncn/nd-253-2026/chuong-2/",
    "section": "nd-253-2026",
    "docType": "legal_full",
-   "title": "Chương II. Thu nhập chịu thuế thu nhập cá nhân — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
+   "title": "Chương II. Thu nhập chịu thuế thu nhập cá nhân",
    "metadata": null,
    "wordCount": 5025,
    "file": "pages/thue__thue-tncn__nd-253-2026__chuong-2.json"
@@ -23305,50 +23460,10 @@
    "path": "/thue/thue-tncn/nd-253-2026/chuong-3/",
    "section": "nd-253-2026",
    "docType": "legal_full",
-   "title": "Chương III. Thu nhập được miễn thuế, giảm thuế — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
+   "title": "Chương III. Thu nhập được miễn thuế, giảm thuế",
    "metadata": null,
-   "wordCount": 7581,
+   "wordCount": 8219,
    "file": "pages/thue__thue-tncn__nd-253-2026__chuong-3.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-253-2026__chuong-4",
-   "path": "/thue/thue-tncn/nd-253-2026/chuong-4/",
-   "section": "nd-253-2026",
-   "docType": "legal_full",
-   "title": "Chương IV. Căn cứ tính thuế đối với thu nhập của cá nhân cư trú — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-   "metadata": null,
-   "wordCount": 12062,
-   "file": "pages/thue__thue-tncn__nd-253-2026__chuong-4.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-253-2026__chuong-5",
-   "path": "/thue/thue-tncn/nd-253-2026/chuong-5/",
-   "section": "nd-253-2026",
-   "docType": "legal_full",
-   "title": "Chương V. Căn cứ tính thuế đối với thu nhập của cá nhân không cư trú — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-   "metadata": null,
-   "wordCount": 850,
-   "file": "pages/thue__thue-tncn__nd-253-2026__chuong-5.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-253-2026__chuong-6",
-   "path": "/thue/thue-tncn/nd-253-2026/chuong-6/",
-   "section": "nd-253-2026",
-   "docType": "legal_full",
-   "title": "Chương VI. Kỳ tính thuế, khấu trừ thuế, khai thuế thay, nộp thuế thay, quyết toán thuế và hoàn thuế — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-   "metadata": null,
-   "wordCount": 1269,
-   "file": "pages/thue__thue-tncn__nd-253-2026__chuong-6.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-253-2026__chuong-7",
-   "path": "/thue/thue-tncn/nd-253-2026/chuong-7/",
-   "section": "nd-253-2026",
-   "docType": "legal_full",
-   "title": "Chương VII. Điều khoản thi hành — Nghị định 253/2026/NĐ-CP (chi tiết Luật Thuế TNCN)",
-   "metadata": null,
-   "wordCount": 1866,
-   "file": "pages/thue__thue-tncn__nd-253-2026__chuong-7.json"
   },
   {
    "id": "thue__thue-tncn__tt-87-2026",
@@ -23360,8 +23475,21 @@
     "documentNumber": "87/2026/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 2927,
+   "wordCount": 2996,
    "file": "pages/thue__thue-tncn__tt-87-2026.json"
+  },
+  {
+   "id": "thue__thue-tncn__tt-87-2026__noi-dung",
+   "path": "/thue/thue-tncn/tt-87-2026/noi-dung/",
+   "section": "tt-87-2026",
+   "docType": "legal_full",
+   "title": "Thông tư 87/2026/TT-BTC (chi tiết Luật Thuế TNCN)",
+   "metadata": {
+    "documentNumber": "87/2026/TT-BTC",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 2996,
+   "file": "pages/thue__thue-tncn__tt-87-2026__noi-dung.json"
   },
   {
    "id": "thue__thue-tncn__luat-04-2007",
@@ -23374,60 +23502,22 @@
     "status": "Hết hiệu lực",
     "replacedBy": "/thue/thue-tncn/luat-109-2025/"
    },
-   "wordCount": 5708,
+   "wordCount": 24,
    "file": "pages/thue__thue-tncn__luat-04-2007.json"
   },
   {
-   "id": "thue__thue-tncn__luat-04-2007__chuong-1",
-   "path": "/thue/thue-tncn/luat-04-2007/chuong-1/",
+   "id": "thue__thue-tncn__luat-04-2007__noi-dung",
+   "path": "/thue/thue-tncn/luat-04-2007/noi-dung/",
    "section": "luat-tncn-04-2007",
    "docType": "legal_full",
-   "title": "Chương 1: (hết hiệu lực)",
+   "title": "Luật Thuế TNCN 04/2007/QH12 (hết hiệu lực)",
    "metadata": {
+    "documentNumber": "04/2007/QH12",
     "status": "Hết hiệu lực",
     "replacedBy": "/thue/thue-tncn/luat-109-2025/"
    },
-   "wordCount": 1917,
-   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-1.json"
-  },
-  {
-   "id": "thue__thue-tncn__luat-04-2007__chuong-2",
-   "path": "/thue/thue-tncn/luat-04-2007/chuong-2/",
-   "section": "luat-tncn-04-2007",
-   "docType": "legal_full",
-   "title": "Chương 2: (hết hiệu lực)",
-   "metadata": {
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/luat-109-2025/"
-   },
-   "wordCount": 2448,
-   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-2.json"
-  },
-  {
-   "id": "thue__thue-tncn__luat-04-2007__chuong-3",
-   "path": "/thue/thue-tncn/luat-04-2007/chuong-3/",
-   "section": "luat-tncn-04-2007",
-   "docType": "legal_full",
-   "title": "Chương 3: (hết hiệu lực)",
-   "metadata": {
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/luat-109-2025/"
-   },
-   "wordCount": 1022,
-   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-3.json"
-  },
-  {
-   "id": "thue__thue-tncn__luat-04-2007__chuong-4",
-   "path": "/thue/thue-tncn/luat-04-2007/chuong-4/",
-   "section": "luat-tncn-04-2007",
-   "docType": "legal_full",
-   "title": "Chương 4: (hết hiệu lực)",
-   "metadata": {
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/luat-109-2025/"
-   },
-   "wordCount": 246,
-   "file": "pages/thue__thue-tncn__luat-04-2007__chuong-4.json"
+   "wordCount": 5708,
+   "file": "pages/thue__thue-tncn__luat-04-2007__noi-dung.json"
   },
   {
    "id": "thue__thue-tncn__nd-65-2013",
@@ -23440,60 +23530,22 @@
     "status": "Hết hiệu lực",
     "replacedBy": "/thue/thue-tncn/nd-253-2026/"
    },
-   "wordCount": 10498,
+   "wordCount": 23,
    "file": "pages/thue__thue-tncn__nd-65-2013.json"
   },
   {
-   "id": "thue__thue-tncn__nd-65-2013__chuong-1",
-   "path": "/thue/thue-tncn/nd-65-2013/chuong-1/",
+   "id": "thue__thue-tncn__nd-65-2013__noi-dung",
+   "path": "/thue/thue-tncn/nd-65-2013/noi-dung/",
    "section": "nd-65-2013",
    "docType": "legal_full",
-   "title": "Chương 1. (hết hiệu lực)",
+   "title": "Nghị định 65/2013/NĐ-CP (hướng dẫn Luật TNCN cũ — hết hiệu lực)",
    "metadata": {
+    "documentNumber": "65/2013/NĐ-CP",
     "status": "Hết hiệu lực",
     "replacedBy": "/thue/thue-tncn/nd-253-2026/"
    },
-   "wordCount": 3109,
-   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-1.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-65-2013__chuong-2",
-   "path": "/thue/thue-tncn/nd-65-2013/chuong-2/",
-   "section": "nd-65-2013",
-   "docType": "legal_full",
-   "title": "Chương 2. (hết hiệu lực)",
-   "metadata": {
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/nd-253-2026/"
-   },
-   "wordCount": 4972,
-   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-2.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-65-2013__chuong-3",
-   "path": "/thue/thue-tncn/nd-65-2013/chuong-3/",
-   "section": "nd-65-2013",
-   "docType": "legal_full",
-   "title": "Chương 3. (hết hiệu lực)",
-   "metadata": {
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/nd-253-2026/"
-   },
-   "wordCount": 1908,
-   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-3.json"
-  },
-  {
-   "id": "thue__thue-tncn__nd-65-2013__chuong-4",
-   "path": "/thue/thue-tncn/nd-65-2013/chuong-4/",
-   "section": "nd-65-2013",
-   "docType": "legal_full",
-   "title": "Chương 4. (hết hiệu lực)",
-   "metadata": {
-    "status": "Hết hiệu lực",
-    "replacedBy": "/thue/thue-tncn/nd-253-2026/"
-   },
-   "wordCount": 352,
-   "file": "pages/thue__thue-tncn__nd-65-2013__chuong-4.json"
+   "wordCount": 10498,
+   "file": "pages/thue__thue-tncn__nd-65-2013__noi-dung.json"
   },
   {
    "id": "thue__thue-tndn__luat-67-2025",
@@ -23513,7 +23565,7 @@
    "path": "/thue/thue-tndn/luat-67-2025/chuong-1/",
    "section": "luat-tndn-67",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung — Luật Thuế TNDN 67/2025/QH15",
+   "title": "Chương I. Những quy định chung",
    "metadata": null,
    "wordCount": 2425,
    "file": "pages/thue__thue-tndn__luat-67-2025__chuong-1.json"
@@ -23523,30 +23575,10 @@
    "path": "/thue/thue-tndn/luat-67-2025/chuong-2/",
    "section": "luat-tndn-67",
    "docType": "legal_full",
-   "title": "Chương II. Căn cứ và phương pháp tính thuế — Luật Thuế TNDN 67/2025/QH15",
+   "title": "Chương II. Căn cứ và phương pháp tính thuế",
    "metadata": null,
-   "wordCount": 2376,
+   "wordCount": 55,
    "file": "pages/thue__thue-tndn__luat-67-2025__chuong-2.json"
-  },
-  {
-   "id": "thue__thue-tndn__luat-67-2025__chuong-3",
-   "path": "/thue/thue-tndn/luat-67-2025/chuong-3/",
-   "section": "luat-tndn-67",
-   "docType": "legal_full",
-   "title": "Chương III. Ưu đãi thuế thu nhập doanh nghiệp — Luật Thuế TNDN 67/2025/QH15",
-   "metadata": null,
-   "wordCount": 5071,
-   "file": "pages/thue__thue-tndn__luat-67-2025__chuong-3.json"
-  },
-  {
-   "id": "thue__thue-tndn__luat-67-2025__chuong-4",
-   "path": "/thue/thue-tndn/luat-67-2025/chuong-4/",
-   "section": "luat-tndn-67",
-   "docType": "legal_full",
-   "title": "Chương IV. Điều khoản thi hành — Luật Thuế TNDN 67/2025/QH15",
-   "metadata": null,
-   "wordCount": 409,
-   "file": "pages/thue__thue-tndn__luat-67-2025__chuong-4.json"
   },
   {
    "id": "thue__thue-tndn__nd-320-2025",
@@ -23566,7 +23598,7 @@
    "path": "/thue/thue-tndn/nd-320-2025/chuong-1/",
    "section": "nd-320-2025",
    "docType": "legal_full",
-   "title": "Chương I. Quy định chung — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
+   "title": "Chương I. Quy định chung",
    "metadata": null,
    "wordCount": 7531,
    "file": "pages/thue__thue-tndn__nd-320-2025__chuong-1.json"
@@ -23576,50 +23608,10 @@
    "path": "/thue/thue-tndn/nd-320-2025/chuong-2/",
    "section": "nd-320-2025",
    "docType": "legal_full",
-   "title": "Chương II. Căn cứ và phương pháp tính thuế — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
+   "title": "Chương II. Căn cứ và phương pháp tính thuế",
    "metadata": null,
-   "wordCount": 15738,
+   "wordCount": 6358,
    "file": "pages/thue__thue-tndn__nd-320-2025__chuong-2.json"
-  },
-  {
-   "id": "thue__thue-tndn__nd-320-2025__chuong-3",
-   "path": "/thue/thue-tndn/nd-320-2025/chuong-3/",
-   "section": "nd-320-2025",
-   "docType": "legal_full",
-   "title": "Chương III. Thu nhập từ chuyển nhượng vốn, chuyển nhượng chứng khoán — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-   "metadata": null,
-   "wordCount": 1764,
-   "file": "pages/thue__thue-tndn__nd-320-2025__chuong-3.json"
-  },
-  {
-   "id": "thue__thue-tndn__nd-320-2025__chuong-4",
-   "path": "/thue/thue-tndn/nd-320-2025/chuong-4/",
-   "section": "nd-320-2025",
-   "docType": "legal_full",
-   "title": "Chương IV. Thu nhập từ chuyển nhượng bất động sản — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-   "metadata": null,
-   "wordCount": 3554,
-   "file": "pages/thue__thue-tndn__nd-320-2025__chuong-4.json"
-  },
-  {
-   "id": "thue__thue-tndn__nd-320-2025__chuong-5",
-   "path": "/thue/thue-tndn/nd-320-2025/chuong-5/",
-   "section": "nd-320-2025",
-   "docType": "legal_full",
-   "title": "Chương V. Ưu đãi thuế thu nhập doanh nghiệp — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-   "metadata": null,
-   "wordCount": 9155,
-   "file": "pages/thue__thue-tndn__nd-320-2025__chuong-5.json"
-  },
-  {
-   "id": "thue__thue-tndn__nd-320-2025__chuong-6",
-   "path": "/thue/thue-tndn/nd-320-2025/chuong-6/",
-   "section": "nd-320-2025",
-   "docType": "legal_full",
-   "title": "Chương VI. Điều khoản thi hành — Nghị định 320/2025/NĐ-CP (chi tiết Luật Thuế TNDN)",
-   "metadata": null,
-   "wordCount": 1555,
-   "file": "pages/thue__thue-tndn__nd-320-2025__chuong-6.json"
   },
   {
    "id": "thue__thue-tndn__tt-20-2026",
@@ -23631,8 +23623,21 @@
     "documentNumber": "20/2026/TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 11705,
+   "wordCount": 11514,
    "file": "pages/thue__thue-tndn__tt-20-2026.json"
+  },
+  {
+   "id": "thue__thue-tndn__tt-20-2026__noi-dung",
+   "path": "/thue/thue-tndn/tt-20-2026/noi-dung/",
+   "section": "tt-20-2026",
+   "docType": "legal_full",
+   "title": "Thông tư 20/2026/TT-BTC (chi tiết Luật Thuế TNDN)",
+   "metadata": {
+    "documentNumber": "20/2026/TT-BTC",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 11514,
+   "file": "pages/thue__thue-tndn__tt-20-2026__noi-dung.json"
   },
   {
    "id": "thue__thue-tndn__nd-141-2026",
@@ -23644,8 +23649,21 @@
     "documentNumber": "141/2026/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 1681,
+   "wordCount": 1740,
    "file": "pages/thue__thue-tndn__nd-141-2026.json"
+  },
+  {
+   "id": "thue__thue-tndn__nd-141-2026__noi-dung",
+   "path": "/thue/thue-tndn/nd-141-2026/noi-dung/",
+   "section": "nd-141-2026",
+   "docType": "legal_full",
+   "title": "Nghị định 141/2026/NĐ-CP (sửa NĐ 68/2026, NĐ 320/2025)",
+   "metadata": {
+    "documentNumber": "141/2026/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1740,
+   "file": "pages/thue__thue-tndn__nd-141-2026__noi-dung.json"
   },
   {
    "id": "thue__thue-tndn__nq-43-2026",
@@ -23661,6 +23679,19 @@
    "file": "pages/thue__thue-tndn__nq-43-2026.json"
   },
   {
+   "id": "thue__thue-tndn__nq-43-2026__noi-dung",
+   "path": "/thue/thue-tndn/nq-43-2026/noi-dung/",
+   "section": "nq-43-2026",
+   "docType": "legal_full",
+   "title": "Nghị quyết 43/2026/QH16 (giảm thuế TNCN, TNDN)",
+   "metadata": {
+    "documentNumber": "43/2026/QH16",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 170,
+   "file": "pages/thue__thue-tndn__nq-43-2026__noi-dung.json"
+  },
+  {
    "id": "thue__thue-xnk__luat-vbhn-96-2026",
    "path": "/thue/thue-xnk/luat-vbhn-96-2026/",
    "section": "luat-xnk-vbhn",
@@ -23670,7 +23701,7 @@
     "documentNumber": "96/VBHN-VPQH",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 13171,
+   "wordCount": 8,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026.json"
   },
   {
@@ -23678,9 +23709,9 @@
    "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-1/",
    "section": "luat-xnk-vbhn",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung",
+   "title": "Chương I",
    "metadata": null,
-   "wordCount": 970,
+   "wordCount": 205,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-1.json"
   },
   {
@@ -23688,9 +23719,9 @@
    "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-2/",
    "section": "luat-xnk-vbhn",
    "docType": "legal_full",
-   "title": "Chương II. Căn cứ tính thuế, thời điểm tính thuế và biểu thuế",
+   "title": "Chương II",
    "metadata": null,
-   "wordCount": 1450,
+   "wordCount": 970,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-2.json"
   },
   {
@@ -23698,9 +23729,9 @@
    "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-3/",
    "section": "luat-xnk-vbhn",
    "docType": "legal_full",
-   "title": "Chương III. Thuế chống bán phá giá, thuế chống trợ cấp, thuế tự vệ",
+   "title": "Chương I. Ii",
    "metadata": null,
-   "wordCount": 999,
+   "wordCount": 1450,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-3.json"
   },
   {
@@ -23708,9 +23739,9 @@
    "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-4/",
    "section": "luat-xnk-vbhn",
    "docType": "legal_full",
-   "title": "Chương IV. Miễn thuế, giảm thuế, hoàn thuế",
+   "title": "Chương IV",
    "metadata": null,
-   "wordCount": 2615,
+   "wordCount": 999,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-4.json"
   },
   {
@@ -23718,9 +23749,9 @@
    "path": "/thue/thue-xnk/luat-vbhn-96-2026/chuong-5/",
    "section": "luat-xnk-vbhn",
    "docType": "legal_full",
-   "title": "Chương V. Điều khoản thi hành [6]",
+   "title": "Chương V",
    "metadata": null,
-   "wordCount": 6934,
+   "wordCount": 9547,
    "file": "pages/thue__thue-xnk__luat-vbhn-96-2026__chuong-5.json"
   },
   {
@@ -23733,7 +23764,7 @@
     "documentNumber": "134/2016/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 24442,
+   "wordCount": 8,
    "file": "pages/thue__thue-xnk__nd-134-2016.json"
   },
   {
@@ -23741,9 +23772,9 @@
    "path": "/thue/thue-xnk/nd-134-2016/chuong-1/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Chương I. Quy định chung",
+   "title": "Chương I",
    "metadata": null,
-   "wordCount": 1069,
+   "wordCount": 204,
    "file": "pages/thue__thue-xnk__nd-134-2016__chuong-1.json"
   },
   {
@@ -23751,9 +23782,9 @@
    "path": "/thue/thue-xnk/nd-134-2016/chuong-2/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Chương II. Miễn thuế, giảm thuế, hoàn thuế",
+   "title": "Chương II",
    "metadata": null,
-   "wordCount": 16871,
+   "wordCount": 1069,
    "file": "pages/thue__thue-xnk__nd-134-2016__chuong-2.json"
   },
   {
@@ -23761,9 +23792,9 @@
    "path": "/thue/thue-xnk/nd-134-2016/chuong-3/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Chương III. Điều khoản thi hành",
+   "title": "Chương II. I",
    "metadata": null,
-   "wordCount": 6300,
+   "wordCount": 17911,
    "file": "pages/thue__thue-xnk__nd-134-2016__chuong-3.json"
   },
   {
@@ -23771,7 +23802,7 @@
    "path": "/thue/thue-xnk/nd-134-2016/phu-luc-1/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+   "title": "Phụ lục I",
    "metadata": null,
    "wordCount": 183,
    "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-1.json"
@@ -23781,7 +23812,7 @@
    "path": "/thue/thue-xnk/nd-134-2016/phu-luc-2/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Phụ lục II — Hệ thống tài khoản kế toán",
+   "title": "Phụ lục II",
    "metadata": null,
    "wordCount": 333,
    "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-2.json"
@@ -23791,7 +23822,7 @@
    "path": "/thue/thue-xnk/nd-134-2016/phu-luc-3/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
+   "title": "Phụ lục III",
    "metadata": null,
    "wordCount": 344,
    "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-3.json"
@@ -23801,10 +23832,40 @@
    "path": "/thue/thue-xnk/nd-134-2016/phu-luc-4/",
    "section": "nd-134-2016",
    "docType": "legal_full",
-   "title": "Phụ lục IV — Hướng dẫn lập và trình bày BCTC",
+   "title": "Phụ lục IV",
    "metadata": null,
-   "wordCount": 4398,
+   "wordCount": 250,
    "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-4.json"
+  },
+  {
+   "id": "thue__thue-xnk__nd-134-2016__phu-luc-5",
+   "path": "/thue/thue-xnk/nd-134-2016/phu-luc-5/",
+   "section": "nd-134-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục V",
+   "metadata": null,
+   "wordCount": 96,
+   "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-5.json"
+  },
+  {
+   "id": "thue__thue-xnk__nd-134-2016__phu-luc-6",
+   "path": "/thue/thue-xnk/nd-134-2016/phu-luc-6/",
+   "section": "nd-134-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục VI",
+   "metadata": null,
+   "wordCount": 701,
+   "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-6.json"
+  },
+  {
+   "id": "thue__thue-xnk__nd-134-2016__phu-luc-7",
+   "path": "/thue/thue-xnk/nd-134-2016/phu-luc-7/",
+   "section": "nd-134-2016",
+   "docType": "legal_full",
+   "title": "Phụ lục VII",
+   "metadata": null,
+   "wordCount": 3351,
+   "file": "pages/thue__thue-xnk__nd-134-2016__phu-luc-7.json"
   },
   {
    "id": "thue__thue-xnk__nd-18-2021",
@@ -23816,138 +23877,31 @@
     "documentNumber": "18/2021/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 50348,
+   "wordCount": 8,
    "file": "pages/thue__thue-xnk__nd-18-2021.json"
   },
   {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-7",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-7/",
+   "id": "thue__thue-xnk__nd-18-2021__noi-dung",
+   "path": "/thue/thue-xnk/nd-18-2021/noi-dung/",
    "section": "nd-18-2021",
    "docType": "legal_full",
-   "title": "Chương 7",
-   "metadata": null,
-   "wordCount": 324,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-7.json"
+   "title": "Nghị định 18/2021/NĐ-CP (sửa NĐ 134/2016)",
+   "metadata": {
+    "documentNumber": "18/2021/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 48586,
+   "file": "pages/thue__thue-xnk__nd-18-2021__noi-dung.json"
   },
   {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-8",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-8/",
+   "id": "thue__thue-xnk__nd-18-2021__phu-luc-8",
+   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-8/",
    "section": "nd-18-2021",
    "docType": "legal_full",
-   "title": "Chương 8",
+   "title": "Phụ lục V — Iii",
    "metadata": null,
-   "wordCount": 301,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-8.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-9",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-9/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 9",
-   "metadata": null,
-   "wordCount": 214,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-9.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-10",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-10/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 10",
-   "metadata": null,
-   "wordCount": 25,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-10.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-12",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-12/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 12",
-   "metadata": null,
-   "wordCount": 394,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-12.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-13",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-13/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 13",
-   "metadata": null,
-   "wordCount": 49,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-13.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-14",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-14/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 14",
-   "metadata": null,
-   "wordCount": 165,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-14.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-18",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-18/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 18",
-   "metadata": null,
-   "wordCount": 32,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-18.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-40",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-40/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 40",
-   "metadata": null,
-   "wordCount": 67,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-40.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__chuong-53",
-   "path": "/thue/thue-xnk/nd-18-2021/chuong-53/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Chương 53",
-   "metadata": null,
-   "wordCount": 155,
-   "file": "pages/thue__thue-xnk__nd-18-2021__chuong-53.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__phu-luc-1",
-   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-1/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
-   "metadata": null,
-   "wordCount": 21396,
-   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-1.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__phu-luc-2",
-   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-2/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Phụ lục II — Hệ thống tài khoản kế toán",
-   "metadata": null,
-   "wordCount": 3,
-   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-2.json"
-  },
-  {
-   "id": "thue__thue-xnk__nd-18-2021__phu-luc-3",
-   "path": "/thue/thue-xnk/nd-18-2021/phu-luc-3/",
-   "section": "nd-18-2021",
-   "docType": "legal_full",
-   "title": "Phụ lục III — Danh mục và mẫu sổ kế toán",
-   "metadata": null,
-   "wordCount": 5513,
-   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-3.json"
+   "wordCount": 1762,
+   "file": "pages/thue__thue-xnk__nd-18-2021__phu-luc-8.json"
   },
   {
    "id": "thue__thue-xnk__nd-182-2025",
@@ -23959,18 +23913,21 @@
     "documentNumber": "182/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 1731,
+   "wordCount": 8,
    "file": "pages/thue__thue-xnk__nd-182-2025.json"
   },
   {
-   "id": "thue__thue-xnk__nd-182-2025__chuong-1",
-   "path": "/thue/thue-xnk/nd-182-2025/chuong-1/",
+   "id": "thue__thue-xnk__nd-182-2025__noi-dung",
+   "path": "/thue/thue-xnk/nd-182-2025/noi-dung/",
    "section": "nd-182-2025",
    "docType": "legal_full",
-   "title": "Chương — chuong-1",
-   "metadata": null,
+   "title": "Nghị định 182/2025/NĐ-CP (sửa NĐ 134/2016)",
+   "metadata": {
+    "documentNumber": "182/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
    "wordCount": 1731,
-   "file": "pages/thue__thue-xnk__nd-182-2025__chuong-1.json"
+   "file": "pages/thue__thue-xnk__nd-182-2025__noi-dung.json"
   },
   {
    "id": "thue__thue-xnk__nd-26-2023",
@@ -23982,8 +23939,21 @@
     "documentNumber": "26/2023/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 11869,
+   "wordCount": 12018,
    "file": "pages/thue__thue-xnk__nd-26-2023.json"
+  },
+  {
+   "id": "thue__thue-xnk__nd-26-2023__noi-dung",
+   "path": "/thue/thue-xnk/nd-26-2023/noi-dung/",
+   "section": "nd-26-2023",
+   "docType": "legal_full",
+   "title": "Nghị định 26/2023/NĐ-CP (biểu thuế XNK ưu đãi)",
+   "metadata": {
+    "documentNumber": "26/2023/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 12018,
+   "file": "pages/thue__thue-xnk__nd-26-2023__noi-dung.json"
   },
   {
    "id": "thue__thue-xnk__nd-108-2025",
@@ -23995,25 +23965,28 @@
     "documentNumber": "108/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 802,
+   "wordCount": 8,
    "file": "pages/thue__thue-xnk__nd-108-2025.json"
   },
   {
-   "id": "thue__thue-xnk__nd-108-2025__chuong-1",
-   "path": "/thue/thue-xnk/nd-108-2025/chuong-1/",
+   "id": "thue__thue-xnk__nd-108-2025__noi-dung",
+   "path": "/thue/thue-xnk/nd-108-2025/noi-dung/",
    "section": "nd-108-2025",
    "docType": "legal_full",
-   "title": "Chương — chuong-1",
-   "metadata": null,
-   "wordCount": 802,
-   "file": "pages/thue__thue-xnk__nd-108-2025__chuong-1.json"
+   "title": "Nghị định 108/2025/NĐ-CP (sửa NĐ 26/2023)",
+   "metadata": {
+    "documentNumber": "108/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 649,
+   "file": "pages/thue__thue-xnk__nd-108-2025__noi-dung.json"
   },
   {
    "id": "thue__thue-xnk__nd-108-2025__phu-luc-1",
    "path": "/thue/thue-xnk/nd-108-2025/phu-luc-1/",
    "section": "nd-108-2025",
    "docType": "legal_full",
-   "title": "Phụ lục I — Danh mục và biểu mẫu chứng từ kế toán",
+   "title": "Phụ lục I",
    "metadata": null,
    "wordCount": 153,
    "file": "pages/thue__thue-xnk__nd-108-2025__phu-luc-1.json"
@@ -24030,6 +24003,19 @@
    },
    "wordCount": 13238,
    "file": "pages/thue__thue-xnk__nd-73-2025.json"
+  },
+  {
+   "id": "thue__thue-xnk__nd-73-2025__noi-dung",
+   "path": "/thue/thue-xnk/nd-73-2025/noi-dung/",
+   "section": "nd-73-2025",
+   "docType": "legal_full",
+   "title": "Nghị định 73/2025/NĐ-CP (sửa biểu thuế NK ưu đãi)",
+   "metadata": {
+    "documentNumber": "73/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 13238,
+   "file": "pages/thue__thue-xnk__nd-73-2025__noi-dung.json"
   },
   {
    "id": "thue__thue-ttdb__luat-vbhn-111-2026",
@@ -24049,7 +24035,7 @@
    "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-1/",
    "section": "luat-ttdb-vbhn",
    "docType": "legal_full",
-   "title": "Chương I. Những quy định chung — Văn bản hợp nhất 111/VBHN-VPQH",
+   "title": "Chương I. Những quy định chung",
    "metadata": null,
    "wordCount": 1464,
    "file": "pages/thue__thue-ttdb__luat-vbhn-111-2026__chuong-1.json"
@@ -24059,7 +24045,7 @@
    "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-2/",
    "section": "luat-ttdb-vbhn",
    "docType": "legal_full",
-   "title": "Chương II. Căn cứ tính thuê — Văn bản hợp nhất 111/VBHN-VPQH",
+   "title": "Chương II. Căn cứ tính thuê",
    "metadata": null,
    "wordCount": 2618,
    "file": "pages/thue__thue-ttdb__luat-vbhn-111-2026__chuong-2.json"
@@ -24069,7 +24055,7 @@
    "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-3/",
    "section": "luat-ttdb-vbhn",
    "docType": "legal_full",
-   "title": "Chương III. Hoàn thué, kháu trừ thuê, giảm thuê — Văn bản hợp nhất 111/VBHN-VPQH",
+   "title": "Chương III. Hoàn thué, khấu trừ thuê, giảm thuê",
    "metadata": null,
    "wordCount": 546,
    "file": "pages/thue__thue-ttdb__luat-vbhn-111-2026__chuong-3.json"
@@ -24079,7 +24065,7 @@
    "path": "/thue/thue-ttdb/luat-vbhn-111-2026/chuong-4/",
    "section": "luat-ttdb-vbhn",
    "docType": "legal_full",
-   "title": "Chương IV. Điều khoản thị hành? — Văn bản hợp nhất 111/VBHN-VPQH",
+   "title": "Chương IV",
    "metadata": null,
    "wordCount": 278,
    "file": "pages/thue__thue-ttdb__luat-vbhn-111-2026__chuong-4.json"
@@ -24094,18 +24080,31 @@
     "documentNumber": "360/2025/NĐ-CP",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 7642,
+   "wordCount": 8,
    "file": "pages/thue__thue-ttdb__nd-360-2025.json"
   },
   {
-   "id": "thue__thue-ttdb__nd-360-2025__chuong-1",
-   "path": "/thue/thue-ttdb/nd-360-2025/chuong-1/",
+   "id": "thue__thue-ttdb__nd-360-2025__noi-dung",
+   "path": "/thue/thue-ttdb/nd-360-2025/noi-dung/",
    "section": "nd-360-2025",
    "docType": "legal_full",
-   "title": "Chương — chuong-1",
+   "title": "Nghị định 360/2025/NĐ-CP (chi tiết Luật Thuế TTĐB)",
+   "metadata": {
+    "documentNumber": "360/2025/NĐ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 1568,
+   "file": "pages/thue__thue-ttdb__nd-360-2025__noi-dung.json"
+  },
+  {
+   "id": "thue__thue-ttdb__nd-360-2025__phu-luc-1",
+   "path": "/thue/thue-ttdb/nd-360-2025/phu-luc-1/",
+   "section": "nd-360-2025",
+   "docType": "legal_full",
+   "title": "Phụ lục I",
    "metadata": null,
-   "wordCount": 7642,
-   "file": "pages/thue__thue-ttdb__nd-360-2025__chuong-1.json"
+   "wordCount": 6074,
+   "file": "pages/thue__thue-ttdb__nd-360-2025__phu-luc-1.json"
   },
   {
    "id": "thue__thue-ttdb__nq-45-2026",
@@ -24121,6 +24120,19 @@
    "file": "pages/thue__thue-ttdb__nq-45-2026.json"
   },
   {
+   "id": "thue__thue-ttdb__nq-45-2026__noi-dung",
+   "path": "/thue/thue-ttdb/nq-45-2026/noi-dung/",
+   "section": "nq-45-2026",
+   "docType": "legal_full",
+   "title": "Nghị quyết 45/2026/NQ-CP (thuế TTĐB đối với xăng)",
+   "metadata": {
+    "documentNumber": "45/2026/NQ-CP",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 530,
+   "file": "pages/thue__thue-ttdb__nq-45-2026__noi-dung.json"
+  },
+  {
    "id": "thue__thue-tai-nguyen__vbhn-33-2026",
    "path": "/thue/thue-tai-nguyen/vbhn-33-2026/",
    "section": "vbhn-tt-33-2026",
@@ -24130,7 +24142,7 @@
     "documentNumber": "33/2026/VBHN-TT-BTC",
     "status": "Còn hiệu lực"
    },
-   "wordCount": 9248,
+   "wordCount": 8,
    "file": "pages/thue__thue-tai-nguyen__vbhn-33-2026.json"
   },
   {
@@ -24140,7 +24152,7 @@
    "docType": "legal_full",
    "title": "Chương I",
    "metadata": null,
-   "wordCount": 1104,
+   "wordCount": 674,
    "file": "pages/thue__thue-tai-nguyen__vbhn-33-2026__chuong-1.json"
   },
   {
@@ -24150,7 +24162,7 @@
    "docType": "legal_full",
    "title": "Chương II",
    "metadata": null,
-   "wordCount": 3953,
+   "wordCount": 1104,
    "file": "pages/thue__thue-tai-nguyen__vbhn-33-2026__chuong-2.json"
   },
   {
@@ -24158,9 +24170,9 @@
    "path": "/thue/thue-tai-nguyen/vbhn-33-2026/chuong-3/",
    "section": "vbhn-tt-33-2026",
    "docType": "legal_full",
-   "title": "Chương III",
+   "title": "Chương I. Ii",
    "metadata": null,
-   "wordCount": 514,
+   "wordCount": 3953,
    "file": "pages/thue__thue-tai-nguyen__vbhn-33-2026__chuong-3.json"
   },
   {
@@ -24170,7 +24182,7 @@
    "docType": "legal_full",
    "title": "Chương IV",
    "metadata": null,
-   "wordCount": 500,
+   "wordCount": 514,
    "file": "pages/thue__thue-tai-nguyen__vbhn-33-2026__chuong-4.json"
   },
   {
@@ -24178,9 +24190,9 @@
    "path": "/thue/thue-tai-nguyen/vbhn-33-2026/chuong-5/",
    "section": "vbhn-tt-33-2026",
    "docType": "legal_full",
-   "title": "Chương V",
+   "title": "Chương V. Tổ chức thực hiện",
    "metadata": null,
-   "wordCount": 2505,
+   "wordCount": 3003,
    "file": "pages/thue__thue-tai-nguyen__vbhn-33-2026__chuong-5.json"
   },
   {
@@ -24195,6 +24207,19 @@
    },
    "wordCount": 998,
    "file": "pages/thue__thue-tai-nguyen__tt-135-2026.json"
+  },
+  {
+   "id": "thue__thue-tai-nguyen__tt-135-2026__noi-dung",
+   "path": "/thue/thue-tai-nguyen/tt-135-2026/noi-dung/",
+   "section": "tt-135-2026",
+   "docType": "legal_full",
+   "title": "Thông tư 135/2026/TT-BTC (sửa TT 152/2015)",
+   "metadata": {
+    "documentNumber": "135/2026/TT-BTC",
+    "status": "Còn hiệu lực"
+   },
+   "wordCount": 998,
+   "file": "pages/thue__thue-tai-nguyen__tt-135-2026__noi-dung.json"
   }
  ]
 }
