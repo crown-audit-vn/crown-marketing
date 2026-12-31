@@ -795,16 +795,24 @@
   function applyCoaCatalogFilter() {
     const q = norm(coaCatSearch?.value || "");
     const loai = coaCatLoai?.value || "";
+    let visible = 0;
     document.querySelectorAll(".coa-card").forEach((card) => {
       const text = norm(card.textContent);
       const matchLoai = !loai || card.dataset.loai === loai;
       const matchQ = !q || text.includes(q) || norm(card.dataset.code).includes(q);
-      card.style.display = matchLoai && matchQ ? "" : "none";
+      const show = matchLoai && matchQ;
+      card.style.display = show ? "" : "none";
+      if (show) visible += 1;
     });
     document.querySelectorAll(".coa-class-block").forEach((sec) => {
       const any = [...sec.querySelectorAll(".coa-card")].some((c) => c.style.display !== "none");
       sec.style.display = !q && !loai ? "" : any ? "" : "none";
     });
+    const coaCount = document.getElementById("coaListCount");
+    if (coaCount) {
+      const label = coaCount.dataset.countLabel || "tài khoản";
+      coaCount.textContent = `${visible} ${label}`;
+    }
   }
   coaCatSearch?.addEventListener("input", applyCoaCatalogFilter);
   coaCatLoai?.addEventListener("change", applyCoaCatalogFilter);
@@ -973,19 +981,32 @@
     syncScrollCue();
   });
 
+  function updateHubListCount(grid) {
+    if (!grid) return;
+    const countEl = grid.closest(".hub-list-panel")?.querySelector("#hubListCount");
+    if (!countEl) return;
+    const label = countEl.dataset.countLabel || "mục";
+    const visible = [...grid.querySelectorAll(".hub-list-row, .hub-card")].filter(
+      (r) => r.style.display !== "none"
+    ).length;
+    countEl.textContent = `${visible} ${label}`;
+  }
   const hubFilter = document.getElementById("hubFilter");
   const hubFilterEmpty = document.getElementById("hubFilterEmpty");
+  const hubCardGrid = document.getElementById("hubCardGrid");
   hubFilter?.addEventListener("input", () => {
     const q = norm(hubFilter.value.trim());
     let any = false;
-    document.querySelectorAll("#hubCardGrid .hub-card").forEach((card) => {
+    hubCardGrid?.querySelectorAll(".hub-list-row, .hub-card").forEach((card) => {
       const blob = norm(card.getAttribute("data-hub-filter") || card.textContent);
       const show = !q || blob.includes(q);
       card.style.display = show ? "" : "none";
       if (show) any = true;
     });
     if (hubFilterEmpty) hubFilterEmpty.hidden = !q || any;
+    updateHubListCount(hubCardGrid);
   });
+  if (hubCardGrid) updateHubListCount(hubCardGrid);
 
   /* Back to top */
   if (document.body.dataset.page && document.body.dataset.page !== "/") {

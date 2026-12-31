@@ -51,13 +51,110 @@ async function noHorizontalOverflow(page, label) {
 
 /** @type {{ path: string, name: string, checks: string[] }[]} */
 const layoutRoutes = [
-  { name: "vas-hub", path: "/ke-toan/chuan-muc-ke-toan/", checks: ["hub-grid", "hub-card", "crown-block", "doc-nav"] },
-  { name: "vsa-hub", path: "/kiem-toan/chuan-muc-kiem-toan/", checks: ["hub-grid", "hub-card"] },
-  { name: "ke-toan-hub", path: "/ke-toan/", checks: ["crown-block", "hub-grid"] },
-  { name: "bctc-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/", checks: ["bctc-hub-grid", "crown-block"] },
+  { name: "vas-hub", path: "/ke-toan/chuan-muc-ke-toan/", checks: ["hub-list", "hub-list-row", "crown-block", "doc-nav"] },
+  { name: "vsa-hub", path: "/kiem-toan/chuan-muc-kiem-toan/", checks: ["hub-list", "hub-list-row"] },
+  { name: "ke-toan-hub", path: "/ke-toan/", checks: ["crown-block", "hub-list"] },
+  { name: "che-do-ke-toan-hub", path: "/ke-toan/che-do-ke-toan/", checks: ["hub-list", "hub-list-row"] },
+  { name: "bctc-hub", path: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/", checks: ["hub-list-stack", "crown-block"] },
   { name: "compare-tt200", path: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", checks: ["compare-table", "crown-block"] },
   { name: "gdlk-hub", path: "/giao-dich-lien-ket/", checks: ["crown-block", "hub-outline"] },
 ];
+
+async function assertTreeActiveLabelPadding(page, routeName, vpTag) {
+  const info = await page.evaluate(() => {
+    const cur = document.querySelector(".tree a.tree-nav.cur, .tree a.tree-nav.on, .acc-list .it.tree-nav.cur");
+    if (!cur) return { skip: true };
+    const lbl = cur.querySelector(".lbl, .nm") || cur;
+    const curR = cur.getBoundingClientRect();
+    const lblR = lbl.getBoundingClientRect();
+    const gap = lblR.left - curR.left;
+    const style = getComputedStyle(cur);
+    const inset = parseFloat(style.getPropertyValue("--tree-nav-inset")) || 3;
+    const padLeft = parseFloat(style.getPropertyValue("--tree-nav-pad-left")) || parseFloat(style.paddingLeft) || 0;
+    const minGap = padLeft - inset;
+    const rowNav = (liEl) =>
+      liEl?.querySelector(":scope > .row > a.tree-nav, :scope > a.tree-nav") || null;
+    let alignOk = true;
+    const li = cur.closest("li");
+    let inactiveLink = null;
+    if (li?.parentElement) {
+      for (const sibLi of li.parentElement.children) {
+        if (sibLi === li || sibLi.tagName !== "LI") continue;
+        const link = rowNav(sibLi);
+        if (link && !link.classList.contains("cur") && !link.classList.contains("on")) {
+          inactiveLink = link;
+          break;
+        }
+      }
+    }
+    if (!inactiveLink && cur.closest(".acc-list")) {
+      inactiveLink = cur.parentElement?.querySelector("a.it.tree-nav:not(.cur):not(.on)");
+    }
+    if (inactiveLink) {
+      alignOk = Math.abs(inactiveLink.getBoundingClientRect().left - curR.left) < 1.5;
+    }
+    return { gap, minGap, alignOk, padLeft, inset };
+  });
+  if (info?.skip) return;
+  if (info.gap < 5) {
+    assertions.push(
+      `${routeName} (${vpTag}): tree active label too close to accent (${info.gap.toFixed(1)}px from link edge)`
+    );
+  }
+  if (!info.alignOk) {
+    assertions.push(`${routeName} (${vpTag}): inactive tree labels misaligned vs active`);
+  }
+}
+
+async function assertHubListNoEmptyStrip(page, routeName, vpTag) {
+  const info = await page.evaluate(() => {
+    const list = document.querySelector(".hub-list");
+    const row = list?.querySelector(".hub-list-row");
+    if (!list || !row) return null;
+    const listR = list.getBoundingClientRect();
+    const arrow = row.querySelector(".hub-list-arrow");
+    if (!arrow) return { ok: false, reason: "missing arrow" };
+    const arrowR = arrow.getBoundingClientRect();
+    const strip = listR.right - arrowR.right;
+    const meta = row.querySelector(".hub-list-meta");
+    let metaArrowGap = null;
+    if (meta && getComputedStyle(meta).display !== "none") {
+      const mR = meta.getBoundingClientRect();
+      metaArrowGap = arrowR.left - mR.right;
+    }
+    const tracks = getComputedStyle(list).gridTemplateColumns.split(" ").filter(Boolean).length;
+    const cells = [...row.children].filter((c) => getComputedStyle(c).display !== "none").length;
+    const codeHead = list.querySelector(".hub-list-col-code");
+    const codeHeadVisible =
+      codeHead && getComputedStyle(codeHead).display !== "none" && codeHead.offsetParent !== null;
+    const hasBadge = [...row.querySelectorAll(".hub-list-badge")].some(
+      (b) => getComputedStyle(b).display !== "none"
+    );
+    return { strip, metaArrowGap, tracks, cells, codeHeadVisible, hasBadge, listClass: list.className };
+  });
+  if (!info) return;
+  if (info.strip > 22) {
+    assertions.push(
+      `${routeName} (${vpTag}): hub-list empty strip ${info.strip.toFixed(0)}px (arrow not at panel edge)`
+    );
+  }
+  if (info.metaArrowGap != null && info.metaArrowGap < 5) {
+    assertions.push(
+      `${routeName} (${vpTag}): hub-list meta overlaps arrow (gap ${info.metaArrowGap.toFixed(1)}px)`
+    );
+  }
+  if (info.cells > info.tracks) {
+    assertions.push(
+      `${routeName} (${vpTag}): hub-list row has ${info.cells} visible cells but ${info.tracks} grid tracks`
+    );
+  }
+  if (info.listClass.includes("hub-list--no-code") && (info.codeHeadVisible || info.hasBadge)) {
+    assertions.push(`${routeName} (${vpTag}): hub-list--no-code but code column still visible`);
+  }
+  if (!info.listClass.includes("hub-list--no-code") && !info.hasBadge && info.codeHeadVisible) {
+    assertions.push(`${routeName} (${vpTag}): code header shown but row has no badges`);
+  }
+}
 
 async function assertMainLayout(page, route, vpTag) {
   const url = base + route.path;
@@ -67,6 +164,12 @@ async function assertMainLayout(page, route, vpTag) {
     return;
   }
   await noHorizontalOverflow(page, `layout ${route.name} (${vpTag})`);
+  if (route.checks.includes("hub-list") && (await page.locator(".hub-list-row").count()) > 0) {
+    await assertHubListNoEmptyStrip(page, route.name, vpTag);
+  }
+  if ((await page.locator(".tree a.tree-nav.cur, .tree a.tree-nav.on").count()) > 0) {
+    await assertTreeActiveLabelPadding(page, route.name, vpTag);
+  }
   for (const sel of route.checks) {
     const el = page.locator(`.${sel}`).first();
     if ((await el.count()) === 0) {
@@ -85,28 +188,25 @@ async function assertMainLayout(page, route, vpTag) {
         height: r.height,
       };
     }, sel);
-    if (sel === "hub-grid" && info.display !== "grid") {
-      assertions.push(`${route.name} (${vpTag}): .hub-grid display=${info.display}, expected grid`);
+    if (sel === "hub-list" && info.display !== "grid") {
+      assertions.push(`${route.name} (${vpTag}): .hub-list display=${info.display}, expected grid`);
     }
-    if (sel === "hub-card") {
-      if (info.display === "inline") {
-        assertions.push(`${route.name} (${vpTag}): .hub-card still inline`);
+    if (sel === "hub-list-row") {
+      if (info.display !== "grid") {
+        assertions.push(`${route.name} (${vpTag}): .hub-list-row display=${info.display}, expected grid`);
       }
-      if (info.paddingTop < 8) {
-        assertions.push(`${route.name} (${vpTag}): .hub-card padding too small (${info.paddingTop}px)`);
+      if (info.height < 40) {
+        assertions.push(`${route.name} (${vpTag}): .hub-list-row height ${info.height}px too small`);
       }
-      if (info.height < 48) {
-        assertions.push(`${route.name} (${vpTag}): .hub-card height ${info.height}px too small`);
-      }
+    }
+    if (sel === "hub-list-stack" && info.display !== "block") {
+      assertions.push(`${route.name} (${vpTag}): .hub-list-stack display=${info.display}`);
     }
     if (sel === "doc-nav" && info.display !== "grid") {
       assertions.push(`${route.name} (${vpTag}): .doc-nav display=${info.display}, expected grid`);
     }
     if (sel === "crown-block" && info.paddingTop < 8) {
       assertions.push(`${route.name} (${vpTag}): .crown-block unstyled padding`);
-    }
-    if (sel === "bctc-hub-grid" && info.display !== "grid") {
-      assertions.push(`${route.name} (${vpTag}): .bctc-hub-grid display=${info.display}`);
     }
     if (sel === "compare-table" && info.display !== "table") {
       assertions.push(`${route.name} (${vpTag}): .compare-table display=${info.display}`);
@@ -119,6 +219,7 @@ async function main() {
 
   for (const vp of [
     { w: 1440, h: 900, tag: "desktop" },
+    { w: 820, h: 900, tag: "tablet820" },
     { w: 390, h: 844, tag: "mobile390" },
     { w: 360, h: 800, tag: "mobile360" },
   ]) {
@@ -145,7 +246,7 @@ async function main() {
       await noHorizontalOverflow(page, `${r.name} (${vp.tag})`);
     }
 
-    if (vp.tag === "desktop" || vp.tag === "mobile390") {
+    if (vp.tag === "desktop" || vp.tag === "tablet820" || vp.tag === "mobile390") {
       for (const lr of layoutRoutes) {
         await assertMainLayout(page, lr, vp.tag);
       }

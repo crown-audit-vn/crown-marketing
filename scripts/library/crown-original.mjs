@@ -1,3 +1,6 @@
+import { buildGroupedHubList, hubListRow, wrapHubList } from "./hub-list.mjs";
+import { icon } from "./icon.mjs";
+
 /** @typedef {{ html: string, faq?: { q: string, a: string }[] }} CrownBlock */
 
 /**
@@ -14,6 +17,7 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
     case "home":
       bodyHtml = `
 <section class="hero">
+  <a class="hero-crown-link" href="https://crown.com.vn/">Trang chủ Crown</a>
   <h1>Thư viện Kế toán &amp; Kiểm toán Crown</h1>
   <p>Toàn văn văn bản và chuẩn mực kế toán, kiểm toán, giao dịch liên kết. Đọc theo cây thư mục, tra nhanh từng Điều và mã tài khoản.</p>
   <label class="big" data-ui><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-search"></use></svg><input type="search" placeholder="Thử: 112, mã số 135, kỳ lập báo cáo…" aria-label="Tìm kiếm"></label>
@@ -24,16 +28,23 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
     <div class="crumbs">Kế toán › Chế độ kế toán › Chế độ kế toán doanh nghiệp</div>
     <h3>Thông tư 99/2025/TT-BTC hướng dẫn Chế độ kế toán doanh nghiệp</h3>
     <div class="meta"><span class="tag ok">Còn hiệu lực</span> Hiệu lực 01/01/2026 · Thay thế TT 200/2014/TT-BTC, TT 75/2015/TT-BTC, TT 53/2016/TT-BTC, TT 195/2012/TT-BTC</div>
-    <div class="doors">
-      <a href="/ke-toan/che-do-ke-toan/tt99-2025/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-open"></use></svg> Đọc thông tư</b><small>6 chương, 31 điều, 4 phụ lục</small></a>
-      <a href="/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-folder"></use></svg> Hệ thống tài khoản</b><small>71 TK nguyên văn; danh mục tương tác</small></a>
-      <a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-chart"></use></svg> BCTC tương tác</b><small>B01, B02, B03: mã số, công thức</small></a>
-      <a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/"><b><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-swap"></use></svg> Điểm mới so với TT200</b><small>TK mới, đổi tên, bỏ; mã số đổi</small></a>
-    </div>
+    ${wrapHubList({
+      rowsHtml: [
+        { href: "/ke-toan/che-do-ke-toan/tt99-2025/", title: "Đọc thông tư", subtitle: "6 chương, 31 điều, 4 phụ lục", standardCode: "TT99" },
+        { href: "/ke-toan/che-do-ke-toan/tt99-2025/phu-luc-2/", title: "Hệ thống tài khoản", subtitle: "71 TK nguyên văn; danh mục tương tác", standardCode: "PL II" },
+        { href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/", title: "BCTC tương tác", subtitle: "B01, B02, B03: mã số, công thức", standardCode: "BCTC" },
+        { href: "/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/", title: "Điểm mới so với TT200", subtitle: "TK mới, đổi tên, bỏ; mã số đổi", standardCode: "TT200" },
+      ]
+        .map((it) => hubListRow({ ...it, omitMeta: false, variant: "compact" }))
+        .join(""),
+      count: 4,
+      countLabel: "lối vào TT99",
+      variant: "compact",
+    })}
   </div>
   <div class="side-list">
     <div class="mini"><h4>Mới cập nhật</h4><ul>
-      <li><a href="/ke-toan/chuan-muc-ke-toan/">Chuẩn mực kế toán Việt Nam (27 chuẩn mực)</a></li>
+      <li><a href="/ke-toan/chuan-muc-ke-toan/">Chuẩn mực kế toán Việt Nam (26 chuẩn mực + TT 210)</a></li>
       <li><a href="/kiem-toan/chuan-muc-kiem-toan/">Chuẩn mực kiểm toán Việt Nam (47 chuẩn mực)</a></li>
       <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/">Toàn văn TT 99/2025/TT-BTC</a></li>
       <li><a href="/ke-toan/che-do-ke-toan/tt99-2025/so-sanh-tt200/chuyen-doi-ma-so/">Bảng chuyển đổi mã số TT200 → TT99</a></li>
@@ -44,39 +55,18 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
   </div>
 </div>
 <div class="sec-h"><h2>Lĩnh vực</h2><small>Bấm thẳng vào nhóm, hoặc dùng cây bên trái</small></div>
-<div class="fields">
-  <section class="field" id="ke-toan">
-    <div class="ic" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-book"></use></svg></div>
-    <h3><a href="/ke-toan/">Kế toán</a></h3>
-    <p>Luật, chế độ và chuẩn mực kế toán</p>
-    <ul>
-      <li><a href="/ke-toan/thuat-ngu/">Thuật ngữ</a></li>
-      <li><span>Luật kế toán <em>sắp có</em></span></li>
-      <li><a href="/ke-toan/che-do-ke-toan/">Chế độ kế toán <em>1 văn bản</em></a></li>
-      <li><a href="/ke-toan/chuan-muc-ke-toan/">Chuẩn mực kế toán (VAS) <em>27 chuẩn mực</em></a></li>
-    </ul>
-  </section>
-  <section class="field" id="kiem-toan">
-    <div class="ic" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-audit"></use></svg></div>
-    <h3><a href="/kiem-toan/">Kiểm toán</a></h3>
-    <p>Luật kiểm toán độc lập, chuẩn mực kiểm toán</p>
-    <ul>
-      <li><a href="/kiem-toan/thuat-ngu/">Thuật ngữ</a></li>
-      <li><span>Luật Kiểm toán độc lập <em>sắp có</em></span></li>
-      <li><a href="/kiem-toan/chuan-muc-kiem-toan/">Chuẩn mực kiểm toán (VSA) <em>47 chuẩn mực</em></a></li>
-      <li><a href="/kiem-toan/chuan-muc-khac/">Chuẩn mực khác <em>9 chuẩn mực</em></a></li>
-    </ul>
-  </section>
-  <section class="field" id="giao-dich-lien-ket">
-    <div class="ic" aria-hidden="true"><svg class="i" width="16" height="16" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-swap"></use></svg></div>
-    <h3><a href="/giao-dich-lien-ket/">Giao dịch liên kết</a></h3>
-    <p>Quy định về xác định giá giao dịch liên kết</p>
-    <ul>
-      <li><span>Nghị định, thông tư hướng dẫn <em>sắp có</em></span></li>
-      <li><span>Hồ sơ xác định giá <em>sắp có</em></span></li>
-    </ul>
-  </section>
-</div>`;
+${wrapHubList({
+  rowsHtml: [
+    { href: "/ke-toan/", title: "Kế toán", subtitle: "Chế độ TT99, VAS, hệ thống tài khoản, thuật ngữ", standardCode: "KT" },
+    { href: "/kiem-toan/", title: "Kiểm toán", subtitle: "VSA, VSQC 1 và chuẩn mực liên quan", standardCode: "KTO" },
+    { href: "/giao-dich-lien-ket/", title: "Giao dịch liên kết", subtitle: "Quy định giá chuyển nhượng — nội dung sắp có", standardCode: "GLK" },
+  ]
+    .map((it) => hubListRow({ ...it, omitMeta: false, variant: "compact" }))
+    .join(""),
+  count: 3,
+  countLabel: "lĩnh vực",
+  variant: "compact",
+})}`;
       faq.push(
         {
           q: "Thư viện Crown có thay thế văn bản gốc của Bộ Tài chính không?",
@@ -95,6 +85,7 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
 
     case "ke-toan":
       bodyHtml = `<section class="crown-block hub-outline"><h1>Kế toán</h1>
+<p class="muted">Tra cứu chế độ kế toán doanh nghiệp (Thông tư 99/2025), 26 chuẩn mực VAS, Thông tư 210, hệ thống tài khoản, biểu mẫu và thuật ngữ — nguyên văn kèm liên kết chéo.</p>
 <nav class="outline-tree" aria-label="Cấu trúc nội dung kế toán">
 <ul>
   <li><span class="badge-soon">Sắp có</span> Luật Kế toán</li>
@@ -112,6 +103,7 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
 
     case "kiem-toan":
       bodyHtml = `<section class="crown-block hub-outline"><h1>Kiểm toán</h1>
+<p class="muted">Bộ chuẩn mực kiểm toán VSA, VSQC 1 và các chuẩn mực khác (VSRE, VSAE, VSRS…) — nguyên văn, có thuật ngữ liên kết.</p>
 <nav class="outline-tree" aria-label="Cấu trúc nội dung kiểm toán">
 <ul>
   <li><span class="badge-soon">Sắp có</span> Luật Kiểm toán độc lập</li>
@@ -131,29 +123,41 @@ export function getCrownOriginalContent(pageId, pageMeta = {}) {
     case "ke-toan__che-do-ke-toan__tt99-2025__bctc":
       bodyHtml = `<section class="crown-block"><h1>Biểu mẫu báo cáo tài chính (BCTC)</h1>
 <p>Theo Phụ lục IV Thông tư 99/2025 — nhấp <strong>mã số</strong> trên từng biểu mẫu để xem công thức, hướng dẫn lập và tài khoản liên quan.</p>
-<div class="bctc-hub-grid">
-<section><h2>BCTC năm (doanh nghiệp)</h2>
-<ul><li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/">B01-DN — Báo cáo tình hình tài chính</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/">B02-DN — Kết quả HĐKD</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/">B03-DN — Lưu chuyển tiền tệ</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dn/">B09-DN — Thuyết minh BCTC</a></li></ul></section>
-<section><h2>BCTC giữa niên độ</h2>
-<ul><li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01a-dn/">B01a-DN (đầy đủ)</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01b-dn/">B01b-DN (tóm lược)</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02a-dn/">B02a-DN</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02b-dn/">B02b-DN</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03a-dn/">B03a-DN (trực tiếp)</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03a-dn-gian-tiep/">B03a-DN (gián tiếp)</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03b-dn/">B03b-DN (tóm lược)</a></li></ul></section>
-<section><h2>DN không đáp ứng giả định HĐ liên tục</h2>
-<ul><li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dnklt/">B01-DNKLT (BCTC tình hình TC)</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dnklt/">B09-DNKLT (Thuyết minh)</a></li></ul></section>
-<section><h2>Doanh nghiệp niêm yết</h2>
-<ul><li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dnklt/">B01-DNKLT</a></li>
-<li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dnklt/">B09-DNKLT</a></li></ul></section>
-<section><h2>Thuyết minh chọn lọc</h2>
-<ul><li><a href="/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09a-dn/">B09a-DN</a></li></ul></section>
-</div></section>`;
+${buildGroupedHubList([
+  {
+    title: "BCTC năm (doanh nghiệp)",
+    items: [
+      { code: "B01-DN", title: "Báo cáo tình hình tài chính", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dn/" },
+      { code: "B02-DN", title: "Kết quả hoạt động kinh doanh", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02-dn/" },
+      { code: "B03-DN", title: "Lưu chuyển tiền tệ (trực tiếp)", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn/" },
+      { code: "B03-DN", title: "Lưu chuyển tiền tệ (gián tiếp)", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03-dn-gian-tiep/" },
+      { code: "B09-DN", title: "Thuyết minh báo cáo tài chính", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dn/" },
+    ],
+  },
+  {
+    title: "BCTC giữa niên độ",
+    items: [
+      { code: "B01A-DN", title: "Báo cáo tình hình TC — dạng đầy đủ", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01a-dn/" },
+      { code: "B01B-DN", title: "Báo cáo tình hình TC — tóm lược", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01b-dn/" },
+      { code: "B02A-DN", title: "Kết quả HĐKD — dạng đầy đủ", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02a-dn/" },
+      { code: "B02B-DN", title: "Kết quả HĐKD — tóm lược", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b02b-dn/" },
+      { code: "B03A-DN", title: "Lưu chuyển TT — trực tiếp", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03a-dn/" },
+      { code: "B03A-DN", title: "Lưu chuyển TT — gián tiếp", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03a-dn-gian-tiep/" },
+      { code: "B03B-DN", title: "Lưu chuyển TT — tóm lược", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b03b-dn/" },
+    ],
+  },
+  {
+    title: "DN không đáp ứng giả định hoạt động liên tục",
+    items: [
+      { code: "B01-DNKLT", title: "Báo cáo tình hình tài chính", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b01-dnklt/" },
+      { code: "B09-DNKLT", title: "Thuyết minh báo cáo tài chính", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09-dnklt/" },
+    ],
+  },
+  {
+    title: "Thuyết minh chọn lọc",
+    items: [{ code: "B09A-DN", title: "Thuyết minh BCTC giữa niên độ", href: "/ke-toan/che-do-ke-toan/tt99-2025/bctc/b09a-dn/" }],
+  },
+])}</section>`;
       faq.push(
         {
           q: "Khác biệt B01-DN và B01-DNKLT là gì?",

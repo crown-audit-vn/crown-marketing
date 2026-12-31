@@ -10,11 +10,13 @@ const LIB_CSS = join(ROOT, "sites/library/assets/library.css");
 const STATIC_CSS = join(__dirname, "static/crown-main-components.css");
 
 const REQUIRED = [
-  "hub-grid",
+  "hub-list",
+  "hub-list-row",
+  "hub-list-badge",
   "hub-card",
   "crown-block",
   "doc-nav",
-  "bctc-hub-grid",
+  "hub-list-stack",
   "compare-table",
   "faq",
   "lib-tabs",

@@ -159,6 +159,42 @@ export function buildTt99MucLuc(pagesByPath) {
 </nav></section>`;
 }
 
+/**
+ * Full HTML index of voucher (chứng từ) pages for Phụ lục I hub.
+ * @param {Map<string, object>} pagesByPath
+ */
+export function buildPhuLuc1Index(pagesByPath) {
+  const items = [...pagesByPath.values()]
+    .filter((p) => p.docType === "voucher" && p.path.includes("/chung-tu/"))
+    .sort((a, b) => a.title.localeCompare(b.title, "vi"));
+  if (!items.length) return "";
+  const lis = items
+    .map((p) => `<li><a href="${escAttr(p.path)}">${esc(p.title)}</a></li>`)
+    .join("");
+  return `<nav class="appendix-index crown-block" aria-labelledby="pl1-index-h">
+<h2 id="pl1-index-h">Danh mục mẫu chứng từ (${items.length})</h2>
+<ol class="appendix-index-list">${lis}</ol>
+</nav>`;
+}
+
+/**
+ * Full HTML index of book (sổ kế toán) pages for Phụ lục III hub.
+ * @param {Map<string, object>} pagesByPath
+ */
+export function buildPhuLuc3Index(pagesByPath) {
+  const items = [...pagesByPath.values()]
+    .filter((p) => p.docType === "book" && p.path.includes("/so-ke-toan/"))
+    .sort((a, b) => a.title.localeCompare(b.title, "vi"));
+  if (!items.length) return "";
+  const lis = items
+    .map((p) => `<li><a href="${escAttr(p.path)}">${esc(p.title)}</a></li>`)
+    .join("");
+  return `<nav class="appendix-index crown-block" aria-labelledby="pl3-index-h">
+<h2 id="pl3-index-h">Danh mục mẫu sổ kế toán (${items.length})</h2>
+<ol class="appendix-index-list">${lis}</ol>
+</nav>`;
+}
+
 export function buildChapterArticleIndex(contentHtml) {
   const dieu = extractTocFromHtml(contentHtml).filter((d) => d.id.startsWith("dieu-"));
   if (!dieu.length) return "";
@@ -177,7 +213,10 @@ function buildCoaInteractiveCatalog(level1) {
     bucket.push(row);
     byLoai.set(row.loai, bucket);
   }
+  const totalAccounts = level1.length;
   let html = `<div class="coa-catalog" id="coaCatalog">
+<div class="hub-list-toolbar coa-list-toolbar">
+<div class="coa-toolbar-filters">
 <input type="search" id="coaCatSearch" placeholder="Tìm mã hoặc tên tài khoản…" aria-label="Lọc danh mục tài khoản"/>
 <select id="coaCatLoai" aria-label="Loại tài khoản"><option value="">Tất cả loại (9 nhóm)</option>`;
   for (const [loai, label] of Object.entries({
@@ -192,14 +231,14 @@ function buildCoaInteractiveCatalog(level1) {
   })) {
     html += `<option value="${loai}">${esc(label)}</option>`;
   }
-  html += `</select>`;
+  html += `</select></div><span class="hub-list-count" id="coaListCount" data-count-label="tài khoản">${totalAccounts} tài khoản</span></div>`;
   for (const [loai, rows] of byLoai) {
     const loaiLabel = rows[0]?.loaiLabel || `Loại ${loai}`;
-    html += `<section class="coa-class-block" data-loai="${loai}" id="coa-loai-${loai}"><h3>${esc(loaiLabel)}</h3><div class="coa-card-grid">`;
+    html += `<section class="coa-class-block" data-loai="${loai}" id="coa-loai-${loai}"><h3>${esc(loaiLabel)}</h3><nav class="hub-list hub-list--no-meta coa-account-list" aria-label="${escAttr(loaiLabel)}"><div class="hub-list-head" aria-hidden="true"><span class="hub-list-col hub-list-col-code">Mã TK</span><span class="hub-list-col hub-list-col-title">Tên tài khoản</span><span class="hub-list-col hub-list-col-action"></span></div>`;
     for (const r of rows) {
-      html += `<a class="coa-card" href="${escAttr(r.href)}" data-loai="${r.loai}" data-code="${escAttr(r.code)}"><span class="coa-code">TK ${esc(r.code)}</span><span class="coa-name">${esc(r.name)}</span></a>`;
+      html += `<a class="hub-list-row coa-card" href="${escAttr(r.href)}" data-loai="${r.loai}" data-code="${escAttr(r.code)}" data-hub-filter="${escAttr(`tk ${r.code} ${r.name}`.toLowerCase())}"><span class="hub-list-badge">${esc(r.code)}</span><span class="hub-list-title">${esc(r.name)}</span><span class="hub-list-arrow" aria-hidden="true">→</span></a>`;
     }
-    html += `</div></section>`;
+    html += `</nav></section>`;
   }
   html += `</div>`;
   return html;

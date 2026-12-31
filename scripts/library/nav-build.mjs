@@ -1,4 +1,10 @@
 import { esc, escAttr } from "./escape.mjs";
+import {
+  hubItemHasCode,
+  hubListRow,
+  sortHubChildren,
+  wrapHubList,
+} from "./hub-list.mjs";
 
 const TT99 = "/ke-toan/che-do-ke-toan/tt99-2025/";
 
@@ -252,23 +258,44 @@ export function hubCardSubtitle(ch, pagesByPath) {
  * @param {Map<string, object>} pagesByPath
  */
 export function buildHubCardsHtml(node, pagesByPath, opts = {}) {
-  const children = (node.children || []).filter((c) => c.path && (pagesByPath.has(c.path) || c.children?.length));
+  const children = (node.children || [])
+    .filter((c) => c.path && (pagesByPath.has(c.path) || c.children?.length))
+    .sort((a, b) => sortHubChildren(a, b, pagesByPath));
   if (!children.length) return "";
-  const cards = children
-    .map((ch) => {
-      const href = ch.path;
+  const isStandards = opts.hubFilter === "vas" || opts.hubFilter === "vsa";
+  const rowMeta = children.map((ch) => {
+    const meta = pagesByPath.get(ch.path);
+    const standardCode =
+      meta?.standardCode || ch.title?.match(/\b(VAS|VSA|VSRS|VSRE|VSAE|VSQC|TT)\s*[\w.]+/i)?.[0] || "";
+    return { ch, standardCode };
+  });
+  const hasAnyCode = rowMeta.some(({ ch, standardCode }) =>
+    hubItemHasCode({ title: ch.title, standardCode })
+  );
+  const rows = rowMeta
+    .map(({ ch, standardCode }) => {
       const sub = hubCardSubtitle(ch, pagesByPath);
-      const meta = pagesByPath.get(ch.path);
-      const code = meta?.standardCode || ch.title?.match(/\b(VAS|VSA|VSRS|VSRE|VSAE)\s*[\w.]+/i)?.[0] || "";
-      return `<a class="hub-card" href="${escAttr(href)}" data-hub-filter="${escAttr(`${ch.title} ${sub} ${code}`.toLowerCase())}"><strong>${esc(ch.title)}</strong><span>${esc(sub)}</span></a>`;
+      return hubListRow({
+        href: ch.path,
+        title: ch.title,
+        subtitle: sub,
+        standardCode,
+        omitMeta: isStandards ? false : !sub,
+        omitCodeColumn: !hasAnyCode,
+      });
     })
     .join("");
-  if (opts.hubFilter === "vas" || opts.hubFilter === "vsa") {
-    return `<div class="hub-filter-panel"><label class="hub-filter-wrap">Lọc danh sách
-<input type="search" id="hubFilter" placeholder="Số hoặc tên chuẩn mực…" autocomplete="off" aria-controls="hubCardGrid"/>
-</label><p class="hub-filter-empty" id="hubFilterEmpty" hidden>Không có chuẩn mực nào khớp.</p><nav class="hub-grid" id="hubCardGrid" aria-label="Điều hướng con">${cards}</nav></div>`;
-  }
-  return `<nav class="hub-grid" id="hubCardGrid" aria-label="Điều hướng con">${cards}</nav>`;
+  return wrapHubList({
+    rowsHtml: rows,
+    count: children.length,
+    countLabel: isStandards ? "chuẩn mực" : "mục",
+    filterable: isStandards,
+    filterPlaceholder: "Lọc theo số hoặc tên chuẩn mực…",
+    colCode: "Mã",
+    colTitle: isStandards ? "Tên chuẩn mực" : "Tên",
+    colMeta: isStandards ? "Văn bản ban hành" : "Mô tả",
+    omitCodeColumn: !hasAnyCode,
+  });
 }
 
 /**
